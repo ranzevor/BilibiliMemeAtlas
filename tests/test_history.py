@@ -844,6 +844,12 @@ class CityPlayQueueEvidenceTests(unittest.TestCase):
         self.assertIn("meaning", refs["early-src-city-play-xinhua-2015"])
         self.assertIn("origin", refs["early-src-city-play-xinhua-2015"])
         self.assertIn("origin", refs["early-src-city-play-yilin-2015"])
+        self.assertIn("meaning", refs["early-src-city-play-yilin-2015"])
+        yilin = self.sources["early-src-city-play-yilin-2015"]
+        self.assertIn("赞美", yilin["supports"])
+        self.assertIn("奇思妙想", yilin["supports"])
+        self.assertIn("创意点亮了庸常", yilin["supports"])
+        self.assertIn("生活的艺术家", yilin["supports"])
         self.assertIn("origin", refs["early-src-city-play-cns-2015"])
         self.assertIn("origin", refs["early-src-2015-list"])
         self.assertNotIn("date", refs["early-src-2015-list"])
@@ -862,7 +868,13 @@ class CityPlayQueueEvidenceTests(unittest.TestCase):
         people = self.sources["early-src-2015-list"]
         self.assertEqual(people["access_level"], "snippet")
         self.assertEqual(people["source_type"], "secondary")
-        self.assertIn("2015年", people["supports"])
+        self.assertIn("最后一刻落选", people["supports"])
+        self.assertIn("作为候选词", people["supports"])
+        self.assertIn("编辑部", people["supports"])
+        self.assertIn("城乡对立", people["supports"])
+        self.assertIn("未进入最终十条名单", people["supports"])
+        self.assertIn("不支持", people["limitations"])
+        self.assertNotIn("列入当年网络流行语", people["supports"])
 
     def test_city_play_bilibili_metadata_is_not_video_content_or_origin_date(self):
         entry = self.by_id["early-city-play"]
@@ -875,6 +887,25 @@ class CityPlayQueueEvidenceTests(unittest.TestCase):
             self.assertIn("未读取视频", source["limitations"])
             self.assertIn("platform_usage", refs[source["id"]])
             self.assertNotIn("date", refs[source["id"]])
+        api3 = self.sources["early-src-city-play-bili-api-2015-06-03"]
+        api17 = self.sources["early-src-city-play-bili-api-2015-06-17"]
+        self.assertEqual(api3["url"], "https://api.bilibili.com/x/web-interface/view?bvid=BV18s411U7HG")
+        self.assertEqual(api17["url"], "https://api.bilibili.com/x/web-interface/view?bvid=BV1Bs411U74m")
+        for api_source in (api3, api17):
+            self.assertEqual((api_source["source_type"], api_source["access_level"]), ("primary", "metadata"))
+            self.assertIn("data.pubdate=", api_source["supports"])
+            self.assertIn("data.ctime=", api_source["supports"])
+            self.assertIn("业务语义", api_source["limitations"])
+            self.assertIn("未读取视频", api_source["limitations"])
+            self.assertIn("platform_usage", refs[api_source["id"]])
+        self.assertIn("ctime字段另由独立API来源登记", june3["limitations"])
+        self.assertIn("ctime字段另由独立API来源登记", june17["limitations"])
+        self.assertNotIn("ctime=", june3["supports"])
+        self.assertNotIn("ctime=", june17["supports"])
+        self.assertIn("data.ctime=1497390685", api3["supports"])
+        self.assertIn("data.pubdate=1433333522", api3["supports"])
+        self.assertIn("data.ctime=1497415291", api17["supports"])
+        self.assertIn("data.pubdate=1434534061", api17["supports"])
         self.assertIn("2015年6月3日", june3["supports"])
         self.assertIn("2017年6月13日", june3["supports"])
         self.assertIn("2015年6月17日", june17["supports"])
@@ -896,6 +927,8 @@ class CityPlayQueueEvidenceTests(unittest.TestCase):
             "early-src-city-play-bili-2015-06-03",
             "early-src-city-play-bili-2015-06-17",
             "early-src-city-play-bili-2024",
+            "early-src-city-play-bili-api-2015-06-03",
+            "early-src-city-play-bili-api-2015-06-17",
         ):
             self.assertIn(source_id, self.sources)
             right = self.rights[source_id]

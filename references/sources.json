@@ -755,8 +755,8 @@
     "source_type": "secondary",
     "access_level": "snippet",
     "checked_at": "2026-11-29",
-    "supports": "2015年然并卵、城会玩、重要的事情说三遍的传播；编者称后者来源未查到。",
-    "limitations": "摘要报道；编辑评价不转化为Skill禁用政策或事实。"
+    "supports": "2015年12月16日人民网报道转述，《咬文嚼字》2015年度十大流行语评选中“城会玩”作为候选词在最后一刻落选；报道将原因归于编辑部不希望产生城乡对立的联想。该报道还记载“重要的事情说三遍”因来源未查到而被踢出；“城会玩”未进入最终十条名单。",
+    "limitations": "当前读取范围为报道摘要级；内容是媒体对评选结果及编辑部说明的转述，不是原始评审记录；不支持“城会玩”正式入选最终十大流行语，也不提供词源或起源日期。"
   },
   {
     "id": "early-src-2015-report",
@@ -4605,8 +4605,8 @@
     "source_type": "secondary",
     "access_level": "snippet",
     "checked_at": "2026-11-29",
-    "supports": "页面可见正文标注2015年5月30日、作者魏春亮及《意林绘阅读》2015年第9期；文章标题使用完整表达，并以“相传”记载农村老汉进城看车展段子，另复述吴亦凡被冒充和张馨予戛纳微博两项传播说法。",
-    "limitations": "页面其余内容提示需登录APP查看全文；当前仅读取可见相关段落。“相传”段子没有原始帖子、作者或首发时间，事件说法也不是原始证据。"
+    "supports": "页面可见正文标注2015年5月30日、作者魏春亮及《意林绘阅读》2015年第9期；文章标题使用完整表达；正文称城里人因奇思妙想和创意生活方式而接受赞美，写到“用创意点亮了庸常”，并称他们是“生活的艺术家”；另以“相传”记载农村老汉进城看车展段子，并复述吴亦凡被冒充和张馨予戛纳微博两项传播说法。",
+    "limitations": "页面其余内容提示需登录APP查看全文；当前读取范围为页面可见片段，包括标题、开篇及部分出处/传播段落。该文将车展段子标为“相传”，未提供原始帖子、作者或首发时间；事件叙述不是原始证据。正面赞赏语境支持该文自身的使用方式，不代表所有使用场景均为赞赏。"
   },
   {
     "id": "early-src-city-play-cns-2015",
@@ -4627,8 +4627,8 @@
     "source_type": "primary",
     "access_level": "metadata",
     "checked_at": "2026-11-29",
-    "supports": "B站投稿BV18s411U7HG标题包含完整表达，描述字段也包含“你们城里人真会玩”；API pubdate为2015年6月3日12:12:02 UTC，ctime为2017年6月13日21:51:25 UTC。",
-    "limitations": "只读取标题、描述字段及公开元数据；未读取视频画面、音轨、口播、弹幕或评论。pubdate与ctime存在差异，不能据此推断其原因、历史编辑过程或B站最早用例。"
+    "supports": "B站投稿BV18s411U7HG视频页面标题包含完整表达，描述字段也包含“你们城里人真会玩”；页面展示的投稿日期为2015年6月3日12:12:02 UTC（pubdate）。",
+    "limitations": "只读取标题、描述字段及视频页面公开展示的投稿日期；视频页面不展示API的ctime字段，该字段另见独立API元数据来源；未读取视频画面、音轨、口播、弹幕或评论。"
   },
   {
     "id": "early-src-city-play-bili-2015-06-17",
@@ -4638,8 +4638,8 @@
     "source_type": "primary",
     "access_level": "metadata",
     "checked_at": "2026-11-29",
-    "supports": "B站投稿BV1Bs411U74m标题包含完整表达，描述字段包含“你们城里人就是会玩”；API pubdate为2015年6月17日09:41:01 UTC，ctime为2017年6月14日04:41:31 UTC。",
-    "limitations": "只读取标题、描述字段及公开元数据；未读取视频画面、音轨、口播、弹幕或评论。pubdate与ctime存在差异，不能据此推断其原因、历史编辑过程或B站最早用例。"
+    "supports": "B站投稿BV1Bs411U74m视频页面标题包含完整表达，描述字段包含“你们城里人就是会玩”；页面展示的投稿日期为2015年6月17日09:41:01 UTC（pubdate）。",
+    "limitations": "只读取标题、描述字段及视频页面公开展示的投稿日期；视频页面不展示API的ctime字段，该字段另见独立API元数据来源；未读取视频画面、音轨、口播、弹幕或评论。"
   },
   {
     "id": "early-src-city-play-bili-2024",
@@ -4651,5 +4651,27 @@
     "checked_at": "2026-11-29",
     "supports": "B站投稿BV15rtaeVEbw标题将“你们城里人真会玩”用于调侃黑神话悟空主题法餐及其1200元定价；API pubdate为2024年9月17日。",
     "limitations": "只核对标题、投稿时间、UP主与简介元数据，未读取视频画面、音轨、口播、弹幕或评论；仅支持标题语境，不代表视频正文。"
+  },
+  {
+    "id": "early-src-city-play-bili-api-2015-06-03",
+    "title": "B站视频信息 API：BV18s411U7HG",
+    "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV18s411U7HG",
+    "publisher": "哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-11-29",
+    "supports": "GET x/web-interface/view 对BV18s411U7HG的响应中，data.bvid匹配该投稿；data.title为“【天河传说】第三集 你们城里人真会玩，杨别扁鹊塔收妖灵”；data.desc包含“你们城里人真会玩”；data.pubdate=1433333522（2015-06-03 12:12:02 UTC），data.ctime=1497390685（2017-06-13 21:51:25 UTC）。本记录保留接口返回的字段名和值。",
+    "limitations": "仅记录该API响应中的公开稿件元数据字段；不读取视频画面、音轨、口播、弹幕或评论。pubdate与ctime为不同字段，记录其原始值及UTC换算，不推断ctime的业务语义、字段差异原因、历史编辑过程、起源时间或平台传播角色。"
+  },
+  {
+    "id": "early-src-city-play-bili-api-2015-06-17",
+    "title": "B站视频信息 API：BV1Bs411U74m",
+    "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Bs411U74m",
+    "publisher": "哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-11-29",
+    "supports": "GET x/web-interface/view 对BV1Bs411U74m的响应中，data.bvid匹配该投稿；data.title为“你们城里人真会玩【MLG系列】”；data.desc包含“你们城里人就是会玩”；data.pubdate=1434534061（2015-06-17 09:41:01 UTC），data.ctime=1497415291（2017-06-14 04:41:31 UTC）。本记录保留接口返回的字段名和值。",
+    "limitations": "仅记录该API响应中的公开稿件元数据字段；不读取视频画面、音轨、口播、弹幕或评论。pubdate与ctime为不同字段，记录其原始值及UTC换算，不推断ctime的业务语义、字段差异原因、历史编辑过程、起源时间或平台传播角色。"
   }
 ]
