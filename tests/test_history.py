@@ -1,4 +1,5 @@
 import os
+import json
 import sys
 from pathlib import Path
 import tempfile
@@ -807,6 +808,140 @@ class AlsoDrunkQueueEvidenceTests(unittest.TestCase):
             row for row in matrix()["research_queue"]
             if row["entry_id"] == "early-also-drunk"
         )
+        self.assertEqual(queued["missing_full_claims"], ["platform_usage"])
+        self.assertEqual(queued["date_precision"], "unknown")
+
+class CityPlayQueueEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.by_id = {entry["id"]: entry for entry in cls.entries}
+        rights = json.loads((ROOT / "references" / "rights.json").read_text(encoding="utf-8"))
+        cls.rights = {item["source_id"]: item for item in rights["sources"]}
+
+    def test_city_play_identity_meaning_and_usage_boundary(self):
+        entry = self.by_id["early-city-play"]
+        self.assertEqual(entry["term"], "你们城里人真会玩")
+        self.assertEqual(entry["aliases"], ["城会玩"])
+        self.assertEqual((entry["category"], entry["era"], entry["lifecycle"]), ("community", "2009-2015", "classic"))
+        self.assertIn("稳定缩略形式", entry["meaning"])
+        self.assertIn("讽刺吐槽", entry["meaning"])
+        self.assertIn("欣赏或佩服", entry["meaning"])
+        self.assertIn("对新奇或令人费解行为的惊讶", entry["usage"]["contexts"])
+        self.assertIn("不要把城乡身份当作优劣标准", entry["usage"]["avoid"][0])
+        self.assertIn("城会玩", entry["usage"]["example"])
+
+    def test_city_play_origin_is_unknown_and_media_accounts_are_not_first_posts(self):
+        entry = self.by_id["early-city-play"]
+        self.assertIsNone(entry["origin"]["date"])
+        self.assertEqual(entry["origin"]["precision"], "unknown")
+        self.assertEqual(entry["origin"]["bilibili_role"], "uncertain")
+        self.assertEqual(entry["evidence_status"], "partial")
+        for clue in ("农村老汉", "吴亦凡", "张馨予", "湖北卷"):
+            self.assertIn(clue, entry["origin"]["summary"])
+        refs = {ref["source_id"]: set(ref["claims"]) for ref in entry["evidence"]}
+        self.assertIn("meaning", refs["early-src-city-play-xinhua-2015"])
+        self.assertIn("origin", refs["early-src-city-play-xinhua-2015"])
+        self.assertIn("origin", refs["early-src-city-play-yilin-2015"])
+        self.assertIn("meaning", refs["early-src-city-play-yilin-2015"])
+        yilin = self.sources["early-src-city-play-yilin-2015"]
+        self.assertIn("赞美", yilin["supports"])
+        self.assertIn("奇思妙想", yilin["supports"])
+        self.assertIn("创意点亮了庸常", yilin["supports"])
+        self.assertIn("生活的艺术家", yilin["supports"])
+        self.assertIn("origin", refs["early-src-city-play-cns-2015"])
+        self.assertIn("origin", refs["early-src-2015-list"])
+        self.assertNotIn("date", refs["early-src-2015-list"])
+
+        xinhua = self.sources["early-src-city-play-xinhua-2015"]
+        self.assertEqual((xinhua["source_type"], xinhua["access_level"]), ("secondary", "full"))
+        self.assertIn("缩写", xinhua["supports"])
+        self.assertIn("湖北卷", xinhua["supports"])
+        yilin = self.sources["early-src-city-play-yilin-2015"]
+        self.assertEqual((yilin["source_type"], yilin["access_level"]), ("secondary", "snippet"))
+        self.assertIn("相传", yilin["supports"])
+        self.assertIn("登录APP", yilin["limitations"])
+        cns = self.sources["early-src-city-play-cns-2015"]
+        self.assertIn("你们城里人真会闹", cns["supports"])
+        self.assertIn("不等于", cns["limitations"])
+        people = self.sources["early-src-2015-list"]
+        self.assertEqual(people["access_level"], "snippet")
+        self.assertEqual(people["source_type"], "secondary")
+        self.assertIn("最后一刻落选", people["supports"])
+        self.assertIn("作为候选词", people["supports"])
+        self.assertIn("编辑部", people["supports"])
+        self.assertIn("城乡对立", people["supports"])
+        self.assertIn("未进入最终十条名单", people["supports"])
+        self.assertIn("不支持", people["limitations"])
+        self.assertNotIn("列入当年网络流行语", people["supports"])
+
+    def test_city_play_bilibili_metadata_is_not_video_content_or_origin_date(self):
+        entry = self.by_id["early-city-play"]
+        refs = {ref["source_id"]: set(ref["claims"]) for ref in entry["evidence"]}
+        june3 = self.sources["early-src-city-play-bili-2015-06-03"]
+        june17 = self.sources["early-src-city-play-bili-2015-06-17"]
+        recent = self.sources["early-src-city-play-bili-2024"]
+        for source in (june3, june17, recent):
+            self.assertEqual((source["source_type"], source["access_level"]), ("primary", "metadata"))
+            self.assertIn("未读取视频", source["limitations"])
+            self.assertIn("platform_usage", refs[source["id"]])
+            self.assertNotIn("date", refs[source["id"]])
+        api3 = self.sources["early-src-city-play-bili-api-2015-06-03"]
+        api17 = self.sources["early-src-city-play-bili-api-2015-06-17"]
+        self.assertEqual(api3["url"], "https://api.bilibili.com/x/web-interface/view?bvid=BV18s411U7HG")
+        self.assertEqual(api17["url"], "https://api.bilibili.com/x/web-interface/view?bvid=BV1Bs411U74m")
+        for api_source in (api3, api17):
+            self.assertEqual((api_source["source_type"], api_source["access_level"]), ("primary", "metadata"))
+            self.assertIn("data.pubdate=", api_source["supports"])
+            self.assertIn("data.ctime=", api_source["supports"])
+            self.assertIn("业务语义", api_source["limitations"])
+            self.assertIn("不读取视频画面", api_source["limitations"])
+            self.assertIn("platform_usage", refs[api_source["id"]])
+        self.assertIn("该字段另见独立API元数据来源", june3["limitations"])
+        self.assertIn("该字段另见独立API元数据来源", june17["limitations"])
+        self.assertNotIn("ctime=", june3["supports"])
+        self.assertNotIn("ctime=", june17["supports"])
+        self.assertIn("data.ctime=1497390685", api3["supports"])
+        self.assertIn("data.pubdate=1433333522", api3["supports"])
+        self.assertIn("data.ctime=1497415291", api17["supports"])
+        self.assertIn("data.pubdate=1434534061", api17["supports"])
+        self.assertIn("2015年6月3日", june3["supports"])
+        self.assertIn("2017年6月13日", june3["supports"])
+        self.assertIn("2015年6月17日", june17["supports"])
+        self.assertIn("2017年6月14日", june17["supports"])
+        self.assertIn("2024年9月17日", recent["supports"])
+        self.assertEqual(refs["early-src-city-play-bili-2024"], {"platform_usage"})
+        self.assertIsNone(entry["origin"]["date"])
+        self.assertEqual(entry["origin"]["precision"], "unknown")
+        self.assertEqual(entry["origin"]["bilibili_role"], "uncertain")
+
+    def test_city_play_sources_have_rights_and_research_queue_stays_at_21(self):
+        entry = self.by_id["early-city-play"]
+        refs = {ref["source_id"] for ref in entry["evidence"]}
+        self.assertEqual(len(refs), len(entry["evidence"]))
+        for source_id in (
+            "early-src-city-play-xinhua-2015",
+            "early-src-city-play-yilin-2015",
+            "early-src-city-play-cns-2015",
+            "early-src-city-play-bili-2015-06-03",
+            "early-src-city-play-bili-2015-06-17",
+            "early-src-city-play-bili-2024",
+            "early-src-city-play-bili-api-2015-06-03",
+            "early-src-city-play-bili-api-2015-06-17",
+        ):
+            self.assertIn(source_id, self.sources)
+            right = self.rights[source_id]
+            self.assertEqual(right["external_rights"], "retained-by-respective-rightsholders")
+            self.assertEqual(right["project_use"], "source-metadata-and-project-authored-claim-support")
+            self.assertFalse(right["bundled_full_work"])
+            self.assertFalse(right["relicensed_by_project"])
+
+        data = matrix()
+        cell = next(c for c in data["cells"] if c["year"] == 2015 and c["category"] == "community")
+        self.assertNotIn("early-city-play", cell["date_supported_entry_ids"])
+        queued = next(row for row in data["research_queue"] if row["entry_id"] == "early-city-play")
+        self.assertEqual(data["research_queue"].index(queued) + 1, 21)
         self.assertEqual(queued["missing_full_claims"], ["platform_usage"])
         self.assertEqual(queued["date_precision"], "unknown")
 
