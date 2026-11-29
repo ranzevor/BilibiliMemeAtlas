@@ -754,7 +754,7 @@
     "publisher": "人民网",
     "source_type": "secondary",
     "access_level": "snippet",
-    "checked_at": "2026-10-23",
+    "checked_at": "2026-11-29",
     "supports": "2015年然并卵、城会玩、重要的事情说三遍的传播；编者称后者来源未查到。",
     "limitations": "摘要报道；编辑评价不转化为Skill禁用政策或事实。"
   },
@@ -4585,5 +4585,71 @@
     "checked_at": "2026-11-19",
     "supports": "2015年4月30日论文称该表达最初在DOTA解说中出现，并解释为对队友行为难以理解时的反讽回应；文中将“醉”引申为“糊涂”。",
     "limitations": "网页可读部分包含摘要和语义溯源相关段落，后续全文需登录；未提供原始DOTA解说录音、视频或首发记录。"
+  },
+  {
+    "id": "early-src-city-play-xinhua-2015",
+    "title": "“词时代”来了，社交热词记录社会变迁",
+    "url": "https://www.xinhuanet.com/politics/2015-07/16/c_1115941286.htm",
+    "publisher": "新华网（来源：文汇报）",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-11-29",
+    "supports": "2015年7月16日文章明确说明“城会玩”是“你们城里人真会玩”的缩写；将其用法解释为讽刺、吐槽令人无法理解的行为或单纯调侃；把吴亦凡被冒充事件、张馨予微博“真会闹”变体和2015年湖北卷作文段子列为走红/传播节点，并指出存在地域偏见。",
+    "limitations": "同期二手报道，所述事件归因未附原始微博或首发帖；可支持当时的缩写关系、语义与传播叙述，不能证明造词者、最早用例或精确起源日期。"
+  },
+  {
+    "id": "early-src-city-play-yilin-2015",
+    "title": "你们城里人真会玩",
+    "url": "https://www.fx361.com/page/2015/0530/22245315.shtml",
+    "publisher": "参考网（《意林绘阅读》）",
+    "source_type": "secondary",
+    "access_level": "snippet",
+    "checked_at": "2026-11-29",
+    "supports": "页面可见正文标注2015年5月30日、作者魏春亮及《意林绘阅读》2015年第9期；文章标题使用完整表达，并以“相传”记载农村老汉进城看车展段子，另复述吴亦凡被冒充和张馨予戛纳微博两项传播说法。",
+    "limitations": "页面其余内容提示需登录APP查看全文；当前仅读取可见相关段落。“相传”段子没有原始帖子、作者或首发时间，事件说法也不是原始证据。"
+  },
+  {
+    "id": "early-src-city-play-cns-2015",
+    "title": "张馨予回应戛纳造型:你们真会闹，小媳妇不易(图)",
+    "url": "https://www.chinanews.com/yl/2015/05-14/7275555.shtml",
+    "publisher": "中国新闻网",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-11-29",
+    "supports": "2015年5月14日中新网报道记录张馨予在戛纳红毯造型引发讨论后，于微博留言“你们城里人真会闹，小媳妇儿也挺不容易的”。",
+    "limitations": "报道正文已读取，但记录的是“真会闹”变体，不等于“你们城里人真会玩”原句，也未证明该变体是目标词的起源。"
+  },
+  {
+    "id": "early-src-city-play-bili-2015-06-03",
+    "title": "【天河传说】第三集 你们城里人真会玩，杨别扁鹊塔收妖灵",
+    "url": "https://www.bilibili.com/video/BV18s411U7HG/",
+    "publisher": "哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-11-29",
+    "supports": "B站投稿BV18s411U7HG标题包含完整表达，描述字段也包含“你们城里人真会玩”；API pubdate为2015年6月3日12:12:02 UTC，ctime为2017年6月13日21:51:25 UTC。",
+    "limitations": "只读取标题、描述字段及公开元数据；未读取视频画面、音轨、口播、弹幕或评论。pubdate与ctime存在差异，不能据此推断其原因、历史编辑过程或B站最早用例。"
+  },
+  {
+    "id": "early-src-city-play-bili-2015-06-17",
+    "title": "你们城里人真会玩【MLG系列】",
+    "url": "https://www.bilibili.com/video/BV1Bs411U74m/",
+    "publisher": "哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-11-29",
+    "supports": "B站投稿BV1Bs411U74m标题包含完整表达，描述字段包含“你们城里人就是会玩”；API pubdate为2015年6月17日09:41:01 UTC，ctime为2017年6月14日04:41:31 UTC。",
+    "limitations": "只读取标题、描述字段及公开元数据；未读取视频画面、音轨、口播、弹幕或评论。pubdate与ctime存在差异，不能据此推断其原因、历史编辑过程或B站最早用例。"
+  },
+  {
+    "id": "early-src-city-play-bili-2024",
+    "title": "黑神话悟空主题法餐？定价 1200？！ 你们城里人真会玩！",
+    "url": "https://www.bilibili.com/video/BV15rtaeVEbw/",
+    "publisher": "哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-11-29",
+    "supports": "B站投稿BV15rtaeVEbw标题将“你们城里人真会玩”用于调侃黑神话悟空主题法餐及其1200元定价；API pubdate为2024年9月17日。",
+    "limitations": "只核对标题、投稿时间、UP主与简介元数据，未读取视频画面、音轨、口播、弹幕或评论；仅支持标题语境，不代表视频正文。"
   }
 ]
