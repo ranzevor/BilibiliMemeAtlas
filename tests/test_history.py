@@ -880,6 +880,7 @@ class CityPlayQueueEvidenceTests(unittest.TestCase):
         self.assertIn("2015年6月17日", june17["supports"])
         self.assertIn("2017年6月14日", june17["supports"])
         self.assertIn("2024年9月17日", recent["supports"])
+        self.assertEqual(refs["early-src-city-play-bili-2024"], {"platform_usage"})
         self.assertIsNone(entry["origin"]["date"])
         self.assertEqual(entry["origin"]["precision"], "unknown")
         self.assertEqual(entry["origin"]["bilibili_role"], "uncertain")
