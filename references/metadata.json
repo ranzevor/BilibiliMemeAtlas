@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "knowledge_cutoff": "2026-12-03",
   "language": "zh-CN",
   "coverage_start": "2009",
