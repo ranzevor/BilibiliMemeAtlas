@@ -1073,3 +1073,97 @@ class DanmuShieldQueueEvidenceTests(unittest.TestCase):
                 self.assertEqual(by_id[id_]["project_use"], "source-metadata-and-project-authored-claim-support")
                 self.assertFalse(by_id[id_]["bundled_full_work"])
                 self.assertFalse(by_id[id_]["relicensed_by_project"])
+
+
+class FireBeforeQueueEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+        entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(entry for entry in entries if entry["id"] == "early-fire-before")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_forum_spellings_follow_individual_reply_dates(self):
+        cases = (
+            ("forum-literal-2012", 497656, 34513, "2012-05-12 10:18:23", "火前留名"),
+            ("forum-homophone-2013", 870203, 64784, "2013-05-13 05:53:05", "火钳刘明"),
+        )
+        for label, pid, topic, when, spelling in cases:
+            with self.subTest(label=label):
+                source_id = "early-src-fire-before-" + label
+                self.assertIn(source_id, self.sources)
+                source = self.sources[source_id]
+                self.assertEqual(
+                    source["url"],
+                    f"https://www.1point3acres.com/bbs/forum.php?goto=findpost&mod=redirect&pid={pid}&ptid={topic}",
+                )
+                self.assertEqual((source["source_type"], source["access_level"]), ("primary", "full"))
+                self.assertIn(f"发布时间{when}，回帖正文使用“{spelling}”", source["supports"])
+                self.assertIn("未标注时区", source["limitations"])
+                self.assertEqual(self.refs[source_id]["claims"], ["meaning"])
+        earlier_report = self.sources["early-src-fire-before-cntv-2012"]
+        self.assertIn("2012年3月2日", earlier_report["supports"])
+        self.assertIn("“火前留名”", earlier_report["supports"])
+        self.assertNotIn("火钳刘明", earlier_report["supports"])
+        self.assertEqual(self.refs[earlier_report["id"]]["claims"], ["meaning"])
+
+    def test_usage_and_adjacent_phrase_are_not_origin_or_aliases(self):
+        self.assertEqual(self.entry["aliases"], ["火前留名"])
+        self.assertIn("凑热闹式的前排留名", self.entry["meaning"])
+        self.assertIn("发弹幕占个位置", self.entry["meaning"])
+        self.assertNotIn("山前刘明", self.entry["aliases"])
+        report = self.sources["early-src-fire-before-hangzhou-2013"]
+        self.assertEqual(report["access_level"], "full")
+        self.assertIn("“山前刘明”另释为“删前留名”", report["supports"])
+        existing = self.sources["early-src-fire-before"]
+        self.assertEqual(existing["access_level"], "full")
+        self.assertIn("媒体归因", existing["limitations"])
+        self.assertIn("造句是编辑示例", existing["limitations"])
+        self.assertEqual(self.refs[existing["id"]]["claims"], ["meaning"])
+        media_context = self.entry["origin"]["summary"].rstrip("。").rsplit("。", 1)[0]
+        self.assertEqual(
+            media_context.rsplit("；", 1)[-1],
+            "2014年《深圳晚报》把写法变化归因于输入法",
+        )
+
+    def test_dated_w3c_material_does_not_establish_original_bilibili_usage(self):
+        source_id = "early-src-fire-before-bilibili-w3c-2019"
+        self.assertIn(source_id, self.sources)
+        slide = self.sources[source_id]
+        self.assertEqual(slide["url"], "https://www.w3.org/2019/03/23-chinese-web-minutes.html#item08")
+        self.assertEqual((slide["source_type"], slide["access_level"]), ("primary", "full"))
+        self.assertIn("W3C纪要记载2019年3月23日的媒体研讨会", slide["supports"])
+        self.assertIn("第3页的弹幕示例图可见完整词形“火钳刘明”", slide["supports"])
+        self.assertIn(
+            "2019年3月23日是研讨会日期，演示文稿封面文本层含“2016.7”；两者都不是示例图截取或弹幕发送日期",
+            slide["limitations"],
+        )
+        self.assertIn("示例图未标明原播放器、稿件链接、弹幕作者或发送时间", slide["limitations"])
+        self.assertEqual(self.refs[source_id]["claims"], ["date"])
+        self.assertIn("不是带发送时间的站内记录", self.refs[source_id]["note"])
+        demo = self.entry["origin"]["summary"].rstrip("。").rsplit("。", 1)[-1]
+        self.assertEqual(
+            demo,
+            "2019年3月23日W3C研讨会的纪要链接了B站代表的演示文稿；第3页弹幕示例图可见完整词形“火钳刘明”",
+        )
+        self.assertIn("演示稿封面文本层含“2016.7”；二者都不是示例图的截取或单条弹幕的发送时间", self.entry["notes"])
+        self.assertEqual(self.entry["evidence_status"], "partial")
+        self.assertEqual(self.entry["origin"]["bilibili_role"], "uncertain")
+        self.assertIsNone(self.entry["origin"]["date"])
+        data = matrix()
+        item = next(q for q in data["research_queue"] if q["entry_id"] == self.entry["id"])
+        self.assertEqual(data["research_queue"].index(item) + 1, 23)
+        self.assertEqual(item["missing_full_claims"], ["origin", "platform_usage"])
+        self.assertEqual(item["date_precision"], "unknown")
+        for cell in data["cells"]:
+            self.assertNotIn(self.entry["id"], cell["date_supported_entry_ids"])
+
+    def test_sources_leave_third_party_rights_with_their_owners(self):
+        file = ROOT / "references" / "rights.json"
+        registry = json.loads(file.read_text(encoding="utf-8"))
+        rights = {r["source_id"]: r for r in registry["sources"]}
+        for source_id in self.refs:
+            with self.subTest(source_id=source_id):
+                self.assertEqual(rights[source_id]["project_use"], "source-metadata-and-project-authored-claim-support")
+                self.assertFalse(rights[source_id]["bundled_full_work"])
+                self.assertFalse(rights[source_id]["relicensed_by_project"])

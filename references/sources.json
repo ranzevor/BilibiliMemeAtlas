@@ -817,12 +817,12 @@
     "id": "early-src-fire-before",
     "title": "网络语文更新快：“千万别报体”、“舌尖体”走红",
     "url": "https://www.chinanews.com/cul/2014/07-05/6354407.shtml",
-    "publisher": "中国新闻网",
+    "publisher": "中新网（来源：深圳晚报）",
     "source_type": "secondary",
-    "access_level": "snippet",
-    "checked_at": "2026-10-23",
-    "supports": "2014年火钳刘明与火前留名的谐音释义。",
-    "limitations": "B站专项用例未补；输入法归因不是经实验核实的唯一原因。"
+    "access_level": "full",
+    "checked_at": "2026-12-03",
+    "supports": "2014年7月5日刊载的正文将“火钳刘明”解释为“火前留名”的谐音，报道把写法变化归因于输入法，并用编辑造句示范前排留名语境。",
+    "limitations": "输入法说是媒体归因，报道未给出可验证的首例或排他性成因；造句是编辑示例，不是截取的网友原始回帖或B站弹幕。"
   },
   {
     "id": "early-src-hiyori-interview",
@@ -4739,5 +4739,60 @@
     "checked_at": "2026-12-03",
     "supports": "2018年12月27日的同期报道说明B站与中国社会科学院发布年度弹幕；文内的发送量排行图将“弹幕护体”列为2018年度十大弹幕词第4。",
     "limitations": "这是同期媒体报道及所附图表，不是主办方原始发布页。报道中的477065次对应榜首“真实”；图表未列“弹幕护体”的单项发送次数或词源。"
+  },
+  {
+    "id": "early-src-fire-before-cntv-2012",
+    "title": "中国网友奥巴马微博抢沙发 外媒译“占领家具”",
+    "url": "https://news.cntv.cn/20120302/110751.shtml",
+    "publisher": "中国网络电视台（来源：现代快报）",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-03",
+    "supports": "2012年3月2日刊载的报道在描述Google+中文跟帖时，把“火前留名”与占座、抢站票并列为盖楼用语。",
+    "limitations": "正文记录的是“火前留名”字面写法；没有记录完整谐音词，也不提供最初的发言者或发言日期。"
+  },
+  {
+    "id": "early-src-fire-before-forum-literal-2012",
+    "title": "【转】推荐一个自动写paper的软件，让IEEE吐血泪奔",
+    "url": "https://www.1point3acres.com/bbs/forum.php?goto=findpost&mod=redirect&pid=497656&ptid=34513",
+    "publisher": "一亩三分地",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-03",
+    "supports": "原论坛回帖所示发布时间2012-05-12 10:18:23，回帖正文使用“火前留名”，不是“火钳刘明”。",
+    "limitations": "日期、时钟来自该楼层的显示，页面未标注时区；只记录当下可见回帖，不推定未保留的编辑历史或首创。"
+  },
+  {
+    "id": "early-src-fire-before-forum-homophone-2013",
+    "title": "长思醒月惊秋色——中华古装汉服簪钗首饰之美",
+    "url": "https://www.1point3acres.com/bbs/forum.php?goto=findpost&mod=redirect&pid=870203&ptid=64784",
+    "publisher": "一亩三分地",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-03",
+    "supports": "原论坛回帖所示发布时间2013-05-13 05:53:05，回帖正文使用“火钳刘明”，同一句以“目测要火”和“广告位占座”点明语境。",
+    "limitations": "该时钟来自回复楼层，页面未标注时区；不是主帖或旁边点评的时间，不证明回帖者首创，也不能据此还原编辑历史。"
+  },
+  {
+    "id": "early-src-fire-before-hangzhou-2013",
+    "title": "它们有个名字——网络新成语",
+    "url": "https://hznews.hangzhou.com.cn/shehui/content/2013-07/05/content_4797567.htm",
+    "publisher": "杭州网（来源：都市快报）",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-03",
+    "supports": "2013年7月5日张娜的报道把“火钳刘明”解释为看好作品可能走红而在前排留名，并把“山前刘明”另释为“删前留名”。",
+    "limitations": "这是一篇同期释义报道，不是首发帖；“山前刘明”表示预期帖子被删，与本词的预测对象不同。"
+  },
+  {
+    "id": "early-src-fire-before-bilibili-w3c-2019",
+    "title": "W3C媒体研讨会纪要：bilibili弹幕发展与实践",
+    "url": "https://www.w3.org/2019/03/23-chinese-web-minutes.html#item08",
+    "publisher": "W3C（纪要）；哔哩哔哩谭兆歆（演示文稿）",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-03",
+    "supports": "W3C纪要记载2019年3月23日的媒体研讨会，链接哔哩哔哩代表谭兆歆的演示文稿；第3页的弹幕示例图可见完整词形“火钳刘明”。",
+    "limitations": "2019年3月23日是研讨会日期，演示文稿封面文本层含“2016.7”；两者都不是示例图截取或弹幕发送日期。示例图未标明原播放器、稿件链接、弹幕作者或发送时间，不能核对站内原始用例或传播角色。"
   }
 ]
