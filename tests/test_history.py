@@ -989,3 +989,87 @@ class CityPlayQueueEvidenceTests(unittest.TestCase):
         self.assertEqual(queued["missing_full_claims"], ["platform_usage"])
         self.assertEqual(queued["date_precision"], "unknown")
 
+
+
+class DanmuShieldQueueEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+        entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(entry for entry in entries if entry["id"] == "early-danmu-shield")
+        cls.evidence = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_visual_shielding_and_shared_viewing_support_distinct_claims(self):
+        prefix = "early-src-danmu-shield-"
+        lexical = self.sources[prefix + "lexical-2017"]
+        together = self.sources[prefix + "cowatching-2019"]
+        self.assertIn("遮挡恐怖", lexical["supports"])
+        self.assertIn("同看者一起发弹幕壮胆", together["supports"])
+        self.assertIn("不支持独立词义", together["limitations"])
+        for id_ in (prefix + "lexical-2017", prefix + "cowatching-2019"):
+            self.assertEqual(self.sources[id_]["access_level"], "full")
+            self.assertEqual(self.evidence[id_]["claims"], ["meaning"])
+        self.assertIn("部分恐怖观影语境", self.entry["meaning"])
+
+    def test_dated_danmu_are_not_upload_date_or_description(self):
+        prefix = "early-src-danmu-shield-"
+        cases = (
+            ("01", "1321298", "BV1Qs411o7yU", (
+                ("弹幕护体", "13.421", 1389744529, "2014-01-15 00:08:49 UTC"),
+            )),
+            ("03", "1472110", "BV1vs411Z7Mc", (
+                ("弹幕护体", "4.126", 1395378118, "2014-03-21 05:01:58 UTC"),
+                ("求弹幕护体", "44.695", 1395479100, "2014-03-22 09:05:00 UTC"),
+            )),
+        )
+        for month, cid, bvid, rows in cases:
+            with self.subTest(bvid=bvid):
+                source_id = prefix + "bili-dm-2014-" + month
+                self.assertIn(source_id, self.sources)
+                source = self.sources[source_id]
+                self.assertEqual(source["url"], f"https://comment.bilibili.com/{cid}.xml")
+                self.assertEqual((source["source_type"], source["access_level"]), ("primary", "full"))
+                self.assertIn(bvid, source["supports"])
+                self.assertEqual(self.evidence[source_id]["claims"], ["platform_usage"])
+                for phrase, offset, epoch, sent_at in rows:
+                    with self.subTest(bvid=bvid, sent_at=sent_at):
+                        self.assertIn(
+                            f"“{phrase}”（视频{offset}秒；p 属性第5项{epoch}，{sent_at}）",
+                            source["supports"],
+                        )
+        march = self.sources[prefix + "bili-dm-2014-03"]
+        self.assertIn("data.pubdate=1395229756", march["limitations"])
+        self.assertIn("2014-03-19 11:49:16 UTC", march["limitations"])
+        self.assertIn("现行标题和简介均不含“弹幕护体”", march["limitations"])
+        self.assertNotIn(prefix + "2014", self.sources)
+
+    def test_dated_coverage_and_annual_ranking_do_not_fill_origin_gap(self):
+        prefix = "early-src-danmu-shield-"
+        independent = self.sources[prefix + "ouwan-2014"]
+        chart = self.sources[prefix + "annual-2018-wenhui"]
+        self.assertIn("2014年11月26日", independent["supports"])
+        self.assertNotIn("date", self.evidence[independent["id"]]["claims"])
+        self.assertIn("2018年12月27日", chart["supports"])
+        self.assertIn("第4", chart["supports"])
+        self.assertIn("477065次对应榜首“真实”", chart["limitations"])
+        self.assertEqual(self.evidence[chart["id"]]["claims"], ["platform_usage"])
+        self.assertEqual(self.entry["evidence_status"], "partial")
+        self.assertEqual(self.entry["origin"]["bilibili_role"], "uncertain")
+        self.assertIsNone(self.entry["origin"]["date"])
+
+        review = matrix()
+        queue = next(row for row in review["research_queue"] if row["entry_id"] == self.entry["id"])
+        self.assertEqual(review["research_queue"].index(queue) + 1, 22)
+        self.assertEqual(queue["missing_full_claims"], ["origin"])
+        self.assertEqual(queue["date_precision"], "unknown")
+        for cell in review["cells"]:
+            self.assertNotIn(self.entry["id"], cell["date_supported_entry_ids"])
+
+    def test_danmu_shield_sources_link_out_without_bundling_works(self):
+        rights = json.loads((ROOT / "references" / "rights.json").read_text(encoding="utf-8"))
+        by_id = {item["source_id"]: item for item in rights["sources"]}
+        for id_ in self.evidence:
+            with self.subTest(source_id=id_):
+                self.assertEqual(by_id[id_]["project_use"], "source-metadata-and-project-authored-claim-support")
+                self.assertFalse(by_id[id_]["bundled_full_work"])
+                self.assertFalse(by_id[id_]["relicensed_by_project"])

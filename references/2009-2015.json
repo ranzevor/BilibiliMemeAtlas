@@ -236,9 +236,9 @@
     ],
     "category": "community",
     "era": "2009-2015",
-    "meaning": "借密集弹幕挡住恐怖或不适画面，也表达“有人陪着看”的心理缓冲。",
+    "meaning": "借大量弹幕遮挡恐怖或令人不适的画面，或在惊吓处请求这种遮挡。同看者彼此壮胆是部分恐怖观影语境中的用法，不是这个词的另一项固定词义。",
     "origin": {
-      "summary": "弹幕站观看恐怖片、恐怖游戏时形成的互动用语。 2018年B站年度弹幕名单再次收录，属于传播节点，不是首创证据。",
+      "summary": "B站公开弹幕记录显示，2014年1月15日《尸体派对》实况相关投稿已有“弹幕护体”，3月21日和22日恐怖短片稿件的弹幕分别写有“弹幕护体”和“求弹幕护体”。这些时间是弹幕发送时间。2014年11月26日偶玩游戏也在介绍B站恐怖游戏实况时使用该词。2018年12月27日公布的B站年度十大弹幕词将其列为第4，属于传播节点。",
       "date": null,
       "precision": "unknown",
       "bilibili_role": "uncertain"
@@ -263,31 +263,63 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "early-src-danmu-glossary",
+        "source_id": "early-src-danmu-shield-lexical-2017",
         "claims": [
-          "meaning",
-          "platform_usage"
+          "meaning"
         ],
-        "note": "明确解释遮挡恐怖画面的含义。"
+        "note": "《人民日报海外版》正文将“弹幕护体”解释为用于遮挡恐怖内容；这条释义不把共看体验列为独立义项。"
       },
       {
-        "source_id": "early-src-danmu-shield-2014",
+        "source_id": "early-src-danmu-glossary",
         "claims": [
-          "date",
+          "meaning"
+        ],
+        "note": "回顾性资料解释用密集弹幕遮挡恐怖或不适画面的用法。"
+      },
+      {
+        "source_id": "early-src-danmu-shield-cowatching-2019",
+        "claims": [
+          "meaning"
+        ],
+        "note": "报道把“弹幕护体”与恐怖观影中号召其他观众一同壮胆并列，是同看语境中的用例。"
+      },
+      {
+        "source_id": "early-src-danmu-shield-bili-dm-2014-01",
+        "claims": [
           "platform_usage"
         ],
-        "note": "2014年投稿简介已有该表达。"
+        "note": "BV1Qs411o7yU 的公开弹幕中，“弹幕护体”的发送时间为2014年1月15日；不是稿件投稿时间。"
+      },
+      {
+        "source_id": "early-src-danmu-shield-bili-dm-2014-03",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "BV1vs411Z7Mc 的公开弹幕显示，2014年3月21日发送“弹幕护体”，3月22日发送“求弹幕护体”；两条用例不是稿件简介。"
+      },
+      {
+        "source_id": "early-src-danmu-shield-ouwan-2014",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "2014年11月26日，偶玩游戏编辑在推荐B站恐怖游戏实况时实际使用“弹幕护体”；这是独立同期用例。"
       },
       {
         "source_id": "mid-src-annual18",
         "claims": [
-          "platform_usage",
-          "date"
+          "platform_usage"
         ],
-        "note": "正文列名，语义未逐词展开。"
+        "note": "同期报道列出B站2018年度十大弹幕词，包含“弹幕护体”。"
+      },
+      {
+        "source_id": "early-src-danmu-shield-annual-2018-wenhui",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "2018年12月27日的同期报道所附榜单图将“弹幕护体”列为第4，支持站内传播而非起源。"
       }
     ],
-    "notes": "2014年站内用例与2018年榜可见；最早造词及B站首次使用未确认，早期投稿仅核到元数据。"
+    "notes": "2014年1月15日、3月21日、3月22日为可定位的站内弹幕发送时间；稿件 BV1vs411Z7Mc 的现行标题和简介不含该词。2014年11月26日有独立同期用例，2018年度B站榜单列第4。弹幕池留存实例不等于首条记录；首创、精确起源时间和B站的源流角色仍待考。"
   },
   {
     "id": "early-soramimi",

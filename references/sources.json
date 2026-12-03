@@ -33,17 +33,6 @@
     "limitations": "2020年回顾可释义，不足以独立证明2015年前首次使用。"
   },
   {
-    "id": "early-src-danmu-shield-2014",
-    "title": "【微电影】【Light Out】恐怖短片比赛最佳导演奖作品",
-    "url": "https://www.bilibili.com/video/BV1vs411Z7Mc/",
-    "publisher": "哔哩哔哩投稿页",
-    "source_type": "primary",
-    "access_level": "metadata",
-    "checked_at": "2026-10-23",
-    "supports": "2014-03-19投稿简介含“求弹幕护体”。",
-    "limitations": "已检索到标题、日期、简介；未播放视频或读历史弹幕。"
-  },
-  {
     "id": "early-src-airdrop-2015",
     "title": "ep.4 死の支配者 Ruler of death / オーバーロード",
     "url": "https://bgm.tv/ep/538135",
@@ -4684,5 +4673,71 @@
     "checked_at": "2026-11-29",
     "supports": "GET x/web-interface/view 对BV1Bs411U74m的响应中，data.bvid匹配该投稿；data.title为“你们城里人真会玩【MLG系列】”；data.desc包含“你们城里人就是会玩”；data.pubdate=1434534061（2015-06-17 09:41:01 UTC），data.ctime=1497415291（2017-06-14 04:41:31 UTC）。本记录保留接口返回的字段名和值。",
     "limitations": "仅记录该API响应中的公开稿件元数据字段；不读取视频画面、音轨、口播、弹幕或评论。pubdate与ctime为不同字段，记录其原始值及UTC换算，不推断ctime的业务语义、字段差异原因、历史编辑过程、起源时间或平台传播角色。"
+  },
+  {
+    "id": "early-src-danmu-shield-lexical-2017",
+    "title": "弹幕，能否“飞”到汉语教学课堂里？",
+    "url": "https://paper.people.com.cn/rmrbhwb/html/2017-08/04/content_1795779.htm",
+    "publisher": "人民日报海外版",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-03",
+    "supports": "2017年8月4日文章正文将“弹幕护体”用于遮挡恐怖内容，说明理解时需还原观影语境。",
+    "limitations": "该词的释义与文章关于弹幕观众的普遍共鸣分开；报道不是造词或首用记录。"
+  },
+  {
+    "id": "early-src-danmu-shield-ouwan-2014",
+    "title": "B站上人气游戏实况up主推荐（第一期）",
+    "url": "https://www.ouwan.com/guide/bilibili20141126a.html",
+    "publisher": "偶玩游戏",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-03",
+    "supports": "2014年11月26日，作者Yuri在介绍B站的恐怖生存游戏实况时，用“弹幕护体”形容看实况时可以壮胆。该词出现在同期稿件正文。",
+    "limitations": "文章中的用语出自推荐者，不是被介绍的作者说法、站内弹幕原文或首用日期。"
+  },
+  {
+    "id": "early-src-danmu-shield-cowatching-2019",
+    "title": "95后视频社交游乐场：从对抗中握手言和",
+    "url": "https://www.chinanews.com/sh/2019/01-04/8719635.shtml",
+    "publisher": "中新网（来源：中国青年报）",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-03",
+    "supports": "2019年1月4日刊载的文章以恐怖电影观影为例，把发“弹幕护体”和邀请同看者一起发弹幕壮胆并列。",
+    "limitations": "文中是报道举例，未指明原视频、平台或时间；仅支持共同观影语境，不支持独立词义或普遍心理效果。"
+  },
+  {
+    "id": "early-src-danmu-shield-bili-dm-2014-01",
+    "title": "B站公开弹幕：BV1Qs411o7yU（CID 1321298）",
+    "url": "https://comment.bilibili.com/1321298.xml",
+    "publisher": "哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-03",
+    "supports": "稿件 BV1Qs411o7yU 的官方详情 API 指向 CID 1321298。该分P的公开弹幕记录为：“弹幕护体”（视频13.421秒；p 属性第5项1389744529，2014-01-15 00:08:49 UTC）。",
+    "limitations": "支持单条弹幕文本、视频内显示位置及发送时间。公开列表不是无缺漏的历史档案，不能据此确定首条、首创或平台起源。"
+  },
+  {
+    "id": "early-src-danmu-shield-bili-dm-2014-03",
+    "title": "B站公开弹幕：BV1vs411Z7Mc（CID 1472110）",
+    "url": "https://comment.bilibili.com/1472110.xml",
+    "publisher": "哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-03",
+    "supports": "稿件 BV1vs411Z7Mc 的官方详情 API 指向 CID 1472110。该分P的公开弹幕记录为：“弹幕护体”（视频4.126秒；p 属性第5项1395378118，2014-03-21 05:01:58 UTC）；“求弹幕护体”（视频44.695秒；p 属性第5项1395479100，2014-03-22 09:05:00 UTC）。",
+    "limitations": "这两条是公开弹幕，不是视频台词或稿件简介。稿件详情 API（https://api.bilibili.com/x/web-interface/view?bvid=BV1vs411Z7Mc）的 data.pubdate=1395229756（2014-03-19 11:49:16 UTC）仅为投稿时间；现行标题和简介均不含“弹幕护体”。当前弹幕列表不能证明首发或覆盖全部历史弹幕。"
+  },
+  {
+    "id": "early-src-danmu-shield-annual-2018-wenhui",
+    "title": "B站与社科院公布2018年年度弹幕——“真实”",
+    "url": "https://wenhui.whb.cn/zhuzhan/rd/20181227/232784.html",
+    "publisher": "文汇报·文汇网",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-03",
+    "supports": "2018年12月27日的同期报道说明B站与中国社会科学院发布年度弹幕；文内的发送量排行图将“弹幕护体”列为2018年度十大弹幕词第4。",
+    "limitations": "这是同期媒体报道及所附图表，不是主办方原始发布页。报道中的477065次对应榜首“真实”；图表未列“弹幕护体”的单项发送次数或词源。"
   }
 ]
