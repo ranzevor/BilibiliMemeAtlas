@@ -8,9 +8,9 @@
   ],
   "statistics": {
     "version": "0.1.6",
-    "knowledge_cutoff": "2026-11-29",
+    "knowledge_cutoff": "2026-12-03",
     "entries": 303,
-    "sources": 425,
+    "sources": 426,
     "by_evidence": {
       "partial": 248,
       "verified": 55
@@ -34,7 +34,7 @@
       "vtuber": 7
     },
     "source_access": {
-      "full": 210,
+      "full": 211,
       "metadata": 75,
       "snippet": 140
     },

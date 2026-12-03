@@ -876,6 +876,42 @@ class CityPlayQueueEvidenceTests(unittest.TestCase):
         self.assertIn("不支持", people["limitations"])
         self.assertNotIn("列入当年网络流行语", people["supports"])
 
+    def test_city_play_award_is_distinct_from_shortlist_and_not_an_origin_date(self):
+        entry = self.by_id["early-city-play"]
+        evidence = {ref["source_id"]: ref for ref in entry["evidence"]}
+        source_id = "early-src-city-play-chinese-review-2015"
+        source = self.sources[source_id]
+        self.assertEqual((source["source_type"], source["access_level"]), ("primary", "full"))
+        self.assertEqual(source["publisher"], "商务印书馆")
+        self.assertEqual(source["url"], "https://www.cp.com.cn/Content/2015/12-22/0011465912.html")
+        for key in ("2015年12月21日", "汉语盘点2015", "年度十大网络用语", "你们城里人真会玩"):
+            with self.subTest(key=key):
+                self.assertIn(key, source["supports"])
+                self.assertIn(key, evidence[source_id]["note"])
+                self.assertIn(key, entry["origin"]["summary"])
+                self.assertIn(key, entry["notes"])
+        self.assertEqual(evidence[source_id]["claims"], ["origin"])
+        shortlist_note = evidence["early-src-2015-list"]["note"]
+        self.assertIn("《咬文嚼字》", shortlist_note)
+        self.assertIn("最后一刻落选", shortlist_note)
+        self.assertNotIn("汉语盘点2015", shortlist_note)
+        self.assertIn("不提供词语起源日期", source["limitations"])
+        self.assertIsNone(entry["origin"]["date"])
+
+    def test_shared_2015_list_supports_ranbingluan_circulation_not_meaning(self):
+        entry = self.by_id["early-ranbingluan"]
+        evidence = {ref["source_id"]: ref for ref in entry["evidence"]}
+        people_id = "early-src-2015-list"
+        report_id = "early-src-2015-report"
+        self.assertEqual(evidence[people_id]["claims"], ["date"])
+        self.assertEqual(evidence[report_id]["claims"], ["meaning"])
+        self.assertIn("然并卵", self.sources[report_id]["supports"])
+        people = self.sources[people_id]
+        for claim in ("然并卵", "2015年流行", "因不雅在首轮淘汰"):
+            self.assertIn(claim, people["supports"])
+        self.assertIn("不提供“然并卵”释义、词源或起源日期", people["limitations"])
+        self.assertEqual((entry["origin"]["date"], entry["origin"]["precision"]), ("2015", "year"))
+
     def test_city_play_bilibili_metadata_is_not_video_content_or_origin_date(self):
         entry = self.by_id["early-city-play"]
         refs = {ref["source_id"]: set(ref["claims"]) for ref in entry["evidence"]}
@@ -909,6 +945,13 @@ class CityPlayQueueEvidenceTests(unittest.TestCase):
         self.assertIn("2015年6月3日", june3["supports"])
         self.assertIn("2017-06-13 21:51:25 UTC", api3["supports"])
         self.assertIn("2015年6月17日", june17["supports"])
+        june17_ref = next(ref for ref in entry["evidence"] if ref["source_id"] == june17["id"])
+        self.assertEqual(june17_ref["claims"], ["platform_usage"])
+        self.assertIn("标题含完整表达“你们城里人真会玩”", june17_ref["note"])
+        self.assertIn("简介使用变体“你们城里人就是会玩”", june17_ref["note"])
+        self.assertIn("不支持视频正文", june17_ref["note"])
+        self.assertIn("描述字段包含“你们城里人就是会玩”", june17["supports"])
+        self.assertIn("data.desc包含“你们城里人就是会玩”", api17["supports"])
         self.assertIn("2017-06-14 04:41:31 UTC", api17["supports"])
         self.assertIn("2024年9月17日", recent["supports"])
         self.assertEqual(refs["early-src-city-play-bili-2024"], {"platform_usage"})
@@ -924,6 +967,7 @@ class CityPlayQueueEvidenceTests(unittest.TestCase):
             "early-src-city-play-xinhua-2015",
             "early-src-city-play-yilin-2015",
             "early-src-city-play-cns-2015",
+            "early-src-city-play-chinese-review-2015",
             "early-src-city-play-bili-2015-06-03",
             "early-src-city-play-bili-2015-06-17",
             "early-src-city-play-bili-2024",
