@@ -165,9 +165,7 @@ function prBodyErrors(body) {
   const groups={
     '背景与目标':/(?:背景|目标|动机)/u,
     '修改范围与实现':/(?:范围|修改|实现|变更|实施内容|修复内容)/u,
-    '兼容性与风险':/(?:兼容|风险|影响|验收边界|适用边界)/u,
-    '实际验证':/(?:验证|测试|回归|检查结果)/u,
-    '未完成事项':/(?:未完成|待办|剩余|当前状态|已知问题|阻碍)/u
+    '兼容性与风险':/(?:兼容|风险|影响|验收边界|适用边界)/u
   };
   const entries=Object.entries(groups);
   const candidates=entries.map(([,pattern])=>

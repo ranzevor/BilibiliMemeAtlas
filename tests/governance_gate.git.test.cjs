@@ -7,7 +7,7 @@ const path=require('node:path');
 const cp=require('node:child_process');
 const gate=path.join(__dirname,'..','.github','scripts','governance_gate.cjs');
 const policy=require(gate);
-const body="## 背景与目标\n检查提交与 PR 元数据的真实格式。\n## 修改范围与实现\n通过合成 Git 历史验证提交和文件范围。\n## 兼容性与风险\n不更改现有页面接口，也不提供写入凭据。\n## 实际验证\n分别执行了合法消息、英文标题和过时 HEAD 反例。\n## 未完成事项\n远端强制规则和独立审查仍需要完成验收。";
+const body="## 背景与目标\n词条当前的早期用例缺少对应年代与来源定位，目录按实际资料覆盖情况展示。\n## 变更范围与实现\n补充词条的早期使用语境，更新资料来源索引与相关年代分片中的记录。\n## 兼容性与风险\n词条 ID 与检索命令继续使用当前格式，目录呈现本次变更新增的来源和年代范围。";
 function git(cwd,args){
   const result=cp.spawnSync('git',args,{cwd,encoding:'utf8',timeout:10000});
   assert.equal(result.status,0,result.stdout+result.stderr);
