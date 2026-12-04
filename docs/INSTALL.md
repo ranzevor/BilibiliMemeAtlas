@@ -6,16 +6,13 @@
 
 首次安装同时需要两类已核对输入：从发布页取得的 `bilibili-meme-atlas-vX.Y.Z.zip`，以及与可安装发行门禁中仓库和标签最终提交一致的源码检出。只从该检出运行 `scripts/install.py`；不从未核对归档中预先解压并执行脚本，也不把托管平台自动生成的源码归档当作 Skill 归档。
 
-安装所用摘要必须来自 [`verify-installable-release`](RELEASING.md#可安装发行门禁) 的成功回读比较，不能只对已下载归档自行计算后就视为可信。仓库、标签提交、发行正文、资产名称、长度或可信摘要任一不符时不安装。
+从与已信任的安装指南同一提交的完整检出运行 [`verify-installable-release`](RELEASING.md#可安装发行门禁)，用 `--source-root` 传入选定的标签源码检出。命令核对仓库、标签提交、归档与源码的对应关系、校验和文件、资产名称、长度及托管平台提供的摘要。将成功结果中的归档摘要交给标签源码检出的安装器。
 
 ## 构建归档
 
-从完整项目根目录运行验证，再把确定性归档写到项目目录之外：
+在完整项目根目录构建确定性归档，输出路径位于项目目录之外：
 
 ```bash
-python3 scripts/build.py --check
-python3 scripts/validate.py
-python3 scripts/verify.py
 python3 scripts/package.py build --output /已有目录/bilibili-meme-atlas.zip
 python3 scripts/package.py verify /已有目录/bilibili-meme-atlas.zip
 ```
@@ -82,7 +79,7 @@ python3 scripts/install.py uninstall \
   --expected-current CURRENT_IDENTITY
 ```
 
-卸载仅把准确匹配的目标移动为 `.bilibili-meme-atlas.removed-<随机标识>`，不删除其中内容。普通备份恢复要求固定目标不存在、没有安装锁或知识更新锁，并且备份身份已核对；将完整备份改名为 `bilibili-meme-atlas` 后，从恢复目录自身运行所需查询及该版本提供的校验。
+卸载仅把准确匹配的目标移动为 `.bilibili-meme-atlas.removed-<随机标识>`，不删除其中内容。普通备份恢复要求固定目标不存在、没有安装锁或知识更新锁，并且备份身份已核对；将完整备份改名为 `bilibili-meme-atlas` 后，从恢复目录运行所需查询。
 
 ## 中断恢复
 

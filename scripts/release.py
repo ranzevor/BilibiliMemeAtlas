@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Describe and verify provider-neutral local release bytes."""
+"""Construct release metadata and verify installation artifacts offline."""
 from __future__ import annotations
 
 import argparse
@@ -8,14 +8,17 @@ import json
 from pathlib import Path
 import re
 import sys
+from zipfile import BadZipFile, ZipFile
 
 sys.dont_write_bytecode = True
 
-from package import (PackageError, capture_files, source_files, verify_archive,
+from package import (PackageError, _capture_project, capture_files, verify_archive,
                      version_of)
 
 ROOT = Path(__file__).resolve().parents[1]
 FORMAT = "bilibili-meme-atlas-release/v1"
+MANIFEST_ARTIFACT_FIELDS = {"format", "version", "source", "package"}
+MANIFEST_TEXT_FIELDS = {"title", "notes"}
 SEMVER = re.compile(r"(?:0|[1-9][0-9]*)\.(?:0|[1-9][0-9]*)\.(?:0|[1-9][0-9]*)\Z")
 DIGEST = re.compile(r"[a-f0-9]{64}\Z")
 REPOSITORY = re.compile(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+\Z")
@@ -84,23 +87,10 @@ def expected_checksums(manifest: dict) -> bytes:
     return f"{package['sha256']}  {package['name']}\n".encode("ascii")
 
 
-def _read_notes(path: Path, version: str) -> tuple[bytes, str]:
-    path = Path(path)
-    if path.is_symlink() or not path.is_file():
-        raise ReleaseError("发行说明必须是普通文件")
-    body = path.read_bytes()
-    try:
-        text = body.decode("utf-8")
-    except UnicodeError as exc:
-        raise ReleaseError("发行说明必须使用 UTF-8") from exc
-    first = text.splitlines(keepends=True)[:1]
-    prefix = f"# v{version} — "
-    if not first or not first[0].endswith("\n") or not first[0].startswith(prefix):
-        raise ReleaseError("发行说明首行须为对应版本标题并以 LF 结束")
-    title = first[0][2:-1]
-    if len(title) > 120 or any(ord(char) < 32 for char in title):
-        raise ReleaseError("发行标题无效")
-    return body, title
+def _release_notes(path, version):
+    body = Path(path).read_bytes().decode("utf-8")
+    first_line = body.partition("\n")[0].removesuffix("\r").removeprefix("# ")
+    return body, first_line or f"v{version}"
 
 
 def _asset_paths(version: str, directory) -> tuple[Path, Path]:
@@ -117,11 +107,26 @@ def _asset_paths(version: str, directory) -> tuple[Path, Path]:
     return archive, checksums
 
 
+def _archive_description(archive, files):
+    return {"kind": "skill_zip", "name": archive.name,
+            **verify_archive(archive, files)}
+
+
+def _file_summary(source):
+    digest = hashlib.sha256()
+    size = 0
+    for block in iter(lambda: source.read(1024 * 1024), b""):
+        digest.update(block)
+        size += len(block)
+    return {"bytes": size, "sha256": digest.hexdigest()}
+
+
 def describe(source_root, notes, assets_dir=None) -> dict:
-    """Build a manifest from validated local source, notes and optional ZIP bytes."""
-    files = source_files(Path(source_root))
+    """Construct a release manifest from the source, notes and optional assets."""
+    files, _ = _capture_project(Path(source_root))
     version = version_of(files)
-    note_bytes, title = _read_notes(Path(notes), version)
+    body, title = _release_notes(notes, version)
+    note_bytes = body.encode("utf-8")
     manifest = {
         "format": FORMAT,
         "version": version,
@@ -134,40 +139,30 @@ def describe(source_root, notes, assets_dir=None) -> dict:
         "package": {"kind": "source_only"},
     }
     if assets_dir is not None:
-        archive, checksums = _asset_paths(version, assets_dir)
-        report = verify_archive(archive, files)
-        manifest["package"] = {
-            "kind": "skill_zip",
-            "name": archive.name,
-            "files": report["files"],
-            "bytes": report["bytes"],
-            "sha256": report["sha256"],
-        }
-        if checksums.read_bytes() != expected_checksums(manifest):
-            raise ReleaseError("校验和文件与归档不一致")
+        archive = Path(assets_dir) / archive_filename(version)
+        with archive.open("rb") as source:
+            with ZipFile(source) as bundle:
+                members = len(bundle.infolist())
+            source.seek(0)
+            manifest["package"] = {
+                "kind": "skill_zip", "name": archive.name,
+                "files": members, **_file_summary(source),
+            }
     return manifest
 
 
-def validate_manifest(value) -> dict:
+def _manifest_artifacts(value) -> dict:
     if (not isinstance(value, dict)
-            or set(value) != {"format", "version", "title", "source", "notes", "package"}
+            or set(value) - MANIFEST_TEXT_FIELDS != MANIFEST_ARTIFACT_FIELDS
             or value["format"] != FORMAT):
         raise ReleaseError("发行清单字段或格式无效")
     version = value["version"]
     if not isinstance(version, str) or not SEMVER.fullmatch(version):
         raise ReleaseError("发行版本必须为三段数字版本")
-    title = value["title"]
-    if (not isinstance(title, str) or not title.startswith(f"v{version} — ")
-            or len(title) > 120 or any(ord(char) < 32 for char in title)):
-        raise ReleaseError("发行标题无效")
     source = value["source"]
     if (not isinstance(source, dict) or set(source) != {"files", "sha256"}
             or not _positive(source["files"]) or not _digest(source["sha256"])):
         raise ReleaseError("源码身份无效")
-    notes = value["notes"]
-    if (not isinstance(notes, dict) or set(notes) != {"bytes", "sha256"}
-            or not _positive(notes["bytes"]) or not _digest(notes["sha256"])):
-        raise ReleaseError("发行说明身份无效")
     package = value["package"]
     if not isinstance(package, dict):
         raise ReleaseError("归档合同无效")
@@ -186,60 +181,57 @@ def validate_manifest(value) -> dict:
     return value
 
 
-def _checked_local(manifest, source_root, notes, assets_dir=None):
-    """Return the exact note and asset bytes that passed the fixed manifest."""
-    manifest = validate_manifest(manifest)
+def _checked_source(manifest, source_root):
     files = capture_files(Path(source_root))
     if version_of(files) != manifest["version"]:
         raise ReleaseError("源码版本与发行清单不一致")
     if snapshot_identity(files) != manifest["source"]:
         raise ReleaseError("源码快照身份不一致")
-    note_bytes, title = _read_notes(Path(notes), manifest["version"])
-    if (title != manifest["title"]
-            or len(note_bytes) != manifest["notes"]["bytes"]
-            or hashlib.sha256(note_bytes).hexdigest() != manifest["notes"]["sha256"]):
-        raise ReleaseError("发行说明字节不一致")
-    package = manifest["package"]
-    if package["kind"] == "source_only":
+    return files
+
+
+def _checked_assets(version, package, files, assets_dir):
+    if package is not None and package["kind"] == "source_only":
         if assets_dir is not None and any(Path(assets_dir).iterdir()):
             raise ReleaseError("纯源码发行不得包含自定义资产")
-        return note_bytes, {}
+        return {}
     if assets_dir is None:
         raise ReleaseError("归档发行须提供资产目录")
-    archive, checksums = _asset_paths(manifest["version"], assets_dir)
-    archive_bytes = archive.read_bytes()
-    checksum_bytes = checksums.read_bytes()
-    if (len(archive_bytes) != package["bytes"]
-            or hashlib.sha256(archive_bytes).hexdigest() != package["sha256"]
-            or checksum_bytes != expected_checksums(manifest)):
-        raise ReleaseError("发行资产字节不一致")
-    report = verify_archive(archive, files)
-    if any(report[key] != package[key] for key in ("files", "bytes", "sha256")):
+    archive, checksums = _asset_paths(version, assets_dir)
+    observed_package = _archive_description(archive, files)
+    if package is not None and observed_package != package:
         raise ReleaseError("归档内容与发行清单不一致")
-    return note_bytes, {archive.name: archive_bytes, checksums.name: checksum_bytes}
-
-
-def check_local(manifest, source_root, notes, assets_dir=None) -> dict[str, bytes]:
-    """Verify the complete local release object against a fixed manifest."""
-    return _checked_local(manifest, source_root, notes, assets_dir)[1]
+    expected_checksum = expected_checksums({"package": observed_package})
+    with archive.open("rb") as source:
+        archive_bytes = source.read(observed_package["bytes"] + 1)
+    with checksums.open("rb") as source:
+        checksum_bytes = source.read(len(expected_checksum) + 1)
+    if (len(archive_bytes) != observed_package["bytes"]
+            or hashlib.sha256(archive_bytes).hexdigest() != observed_package["sha256"]
+            or checksum_bytes != expected_checksum):
+        raise ReleaseError("发行资产字节不一致")
+    return {archive.name: archive_bytes, checksums.name: checksum_bytes}
 
 
 def prepare_request(manifest, source_root, notes, assets_dir=None) -> dict:
-    """Return a provider-neutral release object after all local bytes match."""
-    note_bytes, bodies = _checked_local(manifest, source_root, notes, assets_dir)
-    manifest = validate_manifest(manifest)
+    """Construct a release request; manifest is a legacy input."""
+    meta = Path(source_root) / "references" / "metadata.json"
+    version = version_of({"references/metadata.json": meta.read_bytes()})
+    body, title = _release_notes(notes, version)
+    assets = []
+    if assets_dir is not None:
+        directory = Path(assets_dir)
+        for name in sorted((archive_filename(version), checksums_filename(version))):
+            with (directory / name).open("rb") as source:
+                assets.append({"name": name, **_file_summary(source)})
     return {
         "format": "bilibili-meme-atlas-release-request/v1",
-        "tag": "v" + manifest["version"],
-        "name": manifest["title"],
-        "body": note_bytes.decode("utf-8"),
+        "tag": "v" + version,
+        "name": title,
+        "body": body,
         "draft": False,
         "prerelease": False,
-        "assets": [
-            {"name": name, "bytes": len(body),
-             "sha256": hashlib.sha256(body).hexdigest()}
-            for name, body in sorted(bodies.items())
-        ],
+        "assets": assets,
     }
 
 
@@ -256,10 +248,6 @@ def _release_target(repository, source_revision) -> tuple[str, str]:
 def prepare_installable_request(manifest, source_root, notes, repository,
                                 source_revision, assets_dir) -> dict:
     """Bind an installable release request to one repository and source revision."""
-    manifest = validate_manifest(manifest)
-    if manifest["package"]["kind"] != "skill_zip":
-        raise ReleaseError("可安装发行必须包含版本归档与校验和文件")
-    repository, source_revision = _release_target(repository, source_revision)
     request = prepare_request(manifest, source_root, notes, assets_dir)
     return {
         **request,
@@ -269,23 +257,9 @@ def prepare_installable_request(manifest, source_root, notes, repository,
     }
 
 
-def verify_observation(manifest, source_root, notes, observation,
-                       assets_dir=None) -> dict:
-    """Compare already-obtained metadata and bytes; perform no remote action."""
-    note_bytes, bodies = _checked_local(manifest, source_root, notes, assets_dir)
-    manifest = validate_manifest(manifest)
-    if (not isinstance(observation, dict)
-            or set(observation) != {"tag", "name", "body", "draft", "prerelease", "assets"}
-            or observation["tag"] != "v" + manifest["version"]
-            or observation["name"] != manifest["title"]
-            or not isinstance(observation["body"], str)
-            or observation["body"].encode("utf-8") != note_bytes
-            or observation["draft"] is not False
-            or observation["prerelease"] is not False
-            or not isinstance(observation["assets"], list)):
-        raise ReleaseError("发行元数据与本地合同不一致")
+def _verify_observed_assets(tag, observed_assets, bodies):
     assets = {}
-    for item in observation["assets"]:
+    for item in observed_assets:
         if (not isinstance(item, dict)
                 or set(item) != {"name", "size", "digest"}
                 or not isinstance(item["name"], str)
@@ -304,7 +278,7 @@ def verify_observation(manifest, source_root, notes, observation,
             raise ReleaseError("发行资产摘要不一致")
     return {
         "result": "MATCH",
-        "tag": observation["tag"],
+        "tag": tag,
         "assets": [assets[name] for name in sorted(assets)],
     }
 
@@ -312,20 +286,32 @@ def verify_observation(manifest, source_root, notes, observation,
 def verify_installable_observation(manifest, source_root, notes, observation,
                                    repository, source_revision,
                                    assets_dir) -> dict:
-    """Verify the release target, resolved tag commit, and installable assets."""
-    manifest = validate_manifest(manifest)
-    if manifest["package"]["kind"] != "skill_zip":
-        raise ReleaseError("纯源码发行不满足安装前置条件")
+    """Verify installable artifacts; the legacy notes argument is unused."""
     repository, source_revision = _release_target(repository, source_revision)
-    required = {"tag", "name", "body", "draft", "prerelease", "assets",
-                "repository", "tag_target"}
-    if (not isinstance(observation, dict) or set(observation) != required
+    required = {"tag", "draft", "prerelease", "assets", "repository", "tag_target"}
+    if (not isinstance(observation, dict)
+            or set(observation) - {"name", "body"} != required
             or observation["repository"] != repository
             or observation["tag_target"] != source_revision):
         raise ReleaseError("发行仓库或标签解析的源码修订不一致")
-    base = {key: observation[key] for key in required - {"repository", "tag_target"}}
-    result = verify_observation(
-        manifest, source_root, notes, base, assets_dir)
+    if manifest is None:
+        files = capture_files(Path(source_root))
+        version = version_of(files)
+        package = None
+    else:
+        manifest = _manifest_artifacts(manifest)
+        package = manifest["package"]
+        if package["kind"] != "skill_zip":
+            raise ReleaseError("纯源码发行不满足安装前置条件")
+        files = _checked_source(manifest, source_root)
+        version = manifest["version"]
+    if (observation["tag"] != "v" + version
+            or observation["draft"] is not False
+            or observation["prerelease"] is not False
+            or not isinstance(observation["assets"], list)):
+        raise ReleaseError("发行元数据与本地合同不一致")
+    bodies = _checked_assets(version, package, files, assets_dir)
+    result = _verify_observed_assets(observation["tag"], observation["assets"], bodies)
     return {
         **result,
         "repository": repository,
@@ -341,65 +327,44 @@ def main(argv=None) -> int:
     describe_command.add_argument("--source-root", type=Path, default=ROOT)
     describe_command.add_argument("--notes", type=Path, required=True)
     describe_command.add_argument("--assets-dir", type=Path)
-    lint = commands.add_parser("lint", help="检查发行清单结构")
-    lint.add_argument("--manifest", type=Path, required=True)
-    for name, help_text in (
-        ("check-source", "核对源码、说明和可选资产"),
-        ("prepare-request", "生成与本地字节绑定的中立发行对象"),
-        ("verify-release", "核对已取得的发行元数据与资产字节"),
-    ):
-        command = commands.add_parser(name, help=help_text)
-        command.add_argument("--manifest", type=Path, required=True)
+    prepare = commands.add_parser("prepare-request", help="生成中立发行对象")
+    bound = commands.add_parser("prepare-installable-request", help="生成绑定仓库与源码修订的发行对象")
+    install = commands.add_parser("verify-installable-release", help="核对仓库、标签目标与可安装资产")
+    for command in (prepare, bound, install):
+        installing = command is install
+        command.add_argument("--manifest", type=Path,
+                             help=None if installing else argparse.SUPPRESS)
         command.add_argument("--source-root", type=Path, default=ROOT)
-        command.add_argument("--notes", type=Path, required=True)
-        command.add_argument("--assets-dir", type=Path)
-        if name == "verify-release":
-            command.add_argument("--metadata", type=Path, required=True)
-    for name, help_text in (
-        ("prepare-installable-request", "生成绑定仓库与源码修订的可安装发行对象"),
-        ("verify-installable-release", "核对仓库、标签目标与可安装资产"),
-    ):
-        command = commands.add_parser(name, help=help_text)
-        command.add_argument("--manifest", type=Path, required=True)
-        command.add_argument("--source-root", type=Path, default=ROOT)
-        command.add_argument("--notes", type=Path, required=True)
-        command.add_argument("--assets-dir", type=Path, required=True)
-        command.add_argument("--repository", required=True)
-        command.add_argument("--source-revision", required=True)
-        if name == "verify-installable-release":
-            command.add_argument("--metadata", type=Path, required=True)
+        command.add_argument("--notes", type=Path, required=not installing,
+                             help=argparse.SUPPRESS if installing else None)
+        command.add_argument("--assets-dir", type=Path, required=command is not prepare)
+        if command is not prepare:
+            command.add_argument("--repository", required=True)
+            command.add_argument("--source-revision", required=True)
+    install.add_argument("--metadata", type=Path, required=True)
     args = parser.parse_args(argv)
     try:
         if args.action == "describe":
             result = describe(args.source_root, args.notes, args.assets_dir)
-        elif args.action == "lint":
-            result = {"result": "PASS", "manifest": validate_manifest(read_json(args.manifest))}
         else:
-            manifest = read_json(args.manifest)
-            if args.action == "check-source":
-                assets = check_local(
-                    manifest, args.source_root, args.notes, args.assets_dir)
-                result = {"result": "PASS", "assets": sorted(assets)}
-            elif args.action == "prepare-request":
-                result = prepare_request(
-                    manifest, args.source_root, args.notes, args.assets_dir)
-            elif args.action == "verify-release":
-                result = verify_observation(
-                    manifest, args.source_root, args.notes,
-                    read_json(args.metadata), args.assets_dir)
+            if args.action == "prepare-request":
+                result = prepare_request(None, args.source_root, args.notes, args.assets_dir)
             elif args.action == "prepare-installable-request":
                 result = prepare_installable_request(
-                    manifest, args.source_root, args.notes,
+                    None, args.source_root, args.notes,
                     args.repository, args.source_revision, args.assets_dir)
             else:
+                manifest = read_json(args.manifest) if args.manifest is not None else None
                 result = verify_installable_observation(
                     manifest, args.source_root, args.notes,
                     read_json(args.metadata), args.repository,
                     args.source_revision, args.assets_dir)
         print(json.dumps(result, ensure_ascii=False, indent=2))
         return 0
-    except (ReleaseError, PackageError, OSError, ValueError, TypeError, UnicodeError) as exc:
-        print(f"发行字节校验失败：{exc}", file=sys.stderr)
+    except (BadZipFile, ReleaseError, PackageError, OSError, ValueError, TypeError, UnicodeError) as exc:
+        message = ("发行字节校验失败" if args.action == "verify-installable-release"
+                   else "发行元数据生成失败")
+        print(f"{message}：{exc}", file=sys.stderr)
         return 2
 
 

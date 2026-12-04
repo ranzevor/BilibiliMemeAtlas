@@ -88,7 +88,7 @@ python3 scripts/package.py build --output /已有目录/bilibili-meme-atlas.zip
 python3 scripts/package.py verify /已有目录/bilibili-meme-atlas.zip
 ```
 
-确定性归档、身份绑定的安装/升级/卸载与中断恢复见[安装指南](docs/INSTALL.md)。提供方中立的源码、说明、归档和发行回读字节核对见[发行字节合同](docs/RELEASING.md)。这些本地工具不执行远端发布。
+确定性归档、身份绑定的安装/升级/卸载与中断恢复见[安装指南](docs/INSTALL.md)。发行元数据生成与安装资产核对见[发行字节合同](docs/RELEASING.md)。
 
 [贡献规则](CONTRIBUTING.md) · [协作约定](CODE_OF_CONDUCT.md) · [安全](SECURITY.md) · [兼容性](docs/COMPATIBILITY.md) · [依赖](docs/DEPENDENCIES.md)
 

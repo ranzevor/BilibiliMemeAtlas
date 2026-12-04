@@ -90,7 +90,7 @@ python3 scripts/package.py build --output /existing-directory/bilibili-meme-atla
 python3 scripts/package.py verify /existing-directory/bilibili-meme-atlas.zip
 ```
 
-The [installation guide](INSTALL.en.md) covers deterministic archives, identity-bound install/upgrade/removal, and interruption recovery. The [release byte contract](RELEASING.md) covers provider-neutral comparisons of source, notes, archives, and already-obtained release data. These local tools do not perform remote publication.
+The [installation guide](INSTALL.en.md) covers deterministic archives, identity-bound install/upgrade/removal, and interruption recovery. The [release byte contract](RELEASING.md) covers release metadata generation and verification of installation assets.
 
 [Contributing (Chinese)](../CONTRIBUTING.md) · [Collaboration (Chinese)](../CODE_OF_CONDUCT.md) · [Security (Chinese; English contact)](../SECURITY.md) · [Compatibility (Chinese)](COMPATIBILITY.md) · [Dependencies (Chinese)](DEPENDENCIES.md)
 
