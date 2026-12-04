@@ -7,7 +7,7 @@ const path=require('node:path');
 const cp=require('node:child_process');
 const root=path.join(__dirname,'..');
 const gate=path.join(root,'.github','scripts','governance_gate.cjs');
-const body='## 背景与目标\n当前提交缺少元数据合规检查。\n## 变更范围与实现\n添加严格的中文提交标题和PR结构检查。\n## 兼容性与风险\n不影响业务代码；合并前仍然需要独立审查。\n## 实际验证\n已经执行符合规定和失败输入的合成正反例检查。\n## 未完成事项\n远端的规则与必需状态检查仍需配置和验证。';
+const body="## 背景与目标\n词条当前的早期用例缺少对应年代与来源定位，目录按实际资料覆盖情况展示。\n## 变更范围与实现\n补充词条的早期使用语境，更新资料来源索引与相关年代分片中的记录。\n## 兼容性与风险\n词条 ID 与检索命令继续使用当前格式，目录呈现本次变更新增的来源和年代范围。";
 const validMessage='fix(api): 修正调用失败后的权限状态处理\n\n权限失败将终止本次请求，不再继续执行下游业务操作。\n回归验证受保护路径、失败响应与已有正常流程，兼容当前请求契约。';
 const fixture={
   number:9,title:'fix(api): 修正调用失败后的权限状态处理',body,

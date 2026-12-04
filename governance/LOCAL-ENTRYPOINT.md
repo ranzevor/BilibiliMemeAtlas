@@ -17,13 +17,11 @@ SH
 
 提交时自动校验中文 Conventional Commit 消息；`--no-verify` 可跳过本地检查，远端门禁不受影响。
 
-## 创建 PR 前检查
+## PR 元数据
 
-`.github/scripts/governance_gate.cjs` 提供 `message-file`、`preflight-json` 和 `event-git` 模式。使用安装在 Git 私有目录的可信副本执行本地预检：创建包含真实 `pull_request`、`commits` 和 `files` 字段的 JSON，运行 `node "$(git rev-parse --path-format=absolute --git-path hooks)/governance_gate.cjs" preflight-json <文件路径>`。执行 PR 预检前，在 Git 私有钩子目录安装解析器：`npm install --prefix "$(git rev-parse --path-format=absolute --git-path hooks)" --no-save --no-package-lock --ignore-scripts --no-audit --no-fund markdown-it@15.0.3`。提交消息钩子不依赖该解析器。此外应核对已有 PR、实际 Diff、来源权利、授权与测试。
+`.github/scripts/governance_gate.cjs` 提供 `message-file`、`preflight-json` 和 `event-git` 模式。`preflight-json` 可用于预览 PR 元数据检查，输入包含 `pull_request`、`commits` 和 `files`。使用 Git 私有钩子目录中的可信副本运行 `node "$(git rev-parse --path-format=absolute --git-path hooks)/governance_gate.cjs" preflight-json <文件路径>`。该模式所需解析器可通过 `npm install --prefix "$(git rev-parse --path-format=absolute --git-path hooks)" --no-save --no-package-lock --ignore-scripts --no-audit --no-fund markdown-it@15.0.3` 安装。
 
-现有 `verify.yml` 在 PR 质量矩阵中执行 `event-git`，从 PR 事件及检出的 Git 合并候选读取 HEAD、提交记录、变更文件和元数据。不向校验脚本提供写入令牌，不增加工作流。本检查需要有效的 `Project gate` 状态来源。
-
-元数据校验不代替代码、数据、来源和变更范围的独立审查。现有生命周期、发行字节验证与三项工作流约束保持不变。
+`verify.yml` 通过 `event-git` 从 PR 事件和检出的 Git 合并候选读取 HEAD、提交记录、变更文件和元数据，结果计入 `Project gate`。PR 正文说明背景与目标、修改范围与实现，以及兼容性与风险。
 
 ## 合并前检查与 squash
 
@@ -32,7 +30,7 @@ SH
 经仓库负责人批准后，通过已授权的 GitHub 身份执行合并检查和操作。
 
 1. 读取当前 PR、完整分页的提交与文件、审查讨论及目标分支生效规则，核对三项必需检查的来源、对应提交和成功结果。
-2. 将准确快照交给可信主分支的 `governance_gate.cjs preflight-json` 校验。用该快照的标题和正文生成最终 squash 消息，并直接调用同一校验器导出的 `commitErrors()` 校验完整原文。
+2. 用当前 PR 的标题和技术正文生成最终 squash 消息。可信主分支的 `governance_gate.cjs` 提供 `commitErrors()` 检查提交消息格式。
 3. 合并前重新读取 HEAD、基线、标题、正文、两侧分支和仓库，并重新核对共享 HEAD 的相关开放 PR。发生变化时，针对变化重新验证并完成独立审查。
 4. 向合并接口明确传入已验证的 `commit_title`、`commit_message`、当前 HEAD 的 `sha` 和 `merge_method=squash`。
 5. 读取实际合并结果，核对完整消息、父提交及授权署名。响应结果不明时先查询 PR 和提交，依据实际结果处理后续操作。接口参数见 [GitHub 合并接口](https://docs.github.com/en/rest/pulls/pulls#merge-a-pull-request)。
