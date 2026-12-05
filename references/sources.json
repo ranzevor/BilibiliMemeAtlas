@@ -4838,5 +4838,38 @@
     "checked_at": "2026-12-04",
     "supports": "第2项以完整词形“我和我的小伙伴们都惊呆了”为标题，将“我伙呆”列为简称，正文也记载“我和小伙伴们都惊呆了”的写法。",
     "limitations": "盘点区分2013年6月的作文截图传播与作者追溯的2011年11月14日作文内容微博发布时间；所述微博原帖待核。"
+  },
+  {
+    "id": "early-src-geili-cntv-people-2010",
+    "title": "江苏给力“文化强省”",
+    "url": "https://news.cntv.cn/china/20101110/100611.shtml",
+    "publisher": "中国网络电视台（来源：人民日报）",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "2010年11月10日同日转载保留《人民日报》标题“江苏给力‘文化强省’”。标题把“给力”用于助推文化建设，正文说明推进的具体措施。",
+    "limitations": "核对的是同日转载的报道标题与正文；原报版位由年度语言生活报告另行印证。"
+  },
+  {
+    "id": "early-src-geili-language-report-2010",
+    "title": "2010年中国语言生活状况报告",
+    "url": "https://cernet.edu.cn/zhong_guo_jiao_yu/jiao_yu_bu/fa_bu_hui/fa_bu_hui_xin_xi/201105/t20110513_615244_5.shtml",
+    "publisher": "中国教育和科研计算机网（转载年度语言生活报告）",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "2010年度语言生活报告的“热词”小节记录5月网上传播的《西游记——旅程的终点》中文配音及字幕、南非世界杯期间的扩散，并记录2010年11月10日《人民日报》头版头条用词。",
+    "limitations": "中国教育和科研计算机网页面标注2011年5月13日；正文回顾的是2010年的网络传播节点。“最早”限定在报告所述网络用词。"
+  },
+  {
+    "id": "early-src-geili-bili-dnf-2019",
+    "title": "DNF：国服第一鬼泣超界毕业，15秒打桩862亿，伤害爆表",
+    "url": "https://www.bilibili.com/opus/252869321998892942",
+    "publisher": "哔哩哔哩专栏·唯爱动漫君",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "页面公布时间为2019年5月13日10:22（cv2674024）。正文首段用“不给力”评价一名玩家的PK表现，用“给力”评价同一玩家的刷图表现。",
+    "limitations": "全文的相关句子属于游戏评价；页面时间对应文章发布，非该写法的形成时间，也不是投稿音轨或弹幕。"
   }
 ]

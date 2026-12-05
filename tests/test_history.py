@@ -1234,3 +1234,74 @@ class FriendsShockedQueueEvidenceTests(unittest.TestCase):
                 row = rights[source_id]
                 self.assertEqual(row["project_use"], "source-metadata-and-project-authored-claim-support")
                 self.assertFalse(row["bundled_full_work"] or row["relicensed_by_project"])
+
+class GeiliQueueEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+        entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(row for row in entries if row["id"] == "early-geili")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_2010_print_and_dub_nodes_keep_their_media_attribution(self):
+        press_id = "early-src-geili-cntv-people-2010"
+        press = self.sources[press_id]
+        self.assertEqual(press["url"], "https://news.cntv.cn/china/20101110/100611.shtml")
+        self.assertIn("2010年11月10日同日转载保留《人民日报》标题", press["supports"])
+        self.assertIn("助推文化建设", press["supports"])
+        self.assertEqual(self.refs[press_id]["claims"], ["meaning", "date"])
+        report_id = "early-src-geili-language-report-2010"
+        report = self.sources[report_id]
+        self.assertEqual(
+            report["url"],
+            "https://cernet.edu.cn/zhong_guo_jiao_yu/jiao_yu_bu/fa_bu_hui/fa_bu_hui_xin_xi/201105/t20110513_615244_5.shtml",
+        )
+        self.assertIn("5月网上传播的《西游记——旅程的终点》中文配音及字幕", report["supports"])
+        self.assertIn("南非世界杯期间的扩散", report["supports"])
+        self.assertIn("2010年11月10日《人民日报》头版头条用词", report["supports"])
+        self.assertIn("中国教育和科研计算机网页面标注2011年5月13日；正文回顾的是2010年的网络传播节点。", report["limitations"])
+        self.assertEqual(self.refs[report_id]["claims"], ["date"])
+
+    def test_article_body_contrasts_positive_and_negative_in_game_evaluation(self):
+        source_id = "early-src-geili-bili-dnf-2019"
+        article = self.sources[source_id]
+        self.assertEqual(article["url"], "https://www.bilibili.com/opus/252869321998892942")
+        self.assertEqual((article["source_type"], article["access_level"]), ("primary", "full"))
+        self.assertIn("2019年5月13日10:22（cv2674024）", article["supports"])
+        self.assertIn(
+            "正文首段用“不给力”评价一名玩家的PK表现，用“给力”评价同一玩家的刷图表现。",
+            article["supports"],
+        )
+        self.assertEqual(self.refs[source_id]["claims"], ["meaning", "platform_usage"])
+        platform_sources = [key for key, ref in self.refs.items() if "platform_usage" in ref["claims"]]
+        self.assertEqual(platform_sources, [source_id])
+        self.assertNotIn("early-src-hiyori-bili", self.refs)
+        self.assertIn("early-hiyori-dub", self.entry["relations"])
+
+    def test_public_summary_keeps_year_distinct_from_first_use_and_role(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(
+            origin["summary"].split("。"),
+            [
+                "2010年度语言生活报告记录了2010年5月《西游记——旅程的终点》的中文配音及字幕在网上流传、南非世界杯期间用词扩散；同期配音者采访提到一些用语原先就见于寝室口语",
+                "11月10日，《人民日报》在头版标题中用“给力”表示助推建设",
+                "2019年的B站游戏专栏用“给力”和“不给力”评议不同玩法的表现",
+                "",
+            ],
+        )
+        self.assertIn("出力、助力", self.entry["meaning"])
+        self.assertEqual(self.entry["aliases"], ["不给力", "不给力啊老湿"])
+        item = matrix()["research_queue"][24]
+        self.assertEqual((item["entry_id"], item["status"], item["missing_full_claims"]),
+                         ("early-geili", "partial", ["origin"]))
+
+    def test_external_rights_remain_with_the_respective_owners(self):
+        rights = json.loads((ROOT / "references" / "rights.json").read_text(encoding="utf-8"))
+        rows = {row["source_id"]: row for row in rights["sources"]}
+        for evidence in self.refs:
+            with self.subTest(source_id=evidence):
+                row = rows[evidence]
+                self.assertEqual(row["project_use"], "source-metadata-and-project-authored-claim-support")
+                self.assertFalse(row["bundled_full_work"] or row["relicensed_by_project"])
