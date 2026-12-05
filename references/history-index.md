@@ -16,7 +16,7 @@
 | 2010 | 2 | 给力（early-geili）；日和中文配音（early-hiyori-dub） |
 | 2011 | 3 | 和我签订契约，成为魔法少女吧（early-madoka-contract）；已经没什么好害怕的了（early-nothing-to-fear）；膝盖中了一箭（early-arrow-knee）；千本樱（early-senbonzakura） |
 | 2012 | 2 | 白金迪斯科（early-platinum-disco）；元芳，你怎么看（early-yuanfang） |
-| 2013 | 1 | 我和我的小伙伴们都惊呆了（early-friends-shocked） |
+| 2013 | 0 | 本索引条件未命中；需继续研究，不表示不存在材料 |
 | 2014 | 2 | 画面太美我不敢看（early-too-beautiful）；张全蛋（early-zhang-quandan） |
 | 2015 | 1 | Duang（early-duang）；Are you OK（early-are-you-ok） |
 | 2016 | 4 | 感觉身体被掏空（mid-body-empty）；葛优躺（mid-geyou-recline）；先定一个小目标（mid-small-goal）；洪荒之力（mid-flood-power） |

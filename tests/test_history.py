@@ -1220,7 +1220,7 @@ class FriendsShockedQueueEvidenceTests(unittest.TestCase):
             ],
         )
         self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
-                         ("2013", "year", "uncertain"))
+                         (None, "unknown", "uncertain"))
         queue = matrix()["research_queue"]
         self.assertEqual(queue[23]["entry_id"], self.entry["id"])
         self.assertEqual(queue[23]["missing_full_claims"], ["origin", "platform_usage"])
