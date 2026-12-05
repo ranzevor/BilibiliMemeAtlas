@@ -3845,25 +3845,27 @@
     "term": "我和我的小伙伴们都惊呆了",
     "aliases": [
       "我伙呆",
-      "小伙伴都惊呆了"
+      "小伙伴都惊呆了",
+      "小伙伴们都惊呆了",
+      "我和小伙伴们都惊呆了"
     ],
     "category": "community",
     "era": "2009-2015",
-    "meaning": "夸张表达一群人对结果出乎意料，可真惊讶也可讽刺。",
+    "meaning": "用一副人人都傻眼的口吻夸张地表示意外。既能表达真心惊叹，也能调侃离谱或反常的结果；常简作“我伙呆”。",
     "origin": {
-      "summary": "2013年广泛流传并进入年度网络用语名单；所谓原始作文的真实性和版本并不稳定。",
+      "summary": "2013年7月15日《新京报》体育评论直接用了完整词形。8月12日《人民日报海外版》报道流传的端午作文片段及6月21日《暴走大事件》第七期的引用。12月20日，“汉语盘点2013”公布的年度中国媒体十大网络用语收录“小伙伴们都惊呆了”。财新博客的年终盘点称作文截图于2013年6月在微博传播，并将所述作文内容的微博发布时间追溯到2011年11月14日。",
       "date": "2013",
       "precision": "year",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
-        "反转视频",
-        "夸张惊讶"
+        "对反常结果的夸张惊叹",
+        "借集体惊讶的口吻调侃比赛结果或意外反转"
       ],
       "example": "居然用纸板复刻成功，我和小伙伴们都惊呆了。",
       "avoid": [
-        "不要把流传的作文故事当可考原始事实。"
+        "把流传的作文故事当作历史事实。"
       ]
     },
     "lifecycle": "classic",
@@ -3872,22 +3874,36 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "early-src-2013-treatment",
+        "source_id": "early-src-friends-shocked-bjnews-2013",
         "claims": [
           "meaning",
           "date"
         ],
-        "note": "同期释义。"
+        "note": "体育评论用完整词形表达意外与调侃；2013年7月15日是该文的刊发日期。"
       },
       {
-        "source_id": "early-src-2013-list",
+        "source_id": "early-src-friends-shocked-people-2013",
+        "claims": [
+          "meaning"
+        ],
+        "note": "报纸解释惊讶和讽刺的用法；6月21日的节目用例来自报道转述。"
+      },
+      {
+        "source_id": "early-src-friends-shocked-hanyu-2013",
         "claims": [
           "date"
         ],
-        "note": "官方年度名单。"
+        "note": "榜单列出“小伙伴们都惊呆了”；2013年12月20日是该榜单的揭晓日期。"
+      },
+      {
+        "source_id": "early-src-friends-shocked-caixin-2013",
+        "claims": [
+          "meaning"
+        ],
+        "note": "正文明确记录简称“我伙呆”。盘点区分2013年6月作文截图热传与所述2011年11月14日作文内容发微博。"
       }
     ],
-    "notes": "2013是传播证据年，不是已证最早出现日。"
+    "notes": "2013年对应有同期报道及榜单支持的传播节点。考据尚缺原作文、早期微博原帖与可定位的早期B站稿件或弹幕。"
   },
   {
     "id": "early-universal-celebration",
