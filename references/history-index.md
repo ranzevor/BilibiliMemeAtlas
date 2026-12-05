@@ -13,7 +13,7 @@
 | 年 | 有登记日期命题的分类格 / 11 | 研究锚点（至多4项） |
 | --- | ---: | --- |
 | 2009 | 0 | 本索引条件未命中；需继续研究，不表示不存在材料 |
-| 2010 | 2 | 给力（early-geili）；日和中文配音（early-hiyori-dub） |
+| 2010 | 1 | 日和中文配音（early-hiyori-dub） |
 | 2011 | 3 | 和我签订契约，成为魔法少女吧（early-madoka-contract）；已经没什么好害怕的了（early-nothing-to-fear）；膝盖中了一箭（early-arrow-knee）；千本樱（early-senbonzakura） |
 | 2012 | 2 | 白金迪斯科（early-platinum-disco）；元芳，你怎么看（early-yuanfang） |
 | 2013 | 0 | 本索引条件未命中；需继续研究，不表示不存在材料 |
@@ -63,7 +63,7 @@
 | 22 | 弹幕护体 | `early-danmu-shield` | 2009-2015 / community | 部分核实 | origin | 2014年1月15日、3月21日、3月22日为可定位的站内弹幕发送时间；稿件 BV1vs411Z7Mc 的现行标题和简介不含该词。2014年11月26日有独立同期用例，2018年度B站榜单列第4。弹幕池留存实例不等于首条记录；首创、精确起源时间和B站的源流角色仍待考。 |
 | 23 | 火钳刘明 | `early-fire-before` | 2009-2015 / community | 部分核实 | origin、platform_usage | 2012年证据记录的是“火前留名”，2013年两处材料记录完整谐音词；各日期对应报道或回帖，不是造词时间。2019年3月23日是研讨会日期，演示稿封面文本层含“2016.7”；二者都不是示例图的截取或单条弹幕的发送时间。首创者、精确起源日期、可定位的B站原始用例及传播角色仍待考。 |
 | 24 | 我和我的小伙伴们都惊呆了 | `early-friends-shocked` | 2009-2015 / community | 部分核实 | origin、platform_usage | 2013年对应有同期报道及榜单支持的传播节点。考据尚缺原作文、早期微博原帖与可定位的早期B站稿件或弹幕。 |
-| 25 | 给力 | `early-geili` | 2009-2015 / community | 部分核实 | platform_usage | 年为破圈节点；作为普通口语使用时不必强行判作ACG引用。 |
+| 25 | 给力 | `early-geili` | 2009-2015 / community | 部分核实 | origin | 2010年的资料分别记录配音传播与报刊使用；2019年专栏记录站内口语式评价。仍可补查配音原始上传记录、词形更早的口语记载及B站早期原始使用。 |
 | 26 | 神同步 | `early-god-sync` | 2009-2015 / community | 部分核实 | origin、platform_usage | 已补动作与音画高度吻合的释义；2010年作品页的标签可作站内用例，但标签添加时间和最早使用年代仍未核实。 |
 | 27 | 前方高能 | `early-high-energy` | 2009-2015 / community | 部分核实 | origin | 未将《高达》等常见词源推断写作唯一出处。 |
 | 28 | 给跪了 | `early-kneel` | 2009-2015 / community | 部分核实 | meaning、origin、platform_usage | 缺B站最早传播记录。 |

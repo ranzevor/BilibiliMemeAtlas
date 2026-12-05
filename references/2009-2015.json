@@ -4664,17 +4664,18 @@
     ],
     "category": "community",
     "era": "2009-2015",
-    "meaning": "称赞有用、有效或令人满意；否定式可轻松表达没有达到期待。",
+    "meaning": "称赞效果好、表现强或让人满意；“不给力”表示表现没达到期待。用作动词时，也可表示给某件事出力、助力。",
     "origin": {
-      "summary": "2010年《日和》中文配音推动此词广泛传播；配音者说其部分短语本来就在寝室使用，因此不认定视频首次造词。",
-      "date": "2010",
-      "precision": "year",
-      "bilibili_role": "amplifier"
+      "summary": "2010年度语言生活报告记录了2010年5月《西游记——旅程的终点》的中文配音及字幕在网上流传、南非世界杯期间用词扩散；同期配音者采访提到一些用语原先就见于寝室口语。11月10日，《人民日报》在头版标题中用“给力”表示助推建设。2019年的B站游戏专栏用“给力”和“不给力”评议不同玩法的表现。",
+      "date": null,
+      "precision": "unknown",
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
-        "肯定成果",
-        "轻松反馈"
+        "称赞成果、技术表现或活动安排",
+        "用“不给力”评价成效不如预期",
+        "用“给力”表示支持或助力"
       ],
       "example": "这一版加载快了很多，给力。",
       "avoid": [
@@ -4693,20 +4694,35 @@
         "source_id": "early-src-hiyori-interview",
         "claims": [
           "meaning",
-          "origin",
           "date"
         ],
-        "note": "同期报道释义，同时采访提示词源不可全部追溯。"
+        "note": "2010年同期采访记录改配团队和传播语境；配音者把这类说法归于平时口语，未给出具体来由。"
       },
       {
-        "source_id": "early-src-hiyori-bili",
+        "source_id": "early-src-geili-language-report-2010",
         "claims": [
+          "date"
+        ],
+        "note": "报告分别记录中配传播、世界杯期间走红与11月10日见报；2010年对应网络与媒体传播。"
+      },
+      {
+        "source_id": "early-src-geili-cntv-people-2010",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "同日转载可见“给力”用于助推文化强省建设，而非形容表现。"
+      },
+      {
+        "source_id": "early-src-geili-bili-dnf-2019",
+        "claims": [
+          "meaning",
           "platform_usage"
         ],
-        "note": "站内相关作品合集，非单句弹幕原始记录。"
+        "note": "专栏正文对比PK和刷图表现，是B站内的一组肯定与否定用例。"
       }
     ],
-    "notes": "年为破圈节点；作为普通口语使用时不必强行判作ACG引用。"
+    "notes": "2010年的资料分别记录配音传播与报刊使用；2019年专栏记录站内口语式评价。仍可补查配音原始上传记录、词形更早的口语记载及B站早期原始使用。"
   },
   {
     "id": "early-shuzo",
