@@ -16,41 +16,34 @@
 
 在安装目标之外准备独立工作目录，取得：
 
-- 准确标签提交的完整源码检出，记为 `SOURCE_DIR`。从这里运行安装器和发行校验工具。
+- 已信任的本指南对应提交的完整仓库检出，记为 `TOOL_DIR`。通过分支链接进入时，先固定提交，再从该提交读取指南及其配套脚本。
+- 准确标签提交的完整源码检出，记为 `SOURCE_DIR`。它提供待核对的源码及该发行的安装器。
 - `bilibili-meme-atlas-vX.Y.Z.zip` 与 `SHA256SUMS-vX.Y.Z.txt`，放在只含这两个文件的 `ASSETS_DIR`。
-- 该发行的正文、元数据及托管平台提供的资产长度和 `sha256:` 摘要。
+- 该发行的元数据及托管平台提供的资产长度和 `sha256:` 摘要。
 
 托管平台自动生成的源码 ZIP 不能充当 Skill 发行包。不要在核验前从下载的 Skill ZIP 中解压并运行脚本。
 
-将实际发行正文按原始 UTF-8 字节保存为 `NOTES_FILE`，保留换行和末尾字节。把回读元数据转换为 `OBSERVED_FILE`，字段恰好如下：
+把回读元数据转换为 `OBSERVED_FILE`。安装核对使用以下字段：
 
 | 字段 | 实际取值 |
 | --- | --- |
 | `repository` | `ranzevor/BilibiliMemeAtlas`，同时核对读取对象确属该仓库 |
 | `tag` | 发行的 `tag_name` |
 | `tag_target` | 该标签最终解析到的完整提交；不能用 `target_commitish` 的分支名代替 |
-| `name`、`body`、`draft`、`prerelease` | 发行回读的对应值，保留正文 |
+| `draft`、`prerelease` | 发行回读的对应值；两者均须为 `false` |
 | `assets` | 所有发行资产，每项仅含 `name`、`size`、`digest`，使用实际名称、长度和平台可信摘要 |
 
 使用已有连接器、GitHub CLI 或 HTTPS API 获取这些输入；不要求用户手工填入摘要。平台未提供可信摘要时，报告具体缺项并停止安装，不能用对下载文件自行计算的摘要代替发行回读依据。
 
 ## 3. 核对发行字节
 
-以下 `SOURCE_DIR`、`ASSETS_DIR`、`NOTES_FILE`、`OBSERVED_FILE`、`MANIFEST_FILE` 和 `SOURCE_REVISION` 均替换为上一步取得的实际路径或提交。选择实际可用的 Python 3.10+ 命令；Windows 可使用 `python`。
+以下 `TOOL_DIR`、`SOURCE_DIR`、`ASSETS_DIR`、`OBSERVED_FILE` 和 `SOURCE_REVISION` 均替换为上一步取得的实际路径或提交。使用指南检出的发行校验工具，并通过 `--source-root` 指向选定发行的源码检出。选择实际可用的 Python 3.10+ 命令；Windows 可使用 `python`。
 
 ```bash
-python3 "SOURCE_DIR/scripts/build.py" --check
-python3 "SOURCE_DIR/scripts/validate.py"
-python3 "SOURCE_DIR/scripts/release.py" describe --notes "NOTES_FILE" --assets-dir "ASSETS_DIR"
+python3 "TOOL_DIR/scripts/release.py" verify-installable-release --source-root "SOURCE_DIR" --assets-dir "ASSETS_DIR" --metadata "OBSERVED_FILE" --repository ranzevor/BilibiliMemeAtlas --source-revision SOURCE_REVISION
 ```
 
-将 `describe` 的 JSON 标准输出以 UTF-8、无 BOM 保存为 `MANIFEST_FILE`，再运行：
-
-```bash
-python3 "SOURCE_DIR/scripts/release.py" verify-installable-release --manifest "MANIFEST_FILE" --notes "NOTES_FILE" --assets-dir "ASSETS_DIR" --metadata "OBSERVED_FILE" --repository ranzevor/BilibiliMemeAtlas --source-revision SOURCE_REVISION
-```
-
-仅当命令成功并返回 `MATCH`、`installable: true` 时继续。从成功结果的 `assets` 中按归档文件名选择 `digest`，去掉 `sha256:` 前缀后作为安装所用的 `ARCHIVE_DIGEST`。完整字段和失败条件见[发行字节合同](docs/RELEASING.md#可安装发行门禁)。
+仅当命令成功并返回 `MATCH`、`installable: true` 时继续。从成功结果的 `assets` 中按归档文件名选择 `digest`，去掉 `sha256:` 前缀后作为安装所用的 `ARCHIVE_DIGEST`。v0.1.7 可使用这一流程，将其标签源码作为核对输入，并从该源码运行安装器。完整字段和失败条件见[发行字节合同](docs/RELEASING.md#可安装发行门禁)。
 
 ## 4. 安装完整 Skill
 

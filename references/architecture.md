@@ -84,16 +84,14 @@ python3 scripts/install.py uninstall --parent /已有父目录 --expected-curren
 
 安装、升级、卸载、知识更新和两类恢复共用目标父目录的写入租约；目标移动、回读和返回结果前都不释放。每类操作另保留可解释日志。结束时先原子退役活动锁名，再尽力物理清理；已提交待清理与待回滚状态可区分并重复恢复。`recovery-info` 只读分类目录或更新记录；POSIX 上的目录 `recover` 要求调用者绑定记录、备份身份并确认其他写入者已停止，且绝不覆盖已存在目标。恢复成功不删除备份、失败目录或暂存内容。
 
-## 离线发行字节合同
+## 离线发行与安装资产
 
-`scripts/release.py` 处理项目自含的 `bilibili-meme-atlas-release/v1` 清单。清单绑定版本、标题、完整源码身份、UTF-8 发行说明和可选确定性归档；`source_only` 不带自定义资产且不可作为安装前置，`skill_zip` 恰好包含版本归档与严格单行校验和文件。通用清单没有固定仓库字段；可安装发行对象在运行时绑定仓库和完整源码修订。
+`scripts/release.py` 的 `describe` 生成 `bilibili-meme-atlas-release/v1` 清单，描述版本、源码身份、标题、UTF-8 说明和可选确定性归档；`prepare-request` 从指定说明文件构造标题和正文，`prepare-installable-request` 额外绑定仓库和源码修订。说明标题和正文用于构造发行请求，字节数与摘要用于描述说明文件。
 
-`describe` 从本地字节生成清单；`lint` 检查清单；`check-source` 重新核对源码、说明与资产；`prepare-request` 生成提供方中立的标签、正文和资产对象；`prepare-installable-request` 额外绑定仓库和源码修订。`verify-release` 要求每个回读资产都有实际字节数和可信 SHA-256 摘要；`verify-installable-release` 还比较仓库和标签解析后的提交。所有动作只读本地输入并向标准输出写 JSON，不连接托管平台，也不创建标签、上传或发布。
+`verify-installable-release` 比较仓库、标签最终提交、源码及资产。安装需要版本归档和严格单行校验和文件；回读资产必须具有实际字节数和托管平台的可信 SHA-256 摘要。命令读取本地输入并向标准输出写入 JSON。
 
 ```bash
 python3 scripts/release.py describe --notes /已有目录/notes.md --assets-dir /已有目录/assets
-python3 scripts/release.py lint --manifest /已有目录/release.json
-python3 scripts/release.py check-source --manifest /已有目录/release.json --notes /已有目录/notes.md --assets-dir /已有目录/assets
-python3 scripts/release.py prepare-request --manifest /已有目录/release.json --notes /已有目录/notes.md --assets-dir /已有目录/assets
-python3 scripts/release.py verify-release --manifest /已有目录/release.json --notes /已有目录/notes.md --assets-dir /已有目录/assets --metadata /已有目录/observed.json
+python3 scripts/release.py prepare-request --notes /已有目录/notes.md --assets-dir /已有目录/assets
+python3 scripts/release.py verify-installable-release --source-root /对应标签的完整源码目录 --assets-dir /已有目录/assets --metadata /已有目录/observed.json --repository OWNER/REPOSITORY --source-revision SOURCE_REVISION
 ```
