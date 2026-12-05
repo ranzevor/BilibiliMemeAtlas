@@ -1305,3 +1305,69 @@ class GeiliQueueEvidenceTests(unittest.TestCase):
                 row = rows[evidence]
                 self.assertEqual(row["project_use"], "source-metadata-and-project-authored-claim-support")
                 self.assertFalse(row["bundled_full_work"] or row["relicensed_by_project"])
+
+class GodSyncQueueEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+        entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.by_id = {row["id"]: row for row in entries}
+        cls.entry = cls.by_id["early-god-sync"]
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_dated_2012_forum_and_news_uses_are_not_bilibili_send_times(self):
+        forum_id, news_id = "early-src-god-sync-yamibo-2012", "early-src-god-sync-sina-2012"
+        forum, news = self.sources[forum_id], self.sources[news_id]
+        self.assertEqual(forum["url"], "https://bbs.yamibo.com/thread-169910-1-1.html")
+        self.assertEqual(news["url"], "https://ent.sina.com.cn/v/m/2012-12-20/11023816248.shtml?from=wap")
+        for source in (forum, news):
+            self.assertEqual((source["source_type"], source["access_level"]), ("primary", "full"))
+        self.assertEqual(forum["supports"],
+                         "主楼页面标为2012年9月2日16:51发布，当前标题包含“神同步”，现有正文链接B站稿件av348943；同日17:31的回帖正文也使用完整词形，评价两部动画片段的搭配。")
+        self.assertEqual(forum["limitations"],
+                         "两个时刻均取自论坛楼层发布标记。当前标题和正文链接属于论坛页面现文，楼层时间不用于判定标题或链接写入、B站稿件、弹幕或标签的时间。")
+        self.assertIn("2012年12月20日的报道正文用“神同步”形容几位演员连续两年在典礼上站位和神情相似", news["supports"])
+        for source_id in (forum_id, news_id):
+            self.assertEqual(self.refs[source_id]["claims"], ["meaning", "date"])
+
+    def test_platform_claim_is_tied_to_article_body_not_recalled_video_or_metadata(self):
+        article_id = "early-src-god-sync-bili-gui-chu"
+        article = self.sources[article_id]
+        self.assertEqual(article["url"], "https://www.bilibili.com/opus/290717888071173827")
+        self.assertEqual((article["source_type"], article["access_level"]), ("primary", "full"))
+        self.assertEqual(article["supports"],
+                         "B站专栏当前正文以“神同步”评价将成龙素材和《我的滑板鞋》组合的鬼畜作品；页面显示编辑于2019年8月23日15:03（cv3441041）。")
+        self.assertEqual(article["limitations"],
+                         "核对的是专栏正文及其页面编辑标记，不是所述2015年稿件或相关弹幕的用字、发送或编辑记录。")
+        claims = [source_id for source_id, ref in self.refs.items() if "platform_usage" in ref["claims"]]
+        self.assertEqual(claims, [article_id])
+        self.assertEqual(self.refs[article_id]["claims"], ["meaning", "platform_usage"])
+        self.assertNotIn("early-src-synchronization", self.refs)
+        self.assertIn("early-src-synchronization",
+                      {ref["source_id"] for ref in self.by_id["early-love-circulation"]["evidence"]})
+
+    def test_two_meanings_and_summary_do_not_assign_first_use_or_amplification(self):
+        self.assertEqual(self.entry["meaning"],
+                         "形容不同的画面、声音、动作或节拍出人意料地吻合。可赞叹混剪中的音画配合，也可调侃生活里恰好相似的动作、站位或表情。")
+        self.assertEqual(self.entry["aliases"], ["完美同步"])
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]), (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"].split("。"), [
+            "2012年9月2日17:31，百合会一条回帖用“神同步”评价动画片段的搭配；主题主楼标为同日16:51发布，当前标题也含该词，现有正文链接B站稿件av348943",
+            "2012年12月20日，新浪娱乐用该词形容连续两年相似的舞台站位与神情",
+            "B站专栏cv3441041的当前正文以该词评价鬼畜混剪，页面显示编辑于2019年8月23日",
+            "",
+        ])
+        queue = matrix()["research_queue"]
+        item = queue[25]
+        self.assertEqual((item["entry_id"], item["status"], item["missing_full_claims"]),
+                         ("early-god-sync", "partial", ["origin"]))
+
+    def test_sources_link_out_without_including_third_party_works(self):
+        registry = json.loads((ROOT / "references" / "rights.json").read_text(encoding="utf-8"))
+        rights = {row["source_id"]: row for row in registry["sources"]}
+        for source_id in self.refs:
+            with self.subTest(source_id=source_id):
+                row = rights[source_id]
+                self.assertEqual(row["project_use"], "source-metadata-and-project-authored-claim-support")
+                self.assertFalse(row["bundled_full_work"] or row["relicensed_by_project"])
