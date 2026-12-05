@@ -4794,5 +4794,49 @@
     "checked_at": "2026-12-03",
     "supports": "W3C纪要记载2019年3月23日的媒体研讨会，链接哔哩哔哩代表谭兆歆的演示文稿；第3页的弹幕示例图可见完整词形“火钳刘明”。",
     "limitations": "2019年3月23日是研讨会日期，演示文稿封面文本层含“2016.7”；两者都不是示例图截取或弹幕发送日期。示例图未标明原播放器、稿件链接、弹幕作者或发送时间，不能核对站内原始用例或传播角色。"
+  },
+  {
+    "id": "early-src-friends-shocked-bjnews-2013",
+    "title": "曼联遇泰囧都是为了爱",
+    "url": "https://m.bjnews.com.cn/detail/155146595614687.html",
+    "publisher": "新京报",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "2013年7月15日，新京报体育评论员用“我和我的小伙伴们都惊呆了”调侃一项球迷统计，后来又用该词形描述一场友谊赛的意外结果。",
+    "limitations": "正文的日期是体育评论刊发日期，证据范围为该评论里的两处表达。"
+  },
+  {
+    "id": "early-src-friends-shocked-people-2013",
+    "title": "“我和小伙伴们”为什么都“惊呆了”",
+    "url": "https://paper.people.com.cn/rmrbhwb/html/2013-08/12/content_1281827.htm",
+    "publisher": "人民日报海外版",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "2013年8月12日出版的第7版正文载有“我和我的小伙伴们都惊呆了”，解释其惊讶和讽刺用法，并报道6月21日《暴走大事件》第七期多次引用。",
+    "limitations": "正文另外转述了流传的端午节作文段落；所登记的材料是报纸原文，节目原片和作文原件是另行核对的对象。"
+  },
+  {
+    "id": "early-src-friends-shocked-hanyu-2013",
+    "title": "“房”、“正能量”当选“汉语盘点2013”年度字词",
+    "url": "https://www.cp.com.cn/Content/2013/12-20/1314310927.html",
+    "publisher": "商务印书馆（转载中国新闻网）",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "2013年12月20日“汉语盘点2013”揭晓；报道在“2013年度中国媒体十大网络用语”栏列出的词形是“小伙伴们都惊呆了”。",
+    "limitations": "阅读范围是联合主办方网站转载的完整报道；登记的是所列缩略词形及其年度传播节点。"
+  },
+  {
+    "id": "early-src-friends-shocked-caixin-2013",
+    "title": "2013中国互联网哈哈榜之1：十大网络流行语",
+    "url": "https://liuxingliang.blog.caixin.com/archives/65536",
+    "publisher": "财新博客（刘兴亮）",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "第2项以完整词形“我和我的小伙伴们都惊呆了”为标题，将“我伙呆”列为简称，正文也记载“我和小伙伴们都惊呆了”的写法。",
+    "limitations": "盘点区分2013年6月的作文截图传播与作者追溯的2011年11月14日作文内容微博发布时间；所述微博原帖待核。"
   }
 ]

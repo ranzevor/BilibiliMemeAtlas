@@ -1167,3 +1167,70 @@ class FireBeforeQueueEvidenceTests(unittest.TestCase):
                 self.assertEqual(rights[source_id]["project_use"], "source-metadata-and-project-authored-claim-support")
                 self.assertFalse(rights[source_id]["bundled_full_work"])
                 self.assertFalse(rights[source_id]["relicensed_by_project"])
+
+class FriendsShockedQueueEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+        entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(row for row in entries if row["id"] == "early-friends-shocked")
+        cls.evidence = {row["source_id"]: row for row in cls.entry["evidence"]}
+
+    def test_direct_editorial_use_is_separate_from_the_reported_broadcast(self):
+        direct_id = "early-src-friends-shocked-bjnews-2013"
+        direct = self.sources[direct_id]
+        self.assertEqual(direct["url"], "https://m.bjnews.com.cn/detail/155146595614687.html")
+        self.assertEqual((direct["access_level"], direct["source_type"]), ("full", "primary"))
+        self.assertIn("2013年7月15日，新京报体育评论员用“我和我的小伙伴们都惊呆了”", direct["supports"])
+        self.assertEqual(self.evidence[direct_id]["claims"], ["meaning", "date"])
+        report_id = "early-src-friends-shocked-people-2013"
+        report = self.sources[report_id]
+        self.assertEqual(report["url"], "https://paper.people.com.cn/rmrbhwb/html/2013-08/12/content_1281827.htm")
+        self.assertEqual((report["access_level"], report["source_type"]), ("full", "secondary"))
+        self.assertIn("并报道6月21日《暴走大事件》第七期多次引用", report["supports"])
+        self.assertEqual(self.evidence[report_id]["claims"], ["meaning"])
+
+    def test_annual_list_records_the_short_spelling_and_circulation_only(self):
+        source_id = "early-src-friends-shocked-hanyu-2013"
+        source = self.sources[source_id]
+        self.assertEqual(source["url"], "https://www.cp.com.cn/Content/2013/12-20/1314310927.html")
+        self.assertIn("2013年12月20日“汉语盘点2013”揭晓", source["supports"])
+        self.assertIn("列出的词形是“小伙伴们都惊呆了”", source["supports"])
+        self.assertEqual(self.evidence[source_id]["claims"], ["date"])
+
+    def test_blog_attribution_and_abbreviation_leave_original_evidence_gaps(self):
+        source_id = "early-src-friends-shocked-caixin-2013"
+        source = self.sources[source_id]
+        self.assertEqual(source["url"], "https://liuxingliang.blog.caixin.com/archives/65536")
+        self.assertIn("将“我伙呆”列为简称", source["supports"])
+        self.assertIn("正文也记载“我和小伙伴们都惊呆了”的写法", source["supports"])
+        self.assertEqual(source["limitations"], "盘点区分2013年6月的作文截图传播与作者追溯的2011年11月14日作文内容微博发布时间；所述微博原帖待核。")
+        self.assertEqual(self.evidence[source_id]["claims"], ["meaning"])
+        self.assertEqual(self.entry["aliases"],
+                         ["我伙呆", "小伙伴都惊呆了", "小伙伴们都惊呆了", "我和小伙伴们都惊呆了"])
+        origin = self.entry["origin"]
+        self.assertEqual(
+            origin["summary"].split("。"),
+            [
+                "2013年7月15日《新京报》体育评论直接用了完整词形",
+                "8月12日《人民日报海外版》报道流传的端午作文片段及6月21日《暴走大事件》第七期的引用",
+                "12月20日，“汉语盘点2013”公布的年度中国媒体十大网络用语收录“小伙伴们都惊呆了”",
+                "财新博客的年终盘点称作文截图于2013年6月在微博传播，并将所述作文内容的微博发布时间追溯到2011年11月14日",
+                "",
+            ],
+        )
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        queue = matrix()["research_queue"]
+        self.assertEqual(queue[23]["entry_id"], self.entry["id"])
+        self.assertEqual(queue[23]["missing_full_claims"], ["origin", "platform_usage"])
+        self.assertEqual(queue[23]["status"], "partial")
+
+    def test_each_source_retains_external_rights(self):
+        registry = json.loads((ROOT / "references" / "rights.json").read_text(encoding="utf-8"))
+        rights = {row["source_id"]: row for row in registry["sources"]}
+        for source_id in self.evidence:
+            with self.subTest(source_id=source_id):
+                row = rights[source_id]
+                self.assertEqual(row["project_use"], "source-metadata-and-project-authored-claim-support")
+                self.assertFalse(row["bundled_full_work"] or row["relicensed_by_project"])
