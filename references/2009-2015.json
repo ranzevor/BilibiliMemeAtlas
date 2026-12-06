@@ -4045,17 +4045,17 @@
     ],
     "category": "community",
     "era": "2009-2015",
-    "meaning": "表示现实已够难，请不要继续戳破自我安慰；常用于自嘲而非严肃隐瞒。",
+    "meaning": "借自嘲或调侃说现实已经够难，别再戳破一点自我安慰；也可用来体谅他人的难言之隐。",
     "origin": {
-      "summary": "2013年媒体已把它作为中文网络缩略语解释；歌词到缩略词的具体转用链仍待核。",
+      "summary": "华研国际音乐标注《感官/世界》于2009年10月30日发行，收录施人诚填词、林宥嘉演唱的《说谎》；歌中有劝人不必拆穿的长句。2013年7月5日，《都市快报》已解释四字词“人艰不拆”；8月7日，人民网刊载的《重庆日报》报道将其与《说谎》歌词联系起来。8月12日，豆瓣书评的标题和正文用这个词谈人际关系。B站专栏cv3099460（页面标注2019年7月18日）现文用它说明不必道破他人的难言之隐。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
-        "熟人善意吐槽",
-        "自嘲窘境"
+        "自嘲自己的窘境",
+        "体谅或善意提醒他人别戳破难言之隐"
       ],
       "example": "别再提醒我这关打了多少次了，人艰不拆。",
       "avoid": [
@@ -4068,15 +4068,53 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "early-src-2013-meaning",
+        "source_id": "early-src-life-hard-him-2009",
+        "claims": [
+          "date"
+        ],
+        "note": "2009年是歌曲所在专辑的发行日期，不是四字缩略语的日期。"
+      },
+      {
+        "source_id": "early-src-life-hard-joox-lyrics",
+        "claims": [
+          "meaning"
+        ],
+        "note": "实际歌词的长句与后来网络用语的语义相合。"
+      },
+      {
+        "source_id": "early-src-fire-before-hangzhou-2013",
         "claims": [
           "meaning",
           "date"
         ],
-        "note": "同期报道记录该用语。"
+        "note": "同期报纸正文给出四字词及其意义。"
+      },
+      {
+        "source_id": "early-src-life-hard-cqrb-2013",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "报道记载歌词关联和当年网络用法，未定位首个缩写帖。"
+      },
+      {
+        "source_id": "early-src-life-hard-douban-2013",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "直接书评中分别在标题和结尾使用，日期属于书评。"
+      },
+      {
+        "source_id": "early-src-life-hard-bili-2019",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "站内作者说明不必道破难言之隐，不归为原作台词。"
       }
     ],
-    "notes": "现有材料未核实歌词初次转为缩略语的源帖。"
+    "notes": "2009年指原歌曲所在专辑发行，2013年已有四字词用例和关于歌词关联的报道。首个缩写帖、首创作者及早期站内弹幕发送记录仍待考。"
   },
   {
     "id": "early-also-drunk",
