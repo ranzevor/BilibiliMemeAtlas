@@ -4904,5 +4904,38 @@
     "checked_at": "2026-12-04",
     "supports": "B站专栏当前正文以“神同步”评价将成龙素材和《我的滑板鞋》组合的鬼畜作品；页面显示编辑于2019年8月23日15:03（cv3441041）。",
     "limitations": "核对的是专栏正文及其页面编辑标记，不是所述2015年稿件或相关弹幕的用字、发送或编辑记录。"
+  },
+  {
+    "id": "early-src-high-energy-zhidao-2012",
+    "title": "网络上常说\"前方高能反应\"什么意思?",
+    "url": "https://zhidao.baidu.com/question/290298434.html",
+    "publisher": "百度知道",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "页面标为2012年3月5日的一条回答在正文并列“前方高能”和“前方高能反应”，解释为在视频爆发性片段播放前发评论提醒或调侃。",
+    "limitations": "日期属于2012年这条站外回答。2011年7月11日的另一条回答只解释“重点来了”，没有写出完整词形；页面当前问题文字不作2011年用字记录。"
+  },
+  {
+    "id": "early-src-high-energy-bili-detective",
+    "title": "现在篇通关线索大全",
+    "url": "https://www.bilibili.com/opus/58872654325357080",
+    "publisher": "哔哩哔哩专栏（游戏中心论坛NPC）",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "《流言侦探》攻略专栏现文以“前方高能”独立成行，下一行提醒即将剧透；页面标注2017年12月6日15:35（cv97007）。",
+    "limitations": "这是站内专栏作者的文字提示，不是视频弹幕；页面日期也不提供这句提示的编辑历史。"
+  },
+  {
+    "id": "early-src-high-energy-annual18-rank",
+    "title": "B站发布2018年度弹幕：“前方高能”排年度热词第二",
+    "url": "https://tech.sina.com.cn/i/2018-12-27/doc-ihqhqcis0756592.shtml",
+    "publisher": "新浪科技",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "2018年12月27日的报道记录哔哩哔哩联合中国社会科学院发布年度弹幕榜；“前方高能”按2018年弹幕发送次数排名第二。",
+    "limitations": "年度名次对应2018年站内发送量；47.7065万次是榜首“真实”的发送次数，不是“前方高能”的次数。"
   }
 ]
