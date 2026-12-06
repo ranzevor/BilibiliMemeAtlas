@@ -65,7 +65,7 @@
 | 24 | 我和我的小伙伴们都惊呆了 | `early-friends-shocked` | 2009-2015 / community | 部分核实 | origin、platform_usage | 2013年对应有同期报道及榜单支持的传播节点。考据尚缺原作文、早期微博原帖与可定位的早期B站稿件或弹幕。 |
 | 25 | 给力 | `early-geili` | 2009-2015 / community | 部分核实 | origin | 2010年的资料分别记录配音传播与报刊使用；2019年专栏记录站内口语式评价。仍可补查配音原始上传记录、词形更早的口语记载及B站早期原始使用。 |
 | 26 | 神同步 | `early-god-sync` | 2009-2015 / community | 部分核实 | origin | 2012年的同期用例来自站外论坛与媒体；编辑页现文提供站内用法。首创时间、早期站内原始文字记录以及视频标签的添加时间仍待考。 |
-| 27 | 前方高能 | `early-high-energy` | 2009-2015 / community | 部分核实 | origin | 未将《高达》等常见词源推断写作唯一出处。 |
+| 27 | 前方高能 | `early-high-energy` | 2009-2015 / community | 部分核实 | origin | 2012年问答和2017年专栏是不同文字载体；2018年榜单记录站内传播。原始动画字幕版本、首创来源和早期站内单条弹幕发送时间仍待考。 |
 | 28 | 给跪了 | `early-kneel` | 2009-2015 / community | 部分核实 | meaning、origin、platform_usage | 缺B站最早传播记录。 |
 | 29 | 人艰不拆 | `early-life-hard` | 2009-2015 / community | 部分核实 | meaning、origin、platform_usage | 现有材料未核实歌词初次转为缩略语的源帖。 |
 | 30 | 我读书少，你别骗我 | `early-little-education` | 2009-2015 / community | 部分核实 | origin、platform_usage | 2014年同期解释已支持自嘲与质疑语气；报道中的影视归因仍需原片核对，早期B站使用记录待补。 |

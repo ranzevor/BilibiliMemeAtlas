@@ -1371,3 +1371,70 @@ class GodSyncQueueEvidenceTests(unittest.TestCase):
                 row = rights[source_id]
                 self.assertEqual(row["project_use"], "source-metadata-and-project-authored-claim-support")
                 self.assertFalse(row["bundled_full_work"] or row["relicensed_by_project"])
+
+class HighEnergyQueueEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+        entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(row for row in entries if row["id"] == "early-high-energy")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_exact_spellings_are_dated_to_one_answer_not_another_reply(self):
+        source_id = "early-src-high-energy-zhidao-2012"
+        answer = self.sources[source_id]
+        self.assertEqual(answer["url"], "https://zhidao.baidu.com/question/290298434.html")
+        self.assertEqual((answer["source_type"], answer["access_level"]), ("primary", "full"))
+        self.assertEqual(answer["supports"],
+                         "页面标为2012年3月5日的一条回答在正文并列“前方高能”和“前方高能反应”，解释为在视频爆发性片段播放前发评论提醒或调侃。")
+        self.assertEqual(answer["limitations"],
+                         "日期属于2012年这条站外回答。2011年7月11日的另一条回答只解释“重点来了”，没有写出完整词形；页面当前问题文字不作2011年用字记录。")
+        self.assertEqual(self.refs[source_id]["claims"], ["meaning", "date"])
+        self.assertEqual(self.entry["aliases"], ["高能预警", "全程高能", "前方高能反应"])
+
+    def test_spoiler_warning_is_article_text_not_a_timecoded_danmu(self):
+        source_id = "early-src-high-energy-bili-detective"
+        article = self.sources[source_id]
+        self.assertEqual(article["url"], "https://www.bilibili.com/opus/58872654325357080")
+        self.assertEqual((article["source_type"], article["access_level"]), ("primary", "full"))
+        self.assertEqual(article["supports"],
+                         "《流言侦探》攻略专栏现文以“前方高能”独立成行，下一行提醒即将剧透；页面标注2017年12月6日15:35（cv97007）。")
+        self.assertEqual(article["limitations"],
+                         "这是站内专栏作者的文字提示，不是视频弹幕；页面日期也不提供这句提示的编辑历史。")
+        self.assertEqual(self.refs[source_id]["claims"], ["meaning", "platform_usage"])
+        self.assertEqual(self.refs["early-src-tencent-danmu"]["claims"], ["meaning", "date"])
+
+    def test_rank_and_reported_count_refer_to_different_danmu(self):
+        source_id = "early-src-high-energy-annual18-rank"
+        report = self.sources[source_id]
+        self.assertEqual(report["url"], "https://tech.sina.com.cn/i/2018-12-27/doc-ihqhqcis0756592.shtml")
+        self.assertIn("2018年12月27日的报道记录哔哩哔哩联合中国社会科学院发布年度弹幕榜；“前方高能”按2018年弹幕发送次数排名第二。",
+                      report["supports"])
+        self.assertIn("年度名次对应2018年站内发送量；47.7065万次是榜首“真实”的发送次数，不是“前方高能”的次数。",
+                      report["limitations"])
+        self.assertEqual(self.refs[source_id]["claims"], ["date"])
+        self.assertEqual(self.refs["mid-src-annual18"]["claims"], ["date"])
+
+    def test_timeline_keeps_dated_media_objects_separate_from_origin(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"].split("。"), [
+            "百度知道一条标注2012年3月5日的回答，现正文并列“前方高能”和“前方高能反应”，用来说明观众对视频重点片段的提前提示",
+            "腾讯ISUX的2018年同步页现文以“前方高能”举例说明弹幕用语，页末记原文发表于2015年10月28日",
+            "B站《流言侦探》攻略专栏（页面标注2017年12月6日）以“前方高能”提示即将剧透",
+            "2018年12月27日公布的B站年度弹幕榜按当年发送量将“前方高能”列第二",
+            "",
+        ])
+        row = next(item for item in matrix()["research_queue"] if item["entry_id"] == self.entry["id"])
+        self.assertEqual((row["entry_id"], row["status"], row["missing_full_claims"]),
+                         ("early-high-energy", "partial", ["origin"]))
+
+    def test_sources_link_out_without_including_third_party_works(self):
+        registry = json.loads((ROOT / "references" / "rights.json").read_text(encoding="utf-8"))
+        rights = {row["source_id"]: row for row in registry["sources"]}
+        for source_id in self.refs:
+            with self.subTest(source_id=source_id):
+                row = rights[source_id]
+                self.assertEqual(row["project_use"], "source-metadata-and-project-authored-claim-support")
+                self.assertFalse(row["bundled_full_work"] or row["relicensed_by_project"])
