@@ -4871,5 +4871,38 @@
     "checked_at": "2026-12-04",
     "supports": "页面公布时间为2019年5月13日10:22（cv2674024）。正文首段用“不给力”评价一名玩家的PK表现，用“给力”评价同一玩家的刷图表现。",
     "limitations": "全文的相关句子属于游戏评价；页面时间对应文章发布，非该写法的形成时间，也不是投稿音轨或弹幕。"
+  },
+  {
+    "id": "early-src-god-sync-yamibo-2012",
+    "title": "摇曳百合版神无月的巫女（摇曳百合第1季05+神无月08集）（神同步！）",
+    "url": "https://bbs.yamibo.com/thread-169910-1-1.html",
+    "publisher": "百合会论坛",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "主楼页面标为2012年9月2日16:51发布，当前标题包含“神同步”，现有正文链接B站稿件av348943；同日17:31的回帖正文也使用完整词形，评价两部动画片段的搭配。",
+    "limitations": "两个时刻均取自论坛楼层发布标记。当前标题和正文链接属于论坛页面现文，楼层时间不用于判定标题或链接写入、B站稿件、弹幕或标签的时间。"
+  },
+  {
+    "id": "early-src-god-sync-sina-2012",
+    "title": "戚薇唐嫣杨幂刘诗诗四小花旦国剧盛典再聚首",
+    "url": "https://ent.sina.com.cn/v/m/2012-12-20/11023816248.shtml?from=wap",
+    "publisher": "新浪娱乐",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "2012年12月20日的报道正文用“神同步”形容几位演员连续两年在典礼上站位和神情相似，将这个词用于现实场景的巧合。",
+    "limitations": "读取的是同期新闻正文；提及的两次活动和微博讨论不等于用词首次出现的时间。"
+  },
+  {
+    "id": "early-src-god-sync-bili-gui-chu",
+    "title": "b站鬼畜界镇站之宝",
+    "url": "https://www.bilibili.com/opus/290717888071173827",
+    "publisher": "哔哩哔哩专栏",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "B站专栏当前正文以“神同步”评价将成龙素材和《我的滑板鞋》组合的鬼畜作品；页面显示编辑于2019年8月23日15:03（cv3441041）。",
+    "limitations": "核对的是专栏正文及其页面编辑标记，不是所述2015年稿件或相关弹幕的用字、发送或编辑记录。"
   }
 ]

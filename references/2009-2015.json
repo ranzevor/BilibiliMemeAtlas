@@ -621,22 +621,22 @@
     ],
     "category": "community",
     "era": "2009-2015",
-    "meaning": "两段本来无关的音画、动作或节拍高度贴合，令人产生“像专门制作”的感觉。",
+    "meaning": "形容不同的画面、声音、动作或节拍出人意料地吻合。可赞叹混剪中的音画配合，也可调侃生活里恰好相似的动作、站位或表情。",
     "origin": {
-      "summary": "剪辑和音MAD观看中常见的评价；2010年作品页面可见相关标签。",
+      "summary": "2012年9月2日17:31，百合会一条回帖用“神同步”评价动画片段的搭配；主题主楼标为同日16:51发布，当前标题也含该词，现有正文链接B站稿件av348943。2012年12月20日，新浪娱乐用该词形容连续两年相似的舞台站位与神情。B站专栏cv3441041的当前正文以该词评价鬼畜混剪，页面显示编辑于2019年8月23日。",
       "date": null,
       "precision": "unknown",
       "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
-        "混剪",
-        "音画对拍"
+        "混剪和音MAD的音画对拍",
+        "不同作品片段的动作或情节呼应",
+        "相似站位、动作或表情的巧合"
       ],
       "example": "这段走路动作和鼓点神同步。",
       "avoid": [
-        "后加标签不能证明其与视频同年出现。",
-        "不要把人工剪辑误称为纯巧合。"
+        "区分有意剪辑造成的吻合和现实中碰巧相似的动作或表情。"
       ]
     },
     "lifecycle": "classic",
@@ -645,11 +645,28 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "early-src-synchronization",
+        "source_id": "early-src-god-sync-yamibo-2012",
         "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "论坛主题标题和17:31回帖正文均有完整词形；链接只说明它们讨论的是B站稿件。"
+      },
+      {
+        "source_id": "early-src-god-sync-sina-2012",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "用来形容不同年份相似的站位和神情，属于现实场合的用例。"
+      },
+      {
+        "source_id": "early-src-god-sync-bili-gui-chu",
+        "claims": [
+          "meaning",
           "platform_usage"
         ],
-        "note": "原页面含神同步标签。"
+        "note": "B站作者专栏当前正文用该词评价鬼畜剪辑，编辑时间与稿件、弹幕时间分开。"
       },
       {
         "source_id": "early-src-god-sync-definition",
@@ -659,7 +676,7 @@
         "note": "正文解释动作、音画和情节同步的不同用法。"
       }
     ],
-    "notes": "已补动作与音画高度吻合的释义；2010年作品页的标签可作站内用例，但标签添加时间和最早使用年代仍未核实。"
+    "notes": "2012年的同期用例来自站外论坛与媒体；编辑页现文提供站内用法。首创时间、早期站内原始文字记录以及视频标签的添加时间仍待考。"
   },
   {
     "id": "early-jinkela",
