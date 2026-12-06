@@ -1438,3 +1438,88 @@ class HighEnergyQueueEvidenceTests(unittest.TestCase):
                 row = rights[source_id]
                 self.assertEqual(row["project_use"], "source-metadata-and-project-authored-claim-support")
                 self.assertFalse(row["bundled_full_work"] or row["relicensed_by_project"])
+
+class KneelQueueEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+        entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(row for row in entries if row["id"] == "early-kneel")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_forum_examples_distinguish_admiration_and_self_mockery(self):
+        examples = [
+            ("early-src-kneel-nya-2011", "https://bbs.nyasama.com/archiver/tid-7789.html",
+             "论坛的存档页显示2011年10月17日23:35:58的一条回帖用完整词形“给跪了”，前文称赞同人作者创作短篇的效率。",
+             "时刻对应含词回帖，不是同页21:09:42的较早回帖、作品发布时刻或论坛首用。"),
+            ("early-src-kneel-1p3a-2012", "https://www.1point3acres.com/bbs/thread-28271-1-1.html",
+             "2012年3月20日09:44:50的主题帖正文用“给跪了”调侃自己的近况，语境并非赞美别人。",
+             "时刻为含词主题帖的页面显示，不是同页09:48:45回帖或发帖账号的注册时间。"),
+            ("early-src-kneel-keyfc-guitar-2011", "https://www.keyfc.cc/bbs/showtopic.aspx?page=end&topicid=47735",
+             "第4楼现文写“我真的给跪了Orz”，表达对吉他拾音器价格的惊讶；楼层标为2011年9月4日08:10发表，另有同日编辑标记。",
+             "两个标记属于同一回帖；现文支持用词和价格语境，发表与编辑标记各有其含义。"),
+            ("early-src-kneel-keyfc-danmu-2013", "https://keyfc.cc/bbs/showtopic.aspx?page=end&topicid=52912",
+             "第3楼现文写“给弹幕给跪了”，楼层标为2013年4月7日21:43；主楼现有正文链接B站稿件av411792。",
+             "用词和时刻属于站外论坛回帖；主楼链接用于识别讨论对象，站内稿件内容、弹幕用词和发送时间应以各自原件为准。"),
+        ]
+        for source_id, url, fact, limit in examples:
+            with self.subTest(source_id=source_id):
+                source = self.sources[source_id]
+                self.assertEqual((source["url"], source["source_type"], source["access_level"]),
+                                 (url, "primary", "full"))
+                self.assertEqual((source["supports"], source["limitations"]), (fact, limit))
+                self.assertEqual(self.refs[source_id]["claims"], ["meaning", "date"])
+
+    def test_han_yu_pan_dian_is_circulation_and_review_is_a_definition(self):
+        award_id, review_id = "early-src-kneel-hypd-2012", "early-src-kneel-2012"
+        award, review = self.sources[award_id], self.sources[review_id]
+        self.assertEqual(award["url"], "https://www.cp.com.cn/Content/2013/11-10/1549175292.html")
+        self.assertIn("主办方正文记录2012年12月20日揭晓，“给跪了”入选“2012年度中国媒体十大网络用语”。",
+                      award["supports"])
+        self.assertEqual(self.refs[award_id]["claims"], ["date"])
+        self.assertEqual(review["access_level"], "full")
+        self.assertEqual((review["title"], review["url"]),
+                         ("2012记忆中的那些流行语", "https://zqb.cyol.com/html/2012-12/20/nw.D110000zgqnb_20121220_3-11.htm"))
+        self.assertEqual(review["supports"],
+                         "2012年12月20日《中国青年报》第11版桂杰的正文区分用来感叹或叹服与带无奈的自嘲，并将“给跪了”解释为“我给你跪下了”的缩略。")
+        self.assertEqual(self.refs[review_id]["claims"], ["meaning", "date"])
+
+    def test_bilibili_use_belongs_to_reader_commentary(self):
+        source_id = "early-src-kneel-bili-jashin-2018"
+        article = self.sources[source_id]
+        self.assertEqual(article["url"], "https://www.bilibili.com/opus/115332980139751388")
+        self.assertEqual((article["source_type"], article["access_level"]), ("primary", "full"))
+        self.assertEqual(article["supports"],
+                         "B站专栏作者在现正文以“简直给跪了呀”称赞系列构成兼脚本笔安一幸改编过的动画作品；页面标2018年5月7日19:10（cv457230）。")
+        self.assertEqual(article["limitations"],
+                         "可核内容为专栏作者的当页文字；页面所标时间不用于判定这句话的写入时间，也不作为视频弹幕记录。")
+        platform = [key for key, ref in self.refs.items() if "platform_usage" in ref["claims"]]
+        self.assertEqual(platform, [source_id])
+        self.assertEqual(self.refs[source_id]["claims"], ["meaning", "platform_usage"])
+
+    def test_partial_chronology_does_not_claim_origin_or_bilibili_amplification(self):
+        self.assertEqual(self.entry["aliases"], ["跪了", "献上膝盖"])
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"].split("。"), [
+            "KeyFansClub论坛一条标为2011年9月4日发表、同日编辑的回帖，现文以“我真的给跪了Orz”表达对价格的惊讶",
+            "同年10月17日，喵玉殿论坛回帖用“给跪了”称赞同人短篇作者的创作效率",
+            "2012年3月20日，一亩三分地主题帖用该词自嘲近况",
+            "2012年12月20日，《中国青年报》第11版区分叹服与无奈自嘲；同日揭晓的“汉语盘点2012”将该词列入年度中国媒体十大网络用语",
+            "KeyFansClub论坛一条标为2013年4月7日21:43的回帖现文写“给弹幕给跪了”，主楼现有正文链接B站稿件av411792",
+            "B站一篇新番专栏的现正文用“简直给跪了呀”表达叹服，页面标注2018年5月7日19:10",
+            "",
+        ])
+        row = next(item for item in matrix()["research_queue"] if item["entry_id"] == self.entry["id"])
+        self.assertEqual((row["entry_id"], row["status"], row["missing_full_claims"]),
+                         ("early-kneel", "partial", ["origin"]))
+
+    def test_sources_link_out_without_including_third_party_works(self):
+        registry = json.loads((ROOT / "references" / "rights.json").read_text(encoding="utf-8"))
+        rights = {row["source_id"]: row for row in registry["sources"]}
+        for source_id in self.refs:
+            with self.subTest(source_id=source_id):
+                row = rights[source_id]
+                self.assertEqual(row["project_use"], "source-metadata-and-project-authored-claim-support")
+                self.assertFalse(row["bundled_full_work"] or row["relicensed_by_project"])

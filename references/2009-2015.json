@@ -495,17 +495,17 @@
     ],
     "category": "community",
     "era": "2009-2015",
-    "meaning": "以跪拜夸张表示佩服，也可表达被离谱操作打败的无奈。",
+    "meaning": "借下跪的说法夸张地表示叹服，也可以在难办或出乎意料时说自己服了，带点无奈和自嘲。",
     "origin": {
-      "summary": "论坛、微博与视频社区通用的夸张表达；现有材料包含2012年度回顾证据。",
+      "summary": "KeyFansClub论坛一条标为2011年9月4日发表、同日编辑的回帖，现文以“我真的给跪了Orz”表达对价格的惊讶。同年10月17日，喵玉殿论坛回帖用“给跪了”称赞同人短篇作者的创作效率。2012年3月20日，一亩三分地主题帖用该词自嘲近况。2012年12月20日，《中国青年报》第11版区分叹服与无奈自嘲；同日揭晓的“汉语盘点2012”将该词列入年度中国媒体十大网络用语。KeyFansClub论坛一条标为2013年4月7日21:43的回帖现文写“给弹幕给跪了”，主楼现有正文链接B站稿件av411792。B站一篇新番专栏的现正文用“简直给跪了呀”表达叹服，页面标注2018年5月7日19:10。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
-        "技艺赞叹",
-        "无奈自嘲"
+        "叹服对方技艺或创作效率",
+        "调侃自己的处境或难办的事"
       ],
       "example": "全程手算还一次算对，给跪了。",
       "avoid": [
@@ -518,15 +518,62 @@
     "evidence_status": "partial",
     "evidence": [
       {
+        "source_id": "early-src-kneel-keyfc-guitar-2011",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "同一回帖现文表达价格惊讶，楼层保留发表及同日编辑标记。"
+      },
+      {
+        "source_id": "early-src-kneel-nya-2011",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "2011年含词回帖称赞同人创作效率。"
+      },
+      {
+        "source_id": "early-src-kneel-1p3a-2012",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "2012年主题帖用于无奈自嘲；页面日期不属于相邻回复。"
+      },
+      {
+        "source_id": "early-src-kneel-hypd-2012",
+        "claims": [
+          "date"
+        ],
+        "note": "主办方公布的当年网络用语名单直接列出完整词形。"
+      },
+      {
         "source_id": "early-src-kneel-2012",
         "claims": [
           "meaning",
           "date"
         ],
-        "note": "回顾文给出佩服与自嘲两义。"
+        "note": "2012年原刊区分叹服和无奈自嘲，并解释缩略关系；刊日属于报道。"
+      },
+      {
+        "source_id": "early-src-kneel-keyfc-danmu-2013",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "讨论B站视频的站外观众回帖；主楼现有链接只定位讨论对象。"
+      },
+      {
+        "source_id": "early-src-kneel-bili-jashin-2018",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "B站专栏作者用该词赞叹改编作品；日期为页面标记。"
       }
     ],
-    "notes": "缺B站最早传播记录。"
+    "notes": "早期论坛和同期报刊记录词语的多种用法；2013年与B站内容相关的回帖在站外，2018年B站专栏提供站内书面用例。该词首创和早期站内弹幕发送记录仍待考。"
   },
   {
     "id": "early-source-of-all",

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "version": "0.1.7",
-  "knowledge_cutoff": "2026-12-04",
+  "knowledge_cutoff": "2026-12-06",
   "language": "zh-CN",
   "coverage_start": "2009",
   "coverage_mode": "curated-historical-catalogue",

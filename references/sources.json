@@ -45,14 +45,14 @@
   },
   {
     "id": "early-src-kneel-2012",
-    "title": "网络流行语",
-    "url": "https://paper.people.com.cn/rmwz/html/2013-01/01/content_1188981.htm?div=-1",
-    "publisher": "人民文摘",
-    "source_type": "secondary",
-    "access_level": "snippet",
-    "checked_at": "2026-10-23",
-    "supports": "2012年度回顾中解释给跪了、躺着中枪。",
-    "limitations": "只核摘要，B站具体用例未补。"
+    "title": "2012记忆中的那些流行语",
+    "url": "https://zqb.cyol.com/html/2012-12/20/nw.D110000zgqnb_20121220_3-11.htm",
+    "publisher": "中国青年报",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-06",
+    "supports": "2012年12月20日《中国青年报》第11版桂杰的正文区分用来感叹或叹服与带无奈的自嘲，并将“给跪了”解释为“我给你跪下了”的缩略。",
+    "limitations": "版次和日期属于原刊报道；释义与缩略关系为作者归纳，适用于报道所述词形和用法。"
   },
   {
     "id": "early-src-geping-source",
@@ -4937,5 +4937,71 @@
     "checked_at": "2026-12-04",
     "supports": "2018年12月27日的报道记录哔哩哔哩联合中国社会科学院发布年度弹幕榜；“前方高能”按2018年弹幕发送次数排名第二。",
     "limitations": "年度名次对应2018年站内发送量；47.7065万次是榜首“真实”的发送次数，不是“前方高能”的次数。"
+  },
+  {
+    "id": "early-src-kneel-nya-2011",
+    "title": "绽放在十六夜的昨夜〖短篇 狼仔出品〗",
+    "url": "https://bbs.nyasama.com/archiver/tid-7789.html",
+    "publisher": "喵玉殿论坛",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "论坛的存档页显示2011年10月17日23:35:58的一条回帖用完整词形“给跪了”，前文称赞同人作者创作短篇的效率。",
+    "limitations": "时刻对应含词回帖，不是同页21:09:42的较早回帖、作品发布时刻或论坛首用。"
+  },
+  {
+    "id": "early-src-kneel-1p3a-2012",
+    "title": "7th AD，病快点好吧。。。",
+    "url": "https://www.1point3acres.com/bbs/thread-28271-1-1.html",
+    "publisher": "一亩三分地论坛",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "2012年3月20日09:44:50的主题帖正文用“给跪了”调侃自己的近况，语境并非赞美别人。",
+    "limitations": "时刻为含词主题帖的页面显示，不是同页09:48:45回帖或发帖账号的注册时间。"
+  },
+  {
+    "id": "early-src-kneel-hypd-2012",
+    "title": "“汉语盘点2012”揭晓仪式",
+    "url": "https://www.cp.com.cn/Content/2013/11-10/1549175292.html",
+    "publisher": "商务印书馆",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-06",
+    "supports": "主办方正文记录2012年12月20日揭晓，“给跪了”入选“2012年度中国媒体十大网络用语”。",
+    "limitations": "事件日期来自正文与页面日期，不取网址目录年份。榜单反映当年传播，不代表这个词在该年首创。"
+  },
+  {
+    "id": "early-src-kneel-keyfc-guitar-2011",
+    "title": "〖ACG指弹〗Brave Song by春原大神",
+    "url": "https://www.keyfc.cc/bbs/showtopic.aspx?page=end&topicid=47735",
+    "publisher": "KeyFansClub论坛",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-06",
+    "supports": "第4楼现文写“我真的给跪了Orz”，表达对吉他拾音器价格的惊讶；楼层标为2011年9月4日08:10发表，另有同日编辑标记。",
+    "limitations": "两个标记属于同一回帖；现文支持用词和价格语境，发表与编辑标记各有其含义。"
+  },
+  {
+    "id": "early-src-kneel-keyfc-danmu-2013",
+    "title": "分享：《中二病也要会中国功夫》，bilibili上看到的",
+    "url": "https://keyfc.cc/bbs/showtopic.aspx?page=end&topicid=52912",
+    "publisher": "KeyFansClub论坛",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-06",
+    "supports": "第3楼现文写“给弹幕给跪了”，楼层标为2013年4月7日21:43；主楼现有正文链接B站稿件av411792。",
+    "limitations": "用词和时刻属于站外论坛回帖；主楼链接用于识别讨论对象，站内稿件内容、弹幕用词和发送时间应以各自原件为准。"
+  },
+  {
+    "id": "early-src-kneel-bili-jashin-2018",
+    "title": "邪神娘化？7月新番《邪神与厨二病少女》请务必了解一下",
+    "url": "https://www.bilibili.com/opus/115332980139751388",
+    "publisher": "哔哩哔哩专栏",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-06",
+    "supports": "B站专栏作者在现正文以“简直给跪了呀”称赞系列构成兼脚本笔安一幸改编过的动画作品；页面标2018年5月7日19:10（cv457230）。",
+    "limitations": "可核内容为专栏作者的当页文字；页面所标时间不用于判定这句话的写入时间，也不作为视频弹幕记录。"
   }
 ]
