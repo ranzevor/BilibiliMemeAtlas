@@ -4275,21 +4275,24 @@
     "id": "early-little-education",
     "term": "我读书少，你别骗我",
     "aliases": [
-      "我读书少你不要骗我"
+      "我读书少你不要骗我",
+      "我读书少，你可别骗我",
+      "我书读得少，你不要骗我",
+      "我读书少别骗我"
     ],
     "category": "community",
     "era": "2009-2015",
-    "meaning": "用自嘲口吻表示对某项说法怀疑，期待对方提供证据。",
+    "meaning": "用自嘲口吻表示不太信某种说法，也可反讽对方拿别人当好骗的人，语气从打趣到认真质疑不等。",
     "origin": {
-      "summary": "2014年已进入年度网络用语名单；现有材料未核定所传影视首句来源。",
+      "summary": "豆瓣阅读的书目信息列马伯庸著、浙江大学出版社2012年12月出版的《我读书少，你可别骗我》，书名有“可”字。2014年10月4日，新浪体育用“我读书少你别骗我”作新闻标题，正文引解说员用“我书读得少，你不要骗我”质疑判罚。12月4日，新浪娱乐报道转录网友用短式吐槽新《神雕侠侣》。12月18日，共产党员网转载的《山西日报》报道解释有“可”式的反讽用法，并将说法归于李小龙版《精武门》；Criterion片目仅登记这部1972年影片及演员等资料。12月19日，短式“我读书少，你别骗我”列入“汉语盘点2014”十大网络用语。B站专栏cv43268277页面标注2025年10月6日，当前标题用省去“你”的写法表达质疑。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
-        "面对夸张说法",
-        "轻松要求解释"
+        "对夸张或难以相信的说法表示怀疑",
+        "用自嘲方式质疑结论或要求进一步解释"
       ],
       "example": "这个算法真能快一千倍？我读书少，你别骗我。",
       "avoid": [
@@ -4302,11 +4305,34 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "early-src-2014-list",
+        "source_id": "early-src-little-education-criterion-1972",
         "claims": [
           "date"
         ],
-        "note": "年度传播锚点；具体用法为语境归纳。"
+        "note": "1972年属于Criterion片目所列电影年份；片目不记录所涉台词。"
+      },
+      {
+        "source_id": "early-src-little-education-book-2012",
+        "claims": [
+          "date"
+        ],
+        "note": "2012年12月是页面所列出版月份，书名含“可”；不指短式的形成时间。"
+      },
+      {
+        "source_id": "early-src-little-education-sina-match-2014",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "新闻标题用短式，正文转引的解说员写法有“书读得少”和“不要”；是同期质疑判罚的用例。"
+      },
+      {
+        "source_id": "early-src-little-education-sina-shendiao-2014",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "新闻正文转录网友对新《神雕侠侣》的吐槽；12月4日是报道刊载日期。"
       },
       {
         "source_id": "early-src-little-education-2014",
@@ -4314,10 +4340,25 @@
           "meaning",
           "date"
         ],
-        "note": "同期正文解释自嘲、反讽语气并提供2014年使用节点。"
+        "note": "同期报道解释有“可”式的用法，并把它归于《精武门》；12月18日为转载页标注日期。"
+      },
+      {
+        "source_id": "early-src-2014-list",
+        "claims": [
+          "date"
+        ],
+        "note": "2014年12月19日年度网络用语名单列短式，不是作品出处。"
+      },
+      {
+        "source_id": "early-src-little-education-bili-qin",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "专栏作者当前标题用省略“你”的写法；时间取自页面标注。"
       }
     ],
-    "notes": "2014年同期解释已支持自嘲与质疑语气；报道中的影视归因仍需原片核对，早期B站使用记录待补。"
+    "notes": "书名、报道标题及引语、年榜条目和B站专栏题名各有不同词形。电影音轨或字幕中的具体原句、网络首用及早期站内正文或弹幕用例仍待考。"
   },
   {
     "id": "early-ranbingluan",

@@ -68,7 +68,7 @@
 | 27 | 前方高能 | `early-high-energy` | 2009-2015 / community | 部分核实 | origin | 2012年问答和2017年专栏是不同文字载体；2018年榜单记录站内传播。原始动画字幕版本、首创来源和早期站内单条弹幕发送时间仍待考。 |
 | 28 | 给跪了 | `early-kneel` | 2009-2015 / community | 部分核实 | origin | 早期论坛和同期报刊记录词语的多种用法；2013年与B站内容相关的回帖在站外，2018年B站专栏提供站内书面用例。该词首创和早期站内弹幕发送记录仍待考。 |
 | 29 | 人艰不拆 | `early-life-hard` | 2009-2015 / community | 部分核实 | origin | 2009年指原歌曲所在专辑发行，2013年已有四字词用例和关于歌词关联的报道。首个缩写帖、首创作者及早期站内弹幕发送记录仍待考。 |
-| 30 | 我读书少，你别骗我 | `early-little-education` | 2009-2015 / community | 部分核实 | origin、platform_usage | 2014年同期解释已支持自嘲与质疑语气；报道中的影视归因仍需原片核对，早期B站使用记录待补。 |
+| 30 | 我读书少，你别骗我 | `early-little-education` | 2009-2015 / community | 部分核实 | origin、platform_usage | 书名、报道标题及引语、年榜条目和B站专栏题名各有不同词形。电影音轨或字幕中的具体原句、网络首用及早期站内正文或弹幕用例仍待考。 |
 | 31 | Orz | `early-orz` | 2009-2015 / community | 部分核实 | meaning、origin、platform_usage | 缺早期B站特定用例；2008为已见报道年，不作起源年。 |
 | 32 | 然并卵 | `early-ranbingluan` | 2009-2015 / community | 部分核实 | meaning、origin、platform_usage | 2015年传播与释义由摘要支持；特定UP主使用不能证明首创，站内最初节点未确认。 |
 | 33 | 重要的事情说三遍 | `early-say-three-times` | 2009-2015 / community | 部分核实 | meaning、origin、platform_usage | 年份为流行证据，不是确证起源年。 |
