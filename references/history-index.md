@@ -69,7 +69,7 @@
 | 28 | 给跪了 | `early-kneel` | 2009-2015 / community | 部分核实 | origin | 早期论坛和同期报刊记录词语的多种用法；2013年与B站内容相关的回帖在站外，2018年B站专栏提供站内书面用例。该词首创和早期站内弹幕发送记录仍待考。 |
 | 29 | 人艰不拆 | `early-life-hard` | 2009-2015 / community | 部分核实 | origin | 2009年指原歌曲所在专辑发行，2013年已有四字词用例和关于歌词关联的报道。首个缩写帖、首创作者及早期站内弹幕发送记录仍待考。 |
 | 30 | 我读书少，你别骗我 | `early-little-education` | 2009-2015 / community | 部分核实 | origin、platform_usage | 书名、报道标题及引语、年榜条目和B站专栏题名各有不同词形。电影音轨或字幕中的具体原句、网络首用及早期站内正文或弹幕用例仍待考。 |
-| 31 | Orz | `early-orz` | 2009-2015 / community | 部分核实 | meaning、origin、platform_usage | 缺早期B站特定用例；2008为已见报道年，不作起源年。 |
+| 31 | Orz | `early-orz` | 2009-2015 / community | 部分核实 | origin | 日文日志、中文歌曲、试题和报道在B站建站之前已有该字母式；站内专栏是后来的书面用例。第一条字母式用例与早期站内弹幕的发送记录仍待考。 |
 | 32 | 然并卵 | `early-ranbingluan` | 2009-2015 / community | 部分核实 | meaning、origin、platform_usage | 2015年传播与释义由摘要支持；特定UP主使用不能证明首创，站内最初节点未确认。 |
 | 33 | 重要的事情说三遍 | `early-say-three-times` | 2009-2015 / community | 部分核实 | meaning、origin、platform_usage | 年份为流行证据，不是确证起源年。 |
 | 34 | 认真你就输了 | `early-serious-lose` | 2009-2015 / community | 部分核实 | platform_usage | 登记正文支持AcFun口号与弹幕文化语境，尚缺该句在B站使用的直接记录及更早来源。 |

@@ -49,25 +49,27 @@
     "aliases": [
       "orz",
       "OTZ",
-      "囧rz"
+      "囧rz",
+      "OTL"
     ],
     "category": "community",
     "era": "2009-2015",
-    "meaning": "象形的俯身跪地姿势，常表达失意或无奈；敬佩等其他语义仍待补专门用例。",
+    "meaning": "用字母画出面向左侧、跪地前倾并以手撑地的人形：O像头，r像支地的手和身体，z像屈曲的腿。可表达失意、无奈，也可在具体情境里表示佩服或感谢。",
     "origin": {
-      "summary": "B站建站前已在中文网络流行的日系颜文字。",
+      "summary": "2004年12月30日，一则日文日志用“orz”作标题并提到“失意体前屈”。五月天《恋爱ing》的歌曲页面标注2005年8月26日，歌词将分写的“O R Z”用于感谢；2006年台湾95学年度学测国文试卷把带“Orz”的致谢写法用作改写示例。2007年香港《太阳报》记录失意和佩服等语义，2008年新浪教育记录“囧rz”变体。B站专栏cv1455501（页面标注2018年11月4日）的当前正文以“ORZ”自嘲没理顺推理。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
-        "自嘲失误",
-        "对技艺表示服气"
+        "自嘲没做好或没弄明白",
+        "佩服对方",
+        "带夸张语气的感谢"
       ],
       "example": "刚发现自己把左右手画反了，Orz。",
       "avoid": [
-        "敬佩解释需具体上下文与用例，不从当前来源推定频率。"
+        "要结合前后文字区分沮丧和佩服，单看符号不能确定语气。"
       ]
     },
     "lifecycle": "classic",
@@ -76,15 +78,55 @@
     "evidence_status": "partial",
     "evidence": [
       {
+        "source_id": "early-src-orz-hatena-2004",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "日文个人日志标题中见完整小写字母式，正文补名称。"
+      },
+      {
+        "source_id": "early-src-orz-mayday-2005",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "分写字母出现在感激歌词里，日期为歌曲页所标。"
+      },
+      {
+        "source_id": "early-src-orz-ceec-2006",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "试卷PDF第7页（印刷页码第6页）举致谢的改写示例，不代表普遍释义。"
+      },
+      {
+        "source_id": "early-src-orz-sun-2007",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "报道明确区分失意与佩服，并列出相关写法。"
+      },
+      {
         "source_id": "early-src-orz",
         "claims": [
           "meaning",
           "date"
         ],
-        "note": "2008年报道解释构形和中文变体。"
+        "note": "新浪原文解释字母构形与“囧rz”变体。"
+      },
+      {
+        "source_id": "early-src-orz-bili-analysis-2018",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "站内专栏作者以句末字母式自嘲没理顺推理。"
       }
     ],
-    "notes": "缺早期B站特定用例；2008为已见报道年，不作起源年。"
+    "notes": "日文日志、中文歌曲、试题和报道在B站建站之前已有该字母式；站内专栏是后来的书面用例。第一条字母式用例与早期站内弹幕的发送记录仍待考。"
   },
   {
     "id": "early-high-energy",
