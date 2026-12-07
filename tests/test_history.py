@@ -1603,3 +1603,75 @@ class LifeHardQueueEvidenceTests(unittest.TestCase):
                 row = rights[source_id]
                 self.assertEqual(row["project_use"], "source-metadata-and-project-authored-claim-support")
                 self.assertFalse(row["bundled_full_work"] or row["relicensed_by_project"])
+
+class LittleEducationQueueEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+        entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(row for row in entries if row["id"] == "early-little-education")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_book_metadata_and_news_do_not_conflate_their_wordings(self):
+        book_id, news_id = "early-src-little-education-book-2012", "early-src-little-education-sina-match-2014"
+        book, news = self.sources[book_id], self.sources[news_id]
+        self.assertEqual(book["url"], "https://read.douban.com/ebook/426992324/")
+        self.assertEqual((book["access_level"], book["title"]), ("metadata", "我读书少，你可别骗我（文字版）"))
+        self.assertIn("浙江大学出版社和2012年12月，题名包含“可”", book["supports"])
+        self.assertEqual(self.refs[book_id]["claims"], ["date"])
+        self.assertEqual(news["url"], "https://sports.sina.com.cn/j/2014-10-04/22407359028.shtml")
+        self.assertEqual(news["supports"],
+                         "2014年10月4日标题写“我读书少你别骗我”；报道正文引述广东广播电视台解说员质疑判罚时写作“我书读得少，你不要骗我”。")
+        self.assertEqual(news["limitations"],
+                         "短式来自新闻标题，另一写法来自同页所载解说引文；核对的是报道文字，不是赛事音轨。")
+        self.assertEqual(self.refs[news_id]["claims"], ["meaning", "date"])
+
+    def test_film_attribution_remains_reported_and_annual_list_is_not_origin(self):
+        report_id, annual_id = "early-src-little-education-2014", "early-src-2014-list"
+        report = self.sources[report_id]
+        self.assertEqual(report["url"], "https://news.12371.cn/2014/12/18/ARTI1418868138687952.shtml")
+        self.assertEqual(report["supports"],
+                         "共产党员网2014年12月18日转载的《山西日报》报道使用有“可”的“我读书少，你可别骗我”，解释其自嘲、反讽和别欺负老实人的语用，并联系李小龙版《精武门》。")
+        self.assertEqual(report["limitations"],
+                         "电影联系是当时报道的说法；正文不提供可定位的原片拷贝、音轨或字幕版本，也不证明网络首用。")
+        self.assertEqual(self.refs[report_id]["claims"], ["meaning", "date"])
+        self.assertEqual(self.refs[annual_id]["claims"], ["date"])
+
+    def test_platform_use_is_an_authored_title_not_an_early_bilibili_comment(self):
+        source_id = "early-src-little-education-bili-qin"
+        article = self.sources[source_id]
+        self.assertEqual(article["url"], "https://www.bilibili.com/opus/1120551452854452245")
+        self.assertEqual((article["source_type"], article["access_level"]), ("primary", "metadata"))
+        self.assertEqual(article["supports"],
+                         "B站专栏当前标题用省去“你”的“我读书少别骗我”质疑一个历史说法；页面标注2025年10月6日15:51（cv43268277）。")
+        self.assertEqual(article["limitations"],
+                         "证据是作者当前题名与页面标注时间，不是历史说法本身的依据、弹幕发送记录或标题编辑历史。")
+        self.assertEqual(self.refs[source_id]["claims"], ["meaning", "platform_usage"])
+        self.assertEqual(self.entry["aliases"], [
+            "我读书少你不要骗我", "我读书少，你可别骗我", "我书读得少，你不要骗我", "我读书少别骗我",
+        ])
+
+    def test_chronology_preserves_separate_dates_and_unresolved_origin(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]), (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"].split("。"), [
+            "豆瓣阅读的书目信息列马伯庸著、浙江大学出版社2012年12月出版的《我读书少，你可别骗我》，书名有“可”字",
+            "2014年10月4日，新浪体育用“我读书少你别骗我”作新闻标题，正文引解说员用“我书读得少，你不要骗我”质疑判罚",
+            "12月4日，新浪娱乐报道转录网友用短式吐槽新《神雕侠侣》",
+            "12月18日，共产党员网转载的《山西日报》报道解释有“可”式的反讽用法，并将说法归于李小龙版《精武门》；Criterion片目仅登记这部1972年影片及演员等资料",
+            "12月19日，短式“我读书少，你别骗我”列入“汉语盘点2014”十大网络用语",
+            "B站专栏cv43268277页面标注2025年10月6日，当前标题用省去“你”的写法表达质疑",
+            "",
+        ])
+        row = next(row for row in matrix()["research_queue"] if row["entry_id"] == "early-little-education")
+        self.assertEqual((row["entry_id"], row["status"], row["missing_full_claims"]),
+                         ("early-little-education", "partial", ["origin", "platform_usage"]))
+
+    def test_sources_link_out_and_do_not_include_book_or_clips(self):
+        registry = json.loads((ROOT / "references" / "rights.json").read_text(encoding="utf-8"))
+        rights = {row["source_id"]: row for row in registry["sources"]}
+        for source_id in self.refs:
+            with self.subTest(source_id=source_id):
+                row = rights[source_id]
+                self.assertEqual(row["project_use"], "source-metadata-and-project-authored-claim-support")
+                self.assertFalse(row["bundled_full_work"] or row["relicensed_by_project"])
