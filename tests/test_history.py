@@ -910,7 +910,7 @@ class CityPlayQueueEvidenceTests(unittest.TestCase):
         for claim in ("然并卵", "2015年流行", "因不雅在首轮淘汰"):
             self.assertIn(claim, people["supports"])
         self.assertIn("不提供“然并卵”释义、词源或起源日期", people["limitations"])
-        self.assertEqual((entry["origin"]["date"], entry["origin"]["precision"]), ("2015", "year"))
+        self.assertEqual((entry["origin"]["date"], entry["origin"]["precision"]), (None, "unknown"))
 
     def test_city_play_bilibili_metadata_is_not_video_content_or_origin_date(self):
         entry = self.by_id["early-city-play"]
@@ -1740,6 +1740,77 @@ class OrzQueueEvidenceTests(unittest.TestCase):
                          ("early-orz", "partial", ["origin"]))
 
     def test_song_exam_and_other_third_party_sources_remain_link_only(self):
+        registry = json.loads((ROOT / "references" / "rights.json").read_text(encoding="utf-8"))
+        rights = {row["source_id"]: row for row in registry["sources"]}
+        for source_id in self.refs:
+            with self.subTest(source_id=source_id):
+                row = rights[source_id]
+                self.assertEqual(row["project_use"], "source-metadata-and-project-authored-claim-support")
+                self.assertFalse(row["bundled_full_work"] or row["relicensed_by_project"])
+
+class RanbingluanQueueEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+        entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(row for row in entries if row["id"] == "early-ranbingluan")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_long_phrase_and_shortened_title_keep_separate_dated_objects(self):
+        weekly_id, title_id = "early-src-ranbingluan-dnf-week01", "early-src-ranbingluan-leiphone-2015"
+        weekly, title = self.sources[weekly_id], self.sources[title_id]
+        self.assertEqual(weekly["url"], "https://dnf.17173.com/dcc/week/001.shtml")
+        self.assertEqual(weekly["supports"],
+                         "第001期的当前结语在庆祝周刊写完后用完整的“然而并没有什么卵用”自嘲；页面末尾预告下期于2015年5月15日更新。")
+        self.assertEqual(weekly["limitations"],
+                         "5月15日是下期更新预告，不是本期或长句出现的明确发布日期；结语的写法是长句而非“然并卵”。")
+        self.assertEqual(self.refs[weekly_id]["claims"], ["meaning"])
+        self.assertEqual(title["url"], "https://www.leiphone.com/category/zhuanlan/E0yVSwYziGrcpJSZ.html")
+        self.assertIn("2015年6月10日16:13的文章标题用“然并卵”", title["supports"])
+        self.assertEqual(self.refs[title_id]["claims"], ["meaning", "date"])
+        self.assertEqual(self.entry["aliases"], ["然而并没有什么卵用"])
+
+    def test_press_attribution_and_interview_are_not_origin_evidence(self):
+        usage_id, award_id = "early-src-ranbingluan-paper-usage-2015", "early-src-ranbingluan-paper-award-2015"
+        usage, award = self.sources[usage_id], self.sources[award_id]
+        self.assertEqual(usage["url"], "https://m.thepaper.cn/newsDetail_forward_1348724")
+        self.assertEqual(usage["supports"],
+                         "2015年7月5日罗昕整理稿将“然并卵”解释为“然而并没有什么卵用”的缩略，说明无奈、调侃语气，并把传播联系到王老菊的游戏解说和《暴走大事件》张全蛋片段。")
+        self.assertEqual(usage["limitations"],
+                         "游戏解说和节目联系是文章的归因；文中未提供含词的原视频具体时间、首个缩写者或可定位的首次发送记录。")
+        self.assertEqual(award["url"], "https://m.thepaper.cn/newsDetail_forward_1409138")
+        self.assertEqual(award["supports"],
+                         "2015年12月15日同期记者采访《咬文嚼字》执行主编，报道该词因粗俗有争议被剔除，并列出不含该词的最终十条。")
+        self.assertEqual(self.refs[usage_id]["claims"], ["meaning", "date"])
+        self.assertEqual(self.refs[award_id]["claims"], ["date"])
+        self.assertEqual(self.refs["early-src-2015-list"]["claims"], ["date"])
+
+    def test_bilibili_cycling_article_is_not_dated_by_trip_or_danmu(self):
+        source_id = "early-src-ranbingluan-bili-cycling"
+        article = self.sources[source_id]
+        self.assertEqual(article["url"], "https://www.bilibili.com/opus/682296524876546071")
+        self.assertEqual(article["supports"],
+                         "B站骑行专栏当前正文用“然并卵”吐槽下坡后仍未到预想地点；页面标注2022年7月13日15:38（cv17548777）。")
+        self.assertEqual(article["limitations"],
+                         "这是站内作者专栏正文的用词；2019是题名所述骑行时间，不是文章用字日期，也不是视频弹幕记录。")
+        self.assertEqual(self.refs[source_id]["claims"], ["meaning", "platform_usage"])
+
+    def test_chronology_keeps_circulation_but_leaves_first_use_open(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]), (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"].split("。"), [
+            "17173《一周一报》第001期现文用长句自嘲，页末的2015年5月15日是下期更新预告",
+            "2015年6月10日，雷峰网用短式“然并卵”在标题中讨论一项服务的实际作用",
+            "7月5日，澎湃新闻解释长短式关系，并把传播联系到游戏解说和《暴走大事件》",
+            "12月15日，《咬文嚼字》公布年度十大流行语，执行主编在同期采访中说该词因粗俗有争议被剔除",
+            "B站专栏cv17548777页面标注2022年7月13日，现正文以短式吐槽骑行结果不及预期",
+            "",
+        ])
+        row = next(row for row in matrix()["research_queue"] if row["entry_id"] == "early-ranbingluan")
+        self.assertEqual((row["entry_id"], row["status"], row["missing_full_claims"]),
+                         ("early-ranbingluan", "partial", ["origin"]))
+
+    def test_rights_keep_publisher_works_external(self):
         registry = json.loads((ROOT / "references" / "rights.json").read_text(encoding="utf-8"))
         rights = {row["source_id"]: row for row in registry["sources"]}
         for source_id in self.refs:

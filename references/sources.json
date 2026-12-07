@@ -5168,5 +5168,60 @@
     "checked_at": "2026-12-04",
     "supports": "B站专栏作者在当前正文中用“ORZ”自嘲对节目中的推理还没理顺；页面标注2018年11月4日19:08（cv1455501）。",
     "limitations": "这是作者现文的句尾符号，不是综艺台词、视频弹幕或可由页面日期定年的编辑记录。"
+  },
+  {
+    "id": "early-src-ranbingluan-dnf-week01",
+    "title": "17173DNF《一周一报》周刊·第001期",
+    "url": "https://dnf.17173.com/dcc/week/001.shtml",
+    "publisher": "17173地下城与勇士专区",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-07",
+    "supports": "第001期的当前结语在庆祝周刊写完后用完整的“然而并没有什么卵用”自嘲；页面末尾预告下期于2015年5月15日更新。",
+    "limitations": "5月15日是下期更新预告，不是本期或长句出现的明确发布日期；结语的写法是长句而非“然并卵”。"
+  },
+  {
+    "id": "early-src-ranbingluan-leiphone-2015",
+    "title": "Apple Music ：“然并卵”还是”大杀器“？",
+    "url": "https://www.leiphone.com/category/zhuanlan/E0yVSwYziGrcpJSZ.html",
+    "publisher": "雷峰网",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-07",
+    "supports": "2015年6月10日16:13的文章标题用“然并卵”与“大杀器”对举，讨论Apple Music的实际作用。",
+    "limitations": "日期取自发表文章的页面；这不是苹果官方话术，也不表示短词最先出现的时间。"
+  },
+  {
+    "id": "early-src-ranbingluan-paper-usage-2015",
+    "title": "新网络“三字经”，你会玩吗？",
+    "url": "https://m.thepaper.cn/newsDetail_forward_1348724",
+    "publisher": "澎湃新闻",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-07",
+    "supports": "2015年7月5日罗昕整理稿将“然并卵”解释为“然而并没有什么卵用”的缩略，说明无奈、调侃语气，并把传播联系到王老菊的游戏解说和《暴走大事件》张全蛋片段。",
+    "limitations": "游戏解说和节目联系是文章的归因；文中未提供含词的原视频具体时间、首个缩写者或可定位的首次发送记录。"
+  },
+  {
+    "id": "early-src-ranbingluan-paper-award-2015",
+    "title": "剁手党、网红入选“十大流行语”，“然并卵”为什么落选？",
+    "url": "https://m.thepaper.cn/newsDetail_forward_1409138",
+    "publisher": "澎湃新闻",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-07",
+    "supports": "2015年12月15日同期记者采访《咬文嚼字》执行主编，报道该词因粗俗有争议被剔除，并列出不含该词的最终十条。",
+    "limitations": "这是《咬文嚼字》评选及编辑采访所述的落选原因；不宜将其作为词源、网络首用或其他同年榜单的评审记录。"
+  },
+  {
+    "id": "early-src-ranbingluan-bili-cycling",
+    "title": "2019年国庆骑行大别山2 ｜ 黄柏－官庄－驮岭－单龙寺",
+    "url": "https://www.bilibili.com/opus/682296524876546071",
+    "publisher": "哔哩哔哩专栏",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-07",
+    "supports": "B站骑行专栏当前正文用“然并卵”吐槽下坡后仍未到预想地点；页面标注2022年7月13日15:38（cv17548777）。",
+    "limitations": "这是站内作者专栏正文的用词；2019是题名所述骑行时间，不是文章用字日期，也不是视频弹幕记录。"
   }
 ]

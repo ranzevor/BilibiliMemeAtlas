@@ -4410,19 +4410,19 @@
     ],
     "category": "community",
     "era": "2009-2015",
-    "meaning": "表示做了许多事但对目标没帮助，带粗俗和不耐烦语气。",
+    "meaning": "“然而并没有什么卵用”的缩略，意思是看似有办法或做了努力，结果却没起作用。可自嘲，也可吐槽落差；语气较粗。",
     "origin": {
-      "summary": "2015年广泛传播的中文缩略表达，不能仅凭某位UP主使用就认定其首创。",
-      "date": "2015",
-      "precision": "year",
+      "summary": "17173《一周一报》第001期现文用长句自嘲，页末的2015年5月15日是下期更新预告。2015年6月10日，雷峰网用短式“然并卵”在标题中讨论一项服务的实际作用。7月5日，澎湃新闻解释长短式关系，并把传播联系到游戏解说和《暴走大事件》。12月15日，《咬文嚼字》公布年度十大流行语，执行主编在同期采访中说该词因粗俗有争议被剔除。B站专栏cv17548777页面标注2022年7月13日，现正文以短式吐槽骑行结果不及预期。",
+      "date": null,
+      "precision": "unknown",
       "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
-        "解释旧评论",
-        "自嘲无效忙碌"
+        "自嘲尝试没有效果",
+        "吐槽实际结果与预期的落差"
       ],
-      "example": "折腾了一晚只改了壁纸，问题还是没解决。",
+      "example": "连试了三种刷新办法，然并卵，错误还在。",
       "avoid": [
         "面向陌生人、正式协作或用户反馈改用“没有解决问题”。"
       ]
@@ -4435,6 +4435,36 @@
     "evidence_status": "partial",
     "evidence": [
       {
+        "source_id": "early-src-ranbingluan-dnf-week01",
+        "claims": [
+          "meaning"
+        ],
+        "note": "长句在周刊结语用于自嘲；末尾日期是下期预告。"
+      },
+      {
+        "source_id": "early-src-ranbingluan-leiphone-2015",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "2015年6月10日的文章标题直用三字式。"
+      },
+      {
+        "source_id": "early-src-ranbingluan-paper-usage-2015",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "给出缩略关系与调侃含义；节目和解说是报道所关联的传播线索。"
+      },
+      {
+        "source_id": "early-src-ranbingluan-paper-award-2015",
+        "claims": [
+          "date"
+        ],
+        "note": "同期采访说明年度榜单未入选及其理由。"
+      },
+      {
         "source_id": "early-src-2015-list",
         "claims": [
           "date"
@@ -4446,10 +4476,18 @@
         "claims": [
           "meaning"
         ],
-        "note": "热词报告释义。"
+        "note": "跨年度热词报告解释长式缩略和否定语气。"
+      },
+      {
+        "source_id": "early-src-ranbingluan-bili-cycling",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "站内专栏现文以短式吐槽结果不及预期；骑行年与页面时间分别记录。"
       }
     ],
-    "notes": "2015年传播与释义由摘要支持；特定UP主使用不能证明首创，站内最初节点未确认。"
+    "notes": "2015年是字样见诸同期文章和年度评选的传播年。游戏解说与节目传播属于媒体报道线索；首个长句与缩写用例、早期站内原片词句或弹幕发送记录仍待考。"
   },
   {
     "id": "early-city-play",
