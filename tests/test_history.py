@@ -1675,3 +1675,75 @@ class LittleEducationQueueEvidenceTests(unittest.TestCase):
                 row = rights[source_id]
                 self.assertEqual(row["project_use"], "source-metadata-and-project-authored-claim-support")
                 self.assertFalse(row["bundled_full_work"] or row["relicensed_by_project"])
+
+class OrzQueueEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+        entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(row for row in entries if row["id"] == "early-orz")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_dated_log_and_chinese_press_describe_distinct_attestations(self):
+        jp_id, hk_id = "early-src-orz-hatena-2004", "early-src-orz-sun-2007"
+        blog, press = self.sources[jp_id], self.sources[hk_id]
+        self.assertEqual(blog["url"], "https://suikyo.hatenadiary.org/entry/20041230/p1")
+        self.assertEqual(blog["supports"],
+                         "2004年12月30日的日文个人日志标题直接写小写“orz”，正文提及名称“失意体前屈”。")
+        self.assertEqual(blog["limitations"],
+                         "日志以疑问谈及台湾，日期和文字属于作者所写的日志；标题本身不证明台湾网帖首用或跨站传播顺序。")
+        self.assertEqual(press["url"], "https://the-sun.on.cc/channels/news/20070412/20070412021515_0000.html")
+        self.assertIn("区分失意、佩服等用法，并列出“Otz”“OTL”等写法", press["supports"])
+        self.assertEqual(self.sources["early-src-orz"]["access_level"], "full")
+        self.assertEqual(self.refs[jp_id]["claims"], ["meaning", "date"])
+        self.assertEqual(self.refs[hk_id]["claims"], ["meaning", "date"])
+        self.assertEqual(self.entry["aliases"], ["orz", "OTZ", "囧rz", "OTL"])
+
+    def test_positive_song_and_exam_contexts_do_not_establish_normal_frequency(self):
+        song_id, exam_id = "early-src-orz-mayday-2005", "early-src-orz-ceec-2006"
+        song, exam = self.sources[song_id], self.sources[exam_id]
+        self.assertEqual(song["url"], "https://www.joox.com/my-zh_cn/single/r06dbmRggr5QlTzGRWppWg%3D%3D")
+        self.assertEqual(song["supports"],
+                         "五月天歌曲《恋爱ing》的歌词页标注2005年8月26日；歌词以分开的“O R Z”表达感激。")
+        self.assertEqual(exam["url"], "https://www.ceec.edu.tw/files/file_pool/1/0j076791832458497114/95chinese.pdf")
+        self.assertEqual(exam["supports"],
+                         "2006年（95学年度）国文学测试卷PDF第7页（试卷印刷页码第6页）非选择题第一题把“3Q得 Orz”作为语文改写示例，对应的是用五体投地表示感谢。")
+        self.assertEqual(exam["limitations"],
+                         "这是命题题干中的改写示例，不是要求考生自行解读未解释的符号，也不代表日常解释或用法频率。")
+        self.assertIn("PDF第7页（印刷页码第6页）", self.refs[exam_id]["note"])
+        for source_id in (song_id, exam_id):
+            self.assertEqual(self.sources[source_id]["access_level"], "full")
+            self.assertEqual(self.refs[source_id]["claims"], ["meaning", "date"])
+
+    def test_bilibili_use_is_attributed_to_article_author(self):
+        source_id = "early-src-orz-bili-analysis-2018"
+        article = self.sources[source_id]
+        self.assertEqual(article["url"], "https://www.bilibili.com/opus/182498786815298188")
+        self.assertEqual(article["supports"],
+                         "B站专栏作者在当前正文中用“ORZ”自嘲对节目中的推理还没理顺；页面标注2018年11月4日19:08（cv1455501）。")
+        self.assertEqual(article["limitations"],
+                         "这是作者现文的句尾符号，不是综艺台词、视频弹幕或可由页面日期定年的编辑记录。")
+        self.assertEqual(self.refs[source_id]["claims"], ["meaning", "platform_usage"])
+
+    def test_history_does_not_promote_prehistory_to_first_use(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]), (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"].split("。"), [
+            "2004年12月30日，一则日文日志用“orz”作标题并提到“失意体前屈”",
+            "五月天《恋爱ing》的歌曲页面标注2005年8月26日，歌词将分写的“O R Z”用于感谢；2006年台湾95学年度学测国文试卷把带“Orz”的致谢写法用作改写示例",
+            "2007年香港《太阳报》记录失意和佩服等语义，2008年新浪教育记录“囧rz”变体",
+            "B站专栏cv1455501（页面标注2018年11月4日）的当前正文以“ORZ”自嘲没理顺推理",
+            "",
+        ])
+        row = next(row for row in matrix()["research_queue"] if row["entry_id"] == "early-orz")
+        self.assertEqual((row["entry_id"], row["status"], row["missing_full_claims"]),
+                         ("early-orz", "partial", ["origin"]))
+
+    def test_song_exam_and_other_third_party_sources_remain_link_only(self):
+        registry = json.loads((ROOT / "references" / "rights.json").read_text(encoding="utf-8"))
+        rights = {row["source_id"]: row for row in registry["sources"]}
+        for source_id in self.refs:
+            with self.subTest(source_id=source_id):
+                row = rights[source_id]
+                self.assertEqual(row["project_use"], "source-metadata-and-project-authored-claim-support")
+                self.assertFalse(row["bundled_full_work"] or row["relicensed_by_project"])
