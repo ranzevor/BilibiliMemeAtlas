@@ -1523,3 +1523,83 @@ class KneelQueueEvidenceTests(unittest.TestCase):
                 row = rights[source_id]
                 self.assertEqual(row["project_use"], "source-metadata-and-project-authored-claim-support")
                 self.assertFalse(row["bundled_full_work"] or row["relicensed_by_project"])
+
+class LifeHardQueueEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+        entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.by_id = {row["id"]: row for row in entries}
+        cls.entry = cls.by_id["early-life-hard"]
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_album_and_lyrics_support_the_song_not_a_dated_abbreviation(self):
+        label_id, lyric_id = "early-src-life-hard-him-2009", "early-src-life-hard-joox-lyrics"
+        label, lyric = self.sources[label_id], self.sources[lyric_id]
+        self.assertEqual(label["url"], "https://www.him.com.tw/albumcon.php?cid=41")
+        self.assertEqual(lyric["url"], "https://www.joox.com/my-zh_cn/single/oVzTlASwiPO1PR63B64jmQ%3D%3D")
+        self.assertEqual(label["supports"],
+                         "华研专辑页标注《感官/世界》于2009年10月30日发行，曲目列有林宥嘉演唱的《说谎》，专辑介绍注明词作者施人诚。")
+        self.assertEqual(label["limitations"],
+                         "该日期是含《说谎》的专辑发行节点，不是四字网络用语的用字或首创记录。")
+        for source in (label, lyric):
+            self.assertEqual((source["source_type"], source["access_level"]), ("primary", "full"))
+        self.assertIn("词作者施人诚、曲作者李双飞", lyric["supports"])
+        self.assertEqual(lyric["limitations"],
+                         "核对的是歌曲歌词，不是网友把长句写成四字词的帖文；词条仅概述所涉歌词，不收录原文。")
+        self.assertEqual(self.refs[label_id]["claims"], ["date"])
+        self.assertEqual(self.refs[lyric_id]["claims"], ["meaning"])
+        self.assertEqual(self.entry["aliases"], ["人生已经如此艰难"])
+
+    def test_contemporary_reports_map_gloss_and_song_attribution_separately(self):
+        length_id, relation_id = "early-src-fire-before-hangzhou-2013", "early-src-life-hard-cqrb-2013"
+        gloss, relation = self.sources[length_id], self.sources[relation_id]
+        self.assertEqual(gloss["url"], "https://hznews.hangzhou.com.cn/shehui/content/2013-07/05/content_4797567.htm")
+        self.assertIn("2013年7月5日张娜的报道把“火钳刘明”解释为看好作品可能走红而在前排留名，并把“山前刘明”另释为“删前留名”。", gloss["supports"])
+        self.assertIn("同一篇报道还列出“人艰不拆”，解释为生活已经艰难，有些事不用再戳破。", gloss["supports"])
+        fire_ref = next(ref for ref in self.by_id["early-fire-before"]["evidence"] if ref["source_id"] == length_id)
+        self.assertEqual(fire_ref["claims"], ["meaning"])
+        self.assertEqual(relation["url"], "https://cpc.people.com.cn/n/2013/0807/c87228-22469382.html")
+        self.assertEqual(relation["supports"],
+                         "人民网2013年8月7日刊载的《重庆日报》报道记录四字词在微博和网站回帖中的用法，并把它的长句释义和林宥嘉《说谎》歌词联系起来。")
+        for source_id in (length_id, relation_id):
+            self.assertEqual(self.sources[source_id]["access_level"], "full")
+            self.assertEqual(self.refs[source_id]["claims"], ["meaning", "date"])
+
+    def test_original_review_and_bilibili_record_distinct_authored_uses(self):
+        review_id, bili_id = "early-src-life-hard-douban-2013", "early-src-life-hard-bili-2019"
+        review, bili = self.sources[review_id], self.sources[bili_id]
+        self.assertEqual(review["url"], "https://book.douban.com/review/6210446/")
+        self.assertEqual(review["supports"],
+                         "页面标注2013年8月12日16:32:07，书评标题和结尾正文都用“人艰不拆”，讨论人际关系中不道破的体谅。")
+        self.assertEqual(self.refs[review_id]["claims"], ["meaning", "date"])
+        self.assertEqual(bili["url"], "https://www.bilibili.com/opus/277239572025456150")
+        self.assertEqual(bili["supports"],
+                         "B站作者在专栏当前正文用“人艰不拆”说明遇到他人的难言之隐不必戳破；页面标注2019年7月18日02:31（cv3099460）。")
+        self.assertEqual(bili["limitations"],
+                         "用词见于专栏作者的现正文。页面时间不代表词句写入或弹幕发送时间，现文不能证明原作台词、站内首用或平台放大。")
+        self.assertEqual(self.refs[bili_id]["claims"], ["meaning", "platform_usage"])
+
+    def test_reported_relation_does_not_become_first_post_or_platform_role(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"].split("。"), [
+            "华研国际音乐标注《感官/世界》于2009年10月30日发行，收录施人诚填词、林宥嘉演唱的《说谎》；歌中有劝人不必拆穿的长句",
+            "2013年7月5日，《都市快报》已解释四字词“人艰不拆”；8月7日，人民网刊载的《重庆日报》报道将其与《说谎》歌词联系起来",
+            "8月12日，豆瓣书评的标题和正文用这个词谈人际关系",
+            "B站专栏cv3099460（页面标注2019年7月18日）现文用它说明不必道破他人的难言之隐",
+            "",
+        ])
+        row = next(row for row in matrix()["research_queue"] if row["entry_id"] == "early-life-hard")
+        self.assertEqual((row["entry_id"], row["status"], row["missing_full_claims"]),
+                         ("early-life-hard", "partial", ["origin"]))
+
+    def test_music_and_other_third_party_material_are_not_bundled(self):
+        registry = json.loads((ROOT / "references" / "rights.json").read_text(encoding="utf-8"))
+        rights = {row["source_id"]: row for row in registry["sources"]}
+        for source_id in self.refs:
+            with self.subTest(source_id=source_id):
+                row = rights[source_id]
+                self.assertEqual(row["project_use"], "source-metadata-and-project-authored-claim-support")
+                self.assertFalse(row["bundled_full_work"] or row["relicensed_by_project"])

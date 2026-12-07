@@ -4780,8 +4780,8 @@
     "publisher": "杭州网（来源：都市快报）",
     "source_type": "secondary",
     "access_level": "full",
-    "checked_at": "2026-12-03",
-    "supports": "2013年7月5日张娜的报道把“火钳刘明”解释为看好作品可能走红而在前排留名，并把“山前刘明”另释为“删前留名”。",
+    "checked_at": "2026-12-06",
+    "supports": "2013年7月5日张娜的报道把“火钳刘明”解释为看好作品可能走红而在前排留名，并把“山前刘明”另释为“删前留名”。同一篇报道还列出“人艰不拆”，解释为生活已经艰难，有些事不用再戳破。",
     "limitations": "这是一篇同期释义报道，不是首发帖；“山前刘明”表示预期帖子被删，与本词的预测对象不同。"
   },
   {
@@ -5003,5 +5003,60 @@
     "checked_at": "2026-12-06",
     "supports": "B站专栏作者在现正文以“简直给跪了呀”称赞系列构成兼脚本笔安一幸改编过的动画作品；页面标2018年5月7日19:10（cv457230）。",
     "limitations": "可核内容为专栏作者的当页文字；页面所标时间不用于判定这句话的写入时间，也不作为视频弹幕记录。"
+  },
+  {
+    "id": "early-src-life-hard-him-2009",
+    "title": "感官/世界",
+    "url": "https://www.him.com.tw/albumcon.php?cid=41",
+    "publisher": "华研国际音乐",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-06",
+    "supports": "华研专辑页标注《感官/世界》于2009年10月30日发行，曲目列有林宥嘉演唱的《说谎》，专辑介绍注明词作者施人诚。",
+    "limitations": "该日期是含《说谎》的专辑发行节点，不是四字网络用语的用字或首创记录。"
+  },
+  {
+    "id": "early-src-life-hard-joox-lyrics",
+    "title": "說謊",
+    "url": "https://www.joox.com/my-zh_cn/single/oVzTlASwiPO1PR63B64jmQ%3D%3D",
+    "publisher": "JOOX",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-06",
+    "supports": "歌曲歌词页署词作者施人诚、曲作者李双飞；原歌词先说人生艰难，接着劝人不必拆穿，与后来的四字缩略语对应。",
+    "limitations": "核对的是歌曲歌词，不是网友把长句写成四字词的帖文；词条仅概述所涉歌词，不收录原文。"
+  },
+  {
+    "id": "early-src-life-hard-cqrb-2013",
+    "title": "自创网络成语有意思吗?",
+    "url": "https://cpc.people.com.cn/n/2013/0807/c87228-22469382.html",
+    "publisher": "人民网（来源：重庆日报）",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-06",
+    "supports": "人民网2013年8月7日刊载的《重庆日报》报道记录四字词在微博和网站回帖中的用法，并把它的长句释义和林宥嘉《说谎》歌词联系起来。",
+    "limitations": "报道提到百科释义及微博用法，未展示将歌词首次缩写成四字词的原帖、作者或发生日期。"
+  },
+  {
+    "id": "early-src-life-hard-douban-2013",
+    "title": "人艰不拆",
+    "url": "https://book.douban.com/review/6210446/",
+    "publisher": "豆瓣读书",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-06",
+    "supports": "页面标注2013年8月12日16:32:07，书评标题和结尾正文都用“人艰不拆”，讨论人际关系中不道破的体谅。",
+    "limitations": "日期取自含词书评，不取同页图书信息里的出版日期；这是当时的书面用例。"
+  },
+  {
+    "id": "early-src-life-hard-bili-2019",
+    "title": "《斗罗大陆》，所谓的元老之作",
+    "url": "https://www.bilibili.com/opus/277239572025456150",
+    "publisher": "哔哩哔哩专栏",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-06",
+    "supports": "B站作者在专栏当前正文用“人艰不拆”说明遇到他人的难言之隐不必戳破；页面标注2019年7月18日02:31（cv3099460）。",
+    "limitations": "用词见于专栏作者的现正文。页面时间不代表词句写入或弹幕发送时间，现文不能证明原作台词、站内首用或平台放大。"
   }
 ]
