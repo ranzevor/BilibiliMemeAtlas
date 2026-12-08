@@ -960,12 +960,12 @@
     ],
     "category": "guichu",
     "era": "2009-2015",
-    "meaning": "以配音演员葛平面对儿童的讲话素材进行调音或剪辑的早期系列；“葛炮”属于旧恶搞称谓。",
+    "meaning": "以配音演员葛平自我介绍、讲述见面经历的影像和声音剪接、调音或改写成句子和歌曲的鬼畜系列。“葛炮”是旧调侃称呼；“葛叔”是较亲近的称呼，也是他入驻B站时所用的自称。",
     "origin": {
-      "summary": "素材来自葛平介绍配音与见面经历的节目录像，并非他本人按二创台词重新发言。",
+      "summary": "2020年手谈姬的报道把素材指向葛平自我介绍、讲到小朋友想学配音的录像。B站一条标为2011年10月2日投稿的索引题名用“葛炮祭”指多人合作。2016年机核文章并列“葛炮”和“葛叔”，也写到网友将“知识”谐改为“姿势”。B站2020年12月8日入驻稿件索引题名用“葛叔”自称，2024年一条站内动态的现有正文也区分两个称呼。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "adaptation"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -988,31 +988,51 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "early-src-geping-column",
-        "claims": [
-          "origin",
-          "platform_usage"
-        ],
-        "note": "专栏引用av10429素材。"
-      },
-      {
         "source_id": "early-src-geping-source",
         "claims": [
           "platform_usage"
         ],
-        "note": "素材页身份和早期投稿线索。"
+        "note": "这里只登记素材稿件的索引题名与被引用的编号，不当作原录像或原话核对。"
+      },
+      {
+        "source_id": "early-src-geping-bili-fest-2011",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "留下早期站内合集的检索线索，区别于原讲话和具体单作。"
+      },
+      {
+        "source_id": "early-src-geping-gcores-2016",
+        "claims": [
+          "meaning",
+          "origin"
+        ],
+        "note": "两种称呼及音近改写来自作者实际写下的解释，早期日期只归属于其回顾。"
+      },
+      {
+        "source_id": "early-src-geping-bili-join-2020",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "用名人自己的题名区分较尊重的自称与早期网络调侃。"
       },
       {
         "source_id": "early-src-geping-2020",
         "claims": [
           "meaning",
-          "origin",
+          "origin"
+        ],
+        "note": "报道支持素材内容和本人后来的回应，不作为站内早期原件。"
+      },
+      {
+        "source_id": "early-src-geping-bili-opus-2024",
+        "claims": [
           "platform_usage"
         ],
-        "note": "正文描述素材内容、二创方式与A/B站传播；不采用未核的摄制年。"
+        "note": "站内作者直接写下两种称呼并作区分，和原声音分开。"
       }
     ],
-    "notes": "已补自我介绍及见面经历素材形成鬼畜系列的正文；原节目录像摄制时间、最早剪辑与“葛炮”旧称的形成记录仍待补。"
+    "notes": "报道对早期发布有2002年和2008年两种回顾，尚未对上原节目或最早上传记录；最早剪辑和“葛炮”成词仍待考。"
   },
   {
     "id": "early-wuke",
@@ -1126,12 +1146,12 @@
     ],
     "category": "guichu",
     "era": "2009-2015",
-    "meaning": "元首素材的代表性中文空耳之一；笑点是德语声音被听成汉语句子。",
+    "meaning": "把《帝国的毁灭》一段德语对白按相似的声音听成“我到河北省来”的中文空耳。它不是德语翻译；在鬼畜剪辑中也能借字面地名接上葛平的石家庄素材。",
     "origin": {
-      "summary": "中文网友对《帝国的毁灭》德语片段的重新分词，与葛平“石家庄”素材又可接梗。",
+      "summary": "Stefanie Krüger的滑铁卢大学论文转写了《帝国的毁灭》中含“und doch habe ich allein”的德语对白，沪江德语用只靠自己来解释这段话。YouTube索引收录标注于2011年3月3日发布、索引题名有完整词形的稿件；2014年7月13日的中文博客刊载页面则在正文把这句列作空耳。极客公园的回顾另记它和葛平的石家庄素材拼接，2021年B站一则稿件现标题也用该词讨论中德字幕。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "adaptation"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -1153,16 +1173,50 @@
     "evidence_status": "partial",
     "evidence": [
       {
+        "source_id": "early-src-hebei-waterloo-2006",
+        "claims": [
+          "origin"
+        ],
+        "note": "德语引句提供电影对白的独立文字定位，与中文空耳分别取证。"
+      },
+      {
+        "source_id": "early-src-hebei-youtube-2011",
+        "claims": [
+          "meaning"
+        ],
+        "note": "保留跨平台早期投稿的检索线索，不用它断定空耳开始传播的日期。"
+      },
+      {
+        "source_id": "early-src-hebei-plum-2014",
+        "claims": [
+          "date",
+          "meaning"
+        ],
+        "note": "用可读中文正文给出所述博客案例与刊载时间。"
+      },
+      {
+        "source_id": "early-src-hebei-hujiang-2020",
+        "claims": [
+          "meaning"
+        ],
+        "note": "德语教学文章的语义解释单独记录。"
+      },
+      {
         "source_id": "early-src-guichu-history",
         "claims": [
-          "meaning",
-          "origin",
+          "meaning"
+        ],
+        "note": "回顾文章记录空耳与葛平的石家庄素材拼接；这是报道所述的中文二创，不是德语字幕或站内初传。"
+      },
+      {
+        "source_id": "early-src-hebei-bili-subtitles-2021",
+        "claims": [
           "platform_usage"
         ],
-        "note": "正文明确列出河北空耳及葛平联动；只支持中文二创用法，不支持德语本义。"
+        "note": "站内直接展示的稿件标题为教学式讨论，不作为原片。"
       }
     ],
-    "notes": "正文已说明德语空耳及葛平联动；未核原片声音或最早二创，不能当成德语翻译。",
+    "notes": "2014年7月13日是可查中文博客刊载日；索引所示的较早稿件发布日期与其题名写入时间分开。中文空耳首创、最早字幕和早期站内原始用例仍待考。",
     "tags": [
       "气死偶咧"
     ]
@@ -1579,9 +1633,9 @@
     ],
     "category": "guichu",
     "era": "2009-2015",
-    "meaning": "雷军英语发布会素材经调音产生的鬼畜名曲和问候梗；离开音乐语境也可能只是普通英语。",
+    "meaning": "在鬼畜语境中指把雷军在小米印度发布会对观众的英文问话重新剪辑、调音的作品，也可用作想起旋律时的接梗。脱离这层语境，英语“Are you OK?”仍是询问对方是否还好。",
     "origin": {
-      "summary": "Mr.Lemon将雷军印度发布会发言剪成音MAD，于2015-04-30上传。",
+      "summary": "2015年4月23日小米在新德里发布Mi 4i，4月27日凤凰科技已报道雷军在发布会片段中说的“Are you OK”。Mr.Lemon后来用发言和《Angelina》配成鬼畜；5月6日新浪科技访谈文章与B站投稿索引将这支改编的上传标为4月30日。2022年B站专栏的现存正文仍以作品题名引用这句短语。",
       "date": "2015-04-30",
       "precision": "exact",
       "bilibili_role": "origin"
@@ -1606,13 +1660,37 @@
     "evidence_status": "partial",
     "evidence": [
       {
+        "source_id": "early-src-areyouok-indian-express-2015",
+        "claims": [
+          "origin"
+        ],
+        "note": "记录发布会在新德里的现场节点，日期不等于混剪上传。"
+      },
+      {
+        "source_id": "early-src-areyouok-ifeng-2015",
+        "claims": [
+          "meaning",
+          "origin"
+        ],
+        "note": "改编出现前的同期报道把开场问候和后来引为梗的问句分别记录。"
+      },
+      {
         "source_id": "early-src-areyouok",
         "claims": [
           "meaning",
           "origin",
           "date"
         ],
-        "note": "同期作者采访。"
+        "note": "央广网采访报道记载4月30日上传至网上，并引述作者的创作动机。"
+      },
+      {
+        "source_id": "early-src-areyouok-sina-interview-2015",
+        "claims": [
+          "meaning",
+          "origin",
+          "date"
+        ],
+        "note": "明确区分作者看过的B站原素材页面与4月30日上传的改编，并记录所用曲名。"
       },
       {
         "source_id": "early-src-areyouok-bili",
@@ -1620,10 +1698,17 @@
           "platform_usage",
           "date"
         ],
-        "note": "原投稿搜索元数据与采访一致。"
+        "note": "保留既有B站索引的改编投稿日期和题名，不当作原稿音轨或字幕。"
+      },
+      {
+        "source_id": "early-src-areyouok-bili-review-2022",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "后续站内专栏正文实际引用作品标题。"
       }
     ],
-    "notes": "同期采访可核作者与上传日；B站原投稿仅核到元数据、直开412，未观看视频。"
+    "notes": "4月23日是发布会，4月30日是Mr.Lemon改编的上传日；B站起点针对这支改编，不指英语问候本身。作品名与4月30日上传可由索引和采访对照，作品音轨和画面不由这些文字材料核定。"
   },
   {
     "id": "early-dali",
@@ -1633,12 +1718,12 @@
     ],
     "category": "guichu",
     "era": "2009-2015",
-    "meaning": "用夸张的力量形容操作结果：既可调侃蛮力造成意外损坏，也可赞叹强力完成高难度动作；同名采访素材与“大力哥”有关。",
+    "meaning": "用夸张的力量形容结果出人意料。既可自嘲用力过度造成损坏，也可赞叹一下做成了难事或用来打气；鬼畜素材的讲法另与“大力哥”的采访有关。",
     "origin": {
-      "summary": "2014年前后网络采访片段成为鬼畜素材；现有记录不将该素材断言为成语式说法的唯一首创。",
+      "summary": "2013年12月18日中新网转载的《沈阳晚报》文字采访已记下“大力出奇迹”，报道写采访发生在前一日上午。北方网2014年1月28日转载的后续采访回顾同名视频在2014年元旦走红。B站标注2018年1月3日投稿的同名鬼畜稿件现简介列有“大力哥”素材。B站2020年的现存文字把它用于反讽硬件损坏，也用来鼓励他人；2025年《新民晚报》还把它用于体育报道。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -1659,22 +1744,51 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "early-src-dali",
+        "source_id": "early-src-dali-chinanews-2013",
         "claims": [
-          "origin",
+          "meaning",
           "date"
         ],
-        "note": "同期采访记载2014年传播。"
+        "note": "2013年的文字问答保留完整短语，12月18日是转载页日期。"
       },
       {
-        "source_id": "early-src-dali-meaning",
+        "source_id": "early-src-dali",
+        "claims": [
+          "date"
+        ],
+        "note": "后续采访回顾视频传播，不把它作为该短语的最早文字或原视频。"
+      },
+      {
+        "source_id": "early-src-dali-bili-remix-2018",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "可查的站内同名鬼畜稿件文字，从已标注的素材范围辨认。"
+      },
+      {
+        "source_id": "early-src-dali-bili-repair-2020",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "作者用现有文案形容出乎意料的损坏，不当作维修建议。"
+      },
+      {
+        "source_id": "early-src-dali-bili-comedy-2020",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "记录站内作者使用这句话作鼓励的文字用例。"
+      },
+      {
+        "source_id": "early-src-dali-xinmin-sports-2025",
         "claims": [
           "meaning"
         ],
-        "note": "正文分别解释蛮力导致损坏与完成高难度动作的用法。"
+        "note": "记录体育报道把短语用于正面的昵称联想。"
       }
     ],
-    "notes": "同期采访正文已核2014年初的传播，词典正文补足蛮力操作的褒贬两种用法；原采访首播时间与早期B站二创仍待补。"
+    "notes": "2013年12月18日是可查文字采访的刊载日；报道所称采访、视频流传和后续稿件各有时间。最初网络视频版本与更早独立用例仍待考。"
   },
   {
     "id": "early-xueyi-door",
@@ -1800,12 +1914,12 @@
     ],
     "category": "guichu",
     "era": "2009-2015",
-    "meaning": "由街头叫卖录音及改编歌曲形成的循环梗；常借其语调戏仿清仓甩卖。",
+    "meaning": "街头循环叫卖的短句，经配曲和模仿后形成的鬼畜梗。既能借叫卖腔调侃清仓甩卖，也用来比喻套用固定剧情的推销话术，和真实的企业处置是两回事。",
     "origin": {
-      "summary": "2013年前后叫卖录音流传，2015年出现配曲改编；歌中情节与真实企业情况并不等同。",
+      "summary": "2018年澎湃新闻调查所用资料图说明，记有2012年10月19日苏州广场播放街头叫卖。2013年10月24日人民网所载齐鲁网报道在摊点记录到完整词形。2016年《钱江晚报》报道引述刘典说他在2015年5月做了配曲改编，还转引他2016年2月23日澄清内容不实、删除并致歉的声明。B站另有一条标2016年2月22日投稿、索引题名注明“抒情版”的稿件，和原改编分开。之后《广州日报》曾借这句话评论编排式推销。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -1827,23 +1941,43 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "early-src-jiangnan",
+        "source_id": "early-src-jiangnan-tv-2013",
         "claims": [
-          "meaning",
-          "origin",
-          "date"
+          "date",
+          "meaning"
         ],
-        "note": "记者调查区分企业事实和改编。"
+        "note": "把同期看到的街头促销文字与真实企业事件分开。"
       },
       {
-        "source_id": "early-src-jiangnan-correction",
+        "source_id": "early-src-jiangnan-qianjiang-2016",
         "claims": [
           "origin"
         ],
-        "note": "转述创作者致歉及不实情节。"
+        "note": "作者的制作月份和之后的澄清分别由同一报道记载，不是同一天。"
+      },
+      {
+        "source_id": "early-src-jiangnan-bili-cover-2016",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "这是另一稿件的题名线索，不把它认作刘典原作或B站首发。"
+      },
+      {
+        "source_id": "early-src-jiangnan",
+        "claims": [
+          "origin"
+        ],
+        "note": "较早街头播放为后来的资料图说明，和企业处置及歌曲另列。"
+      },
+      {
+        "source_id": "early-src-jiangnan-msale-2021",
+        "claims": [
+          "meaning"
+        ],
+        "note": "报刊评论用该短句指代销售话术，不叙述广告词的私人指控。"
       }
     ],
-    "notes": "现有记录未把歌词当司法材料；缺B站早期原稿。"
+    "notes": "2013年10月24日是同期街头报道的转载日期。2012年的见闻、2015年制作月份及后来站内衍生稿件各有出处，叫卖原稿和2015年B站原帖仍待考。"
   },
   {
     "id": "early-ordinary-disco",
@@ -3666,12 +3800,12 @@
     ],
     "category": "guichu",
     "era": "2009-2015",
-    "meaning": "在特定鬼畜语境中指以肌肉男性表演和空耳为核心的亚文化；普通“哲学”仍须按学科义理解。",
+    "meaning": "在鬼畜语境中指围绕比利·海灵顿等人的影像，以空耳、配音和剪辑再创作形成的圈子及作品；“♂”是常见的戏仿写法，和学科义的“哲学”不同。",
     "origin": {
-      "summary": "相关素材有成人影片背景，经日本和中文社区剪辑、调音后形成圈内文化。",
+      "summary": "日本ASCII.jp一篇标2009年2月13日更新的文章报道Niconico对比利·海灵顿影像的日语空耳和混剪。2012年JPbeta的来华活动预告在现有中文题文中使用“哲♂学”，页面另标同年的编辑日期。2018年娱乐硬糖讨论中文鬼畜的配音和特效，B站同年的专栏作者用“哲♂学家”自称，并区分真实演员和鬼畜角色。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -3695,22 +3829,37 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "early-src-gachimuchi",
+        "source_id": "early-src-gachimuchi-ascii-2009",
         "claims": [
-          "meaning",
-          "origin"
+          "meaning"
         ],
-        "note": "文化文章说明来源。"
+        "note": "日文同期报道提供空耳和视频混剪的传播背景。"
       },
       {
-        "source_id": "early-src-gachimuchi-bili",
+        "source_id": "early-src-gachimuchi-jpbeta-2012",
         "claims": [
+          "date",
+          "meaning"
+        ],
+        "note": "2012年的中文活动预告把鬼畜圈称呼借作活动文案。"
+      },
+      {
+        "source_id": "early-src-gachimuchi-jiemian-2018",
+        "claims": [
+          "meaning"
+        ],
+        "note": "记录对中文鬼畜类型的解释，与日文早期材料分开。"
+      },
+      {
+        "source_id": "early-src-gachimuchi-bili-essay-2018",
+        "claims": [
+          "meaning",
           "platform_usage"
         ],
-        "note": "B站社群称谓回顾。"
+        "note": "站内作者正文里的称呼和自称，不是视频转写。"
       }
     ],
-    "notes": "仅非露骨解释；不附成人片下载链接。",
+    "notes": "2012年是中文活动预告页面所标刊载和编辑的年份。中文词形首创、早期站内原帖和具体传入路线仍待考。",
     "tags": [
       "比利王",
       "森之妖精",
@@ -3966,12 +4115,12 @@
     "aliases": [],
     "category": "guichu",
     "era": "2009-2015",
-    "meaning": "借技校广告的问答句式制造突兀转折，后可泛化为“某种技术哪家强”。",
+    "meaning": "借蓝翔技校广告的问答句式，在本来不相关的话题后突然追问，把原有叙述转成玩笑；也可以换掉所问的对象，套用“某种技术哪家强”。",
     "origin": {
-      "summary": "来自蓝翔广告，经2014年网络改写和B站RAP等二创扩大传播。",
-      "date": "2014",
-      "precision": "year",
-      "bilibili_role": "amplifier"
+      "summary": "2014年9月19日中新网转载的《新京报》文章区分了所引广告异文“挖掘机学校哪家强”和标题改写。9月22日中新网标题及正文已用“挖掘机技术哪家强”记载网络段子，9月26日九游也在游戏活动公告正文借用了这句话。B站登记于9月30日投稿的一条RAP稿件，索引题名含完整词形。10月10日新浪财经转载的《南方都市报》另记较早的“高级技工”广告语和网上的转折写法。12月19日“汉语盘点2014”把该句列入年度十大网络用语。",
+      "date": null,
+      "precision": "unknown",
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -3989,24 +4138,49 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "early-src-excavator-bili",
+        "source_id": "early-src-excavator-chinanews-variant-2014",
         "claims": [
-          "platform_usage",
-          "date"
+          "meaning"
         ],
-        "note": "2014年具体B站作品。"
+        "note": "把同一报道所引的广告异文和标题改写分开。"
       },
       {
-        "source_id": "early-src-2014-memes",
+        "source_id": "early-src-excavator-chinanews-2014",
         "claims": [
-          "meaning",
-          "origin",
           "date"
         ],
-        "note": "同期年度回顾解释广告句式。"
+        "note": "用该报道定位流行词形在2014年9月22日已有文字记载。"
+      },
+      {
+        "source_id": "early-src-excavator-9game-2014",
+        "claims": [
+          "meaning"
+        ],
+        "note": "直接见于游戏活动公告正文，和广告原句的出处无关。"
+      },
+      {
+        "source_id": "early-src-excavator-bili",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "登记站内二创稿件的标题和投稿信息，不用投稿日给题名断代。"
+      },
+      {
+        "source_id": "early-src-excavator-nandu-2014",
+        "claims": [
+          "meaning"
+        ],
+        "note": "同期报道区分较早口号和网上走红的挖掘机说法，描述段子的转折写法。"
+      },
+      {
+        "source_id": "early-src-2014-list",
+        "claims": [
+          "date"
+        ],
+        "note": "主办方记载该词进入年度十大网络用语；只作为年内流行节点。"
       }
     ],
-    "notes": "年份为网络传播节点，非原广告摄制年。",
+    "notes": "2014年是有文字记载和年榜收录的流行年份。9月22日是同期报道刊载日，12月19日是年榜发布日；广告原版首播、段子首帖和站内早期原始用例仍待考。",
     "tags": [
       "那么问题来了",
       "中国山东找蓝翔"
