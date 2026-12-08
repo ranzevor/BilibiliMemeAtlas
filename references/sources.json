@@ -66,17 +66,6 @@
     "limitations": "视频地址来自可见专栏引用；登记读取结果为无法访问，未播放；原摄制日期未核，不将第三方列表时间当可靠首发日期。"
   },
   {
-    "id": "early-src-geping-column",
-    "title": "鬼畜区的前世今生:创造的时代",
-    "url": "https://www.bilibili.com/read/cv56220/",
-    "publisher": "B站用户专栏",
-    "source_type": "community",
-    "access_level": "snippet",
-    "checked_at": "2026-10-23",
-    "supports": "葛平采访、小朋友吴克及av10429的对应关系。",
-    "limitations": "社区回顾，节目拍摄年份未由原始播出资料交叉核实。"
-  },
-  {
     "id": "early-src-jiemian-guichu",
     "title": "B站跨年有鬼畜：蓝蓝路、王司徒和葛叔是如何成为一代青年人的狂欢暗语的",
     "url": "https://www.jiemian.com/article/5488278.html",
@@ -226,9 +215,9 @@
     "publisher": "人民政协网转载新华网／中国经济网",
     "source_type": "secondary",
     "access_level": "full",
-    "checked_at": "2026-10-23",
-    "supports": "2014年《暴走大事件》的虚构质检员张全蛋；富土康不是真实工厂名。",
-    "limitations": "B站具体首发/转载时间未补；不采纳段子中的产品质量断言。"
+    "checked_at": "2026-12-08",
+    "supports": "人民政协网2014年10月30日刊载的报道把“张全蛋”置于《暴走大事件》的虚构质检员情境，明确“富土康”是虚拟工厂，并记录“富土康质检小王子”的称呼与夹杂英语的表演。",
+    "limitations": "这是节目在2014年的同期传播报道；文中的表演、评论与产品调侃不作企业用工或质量事实。"
   },
   {
     "id": "early-src-jiangnan",
@@ -776,31 +765,20 @@
     "publisher": "J-CAST新闻",
     "source_type": "secondary",
     "access_level": "full",
-    "checked_at": "2026-10-23",
-    "supports": "2009年同期报道：自2008年初开始，官网热血应援视频被改成MAD；含本人回应线索。",
-    "limitations": "仅说明日本传播，不证明B站首传日期；本人欣赏部分二创不等于普遍授权。"
+    "checked_at": "2026-12-08",
+    "supports": "J-CAST于2009年10月26日报道，松冈修造官网上由本人出镜的应援视频被用来制作MAD，并把走红追溯到2008年初；文章也转述了他对网上部分二创的回应。",
+    "limitations": "2008年初是报道所述的流行阶段，不是第一条视频或应援素材制作时间；关于部分作品的回应不是对外转授。"
   },
   {
     "id": "early-src-shuzo-bili",
-    "title": "【松岡修造】 BELIEVE!!",
+    "title": "〖松岡修造〗 BELIEVE!!",
     "url": "https://www.bilibili.com/video/BV1cx411F7bM/",
     "publisher": "哔哩哔哩搬运投稿页",
     "source_type": "primary",
     "access_level": "metadata",
-    "checked_at": "2026-10-23",
-    "supports": "可见简介含2012、导师称呼、音MAD搬运说明和niconico编号sm18096975。",
-    "limitations": "登记读取结果为 HTTP 412，仅核搜索元数据；未播放或检查当前视频状态。"
-  },
-  {
-    "id": "early-src-shuzo-community",
-    "title": "东方――还有无尽的宝藏等待发掘和保护（前）",
-    "url": "https://www.bilibili.com/read/cv4523969/",
-    "publisher": "B站用户专栏",
-    "source_type": "community",
-    "access_level": "snippet",
-    "checked_at": "2026-10-23",
-    "supports": "松冈修造、东方热血汉和早期B站音MAD传播的回顾说明。",
-    "limitations": "社区回顾，不能将其形容性评判或唯一最早说法当结论。"
+    "checked_at": "2026-12-08",
+    "supports": "B站稿件BV1cx411F7bM的索引显示2012年6月15日22时21分投稿；现简介写搬运自述、Niconico编号sm18096975和“导师”。",
+    "limitations": "只采索引的题名、投稿时间和现简介；稿件时间不用于确定日方原稿时间，也不把上传者等同该MAD原作者。"
   },
   {
     "id": "early-src-marisa-song",
@@ -2536,31 +2514,31 @@
     "publisher": "音声MAD wiki",
     "source_type": "community",
     "access_level": "full",
-    "checked_at": "2026-10-23",
-    "supports": "必須アモト酸、エア本、创价MAD的素材范围；特别指出エア本MAD与创价MAD不完全等同，素材含无宗教关联者。",
-    "limitations": "社区分类而非宗教团体声明；不从被二创推出任何人的真实宗教归属，不把政治宗教评价当事实。"
+    "checked_at": "2026-12-08",
+    "supports": "音声MAD wiki把“必須アモト酸”列作标签，并明确エア本MAD不等同于创价MAD，相关素材范围包括无创价关系者。",
+    "limitations": "这套分类属于社区记述，不是宗教组织声明，也不能用来认定音MAD所涉人物的宗教归属。"
   },
   {
     "id": "extra-src-amot-bili-guide",
-    "title": "创价学会文化大科普【久本投稿祭21】",
+    "title": "创价学会文化大科普〖久本投稿祭'21〗",
     "url": "https://www.bilibili.com/opus/597604610023808368",
     "publisher": "B站用户专栏",
     "source_type": "community",
-    "access_level": "snippet",
-    "checked_at": "2026-10-23",
-    "supports": "久本雅美素材、2007年末日本MAD传播的社区回顾，以及必須アモト酸的称谓解释。",
-    "limitations": "不采用文中对群体的贬斥、阴谋推测或“公认第一个”等未复核结论；早期B站首传待补。"
+    "access_level": "full",
+    "checked_at": "2026-12-08",
+    "supports": "B站专栏现正文有“エア本与必須アモト酸”一节，将后者作为视频圈的日语称呼来解释；页面标2024年7月30日编辑。",
+    "limitations": "题名中的“投稿祭'21”指文章所对应的活动，现文释义和2024年编辑标记分别登记。"
   },
   {
     "id": "extra-src-amot-bili-video",
-    "title": "新化学物質『必須アモト酸』【久本雅美】",
+    "title": "新化学物質『必須アモト酸』〖久本雅美〗",
     "url": "https://www.bilibili.com/video/BV1Sv411L74W/",
     "publisher": "哔哩哔哩转载投稿页",
     "source_type": "primary",
     "access_level": "metadata",
-    "checked_at": "2026-10-23",
-    "supports": "站内投稿简介指向niconico编号sm2295042，并说明用语来源线索。",
-    "limitations": "登记读取范围仅为元数据；未打开原niconico作品或独立确认最早命名者。"
+    "checked_at": "2026-12-04",
+    "supports": "B站BV1Sv411L74W稿件页标2021年4月29日投稿，现标题含“必須アモト酸”，简介给出Niconico编号sm2295042并将它指为词源。",
+    "limitations": "这里仅确认上传方的现题、简介和稿件时间；不能据引用编号判定日方原稿年代、词语首用、原片画面或转载授权。"
   },
   {
     "id": "extra-src-sina-lpl",
@@ -3185,8 +3163,8 @@
     "publisher": "手谈姬／新浪",
     "source_type": "secondary",
     "access_level": "full",
-    "checked_at": "2026-12-04",
-    "supports": "2020年12月10日手谈姬的新浪刊文复述葛平自我介绍、讲到小朋友想学配音的录像内容，并报道葛平12月8日入驻B站后鼓励继续创作。",
+    "checked_at": "2026-12-08",
+    "supports": "2020年12月10日手谈姬的新浪刊文复述葛平自我介绍、讲到小朋友想学配音的录像内容，并报道葛平12月8日入驻B站后鼓励继续创作。 同一段转述还写出故事里的名字“吴克”。",
     "limitations": "文章所述2002年发布未与原节目或上传日志核对；鼓励创作不等于转授肖像、声音、原录像或他人二创的使用权。"
   },
   {
@@ -6455,5 +6433,159 @@
     "checked_at": "2026-12-04",
     "supports": "标注2019年7月29日的B站专栏现正文第12条用“我有特别的朗诵技巧”介绍其在游戏剧情中的借用，并把它联系到朗诵表演后的说明。",
     "limitations": "只确认作者现有正文和所作归因；不把专栏当成游戏官方台词校对、朗诵原声转录或B站首用。"
+  },
+  {
+    "id": "early-src-shuzo-nico-ranking-2008",
+    "title": "月刊音MADランキング＃05 〖2008年9月〗",
+    "url": "https://w.atwiki.jp/onseimad/pages/124.html",
+    "publisher": "音声MAD wiki",
+    "source_type": "community",
+    "access_level": "metadata",
+    "checked_at": "2026-12-08",
+    "supports": "2008年9月音MAD月榜列出《Hot knows... 〖松岡修造×God knows...〗》编号sm4660488及9月18日5时18分22秒的投稿记录；榜单现页标同年10月12日更新。",
+    "limitations": "榜单中的日期不是当时所有作品的最早时间，也不据标题和排行确认原音、创作者或所有音轨。"
+  },
+  {
+    "id": "early-src-shuzo-sarashi-6",
+    "title": "第6回音MAD晒しイベント",
+    "url": "https://otomad-sarashi.com/6th",
+    "publisher": "音MAD晒しイベント活动归档",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-08",
+    "supports": "活动归档的2009年1月4日两条目，题名分别含“ポジティブ1969”“修造楽団”，均列有“東方熱血漢”标签；题名或相邻标签标出对应东方音乐或游戏。",
+    "limitations": "归档支持现有作品分类及投稿日，不证明标签写入当日、分类名首创、音乐实际混入位置或授权。"
+  },
+  {
+    "id": "early-src-shuzo-bili-essay-2018",
+    "title": "002〖音mad素材科普〗松冈修造（导师）",
+    "url": "https://www.bilibili.com/opus/136206564148176903",
+    "publisher": "哔哩哔哩专栏",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-08",
+    "supports": "标注2018年7月3日的B站专栏用“导师”指松冈修造，在现正文区分其现实中的应援活动和网络二创形象。",
+    "limitations": "只确认作者正文的称呼和区分；不采作者关于首个作品、播放排行、未查证人物关系或版权的说法。"
+  },
+  {
+    "id": "early-src-wuke-vocawiki",
+    "title": "葛平",
+    "url": "https://ivocaloid.com/wiki/jinriki_vocaloid_geping.html",
+    "publisher": "VocaWIKI",
+    "source_type": "community",
+    "access_level": "full",
+    "checked_at": "2026-12-08",
+    "supports": "VocaWIKI的“葛平音源素材”章节转录葛平自我介绍，其中一段讲述学配音的故事并出现“吴克”一名；现页显示最后更改于2013年5月5日16时23分。",
+    "limitations": "这是社区文本与整页末次修改时间，不是该句写入日期、原录像发布日期或身份资料。"
+  },
+  {
+    "id": "early-src-wuke-bbji",
+    "title": "“鬼畜之王”葛平终将抵达他忠诚的B站",
+    "url": "https://www.sohu.com/a/437313962_120052689",
+    "publisher": "BB姬／搜狐",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-08",
+    "supports": "2020年12月9日署名加盐的文章把“吴克”与葛平二创中的光头形象联系起来，并把《我哥是吴克》列为早期B站作品，给出av1013。",
+    "limitations": "作品题名和编号是文章回顾，未据原投稿核对早期上线日期、作者与实际素材。"
+  },
+  {
+    "id": "early-src-wuke-bili-2015",
+    "title": "倒放葛平鬼畜素材原版之吴克",
+    "url": "https://www.bilibili.com/video/BV12s4119789/",
+    "publisher": "哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-04",
+    "supports": "BV12s4119789稿件页标有2015年12月20日20时23分04秒，现题为《倒放葛平鬼畜素材原版之吴克》。",
+    "limitations": "投稿时间只属于这份倒放稿件；“原版”是现标题文字，不是对原片、题名写入时间、声音或弹幕的核定。"
+  },
+  {
+    "id": "early-src-wuke-bili-2021",
+    "title": "〖鬼畜〗我是超威蓝猫!我叫吴克!〖葛炮〗",
+    "url": "https://www.bilibili.com/video/BV1b64y187Ee/",
+    "publisher": "哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-04",
+    "supports": "BV1b64y187Ee稿件页标有2021年10月2日，现题以“我叫吴克”标示鬼畜二创，现简介另列所用原曲。",
+    "limitations": "只采投稿页题名、日期和简介；二创标题不作为原录像逐字对白，曲目署名不作为转载许可。"
+  },
+  {
+    "id": "early-src-zhangquandan-self-2016",
+    "title": "嗯，我就是一个网红",
+    "url": "https://www.bohaishibei.com/post/22571/",
+    "publisher": "张全蛋／博海拾贝",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-08",
+    "supports": "博海拾贝2016年10月9日刊载一篇署名张全蛋的第一人称文章，作者回忆2014年10月第一次以流水线工人人设亮相，并将本人工作与戏中质检员区分。",
+    "limitations": "页上日期属于文章刊载；2014年10月是作者回忆中的演出阶段，不是某一集的已核首播日期。"
+  },
+  {
+    "id": "early-src-zhangquandan-study-2018",
+    "title": "缝合者寓言与糗图景：电子游戏《找你妹》的角色政治",
+    "url": "https://www.cul-studies.com/Uploads/image/20190319/20190319214801_78518.pdf#page=14",
+    "publisher": "孙静／《热风学术》",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-08",
+    "supports": "2018年夏季刊文章前言将《暴走大事件第三季》的“流水线专题”作为仿纪实喜剧分析；PDF第14页（印刷第14页）注1所列出处是2014年优酷《暴走大事件第三季第16集》。",
+    "limitations": "论文回溯角色表演与参考稿件，不作节目精确首播、首次露脸或企业生产的原始记录。"
+  },
+  {
+    "id": "early-src-zhangquandan-bili-2015",
+    "title": "〖万恶之源〗2007-2016鬼畜全明星的原版合集〖噶到123P〗",
+    "url": "https://www.bilibili.com/list/ml76376936?bvid=BV1Gx411A7ei&oid=1957774",
+    "publisher": "哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-04",
+    "supports": "BV1Gx411A7ei合集页标投稿于2015年2月4日14时09分03秒，现有分集列表列出“张全蛋”。",
+    "limitations": "投稿时间属于整个合集；现存分集表可后续改动，不据它确定该分集添加日、原节目来源或原片授权。"
+  },
+  {
+    "id": "early-src-zhangquandan-bili-anniv-2021",
+    "title": "拒绝私藏！敖厂长、宝剑嫂、张全蛋等UP主的B站成长故事大放送！",
+    "url": "https://www.bilibili.com/video/BV1qb4y1C7SQ/",
+    "publisher": "哔哩哔哩UP主服务中心",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-04",
+    "supports": "哔哩哔哩UP主服务中心标于2021年6月24日的稿件，现题及简介把“张全蛋”列入十二周年故事会的UP主名单。",
+    "limitations": "只采该稿件的标题、简介和页面时间；平台活动名单不是2014年首发记录，也不证明直播实际发言或着装。"
+  },
+  {
+    "id": "extra-src-amot-forum-2008",
+    "title": "〖エア本〗久本・創価MAD　part12〖頭がパーン〗",
+    "url": "https://mimizun.com/log/2ch/streaming/1217025641/",
+    "publisher": "2ちゃんねる旧帖／みみずん检索存档",
+    "source_type": "community",
+    "access_level": "full",
+    "checked_at": "2026-12-08",
+    "supports": "2ちゃんねる旧讨论串存档第864楼标2008年7月29日22时20分21秒，把“必須アモト酸”列为视频检索标签；第988楼还转列下一讨论串题名。",
+    "limitations": "楼层时刻是存档所示回帖时间；不据同页其他发言推定写入Niconico标签的时刻、命名者或任何人身份。"
+  },
+  {
+    "id": "extra-src-amot-nicoten-2008",
+    "title": "必須アモト酸",
+    "url": "https://w.atwiki.jp/nicoten/pages/353.html",
+    "publisher": "ニコニコ動画用語辞典（旧ページ）",
+    "source_type": "community",
+    "access_level": "full",
+    "checked_at": "2026-12-08",
+    "supports": "旧版社区辞典词条把“必須アモト酸”解释为关联エア本视频的标签，例列sm3860523，现页标末次更新于2008年9月30日21时33分。",
+    "limitations": "这是词条末次更新标记；戏仿用语不是真实化学信息，词条不能定位标签最早添加时间。"
+  },
+  {
+    "id": "extra-src-amot-kimu-2016",
+    "title": "「頭がパーン」、エア本さん、必須アモト酸とは何か？",
+    "url": "https://kimu3.net/20160910/5050",
+    "publisher": "文脈をつなぐ",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-08",
+    "supports": "页面标注2016年9月10日及2018年1月8日。“頭がパーンとは？”一节回顾一件MAD标作2007年11月30日投稿；另段将“必須アモト酸”的读音联系到“ひさもとさん”。",
+    "limitations": "2007年日期属于文中的前身作品回顾；用语的历史用例另见2008年论坛，未定位标签首次写入时间。"
   }
 ]

@@ -3359,7 +3359,11 @@ class GepingEvidenceTests(unittest.TestCase):
             with self.subTest(source_id=sid):
                 source = self.sources[sid]
                 self.assertEqual((source["url"], source["access_level"]), (url, level))
-                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                if sid == "early-src-geping-2020":
+                    self.assertIn(supports, source["supports"])
+                    self.assertEqual(source["limitations"], limits)
+                else:
+                    self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
                 self.assertEqual(self.refs[sid]["claims"], claims)
 
     def test_bilibili_author_current_writing_is_scoped_platform_usage(self):
@@ -3401,13 +3405,13 @@ class GepingEvidenceTests(unittest.TestCase):
         rights = json.loads((ROOT/"references"/"rights.json").read_text(encoding="utf-8"))["sources"]
         for sid, consumers in {
             "early-src-geping-source": {"early-geping"},
-            "early-src-geping-column": {"early-wuke"},
+            "early-src-geping-2020": {"early-geping", "early-wuke"},
         }.items():
             with self.subTest(source_id=sid):
                 self.assertIn(sid, self.sources)
                 self.assertEqual({e["id"] for e in self.entries if any(r["source_id"] == sid for r in e["evidence"])},
                                  consumers)
-        for sid in ({"early-src-geping-column"} | set(self.refs)):
+        for sid in self.refs:
             with self.subTest(source_id=sid):
                 registered = [right for right in rights if right["source_id"] == sid]
                 self.assertEqual(len(registered), 1)
@@ -3968,3 +3972,295 @@ class RecitationEvidenceTests(unittest.TestCase):
                 self.assertEqual(len(registered), 1)
                 self.assertFalse(registered[0]["relicensed_by_project"])
                 self.assertFalse(registered[0]["bundled_full_work"])
+
+class ShuzoEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(item for item in cls.entries if item["id"] == "early-shuzo")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_japanese_early_reports_posts_and_genre_tags_are_distinct(self):
+        saved = (
+            ("early-src-shuzo-report", "https://www.j-cast.com/2009/10/26052562.html?p=all", "full",
+             "J-CAST于2009年10月26日报道，松冈修造官网上由本人出镜的应援视频被用来制作MAD，并把走红追溯到2008年初；文章也转述了他对网上部分二创的回应。",
+             "2008年初是报道所述的流行阶段，不是第一条视频或应援素材制作时间；关于部分作品的回应不是对外转授。", ["date","origin","meaning"]),
+            ("early-src-shuzo-nico-ranking-2008", "https://w.atwiki.jp/onseimad/pages/124.html", "metadata",
+             "2008年9月音MAD月榜列出《Hot knows... 〖松岡修造×God knows...〗》编号sm4660488及9月18日5时18分22秒的投稿记录；榜单现页标同年10月12日更新。",
+             "榜单中的日期不是当时所有作品的最早时间，也不据标题和排行确认原音、创作者或所有音轨。", ["origin"]),
+            ("early-src-shuzo-sarashi-6", "https://otomad-sarashi.com/6th", "full",
+             "活动归档的2009年1月4日两条目，题名分别含“ポジティブ1969”“修造楽団”，均列有“東方熱血漢”标签；题名或相邻标签标出对应东方音乐或游戏。",
+             "归档支持现有作品分类及投稿日，不证明标签写入当日、分类名首创、音乐实际混入位置或授权。", ["origin","meaning"]),
+        )
+        for sid, url, level, supports, limits, claims in saved:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, level))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual(self.refs[sid]["claims"], claims)
+
+    def test_repost_metadata_and_authored_honorific_are_distinct(self):
+        saved = (
+            ("early-src-shuzo-bili", "https://www.bilibili.com/video/BV1cx411F7bM/", "metadata",
+             "B站稿件BV1cx411F7bM的索引显示2012年6月15日22时21分投稿；现简介写搬运自述、Niconico编号sm18096975和“导师”。",
+             "只采索引的题名、投稿时间和现简介；稿件时间不用于确定日方原稿时间，也不把上传者等同该MAD原作者。", ["platform_usage"]),
+            ("early-src-shuzo-bili-essay-2018", "https://www.bilibili.com/opus/136206564148176903", "full",
+             "标注2018年7月3日的B站专栏用“导师”指松冈修造，在现正文区分其现实中的应援活动和网络二创形象。",
+             "只确认作者正文的称呼和区分；不采作者关于首个作品、播放排行、未查证人物关系或版权的说法。", ["platform_usage","meaning"]),
+        )
+        for sid, url, level, supports, limits, claims in saved:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, level))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual(self.refs[sid]["claims"], claims)
+
+    def test_2008_is_nico_diffusion_not_first_bilibili_or_first_speech(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"].split("。"), [
+            "2009年J-CAST报道记其官网应援视频的观众剪辑在2008年初开始受到关注",
+            "2008年9月音MAD月榜记有《Hot knows...》，日方2009年的活动归档也把结合东方音乐的作品列入“東方熱血漢”",
+            "B站索引标注《BELIEVE!!》于2012年6月15日投稿，现简介为搬运自述并列出Niconico编号",
+            "页面标注2018年7月3日的B站专栏现文用“导师”称呼松冈修造，区分真人应援和二创形象",
+            "",
+        ])
+        self.assertEqual(self.entry["notes"], "2008年对应日方媒体所述的早期传播年份和该年月榜所记作品，不是原讲话首发。具体搬运稿的投稿时间来自索引；这类作品进入B站的最早路径、原应援视频与逐条混剪分工仍待考。")
+        self.assertEqual(self.entry["aliases"], ["松岡修造", "修造导师"])
+        self.assertEqual({sid for sid, ref in self.refs.items() if "date" in ref["claims"]},
+                         {"early-src-shuzo-report"})
+        result = matrix()
+        self.assertFalse(any("early-shuzo" in cell["date_supported_entry_ids"] for cell in result["cells"]))
+        queue = next(item for item in result["research_queue"] if item["entry_id"] == "early-shuzo")
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("early-shuzo", "partial", [], "unknown"))
+
+    def test_old_exclusive_snippet_and_rights_are_retired_without_copying_assets(self):
+        retired = "early-src-shuzo-community"
+        self.assertNotIn(retired, self.sources)
+        self.assertFalse(any(any(r["source_id"] == retired for r in e["evidence"]) for e in self.entries))
+        rights = json.loads((ROOT/"references"/"rights.json").read_text(encoding="utf-8"))["sources"]
+        self.assertNotIn(retired, {r["source_id"] for r in rights})
+        for source_id in self.refs:
+            with self.subTest(source_id=source_id):
+                registered = [r for r in rights if r["source_id"] == source_id]
+                self.assertEqual(len(registered), 1)
+                self.assertFalse(registered[0]["relicensed_by_project"])
+                self.assertFalse(registered[0]["bundled_full_work"])
+
+class WukeEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(item for item in cls.entries if item["id"] == "early-wuke")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_transcription_retrospective_and_post_metadata_keep_exact_source_scope(self):
+        rows = (
+            ("early-src-wuke-vocawiki", "https://ivocaloid.com/wiki/jinriki_vocaloid_geping.html", "full",
+             "VocaWIKI的“葛平音源素材”章节转录葛平自我介绍，其中一段讲述学配音的故事并出现“吴克”一名；现页显示最后更改于2013年5月5日16时23分。",
+             "这是社区文本与整页末次修改时间，不是该句写入日期、原录像发布日期或身份资料。", ["origin"]),
+            ("early-src-wuke-bbji", "https://www.sohu.com/a/437313962_120052689", "full",
+             "2020年12月9日署名加盐的文章把“吴克”与葛平二创中的光头形象联系起来，并把《我哥是吴克》列为早期B站作品，给出av1013。",
+             "作品题名和编号是文章回顾，未据原投稿核对早期上线日期、作者与实际素材。", ["origin","meaning"]),
+            ("early-src-wuke-bili-2015", "https://www.bilibili.com/video/BV12s4119789/", "metadata",
+             "BV12s4119789稿件页标有2015年12月20日20时23分04秒，现题为《倒放葛平鬼畜素材原版之吴克》。",
+             "投稿时间只属于这份倒放稿件；“原版”是现标题文字，不是对原片、题名写入时间、声音或弹幕的核定。", ["platform_usage"]),
+            ("early-src-wuke-bili-2021", "https://www.bilibili.com/video/BV1b64y187Ee/", "metadata",
+             "BV1b64y187Ee稿件页标有2021年10月2日，现题以“我叫吴克”标示鬼畜二创，现简介另列所用原曲。",
+             "只采投稿页题名、日期和简介；二创标题不作为原录像逐字对白，曲目署名不作为转载许可。", ["platform_usage"]),
+        )
+        self.assertEqual(set(self.refs), {r[0] for r in rows} | {"early-src-geping-2020"})
+        for sid, url, level, supports, limits, claims in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, level))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual(self.refs[sid]["claims"], claims)
+        shared = self.sources["early-src-geping-2020"]
+        self.assertEqual(shared["access_level"], "full")
+        self.assertIn("同一段转述还写出故事里的名字“吴克”。", shared["supports"])
+        self.assertEqual(self.refs[shared["id"]]["claims"], ["origin"])
+        self.assertEqual(self.refs[shared["id"]]["note"],
+                         "手谈姬转述，葛平的自我介绍在讲述学配音的经历时提到“吴克”；这是对录像的后见报道。")
+
+    def test_origin_named_persona_and_current_post_metadata_are_not_interchangeable(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"].split("。"), [
+            "VocaWIKI的葛平资料页标注末次修改于2013年5月5日，其中转录的自我介绍提到“吴克”",
+            "手谈姬报道也把该名字归于葛平讲述学配音的故事",
+            "2020年BB姬把《我哥是吴克》列入B站早期二创，稿号来自回顾",
+            "B站分别标于2015年和2021年的两份投稿，其现标题以“吴克”标示倒放素材和鬼畜作品",
+            "",
+        ])
+        self.assertEqual(self.entry["meaning"], "葛平讲述学配音故事时提到的名字。葛平鬼畜中的“吴克”也成了网友用于联想光头形象的称呼。")
+        self.assertEqual(self.entry["notes"], "现存社区转录与新闻回顾保存了故事、用语和部分作品线索；原录像首发时间、B站早期原稿及称呼第一次引申的时间仍待考。站内两份稿件的发布日期与现行题名分开。")
+        self.assertEqual(self.entry["aliases"], ["光头吴克", "小光头"])
+        self.assertEqual(self.entry["relations"], ["early-geping"])
+
+    def test_metadata_does_not_satisfy_full_bilibili_usage_or_an_origin_date(self):
+        result = matrix()
+        self.assertFalse(any("early-wuke" in cell["date_supported_entry_ids"] for cell in result["cells"]))
+        queue = next(item for item in result["research_queue"] if item["entry_id"] == "early-wuke")
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("early-wuke", "partial", ["platform_usage"], "unknown"))
+
+    def test_shared_source_and_rights_follow_the_remaining_consumer(self):
+        old = "early-src-geping-column"
+        users = {e["id"] for e in self.entries if any(r["source_id"] == old for r in e["evidence"])}
+        self.assertTrue(users <= {"early-geping"})
+        rights = json.loads((ROOT/"references"/"rights.json").read_text(encoding="utf-8"))["sources"]
+        self.assertEqual(old in self.sources, bool(users))
+        self.assertEqual(any(r["source_id"] == old for r in rights), bool(users))
+        ids = set(self.refs) | ({old} if users else set())
+        for source_id in ids:
+            with self.subTest(source_id=source_id):
+                self.assertIn(source_id, self.sources)
+                registered = [r for r in rights if r["source_id"] == source_id]
+                self.assertEqual(len(registered), 1)
+                self.assertFalse(registered[0]["relicensed_by_project"])
+                self.assertFalse(registered[0]["bundled_full_work"])
+
+class ZhangQuandanEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(item for item in cls.entries if item["id"] == "early-zhang-quandan")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_reprint_memory_study_and_bilibili_records_keep_their_evidence_scope(self):
+        rows = (
+            ("early-src-zhangquandan", "https://www.rmzxw.com.cn/c/2014-10-30/400057.shtml?n2m=1", "full",
+             "人民政协网2014年10月30日刊载的报道把“张全蛋”置于《暴走大事件》的虚构质检员情境，明确“富土康”是虚拟工厂，并记录“富土康质检小王子”的称呼与夹杂英语的表演。",
+             "这是节目在2014年的同期传播报道；文中的表演、评论与产品调侃不作企业用工或质量事实。", ["meaning","origin"]),
+            ("early-src-zhangquandan-self-2016", "https://www.bohaishibei.com/post/22571/", "full",
+             "博海拾贝2016年10月9日刊载一篇署名张全蛋的第一人称文章，作者回忆2014年10月第一次以流水线工人人设亮相，并将本人工作与戏中质检员区分。",
+             "页上日期属于文章刊载；2014年10月是作者回忆中的演出阶段，不是某一集的已核首播日期。", ["origin","meaning","date"]),
+            ("early-src-zhangquandan-study-2018", "https://www.cul-studies.com/Uploads/image/20190319/20190319214801_78518.pdf#page=14", "full",
+             "2018年夏季刊文章前言将《暴走大事件第三季》的“流水线专题”作为仿纪实喜剧分析；PDF第14页（印刷第14页）注1所列出处是2014年优酷《暴走大事件第三季第16集》。",
+             "论文回溯角色表演与参考稿件，不作节目精确首播、首次露脸或企业生产的原始记录。", ["origin","meaning"]),
+            ("early-src-zhangquandan-bili-2015", "https://www.bilibili.com/list/ml76376936?bvid=BV1Gx411A7ei&oid=1957774", "metadata",
+             "BV1Gx411A7ei合集页标投稿于2015年2月4日14时09分03秒，现有分集列表列出“张全蛋”。",
+             "投稿时间属于整个合集；现存分集表可后续改动，不据它确定该分集添加日、原节目来源或原片授权。", ["platform_usage"]),
+            ("early-src-zhangquandan-bili-anniv-2021", "https://www.bilibili.com/video/BV1qb4y1C7SQ/", "metadata",
+             "哔哩哔哩UP主服务中心标于2021年6月24日的稿件，现题及简介把“张全蛋”列入十二周年故事会的UP主名单。",
+             "只采该稿件的标题、简介和页面时间；平台活动名单不是2014年首发记录，也不证明直播实际发言或着装。", ["platform_usage"]),
+        )
+        self.assertEqual(set(self.refs), {r[0] for r in rows})
+        for sid, url, access, supports, limits, claims in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, access))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual(self.refs[sid]["claims"], claims)
+
+    def test_2014_dates_the_recalled_character_debut_and_not_an_exact_premiere(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         ("2014", "year", "uncertain"))
+        self.assertEqual(origin["summary"].split("。"), [
+            "人民政协网2014年10月30日的转载已介绍“富土康质检小王子”，并说明质检员和工厂为节目设定",
+            "署名张全蛋的2016年文章回忆，自己于2014年10月第一次以流水线工人人设亮相",
+            "2018年孙静的文章将“流水线专题”定位到2014年优酷版《暴走大事件第三季第16集》",
+            "B站投稿时间标为2015年2月4日的合集现有“张全蛋”分集，2021年B站十二周年的官方故事会稿件也使用这一名字",
+            "",
+        ])
+        self.assertEqual(self.entry["meaning"], "《暴走大事件》虚构的“富土康”流水线质检员角色。用方言口音和夹杂英语的表演做消费与生产题材的喜剧吐槽，也被称为“质检小王子”。")
+        self.assertEqual(self.entry["notes"], "起源年份对应表演者所回忆的角色亮相，2014年10月已有同期报道记录其传播。原节目精确首播及B站早期独立投稿时间仍待考，合集分集表不能反推角色条目的添加时间。节目中的测试与企业说法属于表演。")
+        self.assertEqual(self.entry["aliases"], ["富土康质检员", "质检小王子"])
+        self.assertEqual({sid for sid, ref in self.refs.items() if "date" in ref["claims"]},
+                         {"early-src-zhangquandan-self-2016"})
+
+    def test_metadata_cannot_become_full_early_platform_or_exact_date(self):
+        result = matrix()
+        linked = [c for c in result["cells"] if "early-zhang-quandan" in c["date_supported_entry_ids"]]
+        self.assertEqual([(c["year"], c["category"]) for c in linked], [(2014, "guichu")])
+        queue = next(item for item in result["research_queue"] if item["entry_id"] == "early-zhang-quandan")
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("early-zhang-quandan", "partial", ["platform_usage"], "year"))
+
+    def test_link_only_sources_keep_the_fictional_role_and_rights(self):
+        rights = json.loads((ROOT/"references"/"rights.json").read_text(encoding="utf-8"))["sources"]
+        for sid in self.refs:
+            with self.subTest(source_id=sid):
+                matches = [r for r in rights if r["source_id"] == sid]
+                self.assertEqual(len(matches), 1)
+                self.assertFalse(matches[0]["relicensed_by_project"])
+                self.assertFalse(matches[0]["bundled_full_work"])
+        self.assertIn("企业事实误归因", self.entry["sensitivity"])
+
+class AmotEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(item for item in cls.entries if item["id"] == "extra-amot")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_source_contexts_separate_term_and_derivative_dates(self):
+        rows = (
+            ("extra-src-amot-forum-2008", "https://mimizun.com/log/2ch/streaming/1217025641/", "full",
+             "2ちゃんねる旧讨论串存档第864楼标2008年7月29日22时20分21秒，把“必須アモト酸”列为视频检索标签；第988楼还转列下一讨论串题名。",
+             "楼层时刻是存档所示回帖时间；不据同页其他发言推定写入Niconico标签的时刻、命名者或任何人身份。", ["origin"]),
+            ("extra-src-amot-nicoten-2008", "https://w.atwiki.jp/nicoten/pages/353.html", "full",
+             "旧版社区辞典词条把“必須アモト酸”解释为关联エア本视频的标签，例列sm3860523，现页标末次更新于2008年9月30日21时33分。",
+             "这是词条末次更新标记；戏仿用语不是真实化学信息，词条不能定位标签最早添加时间。", ["meaning","origin"]),
+            ("extra-src-amot-kimu-2016", "https://kimu3.net/20160910/5050", "full",
+             "页面标注2016年9月10日及2018年1月8日。“頭がパーンとは？”一节回顾一件MAD标作2007年11月30日投稿；另段将“必須アモト酸”的读音联系到“ひさもとさん”。",
+             "2007年日期属于文中的前身作品回顾；用语的历史用例另见2008年论坛，未定位标签首次写入时间。", ["meaning","origin"]),
+            ("extra-src-amot-wiki", "https://w.atwiki.jp/onseimad/pages/303.html", "full",
+             "音声MAD wiki把“必須アモト酸”列作标签，并明确エア本MAD不等同于创价MAD，相关素材范围包括无创价关系者。",
+             "这套分类属于社区记述，不是宗教组织声明，也不能用来认定音MAD所涉人物的宗教归属。", ["meaning"]),
+            ("extra-src-amot-bili-guide", "https://www.bilibili.com/opus/597604610023808368", "full",
+             "B站专栏现正文有“エア本与必須アモト酸”一节，将后者作为视频圈的日语称呼来解释；页面标2024年7月30日编辑。",
+             "题名中的“投稿祭'21”指文章所对应的活动，现文释义和2024年编辑标记分别登记。", ["meaning","platform_usage"]),
+            ("extra-src-amot-bili-video", "https://www.bilibili.com/video/BV1Sv411L74W/", "metadata",
+             "B站BV1Sv411L74W稿件页标2021年4月29日投稿，现标题含“必須アモト酸”，简介给出Niconico编号sm2295042并将它指为词源。",
+             "这里仅确认上传方的现题、简介和稿件时间；不能据引用编号判定日方原稿年代、词语首用、原片画面或转载授权。", ["platform_usage"]),
+        )
+        self.assertEqual(set(self.refs), {r[0] for r in rows})
+        for sid, url, access, supports, limits, claims in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, access))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual(self.refs[sid]["claims"], claims)
+
+    def test_earlier_japanese_use_does_not_set_an_origin_date(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"].split("。"), [
+            "2016年日文文章在解说前身作品时将其中一件MAD的投稿时间记为2007年11月30日",
+            "2008年7月29日的日语论坛回帖已经把完整的“必須アモト酸”列为检索标签，同年9月标记更新的旧社区辞典也作标签解释",
+            "B站标于2021年4月29日的投稿现简介指向日本稿号sm2295042，站内专栏现文也直接使用该词，页面另标2024年7月30日编辑",
+            "",
+        ])
+        self.assertEqual(self.entry["meaning"], "日本音MAD社群对一类使用久本雅美相关影像及衍生素材的作品标签。词形戏仿“必須アミノ酸”，读音也与日语称呼“ひさもとさん”相近。“エア本”和“创价MAD”有重合的素材范围，不完全同义。")
+        self.assertEqual(self.entry["notes"], "2007年是文章所称前身作品的投稿日期，2008年论坛正文记录了标签用例；B站稿件的编号引用和专栏编辑时间另记。日本首作与定名时间、B站首传仍待考；音MAD标签不能用来认定现实人物的宗教归属。")
+        self.assertEqual(self.entry["tags"], ["头破七分", "创价MAD", "创价学会鬼畜", "久本雅美鬼畜", "エア本"])
+        self.assertFalse(any("date" in r["claims"] for r in self.refs.values()))
+        result = matrix()
+        self.assertFalse(any("extra-amot" in c["date_supported_entry_ids"] for c in result["cells"]))
+        queue = next(item for item in result["research_queue"] if item["entry_id"] == "extra-amot")
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("extra-amot", "partial", [], "unknown"))
+
+    def test_only_authored_column_counts_as_full_platform_text(self):
+        actual = {s for s, r in self.refs.items()
+                  if "platform_usage" in r["claims"] and self.sources[s]["access_level"] == "full"}
+        self.assertEqual(actual, {"extra-src-amot-bili-guide"})
+        rights = json.loads((ROOT/"references"/"rights.json").read_text(encoding="utf-8"))["sources"]
+        for sid in self.refs:
+            with self.subTest(source_id=sid):
+                matches = [r for r in rights if r["source_id"] == sid]
+                self.assertEqual(len(matches), 1)
+                self.assertFalse(matches[0]["relicensed_by_project"])
+                self.assertFalse(matches[0]["bundled_full_work"])
+        self.assertEqual(self.entry["sensitivity"], ["宗教语境", "真人素材再归因", "群体污名化"])
