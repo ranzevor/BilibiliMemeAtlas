@@ -2967,3 +2967,615 @@ class EquipmentOKEvidenceTests(unittest.TestCase):
                 self.assertEqual(self.sources[source_id]["access_level"], "full")
                 self.assertEqual(rights[source_id]["project_use"], "source-metadata-and-project-authored-claim-support")
                 self.assertFalse(rights[source_id]["bundled_full_work"] or rights[source_id]["relicensed_by_project"])
+
+class AreYouOKEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+        entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(item for item in entries if item["id"] == "early-are-you-ok")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_launch_and_original_speech_reporting_precede_the_remix(self):
+        with self.subTest(source_id="early-src-areyouok-indian-express-2015"):
+            source_id = "early-src-areyouok-indian-express-2015"
+            self.assertEqual(self.sources[source_id]["url"], "https://indianexpress.com/article/technology/mobile-tabs/live-xiaomis-mi-4i-is-all-set-to-launch-in-delhis-siri-fort/")
+            self.assertEqual(self.sources[source_id]["supports"],
+                             "2015年4月23日首刊的现场记录记载小米在新德里举行Mi 4i发布会，现场有雷军和雨果·巴拉。")
+            self.assertEqual(self.sources[source_id]["limitations"],
+                             "4月23日是新德里活动日期；页面之后有更新。把发布会本身和月底B站混剪分开，不据现场简报校订逐字发言。")
+            self.assertEqual(self.refs[source_id]["claims"], ["origin"])
+            self.assertEqual(self.sources[source_id]["access_level"], "full")
+        with self.subTest(source_id="early-src-areyouok-ifeng-2015"):
+            source_id = "early-src-areyouok-ifeng-2015"
+            self.assertEqual(self.sources[source_id]["url"], "https://tech.ifeng.com/c/7eWtmr5PkGP")
+            self.assertEqual(self.sources[source_id]["supports"],
+                             "凤凰科技2015年4月27日报道原发布会片段已在网上传播，分别写到开场问候“How are you？”和后来对观众说的“Are you OK？”。")
+            self.assertEqual(self.sources[source_id]["limitations"],
+                             "4月27日是报道日期；报道说的是发布会片段及当事人的回复，不是4月30日的调音作品或官方逐字稿。")
+            self.assertEqual(self.refs[source_id]["claims"], ["meaning","origin"])
+            self.assertEqual(self.sources[source_id]["access_level"], "full")
+
+    def test_interviews_distinguish_source_video_and_new_work(self):
+        with self.subTest(source_id="early-src-areyouok-sina-interview-2015"):
+            source_id = "early-src-areyouok-sina-interview-2015"
+            self.assertEqual(self.sources[source_id]["url"], "https://d.tech.sina.com.cn/contribute/post/detail/i/2015-05-06/pid_8478059.htm?_m=wap")
+            self.assertEqual(self.sources[source_id]["supports"],
+                             "2015年5月6日的文章明确记载Mr.Lemon 4月30日上传到B站；访谈中，作者说在B站发布会实录看到素材，选Lou Bega的《Angelina》对齐发言节奏并调音。")
+            self.assertEqual(self.sources[source_id]["limitations"],
+                             "采访提供作者对素材和制作的说明，非原稿或音轨校验。发布会实录是素材页面，和4月30日的B站音乐改编不是同一稿件。")
+            self.assertEqual(self.refs[source_id]["claims"], ["meaning","origin","date"])
+            self.assertEqual(self.sources[source_id]["access_level"], "full")
+        with self.subTest(source_id="early-src-areyouok"):
+            source_id = "early-src-areyouok"
+            self.assertEqual(self.sources[source_id]["url"], "https://finance.cnr.cn/gs/20150506/t20150506_518477239.shtml")
+            self.assertEqual(self.sources[source_id]["supports"],
+                             "2015年5月6日央广网报道并引述Mr Lemon说法，记载他以雷军印度发布会发言为素材、4月30日将改编上传至网上；作者说创作不是受托宣传。")
+            self.assertEqual(self.sources[source_id]["limitations"],
+                             "报道日期与改编上传日期不同；不把作者说的制作动机、报道所述的转载现象当作可转授的音乐、视频或肖像权许可。")
+            self.assertEqual(self.refs[source_id]["claims"], ["meaning","origin","date"])
+            self.assertEqual(self.sources[source_id]["access_level"], "full")
+
+    def test_original_metadata_and_later_platform_prose_are_distinct(self):
+        with self.subTest(source_id="early-src-areyouok-bili"):
+            source_id = "early-src-areyouok-bili"
+            self.assertEqual(self.sources[source_id]["url"], "https://www.bilibili.com/video/BV1es411D7sW/")
+            self.assertEqual(self.sources[source_id]["supports"],
+                             "既有索引登记显示Mr.Lemon的BV1es411D7sW投稿日期为2015年4月30日，标题使用“跟着雷总摇起来”和“Are you OK”。")
+            self.assertEqual(self.sources[source_id]["limitations"],
+                             "只采既有索引登记的标题和投稿日，不据此核定视频音轨、标题写入时刻或弹幕。")
+            self.assertEqual(self.refs[source_id]["claims"], ["platform_usage","date"])
+            self.assertEqual(self.sources[source_id]["access_level"], "metadata")
+        with self.subTest(source_id="early-src-areyouok-bili-review-2022"):
+            source_id = "early-src-areyouok-bili-review-2022"
+            self.assertEqual(self.sources[source_id]["url"], "https://www.bilibili.com/opus/650669004222889986")
+            self.assertEqual(self.sources[source_id]["supports"],
+                             "标注2022年4月19日的B站专栏正文提到Mr.Lemon的改编，并写出含“跟着雷总摇起来”和“Are you OK”的标题。")
+            self.assertEqual(self.sources[source_id]["limitations"],
+                             "用于核实站内文章正文对作品题名的使用，不用作者文章替代2015年原稿、全站实时数据或官方榜单。")
+            self.assertEqual(self.refs[source_id]["claims"], ["platform_usage"])
+            self.assertEqual(self.sources[source_id]["access_level"], "full")
+
+    def test_bilibili_origin_only_applies_to_specific_remix(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]), ("2015-04-30", "exact", "origin"))
+        self.assertEqual(origin["summary"].split("。"), [
+            "2015年4月23日小米在新德里发布Mi 4i，4月27日凤凰科技已报道雷军在发布会片段中说的“Are you OK”",
+            "Mr.Lemon后来用发言和《Angelina》配成鬼畜；5月6日新浪科技访谈文章与B站投稿索引将这支改编的上传标为4月30日",
+            "2022年B站专栏的现存正文仍以作品题名引用这句短语",
+            "",
+        ])
+        self.assertEqual(self.entry["notes"],
+                         "4月23日是发布会，4月30日是Mr.Lemon改编的上传日；B站起点针对这支改编，不指英语问候本身。作品名与4月30日上传可由索引和采访对照，作品音轨和画面不由这些文字材料核定。")
+        self.assertEqual(self.entry["aliases"], ["RUOK", "雷军Are you OK", "跟着雷总摇起来"])
+        row = next(item for item in matrix()["research_queue"] if item["entry_id"] == "early-are-you-ok")
+        self.assertEqual((row["entry_id"], row["status"], row["missing_full_claims"], row["date_precision"]),
+                         ("early-are-you-ok", "partial", [], "exact"))
+
+    def test_rights_do_not_bundle_original_speech_remix_or_music(self):
+        ledger = json.loads((ROOT / "references" / "rights.json").read_text(encoding="utf-8"))
+        rights = {row["source_id"]: row for row in ledger["sources"]}
+        self.assertEqual(len(self.refs), 6)
+        for source_id in self.refs:
+            with self.subTest(source_id=source_id):
+                self.assertEqual(rights[source_id]["project_use"], "source-metadata-and-project-authored-claim-support")
+                self.assertFalse(rights[source_id]["bundled_full_work"] or rights[source_id]["relicensed_by_project"])
+
+class DaliEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+        entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(item for item in entries if item["id"] == "early-dali")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_first_written_record_differs_from_later_circulation(self):
+        with self.subTest(source_id="early-src-dali-chinanews-2013"):
+            source_id = "early-src-dali-chinanews-2013"
+            self.assertEqual(self.sources[source_id]["url"], "https://www.chinanews.com/fz/2013/12-18/5631840.shtml")
+            self.assertEqual(self.sources[source_id]["supports"],
+                             "2013年12月18日中新网转载的《沈阳晚报》文字问答中，受访者的话包含“大力出奇迹”；文章称采访问答发生于前一日上午。")
+            self.assertEqual(self.sources[source_id]["limitations"],
+                             "12月18日对应可查的报道刊载，不是视频拍摄、首播或该表达最初创作的时间；引语只定位采访中的词形与语境。")
+            self.assertEqual(self.refs[source_id]["claims"], ["meaning","date"])
+            self.assertEqual(self.sources[source_id]["access_level"], "full")
+        with self.subTest(source_id="early-src-dali"):
+            source_id = "early-src-dali"
+            self.assertEqual(self.sources[source_id]["url"], "https://news.enorth.com.cn/system/2014/01/28/011645231.shtml")
+            self.assertEqual(self.sources[source_id]["supports"],
+                             "北方网2014年1月28日转载《沈阳晚报》对“大力哥”的后续采访，回顾同名网络视频在2014年元旦时传播。")
+            self.assertEqual(self.sources[source_id]["limitations"],
+                             "后续采访与此前刊有该短语的文字采访不同；2014年元旦是该报道所述的走红时间，不作原视频首播日或最早站内时间。")
+            self.assertEqual(self.refs[source_id]["claims"], ["date"])
+            self.assertEqual(self.sources[source_id]["access_level"], "full")
+        self.assertEqual({sid for sid, ref in self.refs.items() if "date" in ref["claims"]},
+                         {"early-src-dali-chinanews-2013", "early-src-dali"})
+
+    def test_platform_metadata_does_not_prove_video_content_or_edit_date(self):
+        with self.subTest(source_id="early-src-dali-bili-remix-2018"):
+            source_id = "early-src-dali-bili-remix-2018"
+            self.assertEqual(self.sources[source_id]["url"], "https://www.bilibili.com/video/BV1HW411B7W8/")
+            self.assertEqual(self.sources[source_id]["supports"],
+                             "B站稿件BV1HW411B7W8标注2018年1月3日投稿，现标题直接用“大力出奇迹”，现简介把稿件称为鬼畜并标注素材来自“大力哥”。")
+            self.assertEqual(self.sources[source_id]["limitations"],
+                             "采稿件页的标题与简介，投稿日不证明文字写入或初次站内使用，不能据此辨认剪辑画面、原声或弹幕。")
+            self.assertEqual(self.refs[source_id]["claims"], ["platform_usage"])
+            self.assertEqual(self.sources[source_id]["access_level"], "metadata")
+        with self.subTest(source_id="early-src-dali-bili-repair-2020"):
+            source_id = "early-src-dali-bili-repair-2020"
+            self.assertEqual(self.sources[source_id]["url"], "https://www.bilibili.com/video/BV1Fk4y1R7b2/")
+            self.assertEqual(self.sources[source_id]["supports"],
+                             "标注2020年4月13日投稿的B站稿件，现题和简介都用“大力出奇迹”形容过度用力造成硬件损坏。")
+            self.assertEqual(self.sources[source_id]["limitations"],
+                             "这是作者标题和简介，不以此确认故障成因、视频细节或维修方法；投稿日不是标题和简介的历史版本。")
+            self.assertEqual(self.refs[source_id]["claims"], ["platform_usage"])
+            self.assertEqual(self.sources[source_id]["access_level"], "metadata")
+
+    def test_positive_usage_is_read_in_actual_text(self):
+        with self.subTest(source_id="early-src-dali-bili-comedy-2020"):
+            source_id = "early-src-dali-bili-comedy-2020"
+            self.assertEqual(self.sources[source_id]["url"], "https://www.bilibili.com/opus/356217943218756646")
+            self.assertEqual(self.sources[source_id]["supports"],
+                             "标注2020年2月15日的B站专栏在现存正文以“大力出奇迹”鼓励读者坚持努力，是脱离采访语境的积极用法。")
+            self.assertEqual(self.sources[source_id]["limitations"],
+                             "采专栏作者写下的表达，不视为电视剧角色对白、站内首发或对原采访内容的改写记录。")
+            self.assertEqual(self.refs[source_id]["claims"], ["meaning","platform_usage"])
+            self.assertEqual(self.sources[source_id]["access_level"], "full")
+        with self.subTest(source_id="early-src-dali-xinmin-sports-2025"):
+            source_id = "early-src-dali-xinmin-sports-2025"
+            self.assertEqual(self.sources[source_id]["url"], "https://paper.xinmin.cn/html/xmwb/2025-04-24/13/210261.html")
+            self.assertEqual(self.sources[source_id]["supports"],
+                             "2025年4月24日《新民晚报》第13版正文借“大力出奇迹”写乒乓球选手王励勤的球迷绰号，是体育赞叹语境的作者用例。")
+            self.assertEqual(self.sources[source_id]["limitations"],
+                             "报道日期不等于绰号或说法出现的时间；只引文章的使用方式，不据此认定其出自王励勤或乒乓球圈。")
+            self.assertEqual(self.refs[source_id]["claims"], ["meaning"])
+            self.assertEqual(self.sources[source_id]["access_level"], "full")
+
+    def test_written_date_does_not_relabel_first_use_or_platform_role(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]), (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"].split("。"), [
+            "2013年12月18日中新网转载的《沈阳晚报》文字采访已记下“大力出奇迹”，报道写采访发生在前一日上午",
+            "北方网2014年1月28日转载的后续采访回顾同名视频在2014年元旦走红",
+            "B站标注2018年1月3日投稿的同名鬼畜稿件现简介列有“大力哥”素材",
+            "B站2020年的现存文字把它用于反讽硬件损坏，也用来鼓励他人；2025年《新民晚报》还把它用于体育报道",
+            "",
+        ])
+        self.assertEqual(self.entry["notes"],
+                         "2013年12月18日是可查文字采访的刊载日；报道所称采访、视频流传和后续稿件各有时间。最初网络视频版本与更早独立用例仍待考。")
+        self.assertEqual((self.entry["aliases"], self.entry["sensitivity"]), (["大力哥"], ["药物滥用背景"]))
+        row = next(item for item in matrix()["research_queue"] if item["entry_id"] == "early-dali")
+        self.assertEqual((row["entry_id"], row["status"], row["missing_full_claims"], row["date_precision"]),
+                         ("early-dali", "partial", ["origin"], "unknown"))
+
+    def test_retired_aggregator_is_not_orphaned_or_relicensed(self):
+        ledger = json.loads((ROOT / "references" / "rights.json").read_text(encoding="utf-8"))
+        rights = {row["source_id"]: row for row in ledger["sources"]}
+        for mapping in (self.refs, self.sources, rights):
+            self.assertNotIn("early-src-dali-meaning", mapping)
+        self.assertEqual(len(self.refs), 6)
+        for source_id in self.refs:
+            with self.subTest(source_id=source_id):
+                self.assertEqual(rights[source_id]["project_use"], "source-metadata-and-project-authored-claim-support")
+                self.assertFalse(rights[source_id]["bundled_full_work"] or rights[source_id]["relicensed_by_project"])
+
+class ExcavatorEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(item for item in cls.entries if item["id"] == "early-excavator")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_dated_literal_and_parody_texts_are_distinct(self):
+        saved = (
+            ("early-src-excavator-chinanews-variant-2014", "https://www.chinanews.com/cj/2014/09-19/6607449.shtml", "full",
+             "2014年9月19日的转载页在正文引作广告的是“挖掘机学校哪家强”，报道标题另写“上头条技术哪家强”。",
+             "两句各有用途；报道所述早年广告历史不能用来判定“挖掘机技术哪家强”的广告版本或首播日。", ["meaning"]),
+            ("early-src-excavator-chinanews-2014", "https://www.chinanews.com/cj/2014/09-22/6617530.shtml", "full",
+             "2014年9月22日中新网的标题和正文均出现“挖掘机技术哪家强”，正文指出当时网上已有多种借用蓝翔的段子。",
+             "9月22日是该报道可查的刊载日，不是广告首播、网络首帖或该句被写出的日期。", ["date"]),
+            ("early-src-excavator-9game-2014", "https://www.9game.cn/szr/272378.html", "full",
+             "2014年9月26日九游活动公告正文用“挖掘机技术哪家强”作游戏推广转折，并在喊话例句里加了“到底”。",
+             "广告口号被借来引出游戏活动；不把公告正文当成游戏对白、玩家实际发言或原广告。", ["meaning"]),
+        )
+        for sid, url, level, supports, limits, claims in saved:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, level))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual(self.refs[sid]["claims"], claims)
+
+    def test_rap_title_is_metadata_and_retro_advertising_is_separate(self):
+        saved = (
+            ("early-src-excavator-bili", "https://www.bilibili.com/video/BV1ix411K7eU/", "metadata",
+             "B站稿件BV1ix411K7eU既有登记的投稿日为2014年9月30日，B站索引所见题名为“〖蓝翔RAP〗挖掘机技术哪家强？”。",
+             "只使用索引题名与既有日期登记，投稿日不证明题名写入或站内首用，不能据此确认广告原音、视频内容或弹幕。", ["platform_usage"]),
+            ("early-src-excavator-nandu-2014", "https://finance.sina.com.cn/chanjing/gsnews/20141010/055920499317.shtml", "full",
+             "2014年10月10日新浪财经转载的《南方都市报》报道分处引述“高级技工哪里强”和“挖掘机技术哪家强”，并记载段子以“于是我们就要问了”接不相干的内容。",
+             "较久的广告史在报道中对应“高级技工”说法，不给“挖掘机技术”词形断代；引述的网络段子不是直接核查的原帖。", ["meaning"]),
+        )
+        for sid, url, level, supports, limits, claims in saved:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, level))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual(self.refs[sid]["claims"], claims)
+
+    def test_official_annual_list_reuses_registered_source_and_rights(self):
+        sid = "early-src-2014-list"
+        self.assertEqual(self.sources[sid]["url"], "https://www.cp.com.cn/Content/2014/12-19/1719339365.html")
+        self.assertEqual(self.sources[sid]["supports"],
+                         "2014年度名单包含我也是醉了、我读书少你别骗我、画面太美我不敢看等。“挖掘机技术哪家强”列入年度十大网络用语。")
+        self.assertEqual(self.sources[sid]["limitations"], "只为年度出现提供依据，词源与B站专项传播需另证。")
+        self.assertEqual(self.refs[sid]["claims"], ["date"])
+        old = "early-src-2014-memes"
+        self.assertNotIn(old, self.refs)
+        self.assertEqual({e["id"] for e in self.entries if any(r["source_id"] == old for r in e["evidence"])},
+                         {"early-also-drunk"})
+        rights = json.loads((ROOT/"references"/"rights.json").read_text(encoding="utf-8"))["sources"]
+        for source_id in ({old} | set(self.refs)):
+            with self.subTest(source_id=source_id):
+                registered = [right for right in rights if right["source_id"] == source_id]
+                self.assertEqual(len(registered), 1)
+                self.assertFalse(registered[0]["relicensed_by_project"])
+                self.assertFalse(registered[0]["bundled_full_work"])
+
+    def test_date_claim_uses_printed_article_not_advertising_or_rap(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"].split("。"), [
+            "2014年9月19日中新网转载的《新京报》文章区分了所引广告异文“挖掘机学校哪家强”和标题改写",
+            "9月22日中新网标题及正文已用“挖掘机技术哪家强”记载网络段子，9月26日九游也在游戏活动公告正文借用了这句话",
+            "B站登记于9月30日投稿的一条RAP稿件，索引题名含完整词形",
+            "10月10日新浪财经转载的《南方都市报》另记较早的“高级技工”广告语和网上的转折写法",
+            "12月19日“汉语盘点2014”把该句列入年度十大网络用语",
+            "",
+        ])
+        self.assertEqual(self.entry["notes"], "2014年是有文字记载和年榜收录的流行年份。9月22日是同期报道刊载日，12月19日是年榜发布日；广告原版首播、段子首帖和站内早期原始用例仍待考。")
+        self.assertEqual({sid for sid, ref in self.refs.items() if "date" in ref["claims"]},
+                         {"early-src-excavator-chinanews-2014", "early-src-2014-list"})
+        queue = next(item for item in matrix()["research_queue"] if item["entry_id"] == "early-excavator")
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("early-excavator", "partial", ["origin", "platform_usage"], "unknown"))
+
+    def test_annual_list_alone_supports_circulation_year_but_not_origin(self):
+        from dataclasses import replace
+        from atlas import _load_catalogue_snapshot
+        only_year_list = dict(self.entry, evidence=[self.refs["early-src-2014-list"]])
+        result = matrix(_snapshot=replace(_load_catalogue_snapshot(ROOT), entries=[only_year_list]))
+        year = next(cell for cell in result["cells"] if (cell["year"], cell["category"]) == (2014, "guichu"))
+        self.assertEqual(year["date_supported_entry_ids"], [])
+        self.assertEqual(result["research_queue"][0]["missing_full_claims"], ["meaning", "origin", "platform_usage"])
+        self.assertEqual(result["research_queue"][0]["date_precision"], "unknown")
+
+class GachimuchiEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(item for item in cls.entries if item["id"] == "early-gachimuchi")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_japanese_remixes_and_chinese_printed_wording_are_separate(self):
+        saved = (
+            ("early-src-gachimuchi-ascii-2009", "https://ascii.jp/elem/000/000/212/212608/",
+             "ASCII.jp标2009年2月13日更新的采访报道回顾Niconico上比利·海灵顿相关视频被听成日语的字幕与混剪，当时已用“森の妖精”一类标签。",
+             "报道所述2007年9月的上传不是已核实的首稿；日语空耳不是原台词，也不是中文“哲♂学”的出处。", ["meaning"]),
+            ("early-src-gachimuchi-jpbeta-2012", "https://www.jpbeta.cc/2012/10/billy-herrington/",
+             "JPbeta的来华活动预告把“哲♂学”写在中文标题和正文里；页面标2012年10月30日刊出、11月1日最后编辑。",
+             "采已标有编辑日期的2012年页面，用于定位当年中文用法，不把发布日当作词形写入日，也不把预告当作实际演出记录。", ["date","meaning"]),
+        )
+        for sid, url, supports, limits, claims in saved:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, "full"))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual(self.refs[sid]["claims"], claims)
+
+    def test_media_explanation_and_direct_bilibili_self_description_are_separate(self):
+        saved = (
+            ("early-src-gachimuchi-jiemian-2018", "https://www.jiemian.com/article/1973869.html",
+             "2018年3月7日娱乐硬糖用“哲♂学”称比利·海灵顿相关二创，并把中文圈的配音和特效用于说明本土改编。",
+             "是后来作者对文化脉络的解释，不用其中的词源说法推定中文称呼首创、具体传入路线或早期投稿。", ["meaning"]),
+            ("early-src-gachimuchi-bili-essay-2018", "https://www.bilibili.com/read/cv275480/",
+             "标注2018年3月8日的B站专栏现正文使用“哲♂学”和“哲♂学家”，作者以后一称呼自居，并区分真实演员与鬼畜角色。",
+             "据作者写下的词形和自称记录社群用法；不把角色设定当真实人物事迹，也不据此判定早期站内首用或观众身份。", ["meaning","platform_usage"]),
+        )
+        for sid, url, supports, limits, claims in saved:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, "full"))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual(self.refs[sid]["claims"], claims)
+
+    def test_only_dated_node_is_the_chinese_event_announcement_year(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"].split("。"), [
+            "日本ASCII.jp一篇标2009年2月13日更新的文章报道Niconico对比利·海灵顿影像的日语空耳和混剪",
+            "2012年JPbeta的来华活动预告在现有中文题文中使用“哲♂学”，页面另标同年的编辑日期",
+            "2018年娱乐硬糖讨论中文鬼畜的配音和特效，B站同年的专栏作者用“哲♂学家”自称，并区分真实演员和鬼畜角色",
+            "",
+        ])
+        self.assertEqual(self.entry["notes"], "2012年是中文活动预告页面所标刊载和编辑的年份。中文词形首创、早期站内原帖和具体传入路线仍待考。")
+        self.assertEqual({sid for sid, ref in self.refs.items() if "date" in ref["claims"]},
+                         {"early-src-gachimuchi-jpbeta-2012"})
+        queue = next(item for item in matrix()["research_queue"] if item["entry_id"] == "early-gachimuchi")
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("early-gachimuchi", "partial", ["origin"], "unknown"))
+
+    def test_alias_and_sensitivity_stay_intact_and_orphan_snippets_are_retired(self):
+        self.assertEqual(self.entry["aliases"], ["兄贵哲学"])
+        self.assertEqual(self.entry["sensitivity"], ["成人来源", "性取向误判"])
+        self.assertEqual(self.entry["relations"], ["extra-yajusenpai"])
+        rights = json.loads((ROOT/"references"/"rights.json").read_text(encoding="utf-8"))["sources"]
+        retired = {"early-src-gachimuchi", "early-src-gachimuchi-bili"}
+        self.assertFalse(retired & self.sources.keys())
+        self.assertFalse(retired & {right["source_id"] for right in rights})
+        for sid in self.refs:
+            with self.subTest(source_id=sid):
+                registered = [right for right in rights if right["source_id"] == sid]
+                self.assertEqual(len(registered), 1)
+                self.assertFalse(registered[0]["relicensed_by_project"])
+                self.assertFalse(registered[0]["bundled_full_work"])
+
+class GepingEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(item for item in cls.entries if item["id"] == "early-geping")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_2011_and_2020_platform_index_metadata_are_not_recording(self):
+        saved = (
+            ("early-src-geping-bili-fest-2011", "https://www.bilibili.com/video/BV1cx411w73m/", "snippet",
+             "B站索引所见题名为“〖BILIBILI合作〗2011葛炮祭”，索引标注2011年10月2日投稿，简介片段称是多名作者参与的合作。",
+             "标题、简介片段和投稿日来自索引，不用稿件发布时间确定标题写入、旧称首用、作品原声或B站官方主办身份。", ["platform_usage"]),
+            ("early-src-geping-bili-join-2020", "https://www.bilibili.com/video/BV1Yy4y1S7H1/", "snippet",
+             "B站索引所见该稿件标2020年12月8日投稿，标题用葛平自己的称呼“葛叔”向观众打招呼。",
+             "只用索引保存的题名和投稿信息，不把它当作首次称呼、视频原话全文、所有旧作的认可或公开许可。", ["platform_usage"]),
+        )
+        for sid, url, level, supports, limits, claims in saved:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, level))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual(self.refs[sid]["claims"], claims)
+
+    def test_2016_and_2020_accounts_are_not_original_publication(self):
+        saved = (
+            ("early-src-geping-gcores-2016", "https://www.gcores.com/articles/21495", "full",
+             "2016年11月16日机核用户文章并列“葛炮”和“葛叔”，还举“知识”与“姿势”的音近改写说明鬼畜用法；文中把一段素材的网上传播追溯到2008年。",
+             "文章回顾的2008年是转载/传播说法，不能定原录像拍摄日、最早恶搞视频或旧称造词过程。", ["meaning","origin"]),
+            ("early-src-geping-2020", "https://k.sina.cn/article_5729156460_1557bfd6c02001aqt5.html?from=game&subch=ogame", "full",
+             "2020年12月10日手谈姬的新浪刊文复述葛平自我介绍、讲到小朋友想学配音的录像内容，并报道葛平12月8日入驻B站后鼓励继续创作。",
+             "文章所述2002年发布未与原节目或上传日志核对；鼓励创作不等于转授肖像、声音、原录像或他人二创的使用权。", ["meaning","origin"]),
+        )
+        for sid, url, level, supports, limits, claims in saved:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, level))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual(self.refs[sid]["claims"], claims)
+
+    def test_bilibili_author_current_writing_is_scoped_platform_usage(self):
+        saved = (
+            ("early-src-geping-bili-opus-2024", "https://www.bilibili.com/opus/947912008269824000", "full",
+             "标注2024年6月28日的B站动态现正文把早期调侃称呼“葛炮”和后来较尊敬的“葛叔”相对照。",
+             "用作者现有正文验证用词，不把作者对他人动机、记忆中事件或平台时间线的判断当成当事人证言和首发证据。", ["platform_usage"]),
+        )
+        for sid, url, level, supports, limits, claims in saved:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, level))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual(self.refs[sid]["claims"], claims)
+
+    def test_recording_and_first_edit_are_not_dated_by_later_posts(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"].split("。"), [
+            "2020年手谈姬的报道把素材指向葛平自我介绍、讲到小朋友想学配音的录像",
+            "B站一条标为2011年10月2日投稿的索引题名用“葛炮祭”指多人合作",
+            "2016年机核文章并列“葛炮”和“葛叔”，也写到网友将“知识”谐改为“姿势”",
+            "B站2020年12月8日入驻稿件索引题名用“葛叔”自称，2024年一条站内动态的现有正文也区分两个称呼",
+            "",
+        ])
+        self.assertEqual(self.entry["notes"], "报道对早期发布有2002年和2008年两种回顾，尚未对上原节目或最早上传记录；最早剪辑和“葛炮”成词仍待考。")
+        self.assertEqual(self.entry["aliases"], ["葛叔", "葛炮"])
+        self.assertEqual(self.entry["relations"], ["early-wuke"])
+        self.assertFalse(any("date" in r["claims"] for r in self.refs.values()))
+        matrix_data = matrix()
+        for cell in matrix_data["cells"]:
+            self.assertNotIn("early-geping", cell["date_supported_entry_ids"])
+        queue = next(item for item in matrix_data["research_queue"] if item["entry_id"] == "early-geping")
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("early-geping", "partial", [], "unknown"))
+
+    def test_shared_sources_remain_registered_for_their_actual_consumers(self):
+        rights = json.loads((ROOT/"references"/"rights.json").read_text(encoding="utf-8"))["sources"]
+        for sid, consumers in {
+            "early-src-geping-source": {"early-geping"},
+            "early-src-geping-column": {"early-wuke"},
+        }.items():
+            with self.subTest(source_id=sid):
+                self.assertIn(sid, self.sources)
+                self.assertEqual({e["id"] for e in self.entries if any(r["source_id"] == sid for r in e["evidence"])},
+                                 consumers)
+        for sid in ({"early-src-geping-column"} | set(self.refs)):
+            with self.subTest(source_id=sid):
+                registered = [right for right in rights if right["source_id"] == sid]
+                self.assertEqual(len(registered), 1)
+                self.assertFalse(registered[0]["relicensed_by_project"])
+                self.assertFalse(registered[0]["bundled_full_work"])
+
+class HebeiMondegreenEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(item for item in cls.entries if item["id"] == "early-hebei")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_german_transcription_and_mondegreen_are_distinct(self):
+        saved = (
+            ("early-src-hebei-waterloo-2006", "https://dspacemainprd01.lib.uwaterloo.ca/server/api/core/bitstreams/e452673f-0a77-41f1-b170-8c898f54c463/content#page=69", "full",
+             "Stefanie Krüger的2006年硕士论文在PDF第69页（印刷页码第61页）转写了电影《帝国的毁灭》中含“und doch habe ich allein”的德语对白，并解释角色是在强调自己独力取得以往的成果。",
+             "论文逐字例示的是电影中的德语片段，不是中文译文、原声授权、真实历史发言或空耳起源。", ["origin"]),
+            ("early-src-hebei-plum-2014", "https://plumz.me/archives/417/", "full",
+             "标注2014年7月13日的中文博客正文已用“我到河北省来”作网友空耳例子，另列对应德语片段和自己的解释。",
+             "日期只对应可查博客刊载，不是最初网友听写、原片对白形成或B站初次使用时间。", ["date","meaning"]),
+            ("early-src-hebei-hujiang-2020", "https://www.hujiang.com/c/wx/p1304952/", "full",
+             "沪江德语2020年5月21日的文章把德语片段“Und doch habe ich allein”与中文空耳对照，在语境中解释为强调只靠自己。",
+             "说明德语片段与中文空耳不同，不从作者提到的演员口音推出空耳的唯一成因，也不作为原始中文字幕或词形首用记录。", ["meaning"]),
+        )
+        for sid, url, level, supports, limits, claims in saved:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, level))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual(self.refs[sid]["claims"], claims)
+
+    def test_video_metadata_is_not_subtitle_or_first_use(self):
+        saved = (
+            ("early-src-hebei-youtube-2011", "https://www.youtube.com/watch?v=4kSvdSNTtJU", "snippet",
+             "YouTube索引所见视频标2011年3月3日发布，所见标题含“我到河北省来”。",
+             "只采索引题名和页面发布日期。发布日期不能确定标题当日已写有该短语，也不能确认片内字幕、原声、首发或二创传入路线。", ["meaning"]),
+            ("early-src-hebei-bili-subtitles-2021", "https://www.bilibili.com/video/BV1uR4y1H7YU/", "metadata",
+             "B站稿件BV1uR4y1H7YU标注2021年10月10日投稿，现标题使用“我到河北省来”，以中德字幕对照为题。",
+             "读现有稿件题名和日期，不据此确定实际字幕、音轨、标题历史版本或B站最早使用。", ["platform_usage"]),
+        )
+        for sid, url, level, supports, limits, claims in saved:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, level))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual(self.refs[sid]["claims"], claims)
+
+    def test_dated_node_is_blog_not_film_or_video_first_use(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"].split("。"), [
+            "Stefanie Krüger的滑铁卢大学论文转写了《帝国的毁灭》中含“und doch habe ich allein”的德语对白，沪江德语用只靠自己来解释这段话",
+            "YouTube索引收录标注于2011年3月3日发布、索引题名有完整词形的稿件；2014年7月13日的中文博客刊载页面则在正文把这句列作空耳",
+            "极客公园的回顾另记它和葛平的石家庄素材拼接，2021年B站一则稿件现标题也用该词讨论中德字幕",
+            "",
+        ])
+        self.assertEqual(self.entry["notes"], "2014年7月13日是可查中文博客刊载日；索引所示的较早稿件发布日期与其题名写入时间分开。中文空耳首创、最早字幕和早期站内原始用例仍待考。")
+        self.assertEqual(self.entry["aliases"], ["河北省来"])
+        self.assertEqual({sid for sid, ref in self.refs.items() if "date" in ref["claims"]},
+                         {"early-src-hebei-plum-2014"})
+        self.assertEqual({sid for sid, ref in self.refs.items() if "platform_usage" in ref["claims"]},
+                         {"early-src-hebei-bili-subtitles-2021"})
+        queue = next(item for item in matrix()["research_queue"] if item["entry_id"] == "early-hebei")
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("early-hebei", "partial", ["platform_usage"], "unknown"))
+
+    def test_shared_retrospective_only_supports_the_chinese_adaptation(self):
+        sid = "early-src-guichu-history"
+        self.assertEqual(self.refs[sid]["claims"], ["meaning"])
+        self.assertEqual(self.refs[sid]["note"], "回顾文章记录空耳与葛平的石家庄素材拼接；这是报道所述的中文二创，不是德语字幕或站内初传。")
+        self.assertEqual({e["id"] for e in self.entries if any(r["source_id"] == sid for r in e["evidence"])},
+                         {"early-source-of-all", "early-downfall", "early-hebei", "early-love-circulation"})
+        rights = json.loads((ROOT/"references"/"rights.json").read_text(encoding="utf-8"))["sources"]
+        for source_id in self.refs:
+            with self.subTest(source_id=source_id):
+                registered = [right for right in rights if right["source_id"] == source_id]
+                self.assertEqual(len(registered), 1)
+                self.assertFalse(registered[0]["relicensed_by_project"])
+                self.assertFalse(registered[0]["bundled_full_work"])
+
+class JiangnanEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(item for item in cls.entries if item["id"] == "early-jiangnan-leather")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_street_reporting_and_later_photo_caption_are_distinct(self):
+        self.assertEqual(self.sources["early-src-jiangnan-tv-2013"]["title"],
+                         "广告真相 摊贩边哭边叫卖（原标题节录）")
+        saved = (
+            ("early-src-jiangnan-tv-2013", "https://www.people.com.cn/24hour/n/2013/1024/c25408-23316973.html", "full",
+             "人民网2013年10月24日所载齐鲁网报道在走访摊点时记录了含“江南皮革厂倒闭了”的循环叫卖，并调查叫卖话术与售卖商品的关系。",
+             "10月24日是转载页日期，证明当时已有叫卖用法，不是音频录制、首次播放、正式破产或私人情况的日期。", ["date","meaning"]),
+            ("early-src-jiangnan", "https://www.thepaper.cn/newsDetail_forward_2382197", "full",
+             "2018年8月27日澎湃新闻调查区分街头录音、2015年5月以PSY《Gentleman》配曲的改编和真实企业清算；其中2012年10月19日苏州广场的叫卖来自资料图说明。",
+             "资料图只记录记者所述的现场播放，不能给录音第一版断代；调查中的企业事件不用于印证叫卖词或改编歌词的指控。", ["origin"]),
+        )
+        for sid, url, level, supports, limits, claims in saved:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, level))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual(self.refs[sid]["claims"], claims)
+
+    def test_reported_statement_and_bilibili_cover_are_distinct(self):
+        saved = (
+            ("early-src-jiangnan-qianjiang-2016", "https://zjnews.zjol.com.cn/zjnews/wznews/201602/t20160224_578227.shtml", "full",
+             "2016年2月24日刊载的采访报道引述刘典说他于2015年5月制作配曲改编，报道还转引其前一日在微博澄清内容不实、删除视频并致歉的声明。",
+             "依据当时采访报道和声明转述，不视为已读微博原帖，不认定准确的站内上传日、现存原稿或所借音乐的许可。", ["origin"]),
+            ("early-src-jiangnan-bili-cover-2016", "https://www.bilibili.com/video/BV14s41197i9/", "snippet",
+             "B站稿件BV14s41197i9索引所见标题包含“江南皮革厂倒闭了”，并标为“抒情版”，索引标注2016年2月22日投稿。",
+             "只据检索题名和投稿日登记该二创线索；不能据此确认标题写入时间、曲调、歌词或把它当成2015年的原始改编。", ["platform_usage"]),
+        )
+        for sid, url, level, supports, limits, claims in saved:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, level))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual(self.refs[sid]["claims"], claims)
+
+    def test_sales_comparison_is_commentary_not_real_merchandise(self):
+        saved = (
+            ("early-src-jiangnan-msale-2021", "https://gzdaily.dayoo.com/pc/html/2021-01/15/content_869_741350.htm", "full",
+             "2021年1月15日《广州日报》评论用“江南皮革厂倒闭了”类比直播带货中的编排式叫卖，是对销售话术的引申用法。",
+             "只采评论对该句的借用，不据此判断实际折扣、司法结果或有关企业和个人的事实。", ["meaning"]),
+        )
+        for sid, url, level, supports, limits, claims in saved:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, level))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual(self.refs[sid]["claims"], claims)
+
+    def test_exact_date_is_street_coverage_and_bilibili_gap_remains(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"].split("。"), [
+            "2018年澎湃新闻调查所用资料图说明，记有2012年10月19日苏州广场播放街头叫卖",
+            "2013年10月24日人民网所载齐鲁网报道在摊点记录到完整词形",
+            "2016年《钱江晚报》报道引述刘典说他在2015年5月做了配曲改编，还转引他2016年2月23日澄清内容不实、删除并致歉的声明",
+            "B站另有一条标2016年2月22日投稿、索引题名注明“抒情版”的稿件，和原改编分开",
+            "之后《广州日报》曾借这句话评论编排式推销",
+            "",
+        ])
+        self.assertEqual(self.entry["notes"], "2013年10月24日是同期街头报道的转载日期。2012年的见闻、2015年制作月份及后来站内衍生稿件各有出处，叫卖原稿和2015年B站原帖仍待考。")
+        self.assertEqual(self.entry["aliases"], ["江南皮革厂", "黄鹤体"])
+        self.assertEqual(self.entry["sensitivity"], ["不实商业指控", "真人私生活传闻"])
+        self.assertEqual({sid for sid, ref in self.refs.items() if "date" in ref["claims"]},
+                         {"early-src-jiangnan-tv-2013"})
+        queue = next(item for item in matrix()["research_queue"] if item["entry_id"] == "early-jiangnan-leather")
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("early-jiangnan-leather", "partial", ["platform_usage"], "unknown"))
+
+    def test_old_unconsumed_secondhand_snippet_and_rights_are_retired_together(self):
+        retired = "early-src-jiangnan-correction"
+        self.assertNotIn(retired, self.sources)
+        self.assertFalse(any(any(r["source_id"] == retired for r in e["evidence"]) for e in self.entries))
+        rights = json.loads((ROOT/"references"/"rights.json").read_text(encoding="utf-8"))["sources"]
+        self.assertNotIn(retired, {right["source_id"] for right in rights})
+        for source_id in self.refs:
+            with self.subTest(source_id=source_id):
+                registered = [right for right in rights if right["source_id"] == source_id]
+                self.assertEqual(len(registered), 1)
+                self.assertFalse(registered[0]["relicensed_by_project"])
+                self.assertFalse(registered[0]["bundled_full_work"])
