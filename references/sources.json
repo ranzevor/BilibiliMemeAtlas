@@ -682,17 +682,6 @@
     "limitations": "引述受访者核查结果，不声称项目逐集核对全剧。"
   },
   {
-    "id": "early-src-2013-meaning",
-    "title": "2013网络新词考卷：不懂人艰不拆累觉不爱就out了",
-    "url": "https://media.people.com.cn/n/2013/1209/c40606-23781882.html",
-    "publisher": "人民网",
-    "source_type": "secondary",
-    "access_level": "snippet",
-    "checked_at": "2026-10-23",
-    "supports": "不明觉厉、喜大普奔、人艰不拆等缩略语释义及当年使用。",
-    "limitations": "登记读取结果为超时，仅核检索摘要；不将报道中的词源猜测当事实。"
-  },
-  {
     "id": "early-src-2013-treatment",
     "title": "先“不明觉厉”后“我伙呆” 网络流行词你知多少？",
     "url": "https://culture.people.com.cn/n/2013/0903/c22219-22790496.html",
@@ -702,17 +691,6 @@
     "checked_at": "2026-10-23",
     "supports": "何弃疗、我伙呆的展开和2013年传播。",
     "limitations": "摘要材料，不支持对真实人物的健康判断或具体首创者。"
-  },
-  {
-    "id": "early-src-2013-list",
-    "title": "“汉语盘点2013”揭晓",
-    "url": "https://www.moe.gov.cn/s78/A19/A19_ztzl/ztzl_yywzfw/shenghuoxz/201312/t20131223_161120.html",
-    "publisher": "中华人民共和国教育部",
-    "source_type": "primary",
-    "access_level": "snippet",
-    "checked_at": "2026-10-23",
-    "supports": "小伙伴们都惊呆了、喜大普奔等入选2013年度网络用语。",
-    "limitations": "入选榜单证明年度传播，不证明B站原创或全部用户使用。"
   },
   {
     "id": "early-src-2014-list",
@@ -2555,12 +2533,12 @@
     "id": "extra-src-hakushin-dictionary",
     "title": "迫真(ハクシン)とは？ 意味や使い方",
     "url": "https://kotobank.jp/word/%E8%BF%AB%E7%9C%9F-600268",
-    "publisher": "コトバンク／日本国语辞典",
+    "publisher": "コトバンク（小学馆《デジタル大辞泉》《精選版 日本国語大辞典》）",
     "source_type": "secondary",
-    "access_level": "snippet",
-    "checked_at": "2026-10-23",
-    "supports": "迫真本来就是表示逼真、如临其境的日语词，并非淫梦圈创造的词。",
-    "limitations": "仅读词典摘要；网络括号用法需另用网络语来源。"
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "两部词典的“迫真”条目解释了普通日语义：描写或表演逼近真实；以表演为例。",
+    "limitations": "核对的是普通词和词典例用，不能据此解释网络括号用法的形成历史。"
   },
   {
     "id": "extra-src-hakushin-slang",
@@ -2568,10 +2546,10 @@
     "url": "https://netyougo.com/slang/5527.html",
     "publisher": "ネット用語辞典",
     "source_type": "community",
-    "access_level": "snippet",
-    "checked_at": "2026-10-23",
-    "supports": "2014年更新的网络词解释，指出句尾括号迫真与淫梦演技评价的关系。",
-    "limitations": "社区词源材料；不确定独一首帖或最早中文用例。"
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "页面标注2012年3月21日公开、2014年1月11日更新，现文说明台词末尾括号用法，并将该用法与特定视频二创语境联系起来。",
+    "limitations": "条目是网络词解释及回顾归因；两日期为该页面标注，不是网络评论发送时间或该写法首用，页面中的示例不是原片原声。"
   },
   {
     "id": "extra-src-hakushin-bili",
@@ -2581,8 +2559,8 @@
     "source_type": "primary",
     "access_level": "metadata",
     "checked_at": "2026-10-23",
-    "supports": "2015-10-18投稿简介中存在“海浪声（迫真）”用法。",
-    "limitations": "未播放；简介可后期修改，不能据它认定唯一首传。"
+    "supports": "原登记的B站投稿日期为2015年10月18日，登记时检索所见简介含“海浪声（迫真）”。",
+    "limitations": "登记读取范围只到投稿元数据和检索时的简介。投稿时间不是简介词句的编辑时间；不作视频台词、音轨或弹幕证据。"
   },
   {
     "id": "extra-src-inmu-2020",
@@ -5410,5 +5388,280 @@
     "checked_at": "2026-12-08",
     "supports": "标注2021年11月16日的B站专栏转引一则称《〖穿越〗绿光》为“镇站之宝”的评论，文章将该评论写为2017年留言。",
     "limitations": "看到的是2021年页面中的转引，不是2017年原评论、原时间戳或视频本身的弹幕，也不是该视频获授称号的记录。"
+  },
+  {
+    "id": "early-src-source-of-all-ntl-2007",
+    "title": "人口結構變遷與圖書館服務因應問題初探",
+    "url": "https://www.ntl.edu.tw/public/Attachment/992882846.pdf#page=5",
+    "publisher": "《臺灣圖書館管理季刊》（國立臺灣圖書館典藏）",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "2007年10月第3卷第4期中，李少萍的文章用“萬惡之源”把贫穷描述为相关社会问题的根由，属于普通书面用法。",
+    "limitations": "登记的是书面表达的例子，不采用文章的社会因果判断，不把刊期当作鬼畜用法或完整词形的首用日期。"
+  },
+  {
+    "id": "early-src-source-of-all-theb-2015",
+    "title": "TheB：用 Scrapy 及 Gensim 对哔哩哔哩弹幕网的标签进行 Word2Vec 语义分析",
+    "url": "https://chl.la/theb-2.pdf#page=4",
+    "publisher": "陈昊亮（作者站）",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "封面标注2015年9月16日的第二版报告，第4页展示作者当时整理的B站视频标签数据，示例截图的首行有“万恶之源”。",
+    "limitations": "证据是报告中的标签样本截图；该行没有独立的视频记录和标注时间，报告日期不能当作标签添加时间，也不能确定是哪个视频、谁加的标签。"
+  },
+  {
+    "id": "early-src-source-of-all-bili-guichu-2019",
+    "title": "〖鬼畜出没之黄绿合战〗所谓万恶之源=镇站之宝！！",
+    "url": "https://www.bilibili.com/opus/289781791353930208",
+    "publisher": "哔哩哔哩专栏（画首藏）",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "标注2019年8月20日的B站专栏cv3409334当前标题和正文都出现“万恶之源”，作者用它引出《最终鬼畜蓝蓝路》（av106）。",
+    "limitations": "核对的是专栏现文的用法；不核实它列出的素材首发时间，也不把标题中的等号作为“万恶之源”和“镇站之宝”通用关系。"
+  },
+  {
+    "id": "early-src-source-of-all-bili-damedane-2020",
+    "title": "〖Dame Da Ne〗的缘起与发展",
+    "url": "https://www.bilibili.com/opus/423745484928193776",
+    "publisher": "哔哩哔哩专栏（芮狄克勒斯）",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "标注2020年8月15日的B站专栏cv7186102在现文中先举《如龙0》里的歌曲为素材，再把引发后续模仿的另一个视频称为“万恶之源”。",
+    "limitations": "登记的是专栏作者对两个节点的区别和用词，不验证文章所述视频首发日期、播放量或这句话的首次落笔时间。"
+  },
+  {
+    "id": "early-src-too-beautiful-sony-album-2003",
+    "title": "看我72变",
+    "url": "https://music.sonyselect.net/page/album.html?id=20208",
+    "publisher": "索尼精选Hi-Res音乐",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "索尼的专辑介绍记载《看我72变》于2003年3月7日发行，曲目表第5首为《布拉格广场》。",
+    "limitations": "2003年3月7日是专辑说明所列发行日；页面另标2025年1月14日。曲目表不用于核对歌词，两处日期也不对应网络反讽用法。"
+  },
+  {
+    "id": "early-src-too-beautiful-joox-lyrics",
+    "title": "布拉格廣場",
+    "url": "https://www.joox.com/mo/single/47QsHELWJXrPTKHUiPKC0Q==",
+    "publisher": "JOOX",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "JOOX歌曲页列方文山作词、周杰伦作曲，歌词里以“那”起句的相关表达用于赞叹广场暮景。",
+    "limitations": "核对歌词和署名，只概述对应场景；本页曲目标注2003年3月6日，不能代替索尼所列专辑发行日，也不用于判定反讽首用。"
+  },
+  {
+    "id": "early-src-too-beautiful-sina-photo-2014",
+    "title": "《爽食》苗阜关喆逛西安 张铁林邀名厨",
+    "url": "https://ent.sina.com.cn/z/v/2014-05-28/11434149440.shtml",
+    "publisher": "新浪娱乐",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "2014年5月28日报道在提到一组越南版《还珠格格》定妆照时，转述网友用以“那”起句的版本吐槽照片。",
+    "limitations": "日期是报道日；未提供所引评论的原帖或发布时间，报道不能证明这套照片是反讽语用的起点。"
+  },
+  {
+    "id": "early-src-too-beautiful-sina-doraemon-2014",
+    "title": "越南人民真人版《哆啦A梦》无情毁童年",
+    "url": "https://games.sina.com.cn/j/n/2014-07-03/1143796175.shtml",
+    "publisher": "新浪游戏",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "2014年7月3日的新浪游戏文章在描述真人版《哆啦A梦》造型时，作者在正文直接用以“这”起句的版本表达错愕和调侃。",
+    "limitations": "记录的是文章自己的用例，不是影片对白、公开视频评论或反讽语用的首次记录。"
+  },
+  {
+    "id": "early-src-too-beautiful-cnr-2014",
+    "title": "2014年网络流行语 哪个是你的菜？",
+    "url": "https://finance.cnr.cn/2014jingji/txgs/20141206/t20141206_517008175.shtml",
+    "publisher": "央广网（经济之声《天下公司》）",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "央广网2014年12月6日盘点把以“这”起句的流行写法与歌曲《布拉格广场》相联系，并解释其用好听的话反说画面令人错愕的语用。",
+    "limitations": "这是同期对词形联系和语用的报道；文章写的是流行写法，不用于准确转写歌词或判定谁先改作反话。"
+  },
+  {
+    "id": "early-src-too-beautiful-bili-variant-2020",
+    "title": "〖阴阳师〗白藏主技能全解析、御魂搭配",
+    "url": "https://www.bilibili.com/opus/371758058316043387",
+    "publisher": "哔哩哔哩专栏",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "标注2020年3月28日的B站攻略cv5332943，现文谈玩家对战速度不足时用“画面太美我不敢描述”调侃。",
+    "limitations": "它把“不敢看”改成“不敢描述”，只说明相近句式的用法；不是完整梗名或弹幕发送日期的记录。"
+  },
+  {
+    "id": "early-src-unclear-awesome-forum-2013",
+    "title": "USC-EE-MS成都1000水果",
+    "url": "https://www.1point3acres.com/bbs/thread-65207-1-1.html",
+    "publisher": "一亩三分地",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "一亩三分地主帖标注2013年5月17日21:13:31，现文中发帖人用“不明觉厉”调侃自己说的一长串话。",
+    "limitations": "位置是发帖人的括注，不是正文转述的其他人物对白；页面时间属于主帖，不是这一行的编辑记录或首次使用时间。"
+  },
+  {
+    "id": "early-src-unclear-awesome-cns-2013",
+    "title": "中国网络用语日新月异 海外留学生慨叹有“代沟”",
+    "url": "https://www.chinanews.com.cn/lxsh/2013/06-20/4950819.shtml",
+    "publisher": "中国新闻网（据美国《世界日报》）",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "2013年6月20日中新网转述留学生在论坛遇到“不明觉厉”的经历，解释其为“虽不明，但觉厉”的缩写，并区分赞叹高手和调侃说话夸张两种语气。",
+    "limitations": "日期是中新网的报道时间；没有给出受访者所说论坛的原帖，也没有确定短语的首创。"
+  },
+  {
+    "id": "early-src-unclear-awesome-movie-attribution-2013",
+    "title": "媒体盘点2013网络热词 看完之后一定“涨姿势”",
+    "url": "https://news.sohu.com/20131206/n391355219.shtml",
+    "publisher": "搜狐新闻（东方今报）",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "2013年12月6日刊出的《东方今报》盘点解释短式及两种语气，并把较长说法归到电影《食神》的对白。",
+    "limitations": "此条登记的是报纸的归因；没有核对具体影片版本的原声或字幕，不据此把长说法和四字短式判为同处首次出现。"
+  },
+  {
+    "id": "early-src-unclear-awesome-annual-2013",
+    "title": "“女汉子”“土豪”等流行语从草根走向大雅之堂",
+    "url": "https://www.chinanews.com/sh/2013/12-26/5665204.shtml",
+    "publisher": "中国新闻网（荆楚网）",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "2013年12月26日报道完整列出“汉语盘点2013”年度十大网络用语，没有“不明觉厉”；同文另将它列为当年流行的网络新成语。",
+    "limitations": "所指是不在这一活动的正式十大网络用语名单，不能扩展成没有进入任何榜单或未经媒体讨论。"
+  },
+  {
+    "id": "early-src-unclear-awesome-bili-fonts-2018",
+    "title": "这么沙雕的“全员恶人”表情包，到底是怎么火起来的？",
+    "url": "https://www.bilibili.com/opus/170275550408700744",
+    "publisher": "哔哩哔哩专栏",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "标注2018年10月2日的B站专栏cv1255409，作者现文用“不明觉厉”揶揄衣服上的印刷字体和英文注释。",
+    "limitations": "词出现在作者撰写的专栏正文中；衣服文字为“全员恶人”，不是本词。页面不提供早期发帖或弹幕用词时间。"
+  },
+  {
+    "id": "early-src-universal-celebration-people-july-2013",
+    "title": "4字格式的词不一定是成语",
+    "url": "https://paper.people.com.cn/rmrbhwb/page/2013-07/22/05/hwbxzw722c.pdf#page=1",
+    "publisher": "人民日报海外版（刘菲）",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "刘菲在《人民日报海外版》2013年7月22日第05版的文章中，把“喜大普奔”列入当时流行的四字表达。",
+    "limitations": "这是报纸文章中的例举和观察，不是网络社区的首发原帖、词语首创日期，也不是词典收词记录。"
+  },
+  {
+    "id": "early-src-universal-celebration-welcome-2013",
+    "title": "多所高校设“家长隔离区” 为迎95后新生出新招",
+    "url": "https://www.chinanews.com/edu/2013/08-30/5224198.shtml",
+    "publisher": "中国新闻网（北京青年报）",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "2013年8月30日中新网转载《北京青年报》报道称，中国传媒大学新闻学院迎新横幅使用了倒序“普大喜奔”；报道还按该字序解释四组成语。",
+    "limitations": "日期是报道页面所标日期；登记的是报道转述的横幅用字，不把它当作横幅原件、制作时间或该写法首用。"
+  },
+  {
+    "id": "early-src-universal-celebration-beijing-2013",
+    "title": "北大教学楼撤下“喜大普奔”书法作品",
+    "url": "https://news.sciencenet.cn/htmlnews/2013/9/282174.shtm",
+    "publisher": "科学网（北京晚报）",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "2013年9月5日科学网转载《北京晚报》报道北大教学楼的书法作品时，并列“喜大普奔”和“普大喜奔”两种写法，解释了四组成语及庆祝分享、幸灾乐祸等用法。",
+    "limitations": "两种字序是报道释义所列的写法；登记报道用字，不据此断定特定展品的实际落款或两个写法的出现先后。"
+  },
+  {
+    "id": "early-src-universal-celebration-yw-2013",
+    "title": "“咬文嚼字”评年度流行语 “喜大普奔”等热词落选",
+    "url": "https://youth.wit.edu.cn/info/1003/2116.htm",
+    "publisher": "武汉工程大学校团委（北京青年报记者采访）",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "武汉工程大学校团委标注2013年12月21日的转载，载有北京青年报记者对《咬文嚼字》编辑的采访：“喜大普奔”未进该刊2013年度十大流行语，文中所述理由涉及构词和表意。",
+    "limitations": "页面标注为转载日；对应的是《咬文嚼字》独立评选，不是同年“汉语盘点”的年度十大网络用语。"
+  },
+  {
+    "id": "early-src-universal-celebration-ifnews-2013",
+    "title": "2013十大网络用语",
+    "url": "https://finance.people.com.cn/n/2013/1225/c1004-23937067.html",
+    "publisher": "人民网（国际金融报）",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "《国际金融报》2013年12月25日的名单报道确认，12月20日“汉语盘点2013”发布的年度十大网络用语正式收录“喜大普奔”，并解释构词和用法。",
+    "limitations": "所述入选是该年度的传播记录；不是《咬文嚼字》名单，也不表示条目序号是流行度排名或词语首称。"
+  },
+  {
+    "id": "early-src-universal-celebration-xinhua-go-2013",
+    "title": "新华社：中国围棋2013普大喜奔 只见冠军不见巨星",
+    "url": "https://sports.sina.com.cn/go/2013-12-23/10206949198.shtml",
+    "publisher": "新浪体育（新华社）",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "标注2013年12月23日的新华社文章以“普大喜奔”形容中国围棋一年的比赛成绩，标题和正文都用这一字序。",
+    "limitations": "记录的是这篇文章实际使用的写法，不是本词或该变体首次出现的记录。"
+  },
+  {
+    "id": "early-src-universal-celebration-bili-film-2019",
+    "title": "哇！《千与千寻》引进中国内地！你去看吗？",
+    "url": "https://www.bilibili.com/opus/251972661675070919",
+    "publisher": "哔哩哔哩专栏",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "标注2019年5月11日的B站专栏cv2656793，在现文用“喜大普奔”表达对《千与千寻》引进内地的欣喜。",
+    "limitations": "核查的是专栏作者正文的用词，不是影片台词、弹幕发送记录或当前词句的编辑历史。"
+  },
+  {
+    "id": "extra-src-hakushin-aozora",
+    "title": "寄席風流",
+    "url": "https://www.aozora.gr.jp/cards/001313/files/47780_58903.html",
+    "publisher": "青空文庫（正岡容）",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "正岡容的文章现存电子本，用普通词“迫真”评价落语名人的描写；页尾列出的底本亲本出版于1948年。",
+    "limitations": "日期是电子本所列底本亲本的出版信息；不把它作为该词初出、网络括号用法或现存电子文本版本的日期。"
+  },
+  {
+    "id": "extra-src-hakushin-hatena-review-2012",
+    "title": "『神秘の法』感想：『まどかマギカ』に興行収入で勝つだけはある面白さだった（迫真）",
+    "url": "https://samepa.hatenablog.com/entry/20121011/1349950497",
+    "publisher": "さめたパスタとぬるいコーラ（はてなブログ）",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "标注2012年10月11日的日语影评在当前标题末尾用“（迫真）”，正文以带反话的语气谈观影体验。",
+    "limitations": "核对的是作者影评的现有标题与正文，不把页面日期当这个括号的编辑时间或把括号词写成影片对白。"
+  },
+  {
+    "id": "extra-src-hakushin-bili-rpg-2019",
+    "title": "〖雪激凌〗马里奥与路易RPG3DX全期简介",
+    "url": "https://www.bilibili.com/opus/294581584812357657",
+    "publisher": "哔哩哔哩专栏",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "标注2019年9月2日的B站专栏cv3529794，作者现文在游戏全期简介的短评里用“(迫真)”标记调侃语气。",
+    "limitations": "词见专栏作者写下的节目简介文字，不作游戏对白、视频画面、编辑历史或弹幕发送记录。"
   }
 ]

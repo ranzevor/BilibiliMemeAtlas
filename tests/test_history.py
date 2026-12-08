@@ -2079,3 +2079,376 @@ class SiteTreasureEvidenceTests(unittest.TestCase):
                 row = rights[source_id]
                 self.assertEqual(row["project_use"], "source-metadata-and-project-authored-claim-support")
                 self.assertFalse(row["bundled_full_work"] or row["relicensed_by_project"])
+
+class SourceOfAllEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+        entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.by_id = {entry["id"]: entry for entry in entries}
+        cls.entry = cls.by_id["early-source-of-all"]
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_ordinary_phrase_and_historical_tag_sample_are_distinct(self):
+        ntl_id, theb_id = "early-src-source-of-all-ntl-2007", "early-src-source-of-all-theb-2015"
+        ntl, theb = self.sources[ntl_id], self.sources[theb_id]
+        self.assertEqual((ntl["url"], self.refs[ntl_id]["claims"]),
+                         ("https://www.ntl.edu.tw/public/Attachment/992882846.pdf#page=5", ["meaning"]))
+        self.assertEqual(ntl["supports"],
+                         "2007年10月第3卷第4期中，李少萍的文章用“萬惡之源”把贫穷描述为相关社会问题的根由，属于普通书面用法。")
+        self.assertEqual((theb["url"], self.refs[theb_id]["claims"]), ("https://chl.la/theb-2.pdf#page=4", ["date"]))
+        self.assertEqual(theb["supports"],
+                         "封面标注2015年9月16日的第二版报告，第4页展示作者当时整理的B站视频标签数据，示例截图的首行有“万恶之源”。")
+        self.assertEqual(theb["limitations"],
+                         "证据是报告中的标签样本截图；该行没有独立的视频记录和标注时间，报告日期不能当作标签添加时间，也不能确定是哪个视频、谁加的标签。")
+
+    def test_direct_platform_sources_cover_two_uses_without_proving_first_upload(self):
+        guichu_id = "early-src-source-of-all-bili-guichu-2019"
+        dame_id = "early-src-source-of-all-bili-damedane-2020"
+        guichu, dame = self.sources[guichu_id], self.sources[dame_id]
+        self.assertEqual(guichu["url"], "https://www.bilibili.com/opus/289781791353930208")
+        self.assertEqual(guichu["supports"],
+                         "标注2019年8月20日的B站专栏cv3409334当前标题和正文都出现“万恶之源”，作者用它引出《最终鬼畜蓝蓝路》（av106）。")
+        self.assertEqual(guichu["limitations"],
+                         "核对的是专栏现文的用法；不核实它列出的素材首发时间，也不把标题中的等号作为“万恶之源”和“镇站之宝”通用关系。")
+        self.assertEqual(dame["url"], "https://www.bilibili.com/opus/423745484928193776")
+        self.assertEqual(dame["supports"],
+                         "标注2020年8月15日的B站专栏cv7186102在现文中先举《如龙0》里的歌曲为素材，再把引发后续模仿的另一个视频称为“万恶之源”。")
+        self.assertEqual(dame["limitations"],
+                         "登记的是专栏作者对两个节点的区别和用词，不验证文章所述视频首发日期、播放量或这句话的首次落笔时间。")
+        self.assertEqual([ref["source_id"] for ref in self.refs.values() if "platform_usage" in ref["claims"]],
+                         [guichu_id, dame_id])
+
+    def test_later_recalls_and_indirect_old_video_do_not_date_phrase(self):
+        self.assertNotIn("early-src-geping-source", self.refs)
+        self.assertIn("early-src-geping-source", {
+            ref["source_id"] for ref in self.by_id["early-geping"]["evidence"]})
+        for source_id in ("early-src-guichu-history", "early-src-all-source-caijing"):
+            self.assertEqual(self.refs[source_id]["claims"], ["meaning"])
+
+    def test_timeline_keeps_first_use_and_platform_role_open(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]), (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"].split("。"), [
+            "2007年10月《臺灣圖書館管理季刊》已有把它用于描述社会问题根由的普通书面用法",
+            "陈昊亮《TheB》第二版（封面标注2015年9月16日）的B站视频标签样本里有“万恶之源”",
+            "标注2019年8月20日的B站专栏cv3409334现文用它引出《最终鬼畜蓝蓝路》（av106）；2020年另一篇B站专栏以《如龙0》歌曲为素材例，把后续引发模仿的视频称为“万恶之源”",
+            "",
+        ])
+        self.assertEqual(self.entry["notes"],
+                         "早期标签样本、专栏用语和媒体回顾记录了不同场景。个别原素材的拍摄或上线日期不是该词的首用日期；最早何时用于二创、标签何时添加仍待考。")
+        self.assertEqual(self.entry["aliases"], ["一切的开始"])
+        row = next(item for item in matrix()["research_queue"] if item["entry_id"] == "early-source-of-all")
+        self.assertEqual((row["entry_id"], row["status"], row["missing_full_claims"], row["date_precision"]),
+                         ("early-source-of-all", "partial", ["origin"], "unknown"))
+
+    def test_newly_cited_sources_are_full_readings_and_contents_remain_external(self):
+        registry = json.loads((ROOT / "references" / "rights.json").read_text(encoding="utf-8"))
+        rights = {item["source_id"]: item for item in registry["sources"]}
+        for source_id in (key for key in self.refs if key.startswith("early-src-source-of-all-")):
+            with self.subTest(source_id=source_id):
+                self.assertEqual(self.sources[source_id]["access_level"], "full")
+                row = rights[source_id]
+                self.assertEqual(row["project_use"], "source-metadata-and-project-authored-claim-support")
+                self.assertFalse(row["bundled_full_work"] or row["relicensed_by_project"])
+
+class TooBeautifulEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+        entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(item for item in entries if item["id"] == "early-too-beautiful")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_album_release_is_separate_from_track_page_and_lyric_wording(self):
+        album_id, lyrics_id = "early-src-too-beautiful-sony-album-2003", "early-src-too-beautiful-joox-lyrics"
+        album, lyrics = self.sources[album_id], self.sources[lyrics_id]
+        self.assertEqual(album["url"], "https://music.sonyselect.net/page/album.html?id=20208")
+        self.assertEqual(album["supports"], "索尼的专辑介绍记载《看我72变》于2003年3月7日发行，曲目表第5首为《布拉格广场》。")
+        self.assertEqual(album["limitations"], "2003年3月7日是专辑说明所列发行日；页面另标2025年1月14日。曲目表不用于核对歌词，两处日期也不对应网络反讽用法。")
+        self.assertEqual((lyrics["url"], self.refs[lyrics_id]["claims"]),
+                         ("https://www.joox.com/mo/single/47QsHELWJXrPTKHUiPKC0Q==", ["meaning"]))
+        self.assertEqual(lyrics["supports"], "JOOX歌曲页列方文山作词、周杰伦作曲，歌词里以“那”起句的相关表达用于赞叹广场暮景。")
+        self.assertEqual(lyrics["limitations"],
+                         "核对歌词和署名，只概述对应场景；本页曲目标注2003年3月6日，不能代替索尼所列专辑发行日，也不用于判定反讽首用。")
+
+    def test_reported_reaction_and_authors_usage_have_distinct_dates(self):
+        photos_id, doraemon_id = "early-src-too-beautiful-sina-photo-2014", "early-src-too-beautiful-sina-doraemon-2014"
+        photos, doraemon = self.sources[photos_id], self.sources[doraemon_id]
+        self.assertEqual(photos["url"], "https://ent.sina.com.cn/z/v/2014-05-28/11434149440.shtml")
+        self.assertEqual(photos["supports"], "2014年5月28日报道在提到一组越南版《还珠格格》定妆照时，转述网友用以“那”起句的版本吐槽照片。")
+        self.assertEqual(photos["limitations"], "日期是报道日；未提供所引评论的原帖或发布时间，报道不能证明这套照片是反讽语用的起点。")
+        self.assertEqual(doraemon["url"], "https://games.sina.com.cn/j/n/2014-07-03/1143796175.shtml")
+        self.assertEqual(doraemon["title"], "越南人民真人版《哆啦A梦》无情毁童年")
+        self.assertEqual(doraemon["limitations"], "记录的是文章自己的用例，不是影片对白、公开视频评论或反讽语用的首次记录。")
+        self.assertEqual(doraemon["supports"], "2014年7月3日的新浪游戏文章在描述真人版《哆啦A梦》造型时，作者在正文直接用以“这”起句的版本表达错愕和调侃。")
+        for source_id in (photos_id, doraemon_id):
+            self.assertEqual(self.refs[source_id]["claims"], ["meaning", "date"])
+
+    def test_contemporaneous_attribution_award_form_and_platform_variant(self):
+        cnr_id, list_id = "early-src-too-beautiful-cnr-2014", "early-src-2014-list"
+        bili_id = "early-src-too-beautiful-bili-variant-2020"
+        cnr, bili = self.sources[cnr_id], self.sources[bili_id]
+        self.assertEqual(cnr["url"], "https://finance.cnr.cn/2014jingji/txgs/20141206/t20141206_517008175.shtml")
+        self.assertEqual(cnr["supports"],
+                         "央广网2014年12月6日盘点把以“这”起句的流行写法与歌曲《布拉格广场》相联系，并解释其用好听的话反说画面令人错愕的语用。")
+        self.assertEqual(cnr["limitations"], "这是同期对词形联系和语用的报道；文章写的是流行写法，不用于准确转写歌词或判定谁先改作反话。")
+        self.assertEqual(self.refs[cnr_id]["claims"], ["meaning"])
+        self.assertEqual(self.sources[list_id]["url"], "https://www.cp.com.cn/Content/2014/12-19/1719339365.html")
+        self.assertEqual(self.refs[list_id]["claims"], ["date"])
+        self.assertEqual(self.refs[list_id]["note"], "主办方2014年12月19日公布的年度十大网络用语采用不带指示词的形式。")
+        self.assertEqual(bili["url"], "https://www.bilibili.com/opus/371758058316043387")
+        self.assertEqual(bili["supports"], "标注2020年3月28日的B站攻略cv5332943，现文谈玩家对战速度不足时用“画面太美我不敢描述”调侃。")
+        self.assertEqual(bili["limitations"], "它把“不敢看”改成“不敢描述”，只说明相近句式的用法；不是完整梗名或弹幕发送日期的记录。")
+        self.assertEqual(self.refs[bili_id]["claims"], ["meaning"])
+
+    def test_circulation_year_is_not_coinage_and_exact_platform_example_is_open(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]), (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"].split("。"), [
+            "索尼记载2003年3月7日发行的《看我72变》收录《布拉格广场》；JOOX所示歌词相关句以“那”起句，描写广场暮景",
+            "2014年5月28日新浪娱乐转述网友用这一句式吐槽越南版《还珠格格》定妆照，7月3日新浪游戏文章则直接用以“这”起句的形式调侃真人版《哆啦A梦》",
+            "12月6日央广网把网络反讽用法与该歌曲联系起来；12月19日“汉语盘点2014”的年度十大网络用语收录不带指示词的形式",
+            "",
+        ])
+        self.assertEqual(self.entry["notes"],
+                         "2014年有媒体转引、作者直接使用和年度入选三类记录。反讽用法的第一条网络原帖、B站同一词形的早期原始记录仍待考；这里的B站攻略是改写句式。")
+        self.assertEqual(self.entry["aliases"], ["这画面太美", "画美不看"])
+        row = next(item for item in matrix()["research_queue"] if item["entry_id"] == "early-too-beautiful")
+        self.assertEqual((row["entry_id"], row["status"], row["missing_full_claims"], row["date_precision"]),
+                         ("early-too-beautiful", "partial", ["origin", "platform_usage"], "unknown"))
+
+    def test_sources_are_locators_not_republished_lyrics_or_visuals(self):
+        rights = json.loads((ROOT / "references" / "rights.json").read_text(encoding="utf-8"))
+        by_source = {item["source_id"]: item for item in rights["sources"]}
+        for source_id in self.refs:
+            with self.subTest(source_id=source_id):
+                self.assertEqual(self.sources[source_id]["access_level"], "full")
+                row = by_source[source_id]
+                self.assertEqual(row["project_use"], "source-metadata-and-project-authored-claim-support")
+                self.assertFalse(row["bundled_full_work"] or row["relicensed_by_project"])
+
+class UnclearAwesomeEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+        entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(item for item in entries if item["id"] == "early-unclear-awesome")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_dated_forum_parenthesis_is_authors_usage_not_quoted_speech(self):
+        source_id = "early-src-unclear-awesome-forum-2013"
+        forum = self.sources[source_id]
+        self.assertEqual(forum["url"], "https://www.1point3acres.com/bbs/thread-65207-1-1.html")
+        self.assertEqual(forum["supports"],
+                         "一亩三分地主帖标注2013年5月17日21:13:31，现文中发帖人用“不明觉厉”调侃自己说的一长串话。")
+        self.assertEqual(forum["limitations"],
+                         "位置是发帖人的括注，不是正文转述的其他人物对白；页面时间属于主帖，不是这一行的编辑记录或首次使用时间。")
+        self.assertEqual(self.refs[source_id]["claims"], ["meaning", "date"])
+
+    def test_contemporaneous_reports_cover_meaning_but_not_original_movie_line(self):
+        cns_id, movie_id = "early-src-unclear-awesome-cns-2013", "early-src-unclear-awesome-movie-attribution-2013"
+        cns, movie = self.sources[cns_id], self.sources[movie_id]
+        self.assertEqual(cns["url"], "https://www.chinanews.com.cn/lxsh/2013/06-20/4950819.shtml")
+        self.assertEqual(cns["supports"],
+                         "2013年6月20日中新网转述留学生在论坛遇到“不明觉厉”的经历，解释其为“虽不明，但觉厉”的缩写，并区分赞叹高手和调侃说话夸张两种语气。")
+        self.assertEqual(cns["limitations"], "日期是中新网的报道时间；没有给出受访者所说论坛的原帖，也没有确定短语的首创。")
+        self.assertEqual(movie["url"], "https://news.sohu.com/20131206/n391355219.shtml")
+        self.assertEqual(movie["supports"],
+                         "2013年12月6日刊出的《东方今报》盘点解释短式及两种语气，并把较长说法归到电影《食神》的对白。")
+        self.assertEqual(movie["limitations"],
+                         "此条登记的是报纸的归因；没有核对具体影片版本的原声或字幕，不据此把长说法和四字短式判为同处首次出现。")
+        self.assertEqual(self.refs[cns_id]["claims"], ["meaning", "date"])
+        self.assertEqual(self.refs[movie_id]["claims"], ["meaning"])
+
+    def test_yearbook_comment_is_distinct_from_list_and_platform_body(self):
+        annual_id, bili_id = "early-src-unclear-awesome-annual-2013", "early-src-unclear-awesome-bili-fonts-2018"
+        annual, bili = self.sources[annual_id], self.sources[bili_id]
+        self.assertEqual(annual["url"], "https://www.chinanews.com/sh/2013/12-26/5665204.shtml")
+        self.assertEqual(annual["supports"],
+                         "2013年12月26日报道完整列出“汉语盘点2013”年度十大网络用语，没有“不明觉厉”；同文另将它列为当年流行的网络新成语。")
+        self.assertEqual(annual["limitations"], "所指是不在这一活动的正式十大网络用语名单，不能扩展成没有进入任何榜单或未经媒体讨论。")
+        self.assertEqual(self.refs[annual_id]["claims"], ["date"])
+        self.assertEqual(bili["url"], "https://www.bilibili.com/opus/170275550408700744")
+        self.assertEqual(bili["supports"],
+                         "标注2018年10月2日的B站专栏cv1255409，作者现文用“不明觉厉”揶揄衣服上的印刷字体和英文注释。")
+        self.assertEqual(bili["limitations"],
+                         "词出现在作者撰写的专栏正文中；衣服文字为“全员恶人”，不是本词。页面不提供早期发帖或弹幕用词时间。")
+        self.assertEqual(self.refs[bili_id]["claims"], ["meaning", "platform_usage"])
+
+    def test_timeline_does_not_turn_early_circulation_into_first_use(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]), (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"].split("。"), [
+            "一亩三分地标注2013年5月17日的主帖现文，用完整四字短式自嘲长句",
+            "2013年6月20日中新网报道已解释该词的赞叹和调侃用法",
+            "12月6日《东方今报》把较长说法归于电影《食神》；现有证据是报道所述，具体影片对白版本仍待核",
+            "12月的“汉语盘点2013”年度十大网络用语未收本词，同期的名单报道另把它作为流行的网络新成语讨论",
+            "B站专栏cv1255409（标注2018年10月2日）现文用它打趣印刷字体",
+            "",
+        ])
+        self.assertEqual(self.entry["aliases"], ["虽不明但觉厉"])
+        row = next(item for item in matrix()["research_queue"] if item["entry_id"] == "early-unclear-awesome")
+        self.assertEqual((row["entry_id"], row["status"], row["missing_full_claims"], row["date_precision"]),
+                         ("early-unclear-awesome", "partial", ["origin"], "unknown"))
+
+    def test_full_sources_are_cited_without_republishing_third_party_materials(self):
+        registry = json.loads((ROOT / "references" / "rights.json").read_text(encoding="utf-8"))
+        rights = {row["source_id"]: row for row in registry["sources"]}
+        for source_id in self.refs:
+            with self.subTest(source_id=source_id):
+                self.assertEqual(self.sources[source_id]["access_level"], "full")
+                record = rights[source_id]
+                self.assertEqual(record["project_use"], "source-metadata-and-project-authored-claim-support")
+                self.assertFalse(record["bundled_full_work"] or record["relicensed_by_project"])
+
+class UniversalCelebrationEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+        entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(item for item in entries if item["id"] == "early-universal-celebration")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_early_mentions_and_order_variant_are_not_original_artwork_evidence(self):
+        july_id, banner_id = "early-src-universal-celebration-people-july-2013", "early-src-universal-celebration-welcome-2013"
+        beijing_id = "early-src-universal-celebration-beijing-2013"
+        july, banner, beijing = self.sources[july_id], self.sources[banner_id], self.sources[beijing_id]
+        self.assertEqual(july["url"], "https://paper.people.com.cn/rmrbhwb/page/2013-07/22/05/hwbxzw722c.pdf#page=1")
+        self.assertEqual(july["supports"], "刘菲在《人民日报海外版》2013年7月22日第05版的文章中，把“喜大普奔”列入当时流行的四字表达。")
+        self.assertEqual(july["limitations"], "这是报纸文章中的例举和观察，不是网络社区的首发原帖、词语首创日期，也不是词典收词记录。")
+        self.assertEqual(self.refs[july_id]["claims"], ["date"])
+        self.assertEqual(banner["url"], "https://www.chinanews.com/edu/2013/08-30/5224198.shtml")
+        self.assertEqual(banner["supports"], "2013年8月30日中新网转载《北京青年报》报道称，中国传媒大学新闻学院迎新横幅使用了倒序“普大喜奔”；报道还按该字序解释四组成语。")
+        self.assertEqual(banner["limitations"], "日期是报道页面所标日期；登记的是报道转述的横幅用字，不把它当作横幅原件、制作时间或该写法首用。")
+        self.assertEqual(self.refs[banner_id]["claims"], ["meaning", "date"])
+        self.assertEqual(beijing["url"], "https://news.sciencenet.cn/htmlnews/2013/9/282174.shtm")
+        self.assertEqual(beijing["supports"],
+                         "2013年9月5日科学网转载《北京晚报》报道北大教学楼的书法作品时，并列“喜大普奔”和“普大喜奔”两种写法，解释了四组成语及庆祝分享、幸灾乐祸等用法。")
+        self.assertEqual(beijing["limitations"], "两种字序是报道释义所列的写法；登记报道用字，不据此断定特定展品的实际落款或两个写法的出现先后。")
+        self.assertEqual(self.refs[beijing_id]["claims"], ["meaning", "date"])
+
+    def test_yearly_lists_are_independent_events_with_different_membership(self):
+        rejected_id, listed_id = "early-src-universal-celebration-yw-2013", "early-src-universal-celebration-ifnews-2013"
+        rejected, listed = self.sources[rejected_id], self.sources[listed_id]
+        self.assertEqual(rejected["url"], "https://youth.wit.edu.cn/info/1003/2116.htm")
+        self.assertEqual(rejected["supports"],
+                         "武汉工程大学校团委标注2013年12月21日的转载，载有北京青年报记者对《咬文嚼字》编辑的采访：“喜大普奔”未进该刊2013年度十大流行语，文中所述理由涉及构词和表意。")
+        self.assertEqual(rejected["limitations"], "页面标注为转载日；对应的是《咬文嚼字》独立评选，不是同年“汉语盘点”的年度十大网络用语。")
+        self.assertEqual(listed["url"], "https://finance.people.com.cn/n/2013/1225/c1004-23937067.html")
+        self.assertEqual(listed["supports"],
+                         "《国际金融报》2013年12月25日的名单报道确认，12月20日“汉语盘点2013”发布的年度十大网络用语正式收录“喜大普奔”，并解释构词和用法。")
+        self.assertEqual(listed["limitations"], "所述入选是该年度的传播记录；不是《咬文嚼字》名单，也不表示条目序号是流行度排名或词语首称。")
+        self.assertEqual((self.refs[rejected_id]["claims"], self.refs[listed_id]["claims"]), (["date"], ["meaning", "date"]))
+
+    def test_two_word_orders_have_direct_examples_in_separate_media(self):
+        sports_id, bili_id = "early-src-universal-celebration-xinhua-go-2013", "early-src-universal-celebration-bili-film-2019"
+        sports, bili = self.sources[sports_id], self.sources[bili_id]
+        self.assertEqual(sports["url"], "https://sports.sina.com.cn/go/2013-12-23/10206949198.shtml")
+        self.assertEqual(sports["supports"],
+                         "标注2013年12月23日的新华社文章以“普大喜奔”形容中国围棋一年的比赛成绩，标题和正文都用这一字序。")
+        self.assertEqual(bili["url"], "https://www.bilibili.com/opus/251972661675070919")
+        self.assertEqual(bili["supports"],
+                         "标注2019年5月11日的B站专栏cv2656793，在现文用“喜大普奔”表达对《千与千寻》引进内地的欣喜。")
+        self.assertEqual(bili["limitations"], "核查的是专栏作者正文的用词，不是影片台词、弹幕发送记录或当前词句的编辑历史。")
+        self.assertEqual([ref["source_id"] for ref in self.refs.values() if "platform_usage" in ref["claims"]], [bili_id])
+        self.assertEqual(self.entry["aliases"], ["喜闻乐见大快人心普天同庆奔走相告", "普大喜奔"])
+
+    def test_circulation_year_and_origin_gap_remain_distinct(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]), (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"].split("。"), [
+            "2013年7月22日《人民日报海外版》已把“喜大普奔”列作流行的四字表达",
+            "8月30日中新网转载的《北京青年报》报道转述迎新横幅用“普大喜奔”，9月5日转载的《北京晚报》报道并列“喜大普奔”和“普大喜奔”两种字序；12月23日标注的新华社体育文章实际用“普大喜奔”庆祝围棋成绩",
+            "年底《咬文嚼字》的年度十大流行语没有收录；12月20日另一个活动“汉语盘点2013”公布的年度十大网络用语收录“喜大普奔”",
+            "B站专栏cv2656793（标注2019年5月11日）现文用它表达对电影引进的欣喜",
+            "",
+        ])
+        self.assertEqual(self.entry["notes"], "2013年有两种字序的报道、文章用例和年度传播记录；正式入选的字序是“喜大普奔”。造词原帖与两种字序的先后仍待考。")
+        row = next(item for item in matrix()["research_queue"] if item["entry_id"] == "early-universal-celebration")
+        self.assertEqual((row["entry_id"], row["status"], row["missing_full_claims"], row["date_precision"]),
+                         ("early-universal-celebration", "partial", ["origin"], "unknown"))
+
+    def test_full_sources_keep_articles_and_artwork_external(self):
+        registry = json.loads((ROOT / "references" / "rights.json").read_text(encoding="utf-8"))
+        rights = {row["source_id"]: row for row in registry["sources"]}
+        for source_id in self.refs:
+            with self.subTest(source_id=source_id):
+                self.assertEqual(self.sources[source_id]["access_level"], "full")
+                record = rights[source_id]
+                self.assertEqual(record["project_use"], "source-metadata-and-project-authored-claim-support")
+                self.assertFalse(record["bundled_full_work"] or record["relicensed_by_project"])
+
+class HakushinEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+        entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(item for item in entries if item["id"] == "extra-hakushin")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_ordinary_dictionary_and_literature_do_not_date_parenthetical_slang(self):
+        dictionary_id, literary_id = "extra-src-hakushin-dictionary", "extra-src-hakushin-aozora"
+        dictionary, literary = self.sources[dictionary_id], self.sources[literary_id]
+        self.assertEqual(dictionary["url"], "https://kotobank.jp/word/%E8%BF%AB%E7%9C%9F-600268")
+        self.assertEqual(dictionary["supports"], "两部词典的“迫真”条目解释了普通日语义：描写或表演逼近真实；以表演为例。")
+        self.assertEqual(dictionary["limitations"], "核对的是普通词和词典例用，不能据此解释网络括号用法的形成历史。")
+        self.assertEqual(literary["url"], "https://www.aozora.gr.jp/cards/001313/files/47780_58903.html")
+        self.assertEqual(literary["supports"],
+                         "正岡容的文章现存电子本，用普通词“迫真”评价落语名人的描写；页尾列出的底本亲本出版于1948年。")
+        self.assertEqual(literary["limitations"], "日期是电子本所列底本亲本的出版信息；不把它作为该词初出、网络括号用法或现存电子文本版本的日期。")
+        for source_id in (dictionary_id, literary_id):
+            self.assertEqual(self.refs[source_id]["claims"], ["meaning"])
+
+    def test_japanese_dates_apply_to_pages_and_not_precise_coinage(self):
+        slang_id, review_id = "extra-src-hakushin-slang", "extra-src-hakushin-hatena-review-2012"
+        slang, review = self.sources[slang_id], self.sources[review_id]
+        self.assertEqual(slang["url"], "https://netyougo.com/slang/5527.html")
+        self.assertEqual(slang["supports"],
+                         "页面标注2012年3月21日公开、2014年1月11日更新，现文说明台词末尾括号用法，并将该用法与特定视频二创语境联系起来。")
+        self.assertEqual(slang["limitations"],
+                         "条目是网络词解释及回顾归因；两日期为该页面标注，不是网络评论发送时间或该写法首用，页面中的示例不是原片原声。")
+        self.assertEqual(review["url"], "https://samepa.hatenablog.com/entry/20121011/1349950497")
+        self.assertEqual(review["supports"], "标注2012年10月11日的日语影评在当前标题末尾用“（迫真）”，正文以带反话的语气谈观影体验。")
+        self.assertEqual(review["limitations"], "核对的是作者影评的现有标题与正文，不把页面日期当这个括号的编辑时间或把括号词写成影片对白。")
+        for source_id in (slang_id, review_id):
+            self.assertEqual(self.refs[source_id]["claims"], ["meaning", "date"])
+
+    def test_bilibili_old_metadata_and_new_full_prose_are_distinct(self):
+        metadata_id, prose_id = "extra-src-hakushin-bili", "extra-src-hakushin-bili-rpg-2019"
+        metadata, prose = self.sources[metadata_id], self.sources[prose_id]
+        self.assertEqual(metadata["url"], "https://www.bilibili.com/video/BV1zs41127ug/")
+        self.assertEqual(metadata["supports"], "原登记的B站投稿日期为2015年10月18日，登记时检索所见简介含“海浪声（迫真）”。")
+        self.assertEqual(metadata["limitations"], "登记读取范围只到投稿元数据和检索时的简介。投稿时间不是简介词句的编辑时间；不作视频台词、音轨或弹幕证据。")
+        self.assertEqual((metadata["access_level"], self.refs[metadata_id]["claims"]), ("metadata", ["platform_usage"]))
+        self.assertEqual(prose["url"], "https://www.bilibili.com/opus/294581584812357657")
+        self.assertEqual(prose["supports"],
+                         "标注2019年9月2日的B站专栏cv3529794，作者现文在游戏全期简介的短评里用“(迫真)”标记调侃语气。")
+        self.assertEqual(prose["limitations"], "词见专栏作者写下的节目简介文字，不作游戏对白、视频画面、编辑历史或弹幕发送记录。")
+        self.assertEqual((prose["access_level"], self.refs[prose_id]["claims"]), ("full", ["meaning", "platform_usage"]))
+
+    def test_ordinary_meaning_and_circulation_do_not_establish_an_origin_route(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]), (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"].split("。"), [
+            "日语词典解释的是普通词；青空文库收录的正岡容《寄席風流》也用它评价落语描写",
+            "日语网络释义页标注2012年3月公开、2014年1月更新，现文把句尾括号写法关联到相关二创；2012年10月标注的一篇日语影评的现标题直接使用该括号",
+            "B站旧检索登记保留一条2015年10月投稿日期和当时看到的简介词句，投稿日期不能确定该词何时写入简介",
+            "2019年9月2日标注的B站专栏cv3529794现文把它用作游戏短评的括号语气",
+            "",
+        ])
+        self.assertEqual(self.entry["aliases"], ["（迫真）", "迫真演技", "迫真XX部"])
+        self.assertEqual((self.entry["sensitivity"], self.entry["relations"]), (["成人来源语境"], ["extra-yajusenpai"]))
+        row = next(item for item in matrix()["research_queue"] if item["entry_id"] == "extra-hakushin")
+        self.assertEqual((row["entry_id"], row["status"], row["missing_full_claims"], row["date_precision"]),
+                         ("extra-hakushin", "partial", ["origin"], "unknown"))
+
+    def test_lexical_references_keep_read_materials_external(self):
+        ledger = json.loads((ROOT / "references" / "rights.json").read_text(encoding="utf-8"))
+        rights = {row["source_id"]: row for row in ledger["sources"]}
+        for source_id in self.refs:
+            with self.subTest(source_id=source_id):
+                self.assertEqual(self.sources[source_id]["access_level"],
+                                 "metadata" if source_id == "extra-src-hakushin-bili" else "full")
+                self.assertEqual(rights[source_id]["project_use"], "source-metadata-and-project-authored-claim-support")
+                self.assertFalse(rights[source_id]["bundled_full_work"] or rights[source_id]["relicensed_by_project"])

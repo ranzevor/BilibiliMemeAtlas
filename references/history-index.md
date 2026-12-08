@@ -17,7 +17,7 @@
 | 2011 | 3 | 和我签订契约，成为魔法少女吧（early-madoka-contract）；已经没什么好害怕的了（early-nothing-to-fear）；膝盖中了一箭（early-arrow-knee）；千本樱（early-senbonzakura） |
 | 2012 | 2 | 白金迪斯科（early-platinum-disco）；元芳，你怎么看（early-yuanfang） |
 | 2013 | 0 | 本索引条件未命中；需继续研究，不表示不存在材料 |
-| 2014 | 2 | 画面太美我不敢看（early-too-beautiful）；张全蛋（early-zhang-quandan） |
+| 2014 | 1 | 张全蛋（early-zhang-quandan） |
 | 2015 | 1 | Duang（early-duang）；Are you OK（early-are-you-ok） |
 | 2016 | 4 | 感觉身体被掏空（mid-body-empty）；葛优躺（mid-geyou-recline）；先定一个小目标（mid-small-goal）；洪荒之力（mid-flood-power） |
 | 2017 | 3 | 皮皮虾，我们走（mid-prawn）；正方形打野（extra-square-jungle）；你有freestyle吗（mid-freestyle）；大碗宽面（mid-big-bowl） |
@@ -74,11 +74,11 @@
 | 33 | 重要的事情说三遍 | `early-say-three-times` | 2009-2015 / community | 部分核实 | origin | 2015年留下书面使用、搜索增长与年度评选记录。作为可能线索的房地产电台广告尚无可核原音频或首播时间；现有站内用例是专栏正文。 |
 | 34 | 认真你就输了 | `early-serious-lose` | 2009-2015 / community | 部分核实 | origin | 2007年论坛楼层和2009年座谈、博客是站外用例；AcFun现行简介与职员的回述记录站方采用口号的说法。B站用例来自专栏作者现文，最初造句、站标首次启用日期及传入B站的路径仍待考。 |
 | 35 | 镇站之宝 | `early-site-treasure` | 2009-2015 / community | 部分核实 | origin | 已见的用例涵盖B站经典弹幕作品、网站特色和AcFun稿件。作品的上线时间与称谓出现的时间是两个记录；早期首次用词及具体作品最初获称的时间仍待考。 |
-| 36 | 万恶之源 | `early-source-of-all` | 2009-2015 / community | 部分核实 | origin | 正文报道与站内素材标题已支持二创源头的戏称；该表达何时开始在中文视频圈使用仍缺早期记录。 |
-| 37 | 画面太美我不敢看 | `early-too-beautiful` | 2009-2015 / community | 部分核实 | meaning、origin、platform_usage | 2014年年度名单有全文；歌曲到反讽的转用只有回顾摘要，站内首传未核。 |
-| 38 | 不明觉厉 | `early-unclear-awesome` | 2009-2015 / community | 部分核实 | meaning、origin、platform_usage | 未证唯一首创，也未核B站首传日期。 |
-| 39 | 喜大普奔 | `early-universal-celebration` | 2009-2015 / community | 部分核实 | meaning、origin、platform_usage | 释义与2013年年度名单来自摘要；入榜并非造词日，B站早期用例未补。 |
-| 40 | 迫真 | `extra-hakushin` | 2009-2015 / community | 部分核实 | meaning、origin、platform_usage | 词典与早期用例目前只读摘要/元数据；未核原始评论或最初中文传播。不主张该社群创造了“迫真”这一普通日语词。 |
+| 36 | 万恶之源 | `early-source-of-all` | 2009-2015 / community | 部分核实 | origin | 早期标签样本、专栏用语和媒体回顾记录了不同场景。个别原素材的拍摄或上线日期不是该词的首用日期；最早何时用于二创、标签何时添加仍待考。 |
+| 37 | 画面太美我不敢看 | `early-too-beautiful` | 2009-2015 / community | 部分核实 | origin、platform_usage | 2014年有媒体转引、作者直接使用和年度入选三类记录。反讽用法的第一条网络原帖、B站同一词形的早期原始记录仍待考；这里的B站攻略是改写句式。 |
+| 38 | 不明觉厉 | `early-unclear-awesome` | 2009-2015 / community | 部分核实 | origin | 2013年已有论坛和新闻用例，2018年标注的B站专栏有作者使用。最初缩写者、较长说法在影片中的确切版本，以及B站早期原始记录仍待考。 |
+| 39 | 喜大普奔 | `early-universal-celebration` | 2009-2015 / community | 部分核实 | origin | 2013年有两种字序的报道、文章用例和年度传播记录；正式入选的字序是“喜大普奔”。造词原帖与两种字序的先后仍待考。 |
+| 40 | 迫真 | `extra-hakushin` | 2009-2015 / community | 部分核实 | origin | 普通词见词典和文学；独立的日语影评及B站文字可见括号转用。具体首条网络评论、早期B站简介词句的编辑时间及传播路径仍待考。 |
 | 41 | 反向Q | `extra-reverse-q` | 2009-2015 / esports | 部分核实 | meaning、origin、platform_usage | 部分网络稿写成TSM，与多源一致的KT冲突；未核原录像，暂不写精确日时。B站同期用例待补。 |
 | 42 | 臣妾做不到啊 | `early-chenqie-cannot` | 2009-2015 / film | 部分核实 | meaning、origin、platform_usage | 不把2013年热传时间误写成电视剧首播年。 |
 | 43 | 自带BGM的男人 | `early-own-bgm` | 2009-2015 / film | 部分核实 | meaning、origin、platform_usage | 2015年B站袁华用例仅元数据；不能据此认定首创，也不能把共通称谓限定为袁华。 |
