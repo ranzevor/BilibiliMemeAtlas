@@ -687,17 +687,17 @@
     ],
     "category": "community",
     "era": "2009-2015",
-    "meaning": "在视频圈指后来大量二创、鬼畜或名场面的原素材；通常是戏称。",
+    "meaning": "原可指罪恶或祸患的根由。视频圈借这句话戏称二创反复用到的原素材，也可指让某段素材走红、被大量仿作的那个版本。",
     "origin": {
-      "summary": "借用已有成语指称素材源头，早期葛平素材标题已使用。",
+      "summary": "2007年10月《臺灣圖書館管理季刊》已有把它用于描述社会问题根由的普通书面用法。陈昊亮《TheB》第二版（封面标注2015年9月16日）的B站视频标签样本里有“万恶之源”。标注2019年8月20日的B站专栏cv3409334现文用它引出《最终鬼畜蓝蓝路》（av106）；2020年另一篇B站专栏以《如龙0》歌曲为素材例，把后续引发模仿的视频称为“万恶之源”。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
-        "定位鬼畜原素材",
-        "回顾系列开端"
+        "找后来反复被剪辑的鬼畜素材",
+        "区分原素材与让它走红的改编或视频"
       ],
       "example": "原来这个两秒动作就是后面那串二创的万恶之源。",
       "avoid": [
@@ -711,28 +711,52 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "early-src-geping-source",
+        "source_id": "early-src-source-of-all-ntl-2007",
         "claims": [
+          "meaning"
+        ],
+        "note": "2007年期刊正文是普通书面用法，不作鬼畜词义的年代证据。"
+      },
+      {
+        "source_id": "early-src-source-of-all-theb-2015",
+        "claims": [
+          "date",
           "platform_usage"
         ],
-        "note": "早期素材视频标题使用该说法。"
+        "note": "2015年标注的报告展示B站标签样本的完整词形，不是原投稿时间、标签添加时间或弹幕时间。"
+      },
+      {
+        "source_id": "early-src-source-of-all-bili-guichu-2019",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "B站专栏现文用这一短语引出《最终鬼畜蓝蓝路》（av106）；题目里的等号是作者的写法。"
+      },
+      {
+        "source_id": "early-src-source-of-all-bili-damedane-2020",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "B站专栏把歌曲原素材与带动模仿的视频区分开，后者也是该词的一种所指。"
+      },
+      {
+        "source_id": "early-src-guichu-history",
+        "claims": [
+          "meaning"
+        ],
+        "note": "2020年转载报道记述看《最终鬼畜蓝蓝路》时见到的相关弹幕，不提供原记录及发送日期。"
       },
       {
         "source_id": "early-src-all-source-caijing",
         "claims": [
           "meaning"
         ],
-        "note": "正文以经典二创源头说明这一戏称。"
-      },
-      {
-        "source_id": "early-src-guichu-history",
-        "claims": [
-          "platform_usage"
-        ],
-        "note": "正文记载B站经典视频中的“万恶之源”弹幕。"
+        "note": "《财经》把这一称呼和《最终鬼畜蓝蓝路》的鬼畜圈用法联系起来。"
       }
     ],
-    "notes": "正文报道与站内素材标题已支持二创源头的戏称；该表达何时开始在中文视频圈使用仍缺早期记录。"
+    "notes": "早期标签样本、专栏用语和媒体回顾记录了不同场景。个别原素材的拍摄或上线日期不是该词的首用日期；最早何时用于二创、标签何时添加仍待考。"
   },
   {
     "id": "early-site-treasure",
@@ -3947,17 +3971,17 @@
     ],
     "category": "community",
     "era": "2009-2015",
-    "meaning": "虽然没完全听懂，但觉得对方很厉害；可能是真赞叹，也可能讽刺故弄玄虚。",
+    "meaning": "把“虽不明，但觉厉”缩成四个字，表示虽然没理解清楚，还是觉得对方厉害。可以真心赞叹，也可以调侃难懂、夸张的说法或自嘲。",
     "origin": {
-      "summary": "中文网络缩略语，2013年已有媒体系统解释。",
+      "summary": "一亩三分地标注2013年5月17日的主帖现文，用完整四字短式自嘲长句。2013年6月20日中新网报道已解释该词的赞叹和调侃用法。12月6日《东方今报》把较长说法归于电影《食神》；现有证据是报道所述，具体影片对白版本仍待核。12月的“汉语盘点2013”年度十大网络用语未收本词，同期的名单报道另把它作为流行的网络新成语讨论。B站专栏cv1255409（标注2018年10月2日）现文用它打趣印刷字体。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
-        "复杂技术展示",
-        "玩笑式赞叹"
+        "赞叹没有完全看懂的技术展示",
+        "调侃不好懂的说法或自嘲说话太绕"
       ],
       "example": "原理还没全懂，但效果确实不明觉厉。",
       "avoid": [
@@ -3970,15 +3994,45 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "early-src-2013-meaning",
+        "source_id": "early-src-unclear-awesome-forum-2013",
         "claims": [
           "meaning",
           "date"
         ],
-        "note": "同期释义。"
+        "note": "2013年5月主帖括注自嘲长句，日期为帖面标注。"
+      },
+      {
+        "source_id": "early-src-unclear-awesome-cns-2013",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "2013年6月报道解释赞叹与调侃两种语气。"
+      },
+      {
+        "source_id": "early-src-unclear-awesome-movie-attribution-2013",
+        "claims": [
+          "meaning"
+        ],
+        "note": "同期盘点解释短式，电影只是该文所述归因，未作原音或字幕核验。"
+      },
+      {
+        "source_id": "early-src-unclear-awesome-annual-2013",
+        "claims": [
+          "date"
+        ],
+        "note": "同期报道的正式年度十大网络用语未列该词，另把它作为当年流行缩略语讨论。"
+      },
+      {
+        "source_id": "early-src-unclear-awesome-bili-fonts-2018",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "现存B站专栏正文用它评论字体；这词不印在被评论的衣服上。"
       }
     ],
-    "notes": "未证唯一首创，也未核B站首传日期。"
+    "notes": "2013年已有论坛和新闻用例，2018年标注的B站专栏有作者使用。最初缩写者、较长说法在影片中的确切版本，以及B站早期原始记录仍待考。"
   },
   {
     "id": "early-abandon-treatment",
@@ -4129,21 +4183,22 @@
     "id": "early-universal-celebration",
     "term": "喜大普奔",
     "aliases": [
-      "喜闻乐见大快人心普天同庆奔走相告"
+      "喜闻乐见大快人心普天同庆奔走相告",
+      "普大喜奔"
     ],
     "category": "community",
     "era": "2009-2015",
-    "meaning": "合并四个成语表达极度高兴，常用于终于等到更新或好消息。",
+    "meaning": "常解释为取“喜闻乐见、大快人心、普天同庆、奔走相告”的首字，夸张地报喜并邀请大家分享；语气也可能是对别人倒霉的讥笑。",
     "origin": {
-      "summary": "2013年中文网络流行的压缩表达。",
-      "date": "2013",
-      "precision": "year",
-      "bilibili_role": "imported"
+      "summary": "2013年7月22日《人民日报海外版》已把“喜大普奔”列作流行的四字表达。8月30日中新网转载的《北京青年报》报道转述迎新横幅用“普大喜奔”，9月5日转载的《北京晚报》报道并列“喜大普奔”和“普大喜奔”两种字序；12月23日标注的新华社体育文章实际用“普大喜奔”庆祝围棋成绩。年底《咬文嚼字》的年度十大流行语没有收录；12月20日另一个活动“汉语盘点2013”公布的年度十大网络用语收录“喜大普奔”。B站专栏cv2656793（标注2019年5月11日）现文用它表达对电影引进的欣喜。",
+      "date": null,
+      "precision": "unknown",
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
-        "宣布好消息",
-        "等待后终于实现"
+        "分享期待已久的好消息",
+        "夸张庆祝更新、回归或已经解决的问题"
       ],
       "example": "存档终于恢复了，喜大普奔！",
       "avoid": [
@@ -4156,21 +4211,61 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "early-src-2013-meaning",
-        "claims": [
-          "meaning"
-        ],
-        "note": "报道展开构词。"
-      },
-      {
-        "source_id": "early-src-2013-list",
+        "source_id": "early-src-universal-celebration-people-july-2013",
         "claims": [
           "date"
         ],
-        "note": "2013年网络用语名单。"
+        "note": "2013年7月报纸文章例举该网络四字表达。"
+      },
+      {
+        "source_id": "early-src-universal-celebration-welcome-2013",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "2013年8月报道转述倒序写法用于迎新横幅，未核实横幅原件。"
+      },
+      {
+        "source_id": "early-src-universal-celebration-beijing-2013",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "同期报道释义同时列两种字序，展开四组成语并提示讥笑语气。"
+      },
+      {
+        "source_id": "early-src-universal-celebration-yw-2013",
+        "claims": [
+          "date"
+        ],
+        "note": "报刊编辑采访明确本词未获《咬文嚼字》这一独立榜单收录。"
+      },
+      {
+        "source_id": "early-src-universal-celebration-ifnews-2013",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "另一个正式榜单“汉语盘点2013”收录该词，并列常见解释。"
+      },
+      {
+        "source_id": "early-src-universal-celebration-xinhua-go-2013",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "新华社体育稿的标题和正文都用“普大喜奔”庆祝比赛成绩。"
+      },
+      {
+        "source_id": "early-src-universal-celebration-bili-film-2019",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "B站专栏作者用它庆祝电影引进。"
       }
     ],
-    "notes": "释义与2013年年度名单来自摘要；入榜并非造词日，B站早期用例未补。"
+    "notes": "2013年有两种字序的报道、文章用例和年度传播记录；正式入选的字序是“喜大普奔”。造词原帖与两种字序的先后仍待考。"
   },
   {
     "id": "early-life-hard",
@@ -4363,17 +4458,17 @@
     ],
     "category": "community",
     "era": "2009-2015",
-    "meaning": "通常反说画面夸张、尴尬或不协调，也可能真在赞美壮观场面。",
+    "meaning": "原歌词赞叹眼前景象；用于调侃时则反过来用“太美”形容荒诞、尴尬或令人错愕的画面，也可拿自己的窘状开玩笑。",
     "origin": {
-      "summary": "借流行歌曲中短句的语感，被网友转为反讽表达，2014年进入年度网络用语。",
-      "date": "2014",
-      "precision": "year",
-      "bilibili_role": "imported"
+      "summary": "索尼记载2003年3月7日发行的《看我72变》收录《布拉格广场》；JOOX所示歌词相关句以“那”起句，描写广场暮景。2014年5月28日新浪娱乐转述网友用这一句式吐槽越南版《还珠格格》定妆照，7月3日新浪游戏文章则直接用以“这”起句的形式调侃真人版《哆啦A梦》。12月6日央广网把网络反讽用法与该歌曲联系起来；12月19日“汉语盘点2014”的年度十大网络用语收录不带指示词的形式。",
+      "date": null,
+      "precision": "unknown",
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
-        "荒诞画面",
-        "自嘲失败作品"
+        "用反话评价夸张或不协调的场面",
+        "吐槽自己做出的尴尬画面"
       ],
       "example": "角色全挤在门口跳舞，这画面太美我不敢看。",
       "avoid": [
@@ -4389,22 +4484,58 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "early-src-2014-memes",
+        "source_id": "early-src-too-beautiful-sony-album-2003",
+        "claims": [
+          "date"
+        ],
+        "note": "2003年3月7日是索尼所列专辑发行日，曲目表能定位歌曲。"
+      },
+      {
+        "source_id": "early-src-too-beautiful-joox-lyrics",
+        "claims": [
+          "meaning"
+        ],
+        "note": "原歌词句首用“那”，在歌曲里表达赞叹；用词与流行短式有别。"
+      },
+      {
+        "source_id": "early-src-too-beautiful-sina-photo-2014",
         "claims": [
           "meaning",
-          "origin"
+          "date"
         ],
-        "note": "报道解释从歌曲到反讽的用法。"
+        "note": "2014年5月报道引述照片遭调侃，不代替原帖或最早使用日期。"
+      },
+      {
+        "source_id": "early-src-too-beautiful-sina-doraemon-2014",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "2014年7月文章正文用以“这”起句的版本调侃真人版造型。"
+      },
+      {
+        "source_id": "early-src-too-beautiful-cnr-2014",
+        "claims": [
+          "meaning"
+        ],
+        "note": "同期盘点说明反讽义，也明确把流行写法与歌曲作联系。"
       },
       {
         "source_id": "early-src-2014-list",
         "claims": [
           "date"
         ],
-        "note": "2014年度名单。"
+        "note": "主办方2014年12月19日公布的年度十大网络用语采用不带指示词的形式。"
+      },
+      {
+        "source_id": "early-src-too-beautiful-bili-variant-2020",
+        "claims": [
+          "meaning"
+        ],
+        "note": "B站攻略现文用“不敢描述”这一近似句式，未以它作为完整用语的站内证据。"
       }
     ],
-    "notes": "2014年年度名单有全文；歌曲到反讽的转用只有回顾摘要，站内首传未核。"
+    "notes": "2014年有媒体转引、作者直接使用和年度入选三类记录。反讽用法的第一条网络原帖、B站同一词形的早期原始记录仍待考；这里的B站攻略是改写句式。"
   },
   {
     "id": "early-little-education",
@@ -5362,17 +5493,17 @@
     ],
     "category": "community",
     "era": "2009-2015",
-    "meaning": "日语原义为逼真；网络句末括号用法可强调演得像真的，也常反说拙劣模仿或故作认真。特定模板与淫梦文化有关。",
+    "meaning": "普通日语词“迫真”（はくしん）指逼近真实，例如表演得逼真。网络写作常把“（迫真）”放在一句话后面，表示说得煞有介事，也可借认真口吻反说；网络释义材料把这一写法与成人作品的二创语境联系起来。",
     "origin": {
-      "summary": "普通日语词被相关视频评论借作演技评价，再扩展成句尾语气标记；一条标注2015年上传的B站投稿在检索时的简介含相关用法，简介是否当年已含此句未核。",
+      "summary": "日语词典解释的是普通词；青空文库收录的正岡容《寄席風流》也用它评价落语描写。日语网络释义页标注2012年3月公开、2014年1月更新，现文把句尾括号写法关联到相关二创；2012年10月标注的一篇日语影评的现标题直接使用该括号。B站旧检索登记保留一条2015年10月投稿日期和当时看到的简介词句，投稿日期不能确定该词何时写入简介。2019年9月2日标注的B站专栏cv3529794现文把它用作游戏短评的括号语气。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
-        "反讽式认真",
-        "解释括号语气"
+        "在文字末尾加括号表示煞有介事",
+        "用一本正经的口吻反说自己的夸张话"
       ],
       "example": "五分钟速成大师（迫真）。",
       "avoid": [
@@ -5394,27 +5525,48 @@
         "claims": [
           "meaning"
         ],
-        "note": "普通词义。"
+        "note": "两部日语词典解释普通词义，不解释网络括号用法的形成。"
+      },
+      {
+        "source_id": "extra-src-hakushin-aozora",
+        "claims": [
+          "meaning"
+        ],
+        "note": "日本文学文本用普通词评价说书描写。"
       },
       {
         "source_id": "extra-src-hakushin-slang",
         "claims": [
           "meaning",
-          "origin",
           "date"
         ],
-        "note": "2014年前后的日文网络用法。"
+        "note": "2012及2014为页面标注公开和更新日期；只采括号功能与报道归因。"
+      },
+      {
+        "source_id": "extra-src-hakushin-hatena-review-2012",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "2012年标注的日本个人影评现标题直接保留括号。"
       },
       {
         "source_id": "extra-src-hakushin-bili",
         "claims": [
-          "platform_usage",
-          "date"
+          "platform_usage"
         ],
-        "note": "2015年B站简介。"
+        "note": "2015年是早期投稿时间；既有检索登记的简介词句没有相应编辑时间。"
+      },
+      {
+        "source_id": "extra-src-hakushin-bili-rpg-2019",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "直接核对B站专栏的括号现文，不作视频正文或弹幕依据。"
       }
     ],
-    "notes": "词典与早期用例目前只读摘要/元数据；未核原始评论或最初中文传播。不主张该社群创造了“迫真”这一普通日语词。"
+    "notes": "普通词见词典和文学；独立的日语影评及B站文字可见括号转用。具体首条网络评论、早期B站简介词句的编辑时间及传播路径仍待考。"
   },
   {
     "id": "extra-amot",
