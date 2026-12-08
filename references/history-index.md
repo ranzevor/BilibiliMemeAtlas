@@ -73,7 +73,7 @@
 | 32 | 然并卵 | `early-ranbingluan` | 2009-2015 / community | 部分核实 | origin | 2015年是字样见诸同期文章和年度评选的传播年。游戏解说与节目传播属于媒体报道线索；首个长句与缩写用例、早期站内原片词句或弹幕发送记录仍待考。 |
 | 33 | 重要的事情说三遍 | `early-say-three-times` | 2009-2015 / community | 部分核实 | origin | 2015年留下书面使用、搜索增长与年度评选记录。作为可能线索的房地产电台广告尚无可核原音频或首播时间；现有站内用例是专栏正文。 |
 | 34 | 认真你就输了 | `early-serious-lose` | 2009-2015 / community | 部分核实 | origin | 2007年论坛楼层和2009年座谈、博客是站外用例；AcFun现行简介与职员的回述记录站方采用口号的说法。B站用例来自专栏作者现文，最初造句、站标首次启用日期及传入B站的路径仍待考。 |
-| 35 | 镇站之宝 | `early-site-treasure` | 2009-2015 / community | 部分核实 | meaning、origin、platform_usage | 当前/回顾名单可解释荣誉称谓；历史首称、首次入榜及旧版榜单完整内容未核实。 |
+| 35 | 镇站之宝 | `early-site-treasure` | 2009-2015 / community | 部分核实 | origin | 已见的用例涵盖B站经典弹幕作品、网站特色和AcFun稿件。作品的上线时间与称谓出现的时间是两个记录；早期首次用词及具体作品最初获称的时间仍待考。 |
 | 36 | 万恶之源 | `early-source-of-all` | 2009-2015 / community | 部分核实 | origin | 正文报道与站内素材标题已支持二创源头的戏称；该表达何时开始在中文视频圈使用仍缺早期记录。 |
 | 37 | 画面太美我不敢看 | `early-too-beautiful` | 2009-2015 / community | 部分核实 | meaning、origin、platform_usage | 2014年年度名单有全文；歌曲到反讽的转用只有回顾摘要，站内首传未核。 |
 | 38 | 不明觉厉 | `early-unclear-awesome` | 2009-2015 / community | 部分核实 | meaning、origin、platform_usage | 未证唯一首创，也未核B站首传日期。 |
