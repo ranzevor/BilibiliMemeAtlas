@@ -1902,3 +1902,96 @@ class SayThreeTimesQueueEvidenceTests(unittest.TestCase):
                 row = rights[source_id]
                 self.assertEqual(row["project_use"], "source-metadata-and-project-authored-claim-support")
                 self.assertFalse(row["bundled_full_work"] or row["relicensed_by_project"])
+
+class SeriousLoseEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+        entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(item for item in entries if item["id"] == "early-serious-lose")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_early_attestations_distinguish_forum_panel_and_blog(self):
+        panel_id, blog_id = "early-src-serious-lose-ptt-panel-2009", "early-src-serious-lose-blog-2009"
+        panel, blog = self.sources[panel_id], self.sources[blog_id]
+        forum_id = "early-src-serious-lose-2cha-2007"
+        self.assertEqual((self.sources[forum_id]["url"], self.refs[forum_id]["claims"]),
+                         ("https://2cha.org/f7b/read.php?key=1171360562&ls=50", ["meaning", "date"]))
+        self.assertEqual(self.sources[forum_id]["supports"],
+                         "主题串第34楼现文用完整繁体“認真你就輸了”回应争论，页面标注2007年3月6日15:36；同日第28至30楼使用短式“認真就輸了”。")
+        self.assertEqual(self.sources[forum_id]["limitations"], "只取现存楼层文字和页面所标时间；页面未标时区，也不记载最初造句或跨站流转。")
+        self.assertEqual((panel["url"], self.refs[panel_id]["claims"]),
+                         ("https://ir.lib.nycu.edu.tw/bitstream/11536/123553/1/200905102112.pdf#page=6", ["date"]))
+        self.assertEqual(panel["supports"],
+                         "2009年3月5日政大座谈纪实的PDF第6页记录，发言者在谈论批踢踢实业坊（PTT）讨论风气时，举了辩解者被回以“你認真你就輸了”的情形。")
+        self.assertEqual(panel["limitations"], "日期是座谈日期；这段是发言者举例，不是原PTT贴文或回帖，也不指明措辞的首用。")
+        self.assertEqual((blog["url"], self.refs[blog_id]["claims"]),
+                         ("https://gazing-eyes.blogspot.com/2009/11/blog-post_08.html?m=0", ["meaning", "date"]))
+        self.assertEqual(blog["supports"],
+                         "原博文页面标注2009年11月8日，正文直接使用“認真你就輸了”，既谈到用它提醒别人别太在意网络言论，也批评有人借它嘲笑认真回应者。")
+
+    def test_acfun_current_branding_and_retrospective_account_have_distinct_scope(self):
+        official_id, talk_id = "early-src-serious-lose-acfun-intro", "early-src-serious-lose-acfun-talk-2017"
+        official, talk = self.sources[official_id], self.sources[talk_id]
+        self.assertEqual((official["url"], self.refs[official_id]["claims"]), ("https://www.acfun.cn/info/", ["meaning"]))
+        self.assertEqual(official["supports"],
+                         "AcFun现行简介分别写明网站于2007年6月6日成立、自述从创立之初以“认真你就输了”为文化导向；页面标题用变体“认真你就输啦”。")
+        self.assertEqual(official["limitations"], "成立日期和文化导向均为现行简介的回述；页面没有给出当年首次挂出口号的站标或措辞的来源。")
+        self.assertEqual((talk["url"], self.refs[talk_id]["claims"]),
+                         ("https://www.tmtpost.com/2577396.html", ["meaning", "date"]))
+        self.assertEqual(talk["supports"],
+                         "钛媒体2017年3月6日刊出的分享节选中，AcFun内容中心总经理冯舒婷说，站方把在A站早已流行的“认真你就输了”用作口号。")
+        self.assertEqual(talk["limitations"],
+                         "核对的是钛媒体刊出的节选正文；这是发言者对口号采用的说明，不是早期站标原件、首次造词记录或对B站传播路径的记载。")
+        tencent = self.refs["early-src-tencent-danmu"]
+        self.assertEqual(tencent["claims"], ["meaning"])
+        self.assertEqual(tencent["note"],
+                         "2018年6月29日的同步页正文把它引为AcFun口号；2015年10月28日是页末为文章标注的原始发表时间。")
+        self.assertEqual(self.entry["aliases"], ["认真就输了", "认真你就输啦"])
+
+    def test_bilibili_example_is_current_column_prose(self):
+        source_id = "early-src-serious-lose-bili-jinyiwei-2018"
+        article = self.sources[source_id]
+        self.assertEqual(article["url"], "https://www.bilibili.com/opus/146763683956725688")
+        self.assertEqual(article["supports"],
+                         "标注2018年7月31日的B站专栏cv840069，当前正文用“认真你就输了”打趣并转入对影视作品中常见锦衣卫形象的区分。")
+        self.assertEqual(article["limitations"], "核对的是作者专栏现文与页面日期，不是视频对白、弹幕发送记录或文本编辑记录。")
+        later = [
+            ("early-src-serious-lose-bili-webfiction-2019", "https://www.bilibili.com/opus/251232913685639330",
+             "B站专栏页面标注2019年5月9日00:32；作者现文用“认真你就输了”劝读者别把营销号和某些网文的内容当真。"),
+            ("early-src-serious-lose-bili-comments-2020", "https://www.bilibili.com/opus/367307664744048419",
+             "B站专栏页面标注2020年3月16日19:41；作者在讨论评论区复制和博赞现象时，用“认真你就输了”概括并批评部分人把这类做法当成玩笑的说法。"),
+        ]
+        for sid, url, supports in later:
+            self.assertEqual((self.sources[sid]["url"], self.sources[sid]["supports"]), (url, supports))
+            self.assertEqual(self.sources[sid]["limitations"], "所引词句见于作者现正文，页面时间不等于该词句的写入或编辑时间，不是评论或弹幕的原始发送记录。")
+            self.assertEqual(self.refs[sid]["claims"], ["meaning", "platform_usage"])
+        self.assertEqual([ref["source_id"] for ref in self.refs.values() if "platform_usage" in ref["claims"]],
+                         [source_id, *(sid for sid, _, _ in later)])
+
+    def test_early_circulation_is_not_first_use_or_import_route(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]), (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"].split("。"), [
+            "2cha存留主题串的第34楼用完整繁体“認真你就輸了”回应争论，页面标注2007年3月6日；同日第28至30楼用短式“認真就輸了”",
+            "2009年3月5日政大座谈纪实引用较长形式“你认真你就输了”，同年11月8日博文《修羅場》直接使用完整短句",
+            "2017年钛媒体刊出的分享节选记载，AcFun内容中心总经理将口号的采用归于它先在站内流行；腾讯ISUX的2018年同步页把它引为AcFun口号，页末标明文章原始发表于2015年10月28日",
+            "AcFun现行简介记载网站于2007年6月6日成立，并回述从创立之初以该句为文化导向",
+            "标注2018年7月31日的B站专栏现文用该句打趣影视形象；另一篇标注2019年5月9日的专栏现文用它劝读者别把营销号和某些网文当真；标注2020年3月16日的专栏作者在现文中借它转述并批评把评论区博赞当成玩笑的说法",
+            "",
+        ])
+        self.assertEqual(self.entry["notes"],
+                         "2007年论坛楼层和2009年座谈、博客是站外用例；AcFun现行简介与职员的回述记录站方采用口号的说法。B站用例来自专栏作者现文，最初造句、站标首次启用日期及传入B站的路径仍待考。")
+        row = next(row for row in matrix()["research_queue"] if row["entry_id"] == "early-serious-lose")
+        self.assertEqual((row["entry_id"], row["status"], row["missing_full_claims"], row["date_precision"]),
+                         ("early-serious-lose", "partial", ["origin"], "unknown"))
+
+    def test_source_depth_and_external_rights(self):
+        rights = json.loads((ROOT / "references" / "rights.json").read_text(encoding="utf-8"))
+        by_source = {record["source_id"]: record for record in rights["sources"]}
+        for source_id in self.refs:
+            with self.subTest(source_id=source_id):
+                self.assertEqual(self.sources[source_id]["access_level"], "full")
+                record = by_source[source_id]
+                self.assertEqual(record["project_use"], "source-metadata-and-project-authored-claim-support")
+                self.assertFalse(record["bundled_full_work"] or record["relicensed_by_project"])
