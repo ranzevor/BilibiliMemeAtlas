@@ -1043,12 +1043,12 @@
     ],
     "category": "guichu",
     "era": "2009-2015",
-    "meaning": "葛平素材中提及的小朋友名字，被二创扩展为光头形象的代称。",
+    "meaning": "葛平讲述学配音故事时提到的名字。葛平鬼畜中的“吴克”也成了网友用于联想光头形象的称呼。",
     "origin": {
-      "summary": "来自葛平讲述与小朋友见面的一段录像，不是葛平本名。",
+      "summary": "VocaWIKI的葛平资料页标注末次修改于2013年5月5日，其中转录的自我介绍提到“吴克”。手谈姬报道也把该名字归于葛平讲述学配音的故事。2020年BB姬把《我哥是吴克》列入B站早期二创，稿号来自回顾。B站分别标于2015年和2021年的两份投稿，其现标题以“吴克”标示倒放素材和鬼畜作品。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "adaptation"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -1070,15 +1070,43 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "early-src-geping-column",
+        "source_id": "early-src-wuke-vocawiki",
         "claims": [
-          "meaning",
           "origin"
         ],
-        "note": "提及小朋友吴克与原素材编号。"
+        "note": "可定位2013年的社区转录页面，不能据其末次修改时间推定原节目时间。"
+      },
+      {
+        "source_id": "early-src-geping-2020",
+        "claims": [
+          "origin"
+        ],
+        "note": "手谈姬转述，葛平的自我介绍在讲述学配音的经历时提到“吴克”；这是对录像的后见报道。"
+      },
+      {
+        "source_id": "early-src-wuke-bbji",
+        "claims": [
+          "origin",
+          "meaning"
+        ],
+        "note": "报道把早期作品及语义扩展分别归入后续二创，不是主角身份或原投稿鉴定。"
+      },
+      {
+        "source_id": "early-src-wuke-bili-2015",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "站内现题将“吴克”用于倒放素材稿件；页面所标投稿时间不是原片时间。"
+      },
+      {
+        "source_id": "early-src-wuke-bili-2021",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "作者现题明确使用“我叫吴克”，与2015年的倒放投稿分别登记。"
       }
     ],
-    "notes": "素材中的人名与后续用法由社区摘要解释；原录像逐句内容及站内最初转义节点未核实。"
+    "notes": "现存社区转录与新闻回顾保存了故事、用语和部分作品线索；原录像首发时间、B站早期原稿及称呼第一次引申的时间仍待考。站内两份稿件的发布日期与现行题名分开。"
   },
   {
     "id": "early-downfall",
@@ -1986,12 +2014,12 @@
     ],
     "category": "guichu",
     "era": "2009-2015",
-    "meaning": "《暴走大事件》中夸张吐槽生产与消费的虚构质检员角色，带有夹杂英语的喜剧表演。",
+    "meaning": "《暴走大事件》虚构的“富土康”流水线质检员角色。用方言口音和夹杂英语的表演做消费与生产题材的喜剧吐槽，也被称为“质检小王子”。",
     "origin": {
-      "summary": "2014年节目角色走红；“富土康”是喜剧虚构称呼。",
+      "summary": "人民政协网2014年10月30日的转载已介绍“富土康质检小王子”，并说明质检员和工厂为节目设定。署名张全蛋的2016年文章回忆，自己于2014年10月第一次以流水线工人人设亮相。2018年孙静的文章将“流水线专题”定位到2014年优酷版《暴走大事件第三季第16集》。B站投稿时间标为2015年2月4日的合集现有“张全蛋”分集，2021年B站十二周年的官方故事会稿件也使用这一名字。",
       "date": "2014",
       "precision": "year",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -2014,13 +2042,43 @@
         "source_id": "early-src-zhangquandan",
         "claims": [
           "meaning",
+          "origin"
+        ],
+        "note": "该转载页印证2014年流传、虚构工厂和角色称呼，刊日不是节目首播日。"
+      },
+      {
+        "source_id": "early-src-zhangquandan-self-2016",
+        "claims": [
           "origin",
+          "meaning",
           "date"
         ],
-        "note": "同期报道明确虚构工厂和角色性质。"
+        "note": "亮相年份据表演者回忆；2016年是文章刊载年份。"
+      },
+      {
+        "source_id": "early-src-zhangquandan-study-2018",
+        "claims": [
+          "origin",
+          "meaning"
+        ],
+        "note": "论文前言与注1给出专题和季集定位；系对节目的分析，不是原始节目或产品检测。"
+      },
+      {
+        "source_id": "early-src-zhangquandan-bili-2015",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "站内合集现在列有角色名；2015年是合集的投稿年份。"
+      },
+      {
+        "source_id": "early-src-zhangquandan-bili-anniv-2021",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "平台官方后续活动使用此名，与原节目角色出现及早期站内剪辑分开。"
       }
     ],
-    "notes": "B站具体传播节点未补。"
+    "notes": "起源年份对应表演者所回忆的角色亮相，2014年10月已有同期报道记录其传播。原节目精确首播及B站早期独立投稿时间仍待考，合集分集表不能反推角色条目的添加时间。节目中的测试与企业说法属于表演。"
   },
   {
     "id": "early-jiangnan-leather",
@@ -5725,12 +5783,12 @@
     ],
     "category": "guichu",
     "era": "2009-2015",
-    "meaning": "鬼畜语境中指用松冈修造热血应援讲话创作的音MAD；“导师”是圈内敬称，东方热血汉是采用东方音乐的一支。",
+    "meaning": "鬼畜语境中指网友借松冈修造应援讲话剪成的音MAD及其热血形象。中文社群也称他为“导师”；把他的素材与东方音乐结合的一支被称为“东方热血汉”。",
     "origin": {
-      "summary": "其官网应援视频自2008年初被日本网友改成MAD，随后进入中文搬运和创作圈。",
-      "date": "2008",
-      "precision": "year",
-      "bilibili_role": "imported"
+      "summary": "2009年J-CAST报道记其官网应援视频的观众剪辑在2008年初开始受到关注。2008年9月音MAD月榜记有《Hot knows...》，日方2009年的活动归档也把结合东方音乐的作品列入“東方熱血漢”。B站索引标注《BELIEVE!!》于2012年6月15日投稿，现简介为搬运自述并列出Niconico编号。页面标注2018年7月3日的B站专栏现文用“导师”称呼松冈修造，区分真人应援和二创形象。",
+      "date": null,
+      "precision": "unknown",
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -5755,29 +5813,44 @@
       {
         "source_id": "early-src-shuzo-report",
         "claims": [
-          "meaning",
+          "date",
           "origin",
-          "date"
+          "meaning"
         ],
-        "note": "2009年同期报道回顾2008年开始流行。"
+        "note": "同期媒体把本人应援与日本网友混剪分开。"
+      },
+      {
+        "source_id": "early-src-shuzo-nico-ranking-2008",
+        "claims": [
+          "origin"
+        ],
+        "note": "可定位的2008年具体音MAD作品，与同期报道概述互补。"
+      },
+      {
+        "source_id": "early-src-shuzo-sarashi-6",
+        "claims": [
+          "origin",
+          "meaning"
+        ],
+        "note": "用两件有档案位置的作品解释以东方音乐结合松冈修造素材的分支。"
       },
       {
         "source_id": "early-src-shuzo-bili",
         "claims": [
           "platform_usage"
         ],
-        "note": "早期B站搬运和导师称谓。"
+        "note": "索引同时显示该稿件的投稿时间与上传者的搬运自述；两者均属B站稿件信息。"
       },
       {
-        "source_id": "early-src-shuzo-community",
+        "source_id": "early-src-shuzo-bili-essay-2018",
         "claims": [
-          "meaning",
-          "platform_usage"
+          "platform_usage",
+          "meaning"
         ],
-        "note": "东方热血汉支系解释。"
+        "note": "站内作者直接使用“导师”，不是原声或早期弹幕记录。"
       }
     ],
-    "notes": "不采用社区“第一位”等未经原视频核实的排行说法。",
+    "notes": "2008年对应日方媒体所述的早期传播年份和该年月榜所记作品，不是原讲话首发。具体搬运稿的投稿时间来自索引；这类作品进入B站的最早路径、原应援视频与逐条混剪分工仍待考。",
     "tags": [
       "东方热血汉"
     ]
@@ -6055,12 +6128,12 @@
     "aliases": [],
     "category": "guichu",
     "era": "2009-2015",
-    "meaning": "以久本雅美等公开影像、宗教宣传素材及其后续关联素材制作的日本音MAD谱系名称；词形戏仿日语“必需氨基酸”。",
+    "meaning": "日本音MAD社群对一类使用久本雅美相关影像及衍生素材的作品标签。词形戏仿“必須アミノ酸”，读音也与日语称呼“ひさもとさん”相近。“エア本”和“创价MAD”有重合的素材范围，不完全同义。",
     "origin": {
-      "summary": "社区回顾将这一谱系追溯至2007年末niconico二创，再由中文弹幕社区引入。エア本关联素材后来扩展到与宗教团体无关的对象。",
+      "summary": "2016年日文文章在解说前身作品时将其中一件MAD的投稿时间记为2007年11月30日。2008年7月29日的日语论坛回帖已经把完整的“必須アモト酸”列为检索标签，同年9月标记更新的旧社区辞典也作标签解释。B站标于2021年4月29日的投稿现简介指向日本稿号sm2295042，站内专栏现文也直接使用该词，页面另标2024年7月30日编辑。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -6083,32 +6156,52 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "extra-src-amot-wiki",
+        "source_id": "extra-src-amot-forum-2008",
+        "claims": [
+          "origin"
+        ],
+        "note": "直接用词出现在2008年讨论串的标签检索项，非2007年作品题名。"
+      },
+      {
+        "source_id": "extra-src-amot-nicoten-2008",
         "claims": [
           "meaning",
           "origin"
         ],
-        "note": "素材分类与非完全等同的边界。"
+        "note": "同年保存的用语词条证明视频标签义；更新日期不等于定名或首发。"
+      },
+      {
+        "source_id": "extra-src-amot-kimu-2016",
+        "claims": [
+          "meaning",
+          "origin"
+        ],
+        "note": "前身日期出自回顾的“頭がパーンとは？”一节，词形读音解释在另一段。"
+      },
+      {
+        "source_id": "extra-src-amot-wiki",
+        "claims": [
+          "meaning"
+        ],
+        "note": "传统素材分类存在交集，也收录不具备相应宗教联系的对象。"
       },
       {
         "source_id": "extra-src-amot-bili-guide",
         "claims": [
           "meaning",
-          "origin",
-          "date",
           "platform_usage"
         ],
-        "note": "中文站内历史回顾。"
+        "note": "站内作者正文直接使用完整词形；以现文和编辑标记分别登记。"
       },
       {
         "source_id": "extra-src-amot-bili-video",
         "claims": [
           "platform_usage"
         ],
-        "note": "投稿及旧niconico编号线索。"
+        "note": "上传者现简介引用日方稿号，其词源说法与日文文本记录分开。"
       }
     ],
-    "notes": "同族合并但不声称久本本人、创价学会这个现实组织、全部エア本作品是完全同义词。2007首作作者和B站首传未独立核定。",
+    "notes": "2007年是文章所称前身作品的投稿日期，2008年论坛正文记录了标签用例；B站稿件的编号引用和专栏编辑时间另记。日本首作与定名时间、B站首传仍待考；音MAD标签不能用来认定现实人物的宗教归属。",
     "tags": [
       "头破七分",
       "创价MAD",
