@@ -491,23 +491,24 @@
     "id": "early-serious-lose",
     "term": "认真你就输了",
     "aliases": [
-      "认真就输了"
+      "认真就输了",
+      "认真你就输啦"
     ],
     "category": "community",
     "era": "2009-2015",
-    "meaning": "在恶搞语境提醒不要把夸张内容完全按字面理解，也可能被用来逃避反驳。",
+    "meaning": "用玩笑提醒别人别把夸张内容或网络争论太当真；也可能被用来嘲笑认真回应的人，借此回避对方的质疑。",
     "origin": {
-      "summary": "2015年文章已将其作为AcFun口号引用；它属于弹幕文化中的戏谑表达。",
+      "summary": "2cha存留主题串的第34楼用完整繁体“認真你就輸了”回应争论，页面标注2007年3月6日；同日第28至30楼用短式“認真就輸了”。2009年3月5日政大座谈纪实引用较长形式“你认真你就输了”，同年11月8日博文《修羅場》直接使用完整短句。2017年钛媒体刊出的分享节选记载，AcFun内容中心总经理将口号的采用归于它先在站内流行；腾讯ISUX的2018年同步页把它引为AcFun口号，页末标明文章原始发表于2015年10月28日。AcFun现行简介记载网站于2007年6月6日成立，并回述从创立之初以该句为文化导向。标注2018年7月31日的B站专栏现文用该句打趣影视形象；另一篇标注2019年5月9日的专栏现文用它劝读者别把营销号和某些网文当真；标注2020年3月16日的专栏作者在现文中借它转述并批评把评论区博赞当成玩笑的说法。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
-        "解释明显恶搞",
-        "自嘲钻牛角尖"
+        "提示读者别把夸张的故事或类比当真",
+        "在网络争论中劝人别较劲，有时也用来揶揄认真回应者"
       ],
-      "example": "这段是故意胡说的喜剧设定，别按教程操作。",
+      "example": "这是故意夸张的段子，认真你就输了。",
       "avoid": [
         "不能用它抹掉事实错误、欺骗或真实伤害。"
       ]
@@ -518,15 +519,76 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "early-src-tencent-danmu",
+        "source_id": "early-src-serious-lose-2cha-2007",
         "claims": [
           "meaning",
-          "origin"
+          "date"
         ],
-        "note": "2015年文章引用AcFun口号并讨论弹幕文化；不直接证明该句在B站的使用。"
+        "note": "保存的论坛串第34楼用完整繁体回应争论，同日第28至30楼出现短式；日期取页面的楼层标注。"
+      },
+      {
+        "source_id": "early-src-serious-lose-ptt-panel-2009",
+        "claims": [
+          "date"
+        ],
+        "note": "2009年座谈纪实记有多一个“你”的形式；日期为座谈，不是PTT发帖时间。"
+      },
+      {
+        "source_id": "early-src-serious-lose-blog-2009",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "2009年原博文以全句回顾网络争论，同时说明提醒和揶揄两种用法。"
+      },
+      {
+        "source_id": "early-src-tencent-danmu",
+        "claims": [
+          "meaning"
+        ],
+        "note": "2018年6月29日的同步页正文把它引为AcFun口号；2015年10月28日是页末为文章标注的原始发表时间。"
+      },
+      {
+        "source_id": "early-src-serious-lose-acfun-talk-2017",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "2017年刊出的职员分享节选描述口号的采用，未给首次采用日期。"
+      },
+      {
+        "source_id": "early-src-serious-lose-acfun-intro",
+        "claims": [
+          "meaning"
+        ],
+        "note": "站方现行简介回述成立情况和文化导向；成立日期不等于口号首次挂站日。"
+      },
+      {
+        "source_id": "early-src-serious-lose-bili-jinyiwei-2018",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "B站专栏现文用完整短句衔接影视形象和历史叙述。"
+      },
+      {
+        "source_id": "early-src-serious-lose-bili-webfiction-2019",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "作者在现正文里提醒读者别太当真；日期为页面标注。"
+      },
+      {
+        "source_id": "early-src-serious-lose-bili-comments-2020",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "作者正文转述并批评用这句话淡化博赞行为的说法，不是评论区原帖。"
       }
     ],
-    "notes": "登记正文支持AcFun口号与弹幕文化语境，尚缺该句在B站使用的直接记录及更早来源。"
+    "notes": "2007年论坛楼层和2009年座谈、博客是站外用例；AcFun现行简介与职员的回述记录站方采用口号的说法。B站用例来自专栏作者现文，最初造句、站标首次启用日期及传入B站的路径仍待考。"
   },
   {
     "id": "early-kneel",
