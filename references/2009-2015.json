@@ -1325,12 +1325,12 @@
     ],
     "category": "guichu",
     "era": "2009-2015",
-    "meaning": "特指韩国电影角色夸张笑脸及其表情包、鬼畜素材；常用于坏笑或荒诞得意。",
+    "meaning": "指崔成国饰演的剑道馆金馆长及其夸张笑脸被改成的表情包和鬼畜素材，比如把脸贴到动物形象上。用来表现得意或打趣，不是在说演员本人正在嘲笑谁。",
     "origin": {
-      "summary": "关联电影《金馆长对金馆长对金馆长》中崔成国饰演的角色。",
+      "summary": "韩国《씨네21》的资料页把崔成国列为剑道馆金馆长，并记电影在韩国于2007年2月8日公映。2010年8月26日osu! 中文回帖已经用“金馆长”辨认笑脸改图，爱萌音乐的同年编辑帖也把该称呼列在其AcFun素材名单。2011年游民星空转载三国杀吧玩家改图。2016年Global Times专访的记者描述游戏对局后的角色大笑及熊猫改图，2018年一篇B站专栏现正文也以“金馆长”讲网络表情。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "adaptation"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -1348,16 +1348,53 @@
     "evidence_status": "partial",
     "evidence": [
       {
+        "source_id": "early-src-kim-cine21",
+        "claims": [
+          "origin"
+        ],
+        "note": "角色资料对应剑道馆，不把电影中的三位馆长混成同一人。"
+      },
+      {
+        "source_id": "early-src-kim-osu-2010",
+        "claims": [
+          "date",
+          "meaning"
+        ],
+        "note": "早期论坛把“金馆长”用于辨认笑脸改图，不是影视片名索引。"
+      },
+      {
+        "source_id": "early-src-kim-ivemusic-2010",
+        "claims": [
+          "meaning"
+        ],
+        "note": "保留跨社区的素材称呼，依据2010年编辑页而不是旧链接里的日期。"
+      },
+      {
         "source_id": "early-src-kim",
         "claims": [
-          "meaning",
           "origin",
-          "date"
+          "meaning"
         ],
-        "note": "2011年已见中文娱乐使用。"
+        "note": "中文游戏同人把该角色的笑脸做进自制卡牌。"
+      },
+      {
+        "source_id": "early-src-kim-globaltimes-2016",
+        "claims": [
+          "origin",
+          "meaning"
+        ],
+        "note": "记者描述影视画面和熊猫改图，演员谈的是他对表情包的反应。"
+      },
+      {
+        "source_id": "early-src-kim-bili-essay-2018",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "当前站内文章实写词形并用于介绍表情，不是字幕或历史弹幕。"
       }
     ],
-    "notes": "B站早期原投稿链接仍待补，未写首发年。"
+    "notes": "2010年8月26日是可查论坛用例的回帖日期；电影公映、笑脸截取和后续网络改图各是不同节点。最早表情图和早期B站原投稿仍待考。"
   },
   {
     "id": "early-kongming-wanglang",
@@ -1368,12 +1405,12 @@
     ],
     "category": "guichu",
     "era": "2009-2015",
-    "meaning": "将央视版《三国演义》两军阵前对骂片段改成歌曲、辩论或喜剧的一组作品。",
+    "meaning": "用1994版《三国演义》诸葛亮与王司徒对辩的演员影像和声音，剪成说唱、对唱或角色反转等作品。二创把语句重新组合，不是电视剧的原情节或古代人物实录。",
     "origin": {
-      "summary": "素材来自影视表演；2012年AcFun已有相关RAP作品的研究记录。",
+      "summary": "央视节目目录把老版《三国演义》第69集列作《收姜维》；《今传媒》检索摘要把2012年8月28日AcFun《诸葛亮RAP2号》的取材指向该集。后来采访关联唐国强与董骥的对话，并记下萌萌代在2014年制作说唱稿；另有报道追述老湿于2014年7月投稿土豆的改编。B站2015年鬼畜大赏的获奖公示列有相关角色歌曲和说唱，另有标同年9月投稿的现存稿件在标题中反转了双方角色。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "adaptation"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -1396,23 +1433,59 @@
     "evidence_status": "partial",
     "evidence": [
       {
+        "source_id": "early-src-wanglang-cctv-episode",
+        "claims": [
+          "origin"
+        ],
+        "note": "分集定位来自央视节目页，对白改编则由另列出处说明。"
+      },
+      {
         "source_id": "early-src-wanglang-history",
         "claims": [
-          "origin",
-          "date"
+          "origin"
         ],
-        "note": "研究回溯2012年A站作品。"
+        "note": "2012年A站例见研究文章检索摘要，不是已核原稿。"
+      },
+      {
+        "source_id": "early-src-wanglang-blogweekly-2017",
+        "claims": [
+          "origin",
+          "meaning"
+        ],
+        "note": "报道分开描述电视剧角色素材和网络说唱稿件。"
+      },
+      {
+        "source_id": "early-src-wanglang-acgx-2018",
+        "claims": [
+          "origin"
+        ],
+        "note": "独立报道的土豆稿件与AcFun和B站的同题改编分列。"
+      },
+      {
+        "source_id": "early-src-wanglang-bili-kichiku-2015",
+        "claims": [
+          "date",
+          "platform_usage",
+          "meaning"
+        ],
+        "note": "2015年站内获奖公示列有两部相关作品，评分窗口只对应该届活动。"
+      },
+      {
+        "source_id": "early-src-wanglang-bili-reversal-2015",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "当前题名是另一类角色反转，不是老剧剧情。"
       },
       {
         "source_id": "early-src-jiemian-guichu",
         "claims": [
-          "meaning",
-          "platform_usage"
+          "meaning"
         ],
-        "note": "正文说明其B站长期传播。"
+        "note": "后来报道把系列素材联系到1994版阵前对话并记载长期流传，不替代站内媒体原件。"
       }
     ],
-    "notes": "B站传播有全文回顾；2012年AcFun作品目前只有研究摘要，不能据此裁定全网首创。"
+    "notes": "2015年对应B站鬼畜大赏的活动年份。早期AcFun研究线索、采访所记2014年创作与投稿及随后参赛稿件分列；最早二创和几个早期原帖仍待考。"
   },
   {
     "id": "early-shameless",
@@ -1469,12 +1542,12 @@
     ],
     "category": "guichu",
     "era": "2009-2015",
-    "meaning": "粤语影视怒骂片段及其调音系列；说出这句话的是刘醒，被骂者是梁非凡。",
+    "meaning": "《巾帼枭雄之义海豪情》中刘醒冲上司梁非凡说的粗俗粤语斥语，后来被用作调音和剪辑素材。说话的是刘醒，“梁非凡”是受话人；两人的演员不是在现实中互骂。",
     "origin": {
-      "summary": "出自2010年《巾帼枭雄之义海豪情》，B站2013年已见相关二创。",
-      "date": "2010",
-      "precision": "year",
-      "bilibili_role": "adaptation"
+      "summary": "MyVideo的分集简介把刘醒因请假与梁非凡争执放在第6集，标剧集年份为2010年。同年11月22日观众博客在对话记录中写“食屎啦~梁非凡”。B站一则标为2013年8月17日投稿的既有题名写“吔屎之王”，2018年另一篇现存专栏则直接写了完整称呼。无线新闻2026年的报道另有两位演员的变体重演，该版本用的是“吔紙”。",
+      "date": null,
+      "precision": "unknown",
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -1494,24 +1567,47 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "early-src-liangfeifan",
+        "source_id": "early-src-liangfeifan-fan-blog-2010",
         "claims": [
-          "meaning",
+          "date",
           "origin",
-          "date"
+          "meaning"
         ],
-        "note": "报道区分说话者与受话者。"
+        "note": "同时代的观众文本记录“食”字写法及说话人。"
+      },
+      {
+        "source_id": "early-src-liangfeifan-myv-episode",
+        "claims": [
+          "date",
+          "origin"
+        ],
+        "note": "以分集节目简介定位角色争执，不把剧情概述当作逐字字幕。"
       },
       {
         "source_id": "early-src-liangfeifan-bili",
         "claims": [
-          "platform_usage",
-          "date"
+          "platform_usage"
         ],
-        "note": "2013年B站相关作品。"
+        "note": "2013年的登记是相关改编稿件题名，不是角色台词的直接核对。"
+      },
+      {
+        "source_id": "early-src-liangfeifan-bili-essay-2018",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "站内作者直接用这句粤语，剧集位置仅按作者说明。"
+      },
+      {
+        "source_id": "early-src-liangfeifan-tvb-reprise-2026",
+        "claims": [
+          "origin",
+          "meaning"
+        ],
+        "note": "原剧场景与演员后来的变体重演分开。"
       }
     ],
-    "notes": "年份指电视剧素材；不列为默认社交推荐话术。",
+    "notes": "2010年指剧集标注年份及同年观众对话记录。早期字幕原版、完整词形首写和最早站内剪辑仍待考。",
     "tags": [
       "非凡哥",
       "刘醒梁非凡"
@@ -1525,12 +1621,12 @@
     ],
     "category": "guichu",
     "era": "2009-2015",
-    "meaning": "由充满动作和表情的朗诵演示发展出的梗，也可套成“我有特别的××技巧”。",
+    "meaning": "先指公开朗诵演示中对动作和表情运用的说明，经网友配曲剪辑流传；也可以把“朗诵”换成其他活动，说成“我有特别的××技巧”，用来调侃自己的独特做法。",
     "origin": {
-      "summary": "梁逸峰朗诵录像在2014年热传，吃素的狮子等创作者将素材改编为《红日》鬼畜。",
+      "summary": "2010年2月7日的同期博客转载第61届香港学校朗诵节优胜者节目预告，列梁逸峰朗诵的两首作品，并记1月17日录制。B站既有登记记录吃素的狮子2014年1月7日投稿《红日》相关改编。1月9日央视网转载《扬子晚报》，以转述记下他的技巧说明及网友混音。2月18日17173把句式换成“我有特别的竞技技巧”，2019年B站一篇现存专栏也以完整词形解释另一个作品的梗。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "adaptation"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -1550,24 +1646,45 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "early-src-liangyifeng",
+        "source_id": "early-src-liangyifeng-programme-2010",
         "claims": [
-          "meaning",
-          "origin",
-          "date"
+          "origin"
         ],
-        "note": "同期新闻介绍演示与混音。"
+        "note": "朗诵演出的两项节目与后来的热传视频报道对应，录制时间按预告记载。"
       },
       {
         "source_id": "early-src-liangyifeng-bili",
         "claims": [
-          "platform_usage",
-          "date"
+          "platform_usage"
         ],
-        "note": "2014-01-07投稿。"
+        "note": "中文鬼畜稿件与朗诵演出的节目记录分别登记。"
+      },
+      {
+        "source_id": "early-src-liangyifeng",
+        "claims": [
+          "date",
+          "origin",
+          "meaning"
+        ],
+        "note": "同时期媒体把朗诵、技巧说明与网传混音联系起来。"
+      },
+      {
+        "source_id": "early-src-liangyifeng-17173-2014",
+        "claims": [
+          "meaning"
+        ],
+        "note": "直接的同时期用例，把朗诵语境扩成其他技巧的句式。"
+      },
+      {
+        "source_id": "early-src-liangyifeng-bili-game-2019",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "用站内原作者正文登记完整词形，区别于转载页面元数据。"
       }
     ],
-    "notes": "2014为热传时间；原朗诵录像拍摄年份另行核验。",
+    "notes": "2014年1月9日是同期媒体转载刊日，2010年节目预告另记演出录制。原广播完整录像、逐字引语与最早转发仍待考。",
     "tags": [
       "梁逸峰",
       "我会装作四处看风景"
@@ -2510,11 +2627,11 @@
     ],
     "category": "guichu",
     "era": "2009-2015",
-    "meaning": "以《某科学的超电磁炮》白井黑子声音为素材的早期音MAD作品，作品名也用于指代B站经典投稿。",
+    "meaning": "以《某科学的超电磁炮》里白井黑子的声音为素材的早期音MAD；中文标题指B站搬运版本，日文标题是《危険な黒子》。",
     "origin": {
-      "summary": "B站由冴羽獠于2010年12月18日上传，简介标注Niconico原作sm13060333；日方同期榜单记录了同一作品，冴羽獠是该B站稿件的上传者，不能据此认定为原作者。",
-      "date": "2010",
-      "precision": "year",
+      "summary": "日方第29届音MAD晒しイベント归档将《危険な黒子》列于2010年12月18日20时54分，投稿者栏写“不知火”。2010年12月音MAD月榜给出了同名稿件的Niconico编号sm13060333和更细的投稿时间，榜单页面另标2011年2月更新。B站既有元数据把冴羽獠列为中文题名版本的上传者，标于2010年12月18日投稿；简介注明同一编号。动画官网的声优表把白井黑子对应到新井里美。",
+      "date": "2010-12-18",
+      "precision": "exact",
       "bilibili_role": "imported"
     },
     "usage": {
@@ -2535,39 +2652,43 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "early-src-kuroko",
+        "source_id": "early-src-kuroko-railgun-cast",
         "claims": [
-          "platform_usage",
-          "date"
+          "meaning"
         ],
-        "note": "B站稿件标题、上传者、2010年12月18日日期及简介中的Niconico编号；不是原作者署名证明。"
+        "note": "确认素材所指角色与动画系列，不把节目公告当作二创源音列表。"
       },
       {
-        "source_id": "early-src-bili-17",
-        "claims": [
-          "platform_usage",
-          "date"
-        ],
-        "note": "回顾记录2010年B站投稿节点；文中提到上传者，不据此归因为原作作者。"
-      },
-      {
-        "source_id": "early-src-kuroko-nico-ranking",
+        "source_id": "early-src-kuroko-sarashi-29",
         "claims": [
           "origin",
           "date"
         ],
-        "note": "日方同期音MAD榜单提供同一原作编号及2010年12月18日节点；读取范围为榜单元数据。"
+        "note": "同名同日同分的日方活动记录可与月榜所列编号对读，明确日方投稿署名线索。"
+      },
+      {
+        "source_id": "early-src-kuroko-nico-ranking",
+        "claims": [
+          "origin"
+        ],
+        "note": "榜单对应编号及更细时间，不把榜单更新时刻当成原上传或首发。"
+      },
+      {
+        "source_id": "early-src-kuroko",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "中文上传者与日方活动归档中的投稿者分别登记。"
       },
       {
         "source_id": "early-src-kuroko-materials",
         "claims": [
-          "meaning",
-          "platform_usage"
+          "meaning"
         ],
-        "note": "正文说明白井黑子声音素材及早期B站搬运作品，不据此指定原作者。"
+        "note": "中文文章举白井黑子声音作为该早期音MAD素材，属二创说明，不是对原片逐条剪辑位置或首发的核对。"
       }
     ],
-    "notes": "作品释义有正文材料支持；原片完整内容、原作者身份和最早传播仍需原始材料。B站上传者与原作者分别记录。"
+    "notes": "2010年12月18日对应日方活动归档所记投稿。日文投稿署名与B站上传者有各自出处，最早版本、完整制作分工及逐条音源出处仍待考。"
   },
   {
     "id": "early-cirno-nine",

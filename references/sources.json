@@ -126,10 +126,10 @@
     "url": "https://www.gamersky.com/news/201111/184666.shtml",
     "publisher": "游民星空",
     "source_type": "secondary",
-    "access_level": "snippet",
-    "checked_at": "2026-10-23",
-    "supports": "2011年金馆长作为中文网络素材传播；角色与演员崔成国、电影的关系。",
-    "limitations": "游戏社区转载，不是B站最早投稿或电影原片。"
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "游民星空2011年11月17日转发三国杀吧图文，把崔成国角色的夸张笑容称为改图素材，并展示玩家制作的“金馆长杀”。",
+    "limitations": "这是游戏论坛玩家制作的改图，不是《三国杀》官方实装、电影原片或B站投稿。"
   },
   {
     "id": "early-src-wanglang-history",
@@ -138,20 +138,9 @@
     "publisher": "人民网传媒",
     "source_type": "secondary",
     "access_level": "snippet",
-    "checked_at": "2026-10-23",
-    "supports": "诸葛王朗素材源于央视版三国演义；2012-08-28 AcFun《诸葛亮RAP2号》的历史记录。",
-    "limitations": "登记读取结果为网页超时，仅核检索摘要；所述可追溯作品不能自动当作全网最早。"
-  },
-  {
-    "id": "early-src-liangfeifan",
-    "title": "黎耀祥TVB經典對白 你能講出幾多金句？",
-    "url": "https://hk.news.yahoo.com/%E9%BB%8E%E8%80%80%E7%A5%A5tvb%E7%B6%93%E5%85%B8%E5%B0%8D%E7%99%BD-%E4%BD%A0%E8%83%BD%E8%AC%9B%E5%87%BA%E5%B9%BE%E5%A4%9A%E9%87%91%E5%8F%A5-103301705.html",
-    "publisher": "Yahoo香港",
-    "source_type": "secondary",
-    "access_level": "snippet",
-    "checked_at": "2026-10-23",
-    "supports": "《巾帼枭雄之义海豪情》(2010)中刘醒辱骂梁非凡及二创传播。",
-    "limitations": "登记读取范围仅为摘要；具体集数未核原片。"
+    "checked_at": "2026-12-04",
+    "supports": "《今传媒》文章的检索摘要称，AcFun一条题为《诸葛亮RAP2号》的投稿由“玩的是嘛”发于2012年8月28日，并将所取对话定位为老版《三国演义》第69集。",
+    "limitations": "只根据研究文章的检索摘要登记这条早期线索；不以此确定原投稿、首发平台、上传准确性或最早二创。"
   },
   {
     "id": "early-src-liangfeifan-bili",
@@ -161,8 +150,8 @@
     "source_type": "primary",
     "access_level": "metadata",
     "checked_at": "2026-10-23",
-    "supports": "2013-08-17已有相关B站鬼畜。",
-    "limitations": "标题、时间和简介可见；未播放。"
+    "supports": "B站稿件BV1Ys411f7Ar既有登记的投稿日期为2013年8月17日，题名写作“【梁非凡】吔屎之王”。",
+    "limitations": "题目是改编称呼，不是完整的六字原句。只采既有题名和投稿元数据，投稿时间也不是标题写入、音轨形成或站内首用时间。"
   },
   {
     "id": "early-src-liangyifeng",
@@ -171,20 +160,20 @@
     "publisher": "央视网转载扬子晚报",
     "source_type": "secondary",
     "access_level": "full",
-    "checked_at": "2026-10-23",
-    "supports": "2014年梁逸峰朗诵热传、特别的朗诵技巧与《红日》混音。",
-    "limitations": "报道不等于对本人全面评价；不收辱称及无证隐私。"
+    "checked_at": "2026-12-04",
+    "supports": "2014年1月9日央视网转载的《扬子晚报》报道第61届朗诵节演出及两首作品，间接转述梁逸峰谈自己特别的朗诵技巧，也记载《红日》混音流传。",
+    "limitations": "1月9日是转载报道日期；正文的间接转述并非原声逐字引语，也不把报道所写的流行或改编时间当作演出录制日。"
   },
   {
     "id": "early-src-liangyifeng-bili",
-    "title": "【红日】梁逸峰你朗诵这么屌你家里人知道吗？",
+    "title": "【红日】梁逸峰你朗诵（原标题节录）",
     "url": "https://www.bilibili.com/video/BV1Ss411o7vY/",
     "publisher": "吃素的狮子／哔哩哔哩",
     "source_type": "primary",
     "access_level": "metadata",
     "checked_at": "2026-10-23",
-    "supports": "2014-01-07对应二创投稿及素材av898993。",
-    "limitations": "登记读取范围包括标题、日期、作者线索和简介，未播放；原标题保留作定位。"
+    "supports": "B站稿件BV1Ss411o7vY既有记录标2014年1月7日投稿，上传者为吃素的狮子；题名标《红日》，简介登记关联素材av898993。",
+    "limitations": "只采既有标题、作者、日期与素材说明，不据此确认录制原片、实际音轨或所借音乐和影像的授权。"
   },
   {
     "id": "early-src-areyouok",
@@ -392,8 +381,8 @@
     "source_type": "primary",
     "access_level": "metadata",
     "checked_at": "2026-10-30",
-    "supports": "B站稿件列出上传者冴羽獠、2010年12月18日日期、入站必刷标识，简介标注Niconico原作编号sm13060333。",
-    "limitations": "仅核公开标题、简介与投稿元数据，未播放；上传者不等于原作者，标签也不能替代原片内容核查。"
+    "supports": "B站稿件BV1Bx411c7hB既有登记列上传者冴羽獠、2010年12月18日投稿和“入站必刷”标识；简介标注Niconico编号sm13060333。",
+    "limitations": "依题名、简介和投稿元数据区分站内上传者与日方投稿署名；没有用两站显示日期推算相隔时间，也不据此核定原片或完整权利。"
   },
   {
     "id": "early-src-bili-17",
@@ -3207,9 +3196,9 @@
     "publisher": "音声MAD wiki",
     "source_type": "community",
     "access_level": "metadata",
-    "checked_at": "2026-10-30",
-    "supports": "同期月榜列出《危険な黒子》、Niconico编号sm13060333及2010年12月18日投稿日期，与B站稿件简介中的编号相符。",
-    "limitations": "榜单仅提供作品、编号和日期元数据；未读取原片，不以排行榜名次或标题证明完整素材内容及原作者身份。"
+    "checked_at": "2026-12-04",
+    "supports": "音声MAD wiki的2010年12月月榜现页标2011年2月20日更新，列《危険な黒子》、编号sm13060333及2010年12月18日20时54分50秒的投稿时间。",
+    "limitations": "页面更新日期与榜单统计月份及视频投稿时间各有含义；只登记榜单中的投稿元数据，不由名次或标题证明作品内容、作者或权利。"
   },
   {
     "id": "early-src-cirno-song-meaning",
@@ -6257,5 +6246,214 @@
     "checked_at": "2026-12-04",
     "supports": "2021年1月15日《广州日报》评论用“江南皮革厂倒闭了”类比直播带货中的编排式叫卖，是对销售话术的引申用法。",
     "limitations": "只采评论对该句的借用，不据此判断实际折扣、司法结果或有关企业和个人的事实。"
+  },
+  {
+    "id": "early-src-kim-cine21",
+    "title": "김관장 대 김관장 대 김관장 (Three Kims) 상세정보",
+    "url": "https://cine21.com/movie/info/?movie_id=19445",
+    "publisher": "씨네21",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "韩国电影资料页列《Three Kims》在韩国于2007年2月8日公映，演职员栏明确把崔成国列为剑道馆金馆长，和另两位同姓馆长分开。",
+    "limitations": "这是电影公映及角色资料，不是笑脸作为中文表情包出现的时间，也不证明年内首张改图。"
+  },
+  {
+    "id": "early-src-kim-osu-2010",
+    "title": "osu! 论坛：OSU点点滴滴的故事（回帖516841）",
+    "url": "https://osu.ppy.sh/community/forums/posts/516841",
+    "publisher": "osu! 中文论坛",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "osu! 论坛回帖516841标2010年8月26日14:28:01 UTC，楼中直接用“金馆长”回应前文把人脸贴到猫脸上的改图讨论。",
+    "limitations": "引用的是站外论坛回帖正文和所标时间；不需要转载图像，也不把它当作表情包首创、动作原片或B站首用。"
+  },
+  {
+    "id": "early-src-kim-ivemusic-2010",
+    "title": "爱萌音乐论坛：完全洗脑疗程I（楼主更新帖）",
+    "url": "https://www.ivemusic.net/forum.php?mod=viewthread&tid=10479",
+    "publisher": "I've Sound 音樂聯盟",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "爱萌音乐论坛的资源汇总把“金馆长”列入作者所称的AcFun明星阵容，现有首楼标2010年9月14日最后编辑。",
+    "limitations": "不据2009年的主题开帖日、旧链接路径或链接文字确定单个作品上传日、原声音频或该词首见。"
+  },
+  {
+    "id": "early-src-kim-globaltimes-2016",
+    "title": "Choi Sung-kook : the king of stickers",
+    "url": "https://www.globaltimes.cn/content/964973.shtml",
+    "publisher": "Global Times",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "2016年1月25日Global Times专访的记者叙述提到游戏对局后大笑的电影场景和将笑脸拼到熊猫身上的中文表情，演员则在问答中讨论自己看到这些表情的感受。",
+    "limitations": "电影场景描述属于记者导语，不是演员在问答中确认的逐帧出处；不采用导语的角色泛称或据采访推定图片使用许可。"
+  },
+  {
+    "id": "early-src-kim-bili-essay-2018",
+    "title": "表情包的发展史:从史前壁画到emoji.",
+    "url": "https://www.bilibili.com/opus/70778990866958459",
+    "publisher": "哔哩哔哩专栏",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "标注2018年1月7日的B站专栏现正文直接用“金馆长”讲崔成国所演的剑道馆角色，把夸张笑脸列作网络表情。",
+    "limitations": "记录作者写下的站内用例，不采其中对流行数量的判断，不当作最早站内视频、原片内容或转授权。"
+  },
+  {
+    "id": "early-src-wanglang-cctv-episode",
+    "title": "老版《三国演义》 第四部 南征北战 第69集 收姜维",
+    "url": "https://tv.cctv.com/2010/05/31/VIDE1355904509197793.shtml",
+    "publisher": "央视网",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-04",
+    "supports": "央视网节目页把老版《三国演义》第69集列作《收姜维》，页面标2010年5月31日。",
+    "limitations": "只核节目集数、分集名称和网页日期；该网页日期不是首播日，也没有逐字核对画面或台词。"
+  },
+  {
+    "id": "early-src-wanglang-blogweekly-2017",
+    "title": "“鬼畜皇帝”唐国强：与其被嘲，不如自嘲 | 封面",
+    "url": "https://www.sohu.com/a/130491942_173629",
+    "publisher": "搜狐（《博客天下》）",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "2017年3月27日搜狐刊载的《博客天下》采访把演员唐国强、董骥与1994版对话片段对应，并叙及受访创作者萌萌代2014年制作《孔明Rap杀 请君听我一言》。",
+    "limitations": "取采访报道的创作与取材线索，不将报道中的“首个”当完整平台档案，也不用2014年创作年份推定原帖日期。"
+  },
+  {
+    "id": "early-src-wanglang-acgx-2018",
+    "title": "鬼畜、表情包界的网红，怎么都被游戏厂商承包了呢？",
+    "url": "https://www.jiemian.com/article/2343355.html",
+    "publisher": "ACGx（界面新闻·JMedia）",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "2018年7月28日ACGx的文章记载老湿于2014年7月把《诸葛亮骂死王朗的真相》投到土豆，用于说明这一影视素材的二创。",
+    "limitations": "2014年7月是报道所述的土豆节点，不能替代土豆原投稿、A站RAP或B站创作者的版本日期，也不从该文认证原剧逐字对白。"
+  },
+  {
+    "id": "early-src-wanglang-bili-kichiku-2015",
+    "title": "鬼畜大赏",
+    "url": "https://www.bilibili.com/html/Kichiku.html",
+    "publisher": "哔哩哔哩活动页",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-08",
+    "supports": "B站鬼畜大赏的获奖公示列出《〖司徒主唱〗~稻香~（来自朗朗的正能量）》和《〖诸葛亮&王朗〗三国rap-以父之名》，该届评分时间标为2015年7月10日至8月4日。",
+    "limitations": "评分窗口用来定位站内活动年份，不当作文案写入、参赛稿件上传日期、得奖名次或最早站内二创日期。"
+  },
+  {
+    "id": "early-src-wanglang-bili-reversal-2015",
+    "title": "〖最终鬼畜王司徒〗王司徒骂退诸葛亮〖新人〗",
+    "url": "https://www.bilibili.com/video/BV1Zs411m7UC/",
+    "publisher": "哔哩哔哩用户投稿",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-04",
+    "supports": "稿件BV1Zs411m7UC标2015年9月2日投稿，现标题把对辩改成王司徒骂退诸葛亮，简介自述为创作者自己的首次鬼畜。",
+    "limitations": "此处仅为题名与作者简介，不能据以核实际剪辑、上传时标题文本或把‘首次’扩为该题材首用。"
+  },
+  {
+    "id": "early-src-kuroko-railgun-cast",
+    "title": "OVA「とある科学の超電磁砲」制作決定！",
+    "url": "https://toaru-project.com/railgun/news/index01080000.html",
+    "publisher": "《某科学的超电磁炮》动画官网",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "动画官网的OVA制作公告在声优表中把白井黑子与新井里美对应。",
+    "limitations": "公告核对的是动画中的角色及配音归属，不确定二创逐条音频所取的集数、电视版或OVA，也不确认MAD作者。"
+  },
+  {
+    "id": "early-src-kuroko-sarashi-29",
+    "title": "第29回音MAD晒しイベント",
+    "url": "https://otomad-sarashi.com/29th",
+    "publisher": "音MAD晒しイベント活动归档",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "第29届音MAD晒しイベント归档将《危険な黒子》登记在2010年12月18日20时54分，投稿者栏写“不知火”，并列有白井黑子及《某科学的超电磁炮》标签。",
+    "limitations": "这是活动归档中的Niconico投稿者及分类，不当作真实身份、唯一制作署名、具体配音片段或B站上传时刻。"
+  },
+  {
+    "id": "early-src-liangfeifan-fan-blog-2010",
+    "title": "巾幗梟雄之義海豪情精彩對白全紀錄",
+    "url": "https://miragemaster.blogspot.com/2010/11/blog-post_22.html",
+    "publisher": "海市蜃樓",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "标注2010年11月22日的观众博客以“食屎啦~梁非凡”写出刘醒所说、对梁非凡发出的指责。",
+    "limitations": "这是观众当年写下的字形异文，不是TVB提供的字幕或剪辑；博客发表日期不是分集播出日或该说法首见时间。"
+  },
+  {
+    "id": "early-src-liangfeifan-myv-episode",
+    "title": "巾幗梟雄之義海豪情第6集〖少康懷疑九妹身世〗",
+    "url": "https://www.myvideo.net.tw/details/0/221840",
+    "publisher": "MyVideo",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "MyVideo的第6集节目简介标剧集年份2010，正文写梁非凡质问刘醒请假一事，刘醒随后辞职。",
+    "limitations": "简介提供集数与剧情对照，不含原粤语逐字台词，标示的剧集年份不是该集的首播日期。"
+  },
+  {
+    "id": "early-src-liangfeifan-bili-essay-2018",
+    "title": "巾帼枭雄之吔屎啦，梁非凡台词讲解",
+    "url": "https://www.bilibili.com/opus/154535225415340638",
+    "publisher": "哔哩哔哩专栏",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "标注2018年8月21日的B站专栏在题名及正文使用“吔屎啦，梁非凡”，作者把它联系到第六集刘醒向梁非凡说话的场面。",
+    "limitations": "作为作者现有用法和角色说明，不把其标点、语气字和转写认作节目官方字幕，也不据此确定站内首次出现。"
+  },
+  {
+    "id": "early-src-liangfeifan-tvb-reprise-2026",
+    "title": "黎耀祥劉醒上身還原《巾幗》名場面 麥長青即吞1物震驚網民",
+    "url": "https://news.tvb.com/tc/1151340-%E9%BB%8E%E8%80%80%E7%A5%A5%E5%8A%89%E9%86%92%E4%B8%8A%E8%BA%AB%E9%82%84%E5%8E%9F%E5%B7%BE%E5%B9%97%E5%90%8D%E5%A0%B4%E9%9D%A2%E9%BA%A5%E9%95%B7%E9%9D%92%E5%8D%B3%E5%90%9E1%E7%89%A9%E9%9C%87%E9%A9%9A%E7%B6%B2%E6%B0%91",
+    "publisher": "无线新闻 TVB News",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "无线新闻2026年2月19日的报道区分了原剧中黎耀祥饰演的刘醒斥责梁非凡和两位演员的后期重演；重演把关键词改成“吔紙”。",
+    "limitations": "重演的写法与拍摄时间不能替代2010年电视剧台词；只引用报道对角色、原场景与再演的区分。"
+  },
+  {
+    "id": "early-src-liangyifeng-programme-2010",
+    "title": "第 61 屆香港學校朗誦節優勝者表演 – 中文節目預告 (1)",
+    "url": "https://michaelsirhk.wordpress.com/2010/02/07/%E7%AC%AC-61-%E5%B1%86%E9%A6%99%E6%B8%AF%E5%AD%B8%E6%A0%A1%E6%9C%97%E8%AA%A6%E7%AF%80%E5%84%AA%E5%8B%9D%E8%80%85%E8%A1%A8%E6%BC%94-%E4%B8%AD%E6%96%87%E7%AF%80%E7%9B%AE%E9%A0%90%E5%91%8A-1/",
+    "publisher": "Michael’s Intelligence（同期节目预告转载）",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "2010年2月7日的博客转载第61届香港学校朗诵节优胜者节目预告，列梁逸峰与两首作品，称该场演出于1月17日录制并拟在之后播出。",
+    "limitations": "录像日由当时节目预告转录，不是初赛日期、确切首播日、后来网传剪辑的制作日或当时原话全文。"
+  },
+  {
+    "id": "early-src-liangyifeng-17173-2014",
+    "title": "我有特别的竞技技巧 《盘龙OL》胜者为王",
+    "url": "https://news.17173.com/content/2014-02-18/20140218112014218_1.shtml",
+    "publisher": "17173",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "17173在2014年2月18日的游戏推广稿将标题改成“我有特别的竞技技巧”，开头直接以“特别的朗诵技巧”引出这样的替换。",
+    "limitations": "这是已写出的句式改用，不意味着梁逸峰代言游戏，也不证明谁先替换该句式。"
+  },
+  {
+    "id": "early-src-liangyifeng-bili-game-2019",
+    "title": "《奇异漂流》剧情梗收录 第二章 上",
+    "url": "https://www.bilibili.com/opus/281618467274514923",
+    "publisher": "哔哩哔哩专栏",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "标注2019年7月29日的B站专栏现正文第12条用“我有特别的朗诵技巧”介绍其在游戏剧情中的借用，并把它联系到朗诵表演后的说明。",
+    "limitations": "只确认作者现有正文和所作归因；不把专栏当成游戏官方台词校对、朗诵原声转录或B站首用。"
   }
 ]

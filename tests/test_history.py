@@ -3579,3 +3579,392 @@ class JiangnanEvidenceTests(unittest.TestCase):
                 self.assertEqual(len(registered), 1)
                 self.assertFalse(registered[0]["relicensed_by_project"])
                 self.assertFalse(registered[0]["bundled_full_work"])
+
+class KimLaughEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+        entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(item for item in entries if item["id"] == "early-kim-laugh")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_domestic_film_release_and_chinese_forum_use_are_distinct(self):
+        saved = (
+            ("early-src-kim-cine21", "https://cine21.com/movie/info/?movie_id=19445",
+             "韩国电影资料页列《Three Kims》在韩国于2007年2月8日公映，演职员栏明确把崔成国列为剑道馆金馆长，和另两位同姓馆长分开。",
+             "这是电影公映及角色资料，不是笑脸作为中文表情包出现的时间，也不证明年内首张改图。", ["origin"]),
+            ("early-src-kim-osu-2010", "https://osu.ppy.sh/community/forums/posts/516841",
+             "osu! 论坛回帖516841标2010年8月26日14:28:01 UTC，楼中直接用“金馆长”回应前文把人脸贴到猫脸上的改图讨论。",
+             "引用的是站外论坛回帖正文和所标时间；不需要转载图像，也不把它当作表情包首创、动作原片或B站首用。", ["date","meaning"]),
+            ("early-src-kim-ivemusic-2010", "https://www.ivemusic.net/forum.php?mod=viewthread&tid=10479",
+             "爱萌音乐论坛的资源汇总把“金馆长”列入作者所称的AcFun明星阵容，现有首楼标2010年9月14日最后编辑。",
+             "不据2009年的主题开帖日、旧链接路径或链接文字确定单个作品上传日、原声音频或该词首见。", ["meaning"]),
+        )
+        for sid, url, supports, limits, claims in saved:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, "full"))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual(self.refs[sid]["claims"], claims)
+
+    def test_game_fan_art_interview_and_bilibili_article_are_separate(self):
+        saved = (
+            ("early-src-kim", "https://www.gamersky.com/news/201111/184666.shtml",
+             "游民星空2011年11月17日转发三国杀吧图文，把崔成国角色的夸张笑容称为改图素材，并展示玩家制作的“金馆长杀”。",
+             "这是游戏论坛玩家制作的改图，不是《三国杀》官方实装、电影原片或B站投稿。", ["origin","meaning"]),
+            ("early-src-kim-globaltimes-2016", "https://www.globaltimes.cn/content/964973.shtml",
+             "2016年1月25日Global Times专访的记者叙述提到游戏对局后大笑的电影场景和将笑脸拼到熊猫身上的中文表情，演员则在问答中讨论自己看到这些表情的感受。",
+             "电影场景描述属于记者导语，不是演员在问答中确认的逐帧出处；不采用导语的角色泛称或据采访推定图片使用许可。", ["origin","meaning"]),
+            ("early-src-kim-bili-essay-2018", "https://www.bilibili.com/opus/70778990866958459",
+             "标注2018年1月7日的B站专栏现正文直接用“金馆长”讲崔成国所演的剑道馆角色，把夸张笑脸列作网络表情。",
+             "记录作者写下的站内用例，不采其中对流行数量的判断，不当作最早站内视频、原片内容或转授权。", ["meaning","platform_usage"]),
+        )
+        for sid, url, supports, limits, claims in saved:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, "full"))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual(self.refs[sid]["claims"], claims)
+
+    def test_dated_meme_node_is_forum_reply_not_film_release_or_bilibili_first(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"].split("。"), [
+            "韩国《씨네21》的资料页把崔成国列为剑道馆金馆长，并记电影在韩国于2007年2月8日公映",
+            "2010年8月26日osu! 中文回帖已经用“金馆长”辨认笑脸改图，爱萌音乐的同年编辑帖也把该称呼列在其AcFun素材名单",
+            "2011年游民星空转载三国杀吧玩家改图",
+            "2016年Global Times专访的记者描述游戏对局后的角色大笑及熊猫改图，2018年一篇B站专栏现正文也以“金馆长”讲网络表情",
+            "",
+        ])
+        self.assertEqual(self.entry["notes"], "2010年8月26日是可查论坛用例的回帖日期；电影公映、笑脸截取和后续网络改图各是不同节点。最早表情图和早期B站原投稿仍待考。")
+        self.assertEqual(self.entry["aliases"], ["金馆长的笑"])
+        self.assertEqual({sid for sid, ref in self.refs.items() if "date" in ref["claims"]},
+                         {"early-src-kim-osu-2010"})
+        queue = next(item for item in matrix()["research_queue"] if item["entry_id"] == "early-kim-laugh")
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("early-kim-laugh", "partial", [], "unknown"))
+
+    def test_source_rights_do_not_bundle_or_relicense_images_or_film(self):
+        rights = json.loads((ROOT/"references"/"rights.json").read_text(encoding="utf-8"))["sources"]
+        for source_id in self.refs:
+            with self.subTest(source_id=source_id):
+                registered = [right for right in rights if right["source_id"] == source_id]
+                self.assertEqual(len(registered), 1)
+                self.assertFalse(registered[0]["relicensed_by_project"])
+                self.assertFalse(registered[0]["bundled_full_work"])
+
+class WanglangEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(item for item in cls.entries if item["id"] == "early-kongming-wanglang")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_episode_metadata_and_research_index_do_not_date_original_rendition(self):
+        self.assertEqual(self.refs["early-src-wanglang-history"]["note"],
+                         "2012年A站例见研究文章检索摘要，不是已核原稿。")
+        saved = (
+            ("early-src-wanglang-cctv-episode", "https://tv.cctv.com/2010/05/31/VIDE1355904509197793.shtml", "metadata",
+             "央视网节目页把老版《三国演义》第69集列作《收姜维》，页面标2010年5月31日。",
+             "只核节目集数、分集名称和网页日期；该网页日期不是首播日，也没有逐字核对画面或台词。", ["origin"]),
+            ("early-src-wanglang-history", "https://media.people.com.cn/n1/2018/0918/c421458-30300451-2.html", "snippet",
+             "《今传媒》文章的检索摘要称，AcFun一条题为《诸葛亮RAP2号》的投稿由“玩的是嘛”发于2012年8月28日，并将所取对话定位为老版《三国演义》第69集。",
+             "只根据研究文章的检索摘要登记这条早期线索；不以此确定原投稿、首发平台、上传准确性或最早二创。", ["origin"]),
+        )
+        for sid, url, level, supports, limits, claims in saved:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, level))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual(self.refs[sid]["claims"], claims)
+
+    def test_reported_2014_bilibili_creation_and_tudou_upload_do_not_conflate(self):
+        saved = (
+            ("early-src-wanglang-blogweekly-2017", "https://www.sohu.com/a/130491942_173629", "full",
+             "2017年3月27日搜狐刊载的《博客天下》采访把演员唐国强、董骥与1994版对话片段对应，并叙及受访创作者萌萌代2014年制作《孔明Rap杀 请君听我一言》。",
+             "取采访报道的创作与取材线索，不将报道中的“首个”当完整平台档案，也不用2014年创作年份推定原帖日期。", ["origin","meaning"]),
+            ("early-src-wanglang-acgx-2018", "https://www.jiemian.com/article/2343355.html", "full",
+             "2018年7月28日ACGx的文章记载老湿于2014年7月把《诸葛亮骂死王朗的真相》投到土豆，用于说明这一影视素材的二创。",
+             "2014年7月是报道所述的土豆节点，不能替代土豆原投稿、A站RAP或B站创作者的版本日期，也不从该文认证原剧逐字对白。", ["origin"]),
+        )
+        for sid, url, level, supports, limits, claims in saved:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, level))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual(self.refs[sid]["claims"], claims)
+
+    def test_official_event_window_differs_from_single_video_metadata(self):
+        saved = (
+            ("early-src-wanglang-bili-kichiku-2015", "https://www.bilibili.com/html/Kichiku.html", "full",
+             "B站鬼畜大赏的获奖公示列出《〖司徒主唱〗~稻香~（来自朗朗的正能量）》和《〖诸葛亮&王朗〗三国rap-以父之名》，该届评分时间标为2015年7月10日至8月4日。",
+             "评分窗口用来定位站内活动年份，不当作文案写入、参赛稿件上传日期、得奖名次或最早站内二创日期。", ["date","platform_usage","meaning"]),
+            ("early-src-wanglang-bili-reversal-2015", "https://www.bilibili.com/video/BV1Zs411m7UC/", "metadata",
+             "稿件BV1Zs411m7UC标2015年9月2日投稿，现标题把对辩改成王司徒骂退诸葛亮，简介自述为创作者自己的首次鬼畜。",
+             "此处仅为题名与作者简介，不能据以核实际剪辑、上传时标题文本或把‘首次’扩为该题材首用。", ["platform_usage"]),
+        )
+        for sid, url, level, supports, limits, claims in saved:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, level))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual(self.refs[sid]["claims"], claims)
+
+    def test_year_is_the_2015_event_not_first_play_or_competition_submissions(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"].split("。"), [
+            "央视节目目录把老版《三国演义》第69集列作《收姜维》；《今传媒》检索摘要把2012年8月28日AcFun《诸葛亮RAP2号》的取材指向该集",
+            "后来采访关联唐国强与董骥的对话，并记下萌萌代在2014年制作说唱稿；另有报道追述老湿于2014年7月投稿土豆的改编",
+            "B站2015年鬼畜大赏的获奖公示列有相关角色歌曲和说唱，另有标同年9月投稿的现存稿件在标题中反转了双方角色",
+            "",
+        ])
+        self.assertEqual(self.entry["notes"], "2015年对应B站鬼畜大赏的活动年份。早期AcFun研究线索、采访所记2014年创作与投稿及随后参赛稿件分列；最早二创和几个早期原帖仍待考。")
+        self.assertEqual(self.entry["relations"], ["early-shameless"])
+        self.assertEqual({sid for sid, ref in self.refs.items() if "date" in ref["claims"]},
+                         {"early-src-wanglang-bili-kichiku-2015"})
+        queue = next(item for item in matrix()["research_queue"] if item["entry_id"] == "early-kongming-wanglang")
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("early-kongming-wanglang", "partial", [], "unknown"))
+
+    def test_shared_feature_only_supports_this_entrys_meaning(self):
+        sid = "early-src-jiemian-guichu"
+        self.assertEqual(self.refs[sid]["claims"], ["meaning"])
+        self.assertEqual({e["id"] for e in self.entries if any(r["source_id"] == sid for r in e["evidence"])},
+                         {"early-jinkela", "early-ranranru", "early-kongming-wanglang", "early-shameless", "early-skate-shoes"})
+        rights = json.loads((ROOT/"references"/"rights.json").read_text(encoding="utf-8"))["sources"]
+        for source_id in self.refs:
+            with self.subTest(source_id=source_id):
+                registered = [r for r in rights if r["source_id"] == source_id]
+                self.assertEqual(len(registered), 1)
+                self.assertFalse(registered[0]["relicensed_by_project"])
+                self.assertFalse(registered[0]["bundled_full_work"])
+
+class KurokoSoundMadEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(item for item in cls.entries if item["id"] == "early-kuroko")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_event_credit_and_ranking_time_are_separate_records(self):
+        saved = (
+            ("early-src-kuroko-sarashi-29", "https://otomad-sarashi.com/29th", "full",
+             "第29届音MAD晒しイベント归档将《危険な黒子》登记在2010年12月18日20时54分，投稿者栏写“不知火”，并列有白井黑子及《某科学的超电磁炮》标签。",
+             "这是活动归档中的Niconico投稿者及分类，不当作真实身份、唯一制作署名、具体配音片段或B站上传时刻。", ["origin","date"]),
+            ("early-src-kuroko-nico-ranking", "https://w.atwiki.jp/onseimad/pages/364.html", "metadata",
+             "音声MAD wiki的2010年12月月榜现页标2011年2月20日更新，列《危険な黒子》、编号sm13060333及2010年12月18日20时54分50秒的投稿时间。",
+             "页面更新日期与榜单统计月份及视频投稿时间各有含义；只登记榜单中的投稿元数据，不由名次或标题证明作品内容、作者或权利。", ["origin"]),
+        )
+        for sid, url, level, supports, limits, claims in saved:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, level))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual(self.refs[sid]["claims"], claims)
+
+    def test_animation_cast_and_bilibili_uploader_are_not_author_credit(self):
+        saved = (
+            ("early-src-kuroko-railgun-cast", "https://toaru-project.com/railgun/news/index01080000.html", "full",
+             "动画官网的OVA制作公告在声优表中把白井黑子与新井里美对应。",
+             "公告核对的是动画中的角色及配音归属，不确定二创逐条音频所取的集数、电视版或OVA，也不确认MAD作者。", ["meaning"]),
+            ("early-src-kuroko", "https://www.bilibili.com/video/BV1Bx411c7hB/", "metadata",
+             "B站稿件BV1Bx411c7hB既有登记列上传者冴羽獠、2010年12月18日投稿和“入站必刷”标识；简介标注Niconico编号sm13060333。",
+             "依题名、简介和投稿元数据区分站内上传者与日方投稿署名；没有用两站显示日期推算相隔时间，也不据此核定原片或完整权利。", ["platform_usage"]),
+        )
+        for sid, url, level, supports, limits, claims in saved:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, level))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual(self.refs[sid]["claims"], claims)
+
+    def test_posting_date_does_not_prove_original_version_or_all_credits(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         ("2010-12-18", "exact", "imported"))
+        self.assertEqual(origin["summary"].split("。"), [
+            "日方第29届音MAD晒しイベント归档将《危険な黒子》列于2010年12月18日20时54分，投稿者栏写“不知火”",
+            "2010年12月音MAD月榜给出了同名稿件的Niconico编号sm13060333和更细的投稿时间，榜单页面另标2011年2月更新",
+            "B站既有元数据把冴羽獠列为中文题名版本的上传者，标于2010年12月18日投稿；简介注明同一编号",
+            "动画官网的声优表把白井黑子对应到新井里美",
+            "",
+        ])
+        self.assertEqual(self.entry["notes"], "2010年12月18日对应日方活动归档所记投稿。日文投稿署名与B站上传者有各自出处，最早版本、完整制作分工及逐条音源出处仍待考。")
+        self.assertEqual(self.entry["aliases"], ["危险黑子"])
+        self.assertEqual(self.entry["relations"], ["early-site-treasure"])
+        self.assertEqual({sid for sid, ref in self.refs.items() if "date" in ref["claims"]},
+                         {"early-src-kuroko-sarashi-29"})
+        self.assertEqual({sid for sid, ref in self.refs.items() if "platform_usage" in ref["claims"]},
+                         {"early-src-kuroko"})
+        queue = next(item for item in matrix()["research_queue"] if item["entry_id"] == "early-kuroko")
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("early-kuroko", "partial", ["platform_usage"], "exact"))
+
+    def test_shared_retrospective_stays_in_use_for_its_other_entry(self):
+        sid = "early-src-bili-17"
+        self.assertNotIn(sid, self.refs)
+        self.assertEqual({e["id"] for e in self.entries if any(r["source_id"] == sid for r in e["evidence"])},
+                         {"early-bad-apple"})
+        self.assertEqual(self.refs["early-src-kuroko-materials"]["claims"], ["meaning"])
+        rights = json.loads((ROOT/"references"/"rights.json").read_text(encoding="utf-8"))["sources"]
+        for source_id in ({sid} | set(self.refs)):
+            with self.subTest(source_id=source_id):
+                registered = [r for r in rights if r["source_id"] == source_id]
+                self.assertEqual(len(registered), 1)
+                self.assertFalse(registered[0]["relicensed_by_project"])
+                self.assertFalse(registered[0]["bundled_full_work"])
+
+class LiangFeifanEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(item for item in cls.entries if item["id"] == "early-liang-feifan")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_earlier_fan_transcription_differs_from_episode_story_and_reprise(self):
+        saved = (
+            ("early-src-liangfeifan-fan-blog-2010", "https://miragemaster.blogspot.com/2010/11/blog-post_22.html", "full",
+             "标注2010年11月22日的观众博客以“食屎啦~梁非凡”写出刘醒所说、对梁非凡发出的指责。",
+             "这是观众当年写下的字形异文，不是TVB提供的字幕或剪辑；博客发表日期不是分集播出日或该说法首见时间。", ["date","origin","meaning"]),
+            ("early-src-liangfeifan-myv-episode", "https://www.myvideo.net.tw/details/0/221840", "full",
+             "MyVideo的第6集节目简介标剧集年份2010，正文写梁非凡质问刘醒请假一事，刘醒随后辞职。",
+             "简介提供集数与剧情对照，不含原粤语逐字台词，标示的剧集年份不是该集的首播日期。", ["date","origin"]),
+            ("early-src-liangfeifan-tvb-reprise-2026", "https://news.tvb.com/tc/1151340-%E9%BB%8E%E8%80%80%E7%A5%A5%E5%8A%89%E9%86%92%E4%B8%8A%E8%BA%AB%E9%82%84%E5%8E%9F%E5%B7%BE%E5%B9%97%E5%90%8D%E5%A0%B4%E9%9D%A2%E9%BA%A5%E9%95%B7%E9%9D%92%E5%8D%B3%E5%90%9E1%E7%89%A9%E9%9C%87%E9%A9%9A%E7%B6%B2%E6%B0%91", "full",
+             "无线新闻2026年2月19日的报道区分了原剧中黎耀祥饰演的刘醒斥责梁非凡和两位演员的后期重演；重演把关键词改成“吔紙”。",
+             "重演的写法与拍摄时间不能替代2010年电视剧台词；只引用报道对角色、原场景与再演的区分。", ["origin","meaning"]),
+        )
+        for sid, url, level, supports, limits, claims in saved:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, level))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual(self.refs[sid]["claims"], claims)
+
+    def test_bilibili_title_and_author_transcription_are_different_evidence(self):
+        saved = (
+            ("early-src-liangfeifan-bili", "https://www.bilibili.com/video/BV1Ys411f7Ar/", "metadata",
+             "B站稿件BV1Ys411f7Ar既有登记的投稿日期为2013年8月17日，题名写作“【梁非凡】吔屎之王”。",
+             "题目是改编称呼，不是完整的六字原句。只采既有题名和投稿元数据，投稿时间也不是标题写入、音轨形成或站内首用时间。", ["platform_usage"]),
+            ("early-src-liangfeifan-bili-essay-2018", "https://www.bilibili.com/opus/154535225415340638", "full",
+             "标注2018年8月21日的B站专栏在题名及正文使用“吔屎啦，梁非凡”，作者把它联系到第六集刘醒向梁非凡说话的场面。",
+             "作为作者现有用法和角色说明，不把其标点、语气字和转写认作节目官方字幕，也不据此确定站内首次出现。", ["meaning","platform_usage"]),
+        )
+        for sid, url, level, supports, limits, claims in saved:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, level))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual(self.refs[sid]["claims"], claims)
+
+    def test_date_is_the_programme_and_attested_early_variant_year(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"].split("。"), [
+            "MyVideo的分集简介把刘醒因请假与梁非凡争执放在第6集，标剧集年份为2010年",
+            "同年11月22日观众博客在对话记录中写“食屎啦~梁非凡”",
+            "B站一则标为2013年8月17日投稿的既有题名写“吔屎之王”，2018年另一篇现存专栏则直接写了完整称呼",
+            "无线新闻2026年的报道另有两位演员的变体重演，该版本用的是“吔紙”",
+            "",
+        ])
+        self.assertEqual(self.entry["notes"], "2010年指剧集标注年份及同年观众对话记录。早期字幕原版、完整词形首写和最早站内剪辑仍待考。")
+        self.assertEqual(self.entry["aliases"], ["吔屎啦梁非凡"])
+        self.assertEqual(self.entry["sensitivity"], ["粗俗辱骂"])
+        self.assertEqual({sid for sid, ref in self.refs.items() if "date" in ref["claims"]},
+                         {"early-src-liangfeifan-fan-blog-2010", "early-src-liangfeifan-myv-episode"})
+        queue = next(item for item in matrix()["research_queue"] if item["entry_id"] == "early-liang-feifan")
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("early-liang-feifan", "partial", [], "unknown"))
+
+    def test_old_yahoo_snippet_is_replaced_without_copying_dialogue_or_relicensing(self):
+        retired = "early-src-liangfeifan"
+        self.assertNotIn(retired, self.sources)
+        self.assertFalse(any(any(r["source_id"] == retired for r in e["evidence"]) for e in self.entries))
+        rights = json.loads((ROOT/"references"/"rights.json").read_text(encoding="utf-8"))["sources"]
+        self.assertNotIn(retired, {r["source_id"] for r in rights})
+        for source_id in self.refs:
+            with self.subTest(source_id=source_id):
+                registered = [r for r in rights if r["source_id"] == source_id]
+                self.assertEqual(len(registered), 1)
+                self.assertFalse(registered[0]["relicensed_by_project"])
+                self.assertFalse(registered[0]["bundled_full_work"])
+
+class RecitationEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+        entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(item for item in entries if item["id"] == "early-recitation")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_recording_preview_chinese_reporting_and_remix_metadata_are_distinct(self):
+        saved = (
+            ("early-src-liangyifeng-programme-2010", "https://michaelsirhk.wordpress.com/2010/02/07/%E7%AC%AC-61-%E5%B1%86%E9%A6%99%E6%B8%AF%E5%AD%B8%E6%A0%A1%E6%9C%97%E8%AA%A6%E7%AF%80%E5%84%AA%E5%8B%9D%E8%80%85%E8%A1%A8%E6%BC%94-%E4%B8%AD%E6%96%87%E7%AF%80%E7%9B%AE%E9%A0%90%E5%91%8A-1/", "full",
+             "2010年2月7日的博客转载第61届香港学校朗诵节优胜者节目预告，列梁逸峰与两首作品，称该场演出于1月17日录制并拟在之后播出。",
+             "录像日由当时节目预告转录，不是初赛日期、确切首播日、后来网传剪辑的制作日或当时原话全文。", ["origin"]),
+            ("early-src-liangyifeng-bili", "https://www.bilibili.com/video/BV1Ss411o7vY/", "metadata",
+             "B站稿件BV1Ss411o7vY既有记录标2014年1月7日投稿，上传者为吃素的狮子；题名标《红日》，简介登记关联素材av898993。",
+             "只采既有标题、作者、日期与素材说明，不据此确认录制原片、实际音轨或所借音乐和影像的授权。", ["platform_usage"]),
+            ("early-src-liangyifeng", "https://news.cntv.cn/2014/01/09/ARTI1389232163914946.shtml", "full",
+             "2014年1月9日央视网转载的《扬子晚报》报道第61届朗诵节演出及两首作品，间接转述梁逸峰谈自己特别的朗诵技巧，也记载《红日》混音流传。",
+             "1月9日是转载报道日期；正文的间接转述并非原声逐字引语，也不把报道所写的流行或改编时间当作演出录制日。", ["date","origin","meaning"]),
+        )
+        for sid, url, level, supports, limits, claims in saved:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, level))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual(self.refs[sid]["claims"], claims)
+
+    def test_early_template_and_current_bilibili_prose_are_direct_use(self):
+        saved = (
+            ("early-src-liangyifeng-17173-2014", "https://news.17173.com/content/2014-02-18/20140218112014218_1.shtml", "full",
+             "17173在2014年2月18日的游戏推广稿将标题改成“我有特别的竞技技巧”，开头直接以“特别的朗诵技巧”引出这样的替换。",
+             "这是已写出的句式改用，不意味着梁逸峰代言游戏，也不证明谁先替换该句式。", ["meaning"]),
+            ("early-src-liangyifeng-bili-game-2019", "https://www.bilibili.com/opus/281618467274514923", "full",
+             "标注2019年7月29日的B站专栏现正文第12条用“我有特别的朗诵技巧”介绍其在游戏剧情中的借用，并把它联系到朗诵表演后的说明。",
+             "只确认作者现有正文和所作归因；不把专栏当成游戏官方台词校对、朗诵原声转录或B站首用。", ["meaning","platform_usage"]),
+        )
+        for sid, url, level, supports, limits, claims in saved:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, level))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual(self.refs[sid]["claims"], claims)
+
+    def test_history_indexes_written_reporting_not_earliest_use_or_original_broadcast(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"].split("。"), [
+            "2010年2月7日的同期博客转载第61届香港学校朗诵节优胜者节目预告，列梁逸峰朗诵的两首作品，并记1月17日录制",
+            "B站既有登记记录吃素的狮子2014年1月7日投稿《红日》相关改编",
+            "1月9日央视网转载《扬子晚报》，以转述记下他的技巧说明及网友混音",
+            "2月18日17173把句式换成“我有特别的竞技技巧”，2019年B站一篇现存专栏也以完整词形解释另一个作品的梗",
+            "",
+        ])
+        self.assertEqual(self.entry["notes"], "2014年1月9日是同期媒体转载刊日，2010年节目预告另记演出录制。原广播完整录像、逐字引语与最早转发仍待考。")
+        self.assertEqual(self.entry["sensitivity"], ["真人嘲讽"])
+        self.assertEqual(self.entry["aliases"], ["特别的朗诵技巧"])
+        self.assertEqual({sid for sid, ref in self.refs.items() if "date" in ref["claims"]},
+                         {"early-src-liangyifeng"})
+        queue = next(item for item in matrix()["research_queue"] if item["entry_id"] == "early-recitation")
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("early-recitation", "partial", [], "unknown"))
+
+    def test_source_title_excerpt_stays_neutral_and_rights_stay_unmodified(self):
+        sid = "early-src-liangyifeng-bili"
+        self.assertEqual(self.sources[sid]["title"], "【红日】梁逸峰你朗诵（原标题节录）")
+        rights = json.loads((ROOT/"references"/"rights.json").read_text(encoding="utf-8"))["sources"]
+        for source_id in self.refs:
+            with self.subTest(source_id=source_id):
+                registered = [r for r in rights if r["source_id"] == source_id]
+                self.assertEqual(len(registered), 1)
+                self.assertFalse(registered[0]["relicensed_by_project"])
+                self.assertFalse(registered[0]["bundled_full_work"])
