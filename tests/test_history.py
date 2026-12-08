@@ -2096,7 +2096,7 @@ class SourceOfAllEvidenceTests(unittest.TestCase):
                          ("https://www.ntl.edu.tw/public/Attachment/992882846.pdf#page=5", ["meaning"]))
         self.assertEqual(ntl["supports"],
                          "2007年10月第3卷第4期中，李少萍的文章用“萬惡之源”把贫穷描述为相关社会问题的根由，属于普通书面用法。")
-        self.assertEqual((theb["url"], self.refs[theb_id]["claims"]), ("https://chl.la/theb-2.pdf#page=4", ["date"]))
+        self.assertEqual((theb["url"], self.refs[theb_id]["claims"]), ("https://chl.la/theb-2.pdf#page=4", ["date", "platform_usage"]))
         self.assertEqual(theb["supports"],
                          "封面标注2015年9月16日的第二版报告，第4页展示作者当时整理的B站视频标签数据，示例截图的首行有“万恶之源”。")
         self.assertEqual(theb["limitations"],
@@ -2117,7 +2117,7 @@ class SourceOfAllEvidenceTests(unittest.TestCase):
         self.assertEqual(dame["limitations"],
                          "登记的是专栏作者对两个节点的区别和用词，不验证文章所述视频首发日期、播放量或这句话的首次落笔时间。")
         self.assertEqual([ref["source_id"] for ref in self.refs.values() if "platform_usage" in ref["claims"]],
-                         [guichu_id, dame_id])
+                         ["early-src-source-of-all-theb-2015", guichu_id, dame_id])
 
     def test_later_recalls_and_indirect_old_video_do_not_date_phrase(self):
         self.assertNotIn("early-src-geping-source", self.refs)

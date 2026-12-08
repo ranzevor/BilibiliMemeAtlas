@@ -720,7 +720,8 @@
       {
         "source_id": "early-src-source-of-all-theb-2015",
         "claims": [
-          "date"
+          "date",
+          "platform_usage"
         ],
         "note": "2015年标注的报告展示B站标签样本的完整词形，不是原投稿时间、标签添加时间或弹幕时间。"
       },
