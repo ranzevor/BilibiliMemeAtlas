@@ -15,6 +15,8 @@ python3 scripts/validate.py
 python3 scripts/verify.py
 ```
 
+同一研究主题的词条可按[批次范围](governance/BRANCHES-AND-REVIEW.md)一起提交。逐条说明具体变更、来源支持的命题、适用权利及查询和索引影响；按主题、风险和依赖划分批次。
+
 通过 PR 提交变更；创建、重新打开或更新面向 `main` 的 PR 时，自动运行[合并检查](docs/VERIFICATION.md#合并检查)，检查通过并完成审批后合并。
 
 变更说明应列出新增或纠正的知识、证据差异、受影响查询、字段兼容性和项目检查结果。结构检查不能证明历史断言正确，来源与解释仍须逐项对应。需要重新核查来源时，只使用可公开访问且符合[安全边界](references/safety.md)的入口。
