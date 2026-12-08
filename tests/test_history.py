@@ -1818,3 +1818,87 @@ class RanbingluanQueueEvidenceTests(unittest.TestCase):
                 row = rights[source_id]
                 self.assertEqual(row["project_use"], "source-metadata-and-project-authored-claim-support")
                 self.assertFalse(row["bundled_full_work"] or row["relicensed_by_project"])
+
+class SayThreeTimesQueueEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+        entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.by_id = {row["id"]: row for row in entries}
+        cls.entry = cls.by_id["early-say-three-times"]
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_dated_pages_and_current_forms_are_separate_from_reported_search_spike(self):
+        blog_id, notice_id = "early-src-say-three-sina-nba-2015", "early-src-say-three-robomaster-2015"
+        blog, notice = self.sources[blog_id], self.sources[notice_id]
+        self.assertEqual((blog["access_level"], notice["access_level"]), ("full", "full"))
+        self.assertEqual(blog["url"], "https://blog.sina.com.cn/s/blog_5c4bb2910102wd3z.html")
+        self.assertEqual(blog["supports"],
+                         "标注2015年6月15日11:47:32的体育博文，在连写三次相同的赞叹后，用完整的“重要的事情说三遍”说明为何重复。")
+        self.assertEqual(notice["url"], "https://bbs.robomaster.com/article/878")
+        self.assertEqual(notice["supports"],
+                         "RoboMaster社区公告页标注2015年6月16日，当前正文写短式“重要的事说三遍”，并把提醒填写邮件主题的句子实际重复三次。")
+        self.assertEqual(notice["limitations"],
+                         "日期为公告页面标注，不是该行文字的版本时间；现文另有暂停申请说明。")
+        for source_id in (blog_id, notice_id):
+            self.assertEqual(self.refs[source_id]["claims"], ["meaning", "date"])
+        research_id = "early-src-say-three-ccnu-search-2015"
+        research = self.sources[research_id]
+        self.assertEqual(research["url"], "https://nlp.ccnu.edu.cn/news/59")
+        self.assertEqual(research["supports"],
+                         "2017年12月27日发布的整理页回顾2015年6月21日出现搜索量增长，并把房地产电台广告作为可能的流行来源之一。")
+        self.assertEqual(self.refs[research_id]["claims"], ["date"])
+
+    def test_independent_award_lists_have_no_conflicting_membership(self):
+        omitted_id = "early-src-say-three-people-award-2015"
+        included_id = "early-src-city-play-chinese-review-2015"
+        omitted, included = self.sources[omitted_id], self.sources[included_id]
+        self.assertEqual(omitted["url"], "https://paper.people.com.cn/rmrbhwb/html/2015-12/26/content_1643318.htm")
+        self.assertEqual(omitted["supports"],
+                         "《人民日报海外版》2015年12月26日第05版刊载的评论记载，12月15日公布的《咬文嚼字》十大流行语没有收入“重要的事说三遍”，文中给出的理由是最初来源不清。")
+        self.assertEqual(included["url"], "https://www.cp.com.cn/Content/2015/12-22/0011465912.html")
+        self.assertIn("会上公布的2015年度十大网络用语正式收录“你们城里人真会玩”。", included["supports"])
+        self.assertIn("同一份名单也正式收录“重要的事情说三遍”。", included["supports"])
+        city_ref = next(ref for ref in self.by_id["early-city-play"]["evidence"] if ref["source_id"] == included_id)
+        self.assertEqual(city_ref["claims"], ["origin"])
+        for source_id in (omitted_id, included_id, "early-src-2015-list"):
+            self.assertEqual(self.refs[source_id]["claims"], ["date"])
+
+    def test_platform_claim_is_drawing_article_body(self):
+        source_id = "early-src-say-three-bili-drawing-2017"
+        article = self.sources[source_id]
+        self.assertEqual(article["url"], "https://www.bilibili.com/read/cv9307/")
+        self.assertEqual(article["supports"],
+                         "B站绘画教程当前正文把减弱结构的建议重复三次，随后写“重要的事情说三遍”；专栏页标注2017年9月7日（cv9307）。")
+        self.assertEqual(article["limitations"],
+                         "词句属于专栏教程正文，不是标题所提视频音轨、弹幕或这句文本的编辑历史。")
+        self.assertEqual(self.refs[source_id]["claims"], ["meaning", "platform_usage"])
+        self.assertEqual(self.entry["aliases"], ["重要的事说三遍"])
+
+    def test_timeline_does_not_claim_an_origin_or_adoption_route(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]), (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"].split("。"), [
+            "2015年6月15日，王猛体育博文在连写三次赞叹后使用全式；RoboMaster公告（页面标注6月16日）现文用短式并重复提醒三次",
+            "华中师范大学网络媒体中心其后的整理页报告6月21日搜索量增长，并提及房地产广告的可能联系",
+            "12月15日《咬文嚼字》榜单未收录；同期报道记载，评选未查到该表达的来源；12月21日“汉语盘点2015”的2015年度十大网络用语正式收录全式",
+            "B站绘画教程cv9307（页面标注2017年9月7日）现文以这句话强调一项绘画要点",
+            "",
+        ])
+        self.assertEqual(self.entry["notes"].split("。"), [
+            "2015年留下书面使用、搜索增长与年度评选记录",
+            "作为可能线索的房地产电台广告尚无可核原音频或首播时间；现有站内用例是专栏正文",
+            "",
+        ])
+        row = next(row for row in matrix()["research_queue"] if row["entry_id"] == "early-say-three-times")
+        self.assertEqual((row["entry_id"], row["status"], row["missing_full_claims"]),
+                         ("early-say-three-times", "partial", ["origin"]))
+
+    def test_rights_still_keep_publisher_material_external(self):
+        registry = json.loads((ROOT / "references" / "rights.json").read_text(encoding="utf-8"))
+        rights = {row["source_id"]: row for row in registry["sources"]}
+        for source_id in self.refs:
+            with self.subTest(source_id=source_id):
+                row = rights[source_id]
+                self.assertEqual(row["project_use"], "source-metadata-and-project-authored-claim-support")
+                self.assertFalse(row["bundled_full_work"] or row["relicensed_by_project"])

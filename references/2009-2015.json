@@ -4606,22 +4606,21 @@
     ],
     "category": "community",
     "era": "2009-2015",
-    "meaning": "通过重复加强强调，也常拿来制造反差；不要求真的所有重要信息都重复三次。",
+    "meaning": "为了强调而重复同一句话，或用这句话打趣内容值得反复提醒；不要求所有重要信息真的都重复三次。",
     "origin": {
-      "summary": "2015年流行；同期编辑访谈明确称来源未查到，因此不认定某广告、动画或名人为唯一首创。",
-      "date": "2015",
-      "precision": "year",
-      "bilibili_role": "imported"
+      "summary": "2015年6月15日，王猛体育博文在连写三次赞叹后使用全式；RoboMaster公告（页面标注6月16日）现文用短式并重复提醒三次。华中师范大学网络媒体中心其后的整理页报告6月21日搜索量增长，并提及房地产广告的可能联系。12月15日《咬文嚼字》榜单未收录；同期报道记载，评选未查到该表达的来源；12月21日“汉语盘点2015”的2015年度十大网络用语正式收录全式。B站绘画教程cv9307（页面标注2017年9月7日）现文以这句话强调一项绘画要点。",
+      "date": null,
+      "precision": "unknown",
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
-        "轻松强调",
-        "活动提醒"
+        "在公告中重复需要注意的事项",
+        "在评论或教程里用重复增加强调或趣味"
       ],
       "example": "先保存，先保存，先保存——这次真的重要。",
       "avoid": [
-        "正式文档避免机械重复。",
-        "不能伪称确定最早出处。"
+        "正式文档可以用醒目标记突出事项，避免用机械重复替代清楚说明。"
       ]
     },
     "lifecycle": "classic",
@@ -4630,22 +4629,66 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "early-src-2015-list",
+        "source_id": "early-src-say-three-sina-nba-2015",
         "claims": [
-          "origin",
+          "meaning",
           "date"
         ],
-        "note": "同期报道记载来源未查到。"
+        "note": "重复同一句赞叹三次之后，写全式标出强调。"
+      },
+      {
+        "source_id": "early-src-say-three-robomaster-2015",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "公告现文用短式，实际重复提醒三次；日期为页面标注。"
+      },
+      {
+        "source_id": "early-src-say-three-ccnu-search-2015",
+        "claims": [
+          "date"
+        ],
+        "note": "2017年整理页记录2015年6月搜索量增长线索，并转述广告说法。"
+      },
+      {
+        "source_id": "early-src-2015-list",
+        "claims": [
+          "date"
+        ],
+        "note": "评选报道说因最初来源未找到没有入选；不登记为起源证据。"
+      },
+      {
+        "source_id": "early-src-say-three-people-award-2015",
+        "claims": [
+          "date"
+        ],
+        "note": "同期媒体评论写明《咬文嚼字》未收短式及报道所述原因。"
+      },
+      {
+        "source_id": "early-src-city-play-chinese-review-2015",
+        "claims": [
+          "date"
+        ],
+        "note": "另一个活动“汉语盘点2015”在12月21日的年度网络用语榜单中正式收录全式。"
       },
       {
         "source_id": "early-src-2015-report",
         "claims": [
           "meaning"
         ],
-        "note": "热词报告列出该句。"
+        "note": "热词报告以重复强调的例句解释该用语。"
+      },
+      {
+        "source_id": "early-src-say-three-bili-drawing-2017",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "B站专栏现文强调绘画要点，并非弹幕或视频中的台词。"
       }
     ],
-    "notes": "年份为流行证据，不是确证起源年。"
+    "notes": "2015年留下书面使用、搜索增长与年度评选记录。作为可能线索的房地产电台广告尚无可核原音频或首播时间；现有站内用例是专栏正文。"
   },
   {
     "id": "early-own-bgm",

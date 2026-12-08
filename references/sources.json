@@ -753,10 +753,10 @@
     "url": "https://www.cac.gov.cn/2016-12/22/c_1120167559.htm",
     "publisher": "中央网信办刊载报告",
     "source_type": "secondary",
-    "access_level": "snippet",
-    "checked_at": "2026-10-23",
-    "supports": "然并卵、重要的事情说三遍等用语释义。",
-    "limitations": "跨年度报告，不能独自精确定位首次使用。"
+    "access_level": "full",
+    "checked_at": "2026-12-07",
+    "supports": "报告以重复强调的例句解释“重要的事情说三遍”，并说明“然并卵”的长短式关系及否定语气。",
+    "limitations": "报告转述广告用语，不提供原广告音轨或首播时间；跨年度报告不能独自精确定位首次使用。"
   },
   {
     "id": "early-src-bgm-2015",
@@ -4615,8 +4615,8 @@
     "publisher": "商务印书馆",
     "source_type": "primary",
     "access_level": "full",
-    "checked_at": "2026-12-03",
-    "supports": "商务印书馆的主办方报道记载，“汉语盘点2015”揭晓仪式于2015年12月21日举行，会上公布的2015年度十大网络用语正式收录“你们城里人真会玩”。",
+    "checked_at": "2026-12-07",
+    "supports": "商务印书馆的主办方报道记载，“汉语盘点2015”揭晓仪式于2015年12月21日举行，会上公布的2015年度十大网络用语正式收录“你们城里人真会玩”。同一份名单也正式收录“重要的事情说三遍”。",
     "limitations": "这是“汉语盘点2015”的年度网络用语名单，与《咬文嚼字》的年度十大流行语评选不同。报道支持榜单发布日及完整表达入选，不提供词语起源日期、首创者或B站传播角色。"
   },
   {
@@ -5223,5 +5223,60 @@
     "checked_at": "2026-12-07",
     "supports": "B站骑行专栏当前正文用“然并卵”吐槽下坡后仍未到预想地点；页面标注2022年7月13日15:38（cv17548777）。",
     "limitations": "这是站内作者专栏正文的用词；2019是题名所述骑行时间，不是文章用字日期，也不是视频弹幕记录。"
+  },
+  {
+    "id": "early-src-say-three-sina-nba-2015",
+    "title": "伟大的詹姆斯，伟大的勇士队",
+    "url": "https://blog.sina.com.cn/s/blog_5c4bb2910102wd3z.html",
+    "publisher": "新浪博客（王猛）",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-07",
+    "supports": "标注2015年6月15日11:47:32的体育博文，在连写三次相同的赞叹后，用完整的“重要的事情说三遍”说明为何重复。",
+    "limitations": "核对的是页面标注和博客正文；不等同于比赛发生时的口头台词，也不提供词语首创记录。"
+  },
+  {
+    "id": "early-src-say-three-robomaster-2015",
+    "title": "〖通知帖〗《我要加入RM助学创业计划》",
+    "url": "https://bbs.robomaster.com/article/878",
+    "publisher": "RoboMaster 社区",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-07",
+    "supports": "RoboMaster社区公告页标注2015年6月16日，当前正文写短式“重要的事说三遍”，并把提醒填写邮件主题的句子实际重复三次。",
+    "limitations": "日期为公告页面标注，不是该行文字的版本时间；现文另有暂停申请说明。"
+  },
+  {
+    "id": "early-src-say-three-ccnu-search-2015",
+    "title": "2015年十大网络用语揭晓",
+    "url": "https://nlp.ccnu.edu.cn/news/59",
+    "publisher": "国家语言资源监测与研究网络媒体中心（华中师范大学）",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-07",
+    "supports": "2017年12月27日发布的整理页回顾2015年6月21日出现搜索量增长，并把房地产电台广告作为可能的流行来源之一。",
+    "limitations": "这是发布后整理的增长和广告线索，并未刊出可校对首播日期的原广告音轨；搜索增长日期不是最早用例日期。"
+  },
+  {
+    "id": "early-src-say-three-people-award-2015",
+    "title": "“十大流行语”为啥能流行（时事点评）",
+    "url": "https://paper.people.com.cn/rmrbhwb/html/2015-12/26/content_1643318.htm",
+    "publisher": "人民日报海外版（据《中国青年报》）",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-07",
+    "supports": "《人民日报海外版》2015年12月26日第05版刊载的评论记载，12月15日公布的《咬文嚼字》十大流行语没有收入“重要的事说三遍”，文中给出的理由是最初来源不清。",
+    "limitations": "这是对单独的《咬文嚼字》评选的同期解读；不是“汉语盘点2015”的名单，不证明词语实际起源。"
+  },
+  {
+    "id": "early-src-say-three-bili-drawing-2017",
+    "title": "二次元美少女头像小教程 附绘画视频",
+    "url": "https://www.bilibili.com/read/cv9307/",
+    "publisher": "哔哩哔哩专栏",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "B站绘画教程当前正文把减弱结构的建议重复三次，随后写“重要的事情说三遍”；专栏页标注2017年9月7日（cv9307）。",
+    "limitations": "词句属于专栏教程正文，不是标题所提视频音轨、弹幕或这句文本的编辑历史。"
   }
 ]
