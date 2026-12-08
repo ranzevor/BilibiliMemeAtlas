@@ -742,19 +742,20 @@
     ],
     "category": "community",
     "era": "2009-2015",
-    "meaning": "观众对长期具有辨识度、常被回访的代表作品的称赞；没有固定唯一名单。",
+    "meaning": "称赞某个网站上具有代表性、常被观众提起或回看的内容。常用于经典视频和有代表性的弹幕作品，也可打趣网站本身的特色；称赞不取决于统一名次。",
     "origin": {
-      "summary": "B站社群对经典投稿的荣誉性称谓，后来也出现在站方入站必刷描述。",
+      "summary": "页面标注2016年2月25日的《好奇心日报》转载稿以“镇站之宝”形容B站没有广告这一特色。2017年2月23日《文汇报》报道以该称谓讨论历史正剧二创；页面标注10月15日的B站专栏cv35230现文用它称赞经典弹幕作品。页面标注2020年8月21日的一篇AcFun稿件现标题也用该词作推荐。2021年B站专栏转引一条称《〖穿越〗绿光》为“镇站之宝”的留言，文章称该留言来自2017年。",
       "date": null,
       "precision": "unknown",
       "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
-        "介绍经典视频",
-        "考古旧作"
+        "介绍常被观众回看的经典投稿",
+        "赞赏弹幕与视频配合的创作",
+        "打趣推荐一家网站的代表内容"
       ],
-      "example": "这部黑白剪影动画经常被老观众称为镇站之宝。",
+      "example": "这部剪影动画的弹幕配合太妙了，难怪老观众把它叫镇站之宝。",
       "avoid": [
         "不要把称号当官方奖项、统计排名或独家原创凭证。"
       ]
@@ -768,22 +769,52 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "early-src-popular-history",
+        "source_id": "early-src-site-treasure-qdaily-2016",
         "claims": [
-          "platform_usage"
+          "meaning",
+          "date"
         ],
-        "note": "站方列表出现相关称呼和经典作品。"
+        "note": "转载正文把该称谓用于网站没有广告这一特点，转载页标注2016年2月25日。"
       },
       {
-        "source_id": "early-src-badapple-history",
+        "source_id": "early-src-site-treasure-whb-2017",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "2017年《文汇报》用该词描述历史剧二创在弹幕网站的口碑。"
+      },
+      {
+        "source_id": "early-src-site-treasure-bili-danmu-2017",
         "claims": [
           "meaning",
           "platform_usage"
         ],
-        "note": "回顾文章描述Bad Apple的经典地位。"
+        "note": "现存B站专栏在第三类“契合视频型”中称几个此类作品为“镇站之宝”。"
+      },
+      {
+        "source_id": "early-src-site-treasure-acfun-2020",
+        "claims": [
+          "meaning"
+        ],
+        "note": "AcFun投稿现标题也出现该词；投稿页日期不是标题的编辑记录。"
+      },
+      {
+        "source_id": "early-src-site-treasure-bili-green-2021",
+        "claims": [
+          "meaning"
+        ],
+        "note": "B站专栏转引观众对《〖穿越〗绿光》的称赞，不作原评论日期证据。"
+      },
+      {
+        "source_id": "early-src-badapple-history",
+        "claims": [
+          "meaning"
+        ],
+        "note": "回顾文章以此称赞《Bad Apple!!》的经典地位；标题中的2009年不是可核的首称日期。"
       }
     ],
-    "notes": "当前/回顾名单可解释荣誉称谓；历史首称、首次入榜及旧版榜单完整内容未核实。"
+    "notes": "已见的用例涵盖B站经典弹幕作品、网站特色和AcFun稿件。作品的上线时间与称谓出现的时间是两个记录；早期首次用词及具体作品最初获称的时间仍待考。"
   },
   {
     "id": "early-god-sync",

@@ -319,17 +319,6 @@
     "limitations": "非原作者第一手材料；不采用未经原始统计核验的排名断言。"
   },
   {
-    "id": "early-src-popular-history",
-    "title": "哔哩哔哩入站必刷",
-    "url": "https://www.bilibili.com/v/popular/history/",
-    "publisher": "哔哩哔哩",
-    "source_type": "primary",
-    "access_level": "metadata",
-    "checked_at": "2026-10-23",
-    "supports": "站方列表将Bad Apple、危险的黑子等列为经典内容。",
-    "limitations": "只核到搜索可见列表；h5旧版打开返回空正文。列表会更新，不能据当前列表反推首次入选年。"
-  },
-  {
     "id": "early-src-senbonzakura",
     "title": "『黒うさ』千本桜『PV』",
     "url": "https://www.bilibili.com/video/BV1ux411w71U/",
@@ -5366,5 +5355,60 @@
     "checked_at": "2026-12-08",
     "supports": "B站专栏页面标注2020年3月16日19:41；作者在讨论评论区复制和博赞现象时，用“认真你就输了”概括并批评部分人把这类做法当成玩笑的说法。",
     "limitations": "所引词句见于作者现正文，页面时间不等于该词句的写入或编辑时间，不是评论或弹幕的原始发送记录。"
+  },
+  {
+    "id": "early-src-site-treasure-qdaily-2016",
+    "title": "B 站里的人和他们眼中的世界｜好奇心人类学",
+    "url": "https://www.sohu.com/a/60421111_375361",
+    "publisher": "搜狐号·深深公社（转载好奇心日报）",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-08",
+    "supports": "页面标注2016年2月25日的转载正文以“镇站之宝”形容B站没有广告这一特色，所指并非一条视频。",
+    "limitations": "日期是这一转载页的标注；此条用例只证明作者这样用词，不用来判断平台广告政策，也不证明措辞首用。"
+  },
+  {
+    "id": "early-src-site-treasure-whb-2017",
+    "title": "历史正剧成为网络短视频二次创作热点，传统文化有了新潮表达",
+    "url": "https://dzb.whb.cn/images/2017-02/23/9/90223.pdf#page=1",
+    "publisher": "文汇报",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "《文汇报》2017年2月23日第9版报道把历史正剧二创称为弹幕网站的“镇站之宝”，举到将历史剧台词改编为说唱的作品。",
+    "limitations": "报道描述一类二创的口碑，不是平台发布的获奖名单，也没有给出这一称呼的首用记录。"
+  },
+  {
+    "id": "early-src-site-treasure-bili-danmu-2017",
+    "title": "盘点你可能不知道的B站冷知识#2",
+    "url": "https://www.bilibili.com/opus/39520287604316374",
+    "publisher": "哔哩哔哩专栏（飞飏之龙）",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-08",
+    "supports": "标注2017年10月15日的哔哩哔哩专栏cv35230，在第三类“契合视频型”的现文中把几件弹幕作品称为“镇站之宝”，并说它们受到不同程度的破坏。",
+    "limitations": "采的是专栏中的现存文字，不是视频弹幕原记录、逐字修订日期或平台对弹幕规则的正式说明。"
+  },
+  {
+    "id": "early-src-site-treasure-acfun-2020",
+    "title": "〖最后镇站之宝？〗用13种方法看Bad 咩2016！",
+    "url": "https://m.acfun.cn/v/?ac=17520309",
+    "publisher": "AcFun",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-08",
+    "supports": "AcFun稿件ac17520309页面标注2020年8月21日，当前标题用“最后镇站之宝？”为同人视频作问句式推荐。",
+    "limitations": "所采为稿件当前题名和页面日期；页面日期不能确定标题写入时间，题名是作者的问句。"
+  },
+  {
+    "id": "early-src-site-treasure-bili-green-2021",
+    "title": "我在B站当风纪委员",
+    "url": "https://www.bilibili.com/opus/593571081674055268",
+    "publisher": "哔哩哔哩专栏（小电视报道）",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-08",
+    "supports": "标注2021年11月16日的B站专栏转引一则称《〖穿越〗绿光》为“镇站之宝”的评论，文章将该评论写为2017年留言。",
+    "limitations": "看到的是2021年页面中的转引，不是2017年原评论、原时间戳或视频本身的弹幕，也不是该视频获授称号的记录。"
   }
 ]
