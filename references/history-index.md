@@ -13,12 +13,12 @@
 | 年 | 有登记日期命题的分类格 / 11 | 研究锚点（至多4项） |
 | --- | ---: | --- |
 | 2009 | 0 | 本索引条件未命中；需继续研究，不表示不存在材料 |
-| 2010 | 1 | 日和中文配音（early-hiyori-dub） |
+| 2010 | 2 | 日和中文配音（early-hiyori-dub）；这样的装备没问题吗（early-equipment-ok） |
 | 2011 | 3 | 和我签订契约，成为魔法少女吧（early-madoka-contract）；已经没什么好害怕的了（early-nothing-to-fear）；膝盖中了一箭（early-arrow-knee）；千本樱（early-senbonzakura） |
-| 2012 | 2 | 白金迪斯科（early-platinum-disco）；元芳，你怎么看（early-yuanfang） |
+| 2012 | 1 | 白金迪斯科（early-platinum-disco） |
 | 2013 | 0 | 本索引条件未命中；需继续研究，不表示不存在材料 |
 | 2014 | 1 | 张全蛋（early-zhang-quandan） |
-| 2015 | 1 | Duang（early-duang）；Are you OK（early-are-you-ok） |
+| 2015 | 2 | Duang（early-duang）；Are you OK（early-are-you-ok）；反向Q（extra-reverse-q） |
 | 2016 | 4 | 感觉身体被掏空（mid-body-empty）；葛优躺（mid-geyou-recline）；先定一个小目标（mid-small-goal）；洪荒之力（mid-flood-power） |
 | 2017 | 3 | 皮皮虾，我们走（mid-prawn）；正方形打野（extra-square-jungle）；你有freestyle吗（mid-freestyle）；大碗宽面（mid-big-bowl） |
 | 2018 | 3 | 橘里橘气（mid-orange-yuri）；skr（mid-skr）；这只竹鼠中暑了（mid-heatstroke） |
@@ -79,13 +79,13 @@
 | 38 | 不明觉厉 | `early-unclear-awesome` | 2009-2015 / community | 部分核实 | origin | 2013年已有论坛和新闻用例，2018年标注的B站专栏有作者使用。最初缩写者、较长说法在影片中的确切版本，以及B站早期原始记录仍待考。 |
 | 39 | 喜大普奔 | `early-universal-celebration` | 2009-2015 / community | 部分核实 | origin | 2013年有两种字序的报道、文章用例和年度传播记录；正式入选的字序是“喜大普奔”。造词原帖与两种字序的先后仍待考。 |
 | 40 | 迫真 | `extra-hakushin` | 2009-2015 / community | 部分核实 | origin | 普通词见词典和文学；独立的日语影评及B站文字可见括号转用。具体首条网络评论、早期B站简介词句的编辑时间及传播路径仍待考。 |
-| 41 | 反向Q | `extra-reverse-q` | 2009-2015 / esports | 部分核实 | meaning、origin、platform_usage | 部分网络稿写成TSM，与多源一致的KT冲突；未核原录像，暂不写精确日时。B站同期用例待补。 |
-| 42 | 臣妾做不到啊 | `early-chenqie-cannot` | 2009-2015 / film | 部分核实 | meaning、origin、platform_usage | 不把2013年热传时间误写成电视剧首播年。 |
-| 43 | 自带BGM的男人 | `early-own-bgm` | 2009-2015 / film | 部分核实 | meaning、origin、platform_usage | 2015年B站袁华用例仅元数据；不能据此认定首创，也不能把共通称谓限定为袁华。 |
-| 44 | 雪姨敲门 | `early-xueyi-door` | 2009-2015 / film | 部分核实 | meaning、origin、platform_usage | 2012年电音改编只有同期报道摘要；原片、二创作者及B站首次投稿尚未完整核实。 |
-| 45 | 元芳，你怎么看 | `early-yuanfang` | 2009-2015 / film | 部分核实 | platform_usage | 该来源能核流行与纠错；早期B站具体投稿仍未补。 |
-| 46 | 膝盖中了一箭 | `early-arrow-knee` | 2009-2015 / game | 部分核实 | platform_usage | 未核B站最早视频；不采用报道推测的唯一首个网络评论。 |
-| 47 | 这样的装备没问题吗 | `early-equipment-ok` | 2009-2015 / game | 部分核实 | meaning、origin、platform_usage | 只核2024年回顾摘要；未直接读取2010年宣传片，中文译句与空耳不可混为一谈。 |
+| 41 | 反向Q | `extra-reverse-q` | 2009-2015 / esports | 部分核实 | 无 | 2015年10月3日对应比赛，不是梗词首用日。赛事原录像中的画面时点和早期B站投稿或弹幕记录仍待定位。 |
+| 42 | 臣妾做不到啊 | `early-chenqie-cannot` | 2009-2015 / film | 部分核实 | 无 | 2011年是全剧首播年，2013年5月的日期指同期报道和投稿，属于不同传播节点。台词所在一集的首播日、最初的表情包原帖及早期B站标题的修订时间仍待查。 |
+| 43 | 自带BGM的男人 | `early-own-bgm` | 2009-2015 / film | 部分核实 | origin、platform_usage | 已见袁华、周润发和William等不同所指。B站的投稿日期与标题、简介的文字版本分开；完整说法的首用场合和早期站内文案版本仍待查。 |
+| 44 | 雪姨敲门 | `early-xueyi-door` | 2009-2015 / film | 部分核实 | platform_usage | 电视剧开播、虚拟封面转载、改编传播和B站索引所示投稿是不同节点。单集实际播出时间、改编最初发布的原页面及同名B站稿件的内容对应关系仍待核对。 |
+| 45 | 元芳，你怎么看 | `early-yuanfang` | 2009-2015 / film | 部分核实 | origin | 2012年对应网络传播。原剧问法以受访者说明为依据，年度榜单分别记入选；最初网络评论、逐集可定位的台词及早期B站用例仍待考。 |
+| 46 | 膝盖中了一箭 | `early-arrow-knee` | 2009-2015 / game | 部分核实 | 无 | 2011年11月11日是游戏原版发行日；英文论坛转述、中文仿句和B站专栏是各自的传播记录。最初网络仿写和早期B站具体投稿仍待考。 |
+| 47 | 这样的装备没问题吗 | `early-equipment-ok` | 2009-2015 / game | 部分核实 | platform_usage | 2010年指预告和当年传播，日本家用机原版于2011年4月28日发售。中文问句有当年论坛复述；最初中文译文、空耳首用和可定位的早期B站用例仍待考。 |
 | 48 | Are you OK | `early-are-you-ok` | 2009-2015 / guichu | 部分核实 | platform_usage | 同期采访可核作者与上传日；B站原投稿仅核到元数据、直开412，未观看视频。 |
 | 49 | 大力出奇迹 | `early-dali` | 2009-2015 / guichu | 部分核实 | platform_usage | 同期采访正文已核2014年初的传播，词典正文补足蛮力操作的褒贬两种用法；原采访首播时间与早期B站二创仍待补。 |
 | 50 | 挖掘机技术哪家强 | `early-excavator` | 2009-2015 / guichu | 部分核实 | meaning、origin、platform_usage | 年份为网络传播节点，非原广告摄制年。 |

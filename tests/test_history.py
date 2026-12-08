@@ -2452,3 +2452,518 @@ class HakushinEvidenceTests(unittest.TestCase):
                                  "metadata" if source_id == "extra-src-hakushin-bili" else "full")
                 self.assertEqual(rights[source_id]["project_use"], "source-metadata-and-project-authored-claim-support")
                 self.assertFalse(rights[source_id]["bundled_full_work"] or rights[source_id]["relicensed_by_project"])
+
+class ReverseQEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+        entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(item for item in entries if item["id"] == "extra-reverse-q")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_match_date_and_opponent_differ_from_the_next_group_game(self):
+        source_id = "extra-src-reverse-worlds-schedule-2015"
+        source = self.sources[source_id]
+        self.assertEqual(source["url"], "https://gol.gg/tournament/tournament-matchlist/World%20Championship%202015/")
+        self.assertEqual(source["supports"],
+                         "赛事资料把2015年10月3日第三比赛日的LGD对KT，与10月4日第四比赛日的TSM对LGD分列；两场不是同一局。")
+        self.assertEqual(source["limitations"], "赛程表支持对阵与比赛日期，不呈现技能出手画面，也不记录说法何时出现。")
+        self.assertEqual(self.refs[source_id]["claims"], ["date"])
+        summary = self.entry["origin"]["summary"]
+        self.assertEqual(summary.split("。"), [
+            "2015年10月3日，S5全球总决赛小组赛第三比赛日，LGD对阵KT；10月4日TSM对阵LGD是另一场",
+            "17173的10月5日同期报道把韦神的韦鲁斯“反向Q”写在对KT的场次",
+            "触乐后来以“反向一箭”回顾这一操作",
+            "标注2020年10月13日的B站专栏用“反向Q”作为小标题，也解释了打反方向时“致敬韦神”的调侃",
+            "",
+        ])
+
+    def test_press_has_match_action_but_report_date_is_not_match_time(self):
+        source_id = "extra-src-reverse-17173-2015"
+        source = self.sources[source_id]
+        self.assertEqual(source["url"], "https://lol.17173.com/news/10052015/214553535.shtml")
+        self.assertEqual(source["supports"],
+                         "2015年10月5日的赛后报道，把韦神以韦鲁斯打反Q的操作写在LGD的第二场、对手KT一节；文中另列第三场对手TSM。")
+        self.assertEqual(source["limitations"], "10月5日是报道日期。采报道对操作和对手的描述，不采作者对输赢原因、选手心态的推断。")
+        self.assertEqual(self.refs[source_id]["claims"], ["origin", "meaning"])
+        self.assertEqual({key for key, ref in self.refs.items() if "date" in ref["claims"]},
+                         {"extra-src-reverse-worlds-schedule-2015"})
+        later_id = "extra-src-reverse-chuapp-2019"
+        later = self.sources[later_id]
+        self.assertEqual(later["url"], "https://www.chuapp.com/article/286380.html")
+        self.assertEqual(later["supports"], "2019年5月23日的回顾把“反向一箭”写作LGD对KT时韦神的操作，并注明韦鲁斯的Q是“穿刺之箭”。")
+        self.assertEqual(later["limitations"], "这是编辑的事后回顾，非选手访谈或赛事录像；所配图片注明来自网络。")
+        self.assertEqual(self.refs[later_id]["claims"], ["meaning"])
+
+    def test_bilibili_column_is_later_prose_not_an_original_record(self):
+        source_id = "extra-src-reverse-bili-2020"
+        source = self.sources[source_id]
+        self.assertEqual(source["url"], "https://www.bilibili.com/opus/445607667326349802")
+        self.assertEqual(source["supports"],
+                         "标注2020年10月13日的B站专栏现文以“反向Q”为一节小标题，举LGD对KT作例，另把打反方向的技能和“致敬韦神”的调侃联系起来。")
+        self.assertEqual(source["limitations"], "采专栏作者的标题和正文用法，不把它当作2015年站内原始记录、平台首发或最早的玩家用例。")
+        self.assertEqual(self.refs[source_id]["claims"], ["meaning", "platform_usage"])
+
+    def test_exact_date_anchors_the_event_without_assigning_a_bilibili_origin(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]), ("2015-10-03", "exact", "uncertain"))
+        self.assertEqual(self.entry["aliases"], ["韦神反向Q", "反向一箭"])
+        self.assertEqual(self.entry["notes"], "2015年10月3日对应比赛，不是梗词首用日。赛事原录像中的画面时点和早期B站投稿或弹幕记录仍待定位。")
+        view = matrix()
+        row = next(item for item in view["research_queue"] if item["entry_id"] == "extra-reverse-q")
+        self.assertEqual((row["entry_id"], row["status"], row["missing_full_claims"], row["date_precision"]),
+                         ("extra-reverse-q", "partial", [], "exact"))
+        cell = next(item for item in view["cells"] if (item["year"], item["category"]) == (2015, "esports"))
+        self.assertIn("extra-reverse-q", cell["date_supported_entry_ids"])
+
+    def test_replaced_sources_are_retired_with_only_metadata_and_links_for_new_sources(self):
+        retired = {"extra-src-reverse-cnmo", "extra-src-reverse-18183"}
+        records = json.loads((ROOT / "references" / "rights.json").read_text(encoding="utf-8"))
+        rights = {row["source_id"]: row for row in records["sources"]}
+        self.assertFalse(retired.intersection(self.sources) or retired.intersection(rights))
+        self.assertEqual(len(self.refs), 4)
+        for source_id in self.refs:
+            with self.subTest(source_id=source_id):
+                self.assertEqual(self.sources[source_id]["access_level"], "full")
+                self.assertEqual(rights[source_id]["project_use"], "source-metadata-and-project-authored-claim-support")
+                self.assertFalse(rights[source_id]["bundled_full_work"] or rights[source_id]["relicensed_by_project"])
+
+class ChenqieCannotEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+        entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(item for item in entries if item["id"] == "early-chenqie-cannot")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_series_premiere_and_episode_locator_are_not_a_line_timestamp(self):
+        tvb, recap = "early-src-chenqie-tvb-2024", "early-src-chenqie-taisounds-2026"
+        self.assertTrue(self.sources[tvb]["url"].startswith("https://www.tvb.com/dramanews-c/"))
+        self.assertTrue(self.sources[tvb]["url"].endswith("-1002721"))
+        self.assertEqual(self.sources[tvb]["limitations"],
+                         "2011年对应整部剧首播，不是台词所在一集的首播日，也不是网络仿写出现时间；材料是播映方撰写的剧情介绍。")
+        self.assertEqual(self.refs[tvb]["claims"], ["origin", "date"])
+        self.assertEqual(self.sources[tvb]["supports"],
+                         "2024年播映方的回顾写明剧集2011年首播，并把“臣妾做不到啊”归给蔡少芬饰演的皇后在与皇帝摊牌时所说。")
+        self.assertEqual(self.sources[recap]["url"], "https://www.taisounds.com/news/content/107/239753")
+        self.assertEqual(self.sources[recap]["limitations"],
+                         "第72集是盘点采用的集号；本页是剧情盘点，不用于设定其他播出版集号、播放器秒数或首播日期。")
+        self.assertEqual(self.refs[recap]["claims"], ["origin"])
+        self.assertEqual(self.sources[recap]["supports"],
+                         "2026年2月13日的盘点将皇后向皇帝坦陈想恨他却做不到的场面列在第72集，栏目小标题使用“臣妾做不到啊”。")
+
+    def test_same_day_press_is_two_distinct_circulation_observations(self):
+        cnr, sina = "early-src-chenqie-cnr-2013", "early-src-chenqie"
+        self.assertEqual(self.sources[cnr]["url"], "https://www.cnr.cn/jyxw/20130504/t20130504_512506900.shtml")
+        self.assertEqual(self.sources[cnr]["limitations"],
+                         "09:08为此转载页的时间；报道展示当时的传播和报道中的网友用例，不把配图认作第一张表情包或替代原帖。")
+        self.assertEqual(self.sources[sina]["url"], "https://ent.sina.com.cn/v/h/w/2013-05-04/15463913032.shtml?from=wap")
+        self.assertEqual(self.sources[sina]["limitations"],
+                         "微博是由新闻转引；报道日期和报道所称的上午不能用来断定仿写首用，宣传对象也不是这句台词原属的《甄嬛传》。")
+        self.assertIn("2013年5月4日09:08", self.sources[cnr]["supports"])
+        self.assertIn("2013年5月4日15:46的报道引述蔡少芬当日上午的微博", self.sources[sina]["supports"])
+        for source_id in (cnr, sina):
+            self.assertEqual((self.sources[source_id]["access_level"], self.refs[source_id]["claims"]), ("full", ["meaning", "date"]))
+
+    def test_early_platform_metadata_differs_from_later_article_wording(self):
+        bvid, short, full = "early-src-chenqie-bili", "early-src-chenqie-bili-scene-2019", "early-src-chenqie-bili-yixiu-2021"
+        self.assertEqual(self.sources[bvid]["url"], "https://www.bilibili.com/video/BV1ds411Z74o/")
+        self.assertEqual(self.sources[bvid]["supports"],
+                         "既有投稿登记为2013年5月11日，含“甄嬛传”标签；搜索索引所见标题以“可是臣妾做不到啊”开头。")
+        self.assertEqual(self.sources[bvid]["limitations"],
+                         "记录的是早期投稿日期和索引所见标题，不证明标题在上传时就是这个版本，也不提供原剧台词或弹幕发送时间。")
+        self.assertEqual(self.sources[short]["url"], "https://www.bilibili.com/read/cv2188451/")
+        self.assertEqual(self.sources[short]["supports"], "标注2019年3月3日的专栏cv2188451，作者现文提到“臣妾做不到”表情包，并把它和第72集的场面联系起来。")
+        self.assertEqual(self.sources[full]["url"], "https://www.bilibili.com/opus/543584040381419109")
+        self.assertEqual(self.sources[full]["supports"], "标注2021年7月4日的B站专栏现文，在对宜修的剧情解读中写到完整词形“臣妾做不到啊”。")
+        for source_id in (bvid, short, full):
+            self.assertEqual(self.refs[source_id]["claims"], ["platform_usage"])
+            self.assertEqual(self.sources[source_id]["access_level"], "metadata" if source_id == bvid else "full")
+
+    def test_summary_separates_the_earliest_material_from_later_reuse(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]), (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"].split("。"), [
+            "TVB的播映介绍记载《甄嬛传》2011年首播，把这句台词归给扮演宜修皇后的蔡少芬；《太報》的剧情盘点把相应场面列为第72集",
+            "2013年5月4日09:08标注的《扬子晚报》转载已报道网友用该句配图和仿写",
+            "同日15:46的新浪娱乐报道另转引蔡少芬当日上午套用该句宣传《金枝欲孽2》的微博",
+            "B站既有登记中的2013年5月11日是投稿日期；2019年和2021年两篇专栏的现存正文分别见到短式和完整词形",
+            "",
+        ])
+        self.assertEqual(self.entry["aliases"], ["臣妾做不到"])
+        self.assertEqual(self.entry["notes"],
+                         "2011年是全剧首播年，2013年5月的日期指同期报道和投稿，属于不同传播节点。台词所在一集的首播日、最初的表情包原帖及早期B站标题的修订时间仍待查。")
+        row = next(item for item in matrix()["research_queue"] if item["entry_id"] == "early-chenqie-cannot")
+        self.assertEqual((row["entry_id"], row["status"], row["missing_full_claims"], row["date_precision"]),
+                         ("early-chenqie-cannot", "partial", [], "unknown"))
+
+    def test_materials_are_linked_not_bundled(self):
+        ledger = json.loads((ROOT / "references" / "rights.json").read_text(encoding="utf-8"))
+        rights = {row["source_id"]: row for row in ledger["sources"]}
+        self.assertEqual(len(self.refs), 7)
+        for source_id in self.refs:
+            with self.subTest(source_id=source_id):
+                self.assertEqual(rights[source_id]["project_use"], "source-metadata-and-project-authored-claim-support")
+                self.assertFalse(rights[source_id]["bundled_full_work"] or rights[source_id]["relicensed_by_project"])
+
+class OwnBGMEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+        entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(item for item in entries if item["id"] == "early-own-bgm")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_press_short_form_and_end_credit_cover_are_not_full_phrase_or_scene_audio(self):
+        sina, bjnews = "early-src-bgm-sina-2015", "early-src-bgm-bjnews-2015"
+        self.assertEqual(self.sources[sina]["url"], "https://ent.sina.com.cn/m/c/2015-10-09/doc-ifxirmqc4966914.shtml?from=wap")
+        self.assertEqual(self.sources[sina]["supports"],
+                         "2015年10月9日的新浪娱乐标题以短式“自带BGM”写尹正，正文把袁华与其出场伴随的《一剪梅》联系起来。")
+        self.assertEqual(self.sources[sina]["limitations"],
+                         "标题使用“自带BGM”，不是完整的“自带BGM的男人”；日期指这篇报道，不指电影首次上映或该词首用。")
+        self.assertEqual(self.sources[bjnews]["url"], "https://ent.sina.cn/2015-10-14/detail-ifxirmra0125892.d.html")
+        self.assertEqual(self.sources[bjnews]["supports"],
+                         "2015年10月14日刊载的《新京报》采访把袁华几段出场与《一剪梅》相联系，并引导演闫非说明黄渤和左小祖咒的合唱版本用于片尾。")
+        self.assertEqual(self.sources[bjnews]["limitations"],
+                         "采访中角色的背景音乐和片尾合唱各有用途；不据此确定角色每次出场的录音版本、逐场秒数或台词。")
+        for source_id in (sina, bjnews):
+            self.assertEqual(self.refs[source_id]["claims"], ["meaning", "date"])
+
+    def test_contemporary_full_phrase_labels_chow_not_a_real_esports_playlist(self):
+        source_id = "early-src-bgm-2015"
+        source = self.sources[source_id]
+        self.assertEqual(source["url"], "https://lol.17173.com/news/12312015/101010427.shtml")
+        self.assertEqual(source["supports"],
+                         "2015年12月31日的17173原创文，先把周润发称为“自带BGM的男人”，随后假设电竞选手出场可配什么歌。")
+        self.assertEqual(source["limitations"], "影视例子和电竞配乐设想分开；文章没有说这些歌在真实比赛中播放，也不是称谓首创记录。")
+        self.assertEqual(self.refs[source_id]["claims"], ["meaning", "date"])
+
+    def test_bilibili_description_and_other_title_are_not_dated_wording(self):
+        film, series = "early-src-bgm-bili", "early-src-bgm-bili-skam-2018"
+        self.assertEqual(self.sources[film]["url"], "https://www.bilibili.com/video/av3450230/")
+        self.assertEqual(self.sources[film]["title"], "〖夏洛特烦恼CUT〗一剪梅BOY袁华 〖尹正〗")
+        self.assertEqual(self.sources[film]["supports"], "B站av3450230标注2015年12月25日投稿，现简介称袁华为“自带BGM的男人”，现标题写“一剪梅BOY袁华”。")
+        self.assertEqual(self.sources[film]["limitations"],
+                         "完整短语在简介而非现标题；投稿日期不能确定标题或简介的文字版本，页面文字不替代视频音轨、原电影对白或弹幕记录。")
+        self.assertEqual(self.sources[series]["url"], "https://www.bilibili.com/video/BV1ws411A7MD/")
+        self.assertEqual(self.sources[series]["supports"], "B站稿件BV1ws411A7MD标注2018年7月26日投稿，现标题为《SKAM》的William使用完整短语。")
+        self.assertEqual(self.sources[series]["limitations"], "词形见稿件现标题，不以投稿日倒推标题改动；页面文字不等同原剧配乐、对白或视频音轨。")
+        for source_id in (film, series):
+            self.assertEqual((self.sources[source_id]["access_level"], self.refs[source_id]["claims"]), ("metadata", ["platform_usage"]))
+
+    def test_summary_separates_observed_uses_from_an_origin_claim(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]), (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"].split("。"), [
+            "2015年10月9日，新浪娱乐标题以短式“自带BGM”写尹正，正文把他饰演的袁华与《一剪梅》联系起来；10月14日刊载的《新京报》采访把袁华几段出场的背景音乐和片尾的合唱版本分开介绍",
+            "B站av3450230标注12月25日投稿，现简介用完整说法称呼袁华",
+            "12月31日，17173作者把完整说法用在周润发身上，又假设给电竞选手配出场音乐",
+            "另一条标注2018年7月26日投稿的B站稿件，现标题以完整说法形容《SKAM》的William",
+            "",
+        ])
+        self.assertEqual((self.entry["aliases"], self.entry["tags"]), (["自带BGM"], ["一剪梅BOY"]))
+        row = next(item for item in matrix()["research_queue"] if item["entry_id"] == "early-own-bgm")
+        self.assertEqual((row["entry_id"], row["status"], row["missing_full_claims"], row["date_precision"]),
+                         ("early-own-bgm", "partial", ["origin", "platform_usage"], "unknown"))
+
+    def test_only_metadata_and_links_are_retained(self):
+        ledger = json.loads((ROOT / "references" / "rights.json").read_text(encoding="utf-8"))
+        rights = {row["source_id"]: row for row in ledger["sources"]}
+        self.assertEqual(len(self.refs), 5)
+        for source_id in self.refs:
+            with self.subTest(source_id=source_id):
+                self.assertEqual(rights[source_id]["project_use"], "source-metadata-and-project-authored-claim-support")
+                self.assertFalse(rights[source_id]["bundled_full_work"] or rights[source_id]["relicensed_by_project"])
+
+class XueyiDoorEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+        entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(item for item in entries if item["id"] == "early-xueyi-door")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_newspaper_archive_dates_whole_show_schedule_not_the_scene(self):
+        source_id = "early-src-xueyi-udn-2001"
+        source = self.sources[source_id]
+        self.assertEqual(source["url"], "https://time.udn.com/udntime/story/122834/7075588?from=udn-last-newnews_ch8009")
+        self.assertEqual(source["supports"],
+                         "2023年4月6日的报系档案重刊《联合报》2001年4月3日第26版原稿，记载《情深深雨濛濛》当晚在台湾中视开播的排播。")
+        self.assertEqual(source["limitations"],
+                         "2001年4月3日是原报日期和所载全剧在中视的开播安排；2023年是档案网页日期。两者都不是敲门一幕播出或改编传播的日期。")
+        self.assertEqual(self.refs[source_id]["claims"], ["date"])
+
+    def test_interview_attributes_one_remix_and_separates_two_retweets(self):
+        source_id = "early-src-xueyi"
+        source = self.sources[source_id]
+        self.assertEqual(source["url"], "https://ent.sina.com.cn/v/m/2012-09-14/17083742189.shtml?from=wap")
+        self.assertEqual(source["supports"],
+                         "新浪2012年9月14日转载的《新京报》采访报道把具体改编《你有本事抢男人》归于受访者“男孩臭臭”：他剪辑《情深深雨濛濛》中雪姨敲门的镜头并配节奏。报道分别记载8月28日王琳转发虚拟专辑封面，以及后来有网友把MV发到微博、王琳又转发视频。")
+        self.assertEqual(source["limitations"],
+                         "同篇采访的两个转发对象不同。报道提到初拟投一家弹幕网站未过审，未说是哪一家；归属限该改编，不据此定全网首传、B站原作者投稿或精确上传时间。")
+        self.assertEqual((source["access_level"], self.refs[source_id]["claims"]), ("full", ["meaning", "origin", "date"]))
+        self.assertEqual(self.refs[source_id]["note"],
+                         "采访正文区分表情截图、虚拟专辑封面与电音改编；9月14日是转载页所标日期。")
+
+    def test_platform_index_and_later_reuse_article_are_different_materials(self):
+        bili_id, reuse_id = "early-src-xueyi-bili-2012", "early-src-xueyi-newrank-2017"
+        bili, reuse = self.sources[bili_id], self.sources[reuse_id]
+        self.assertEqual(bili["url"], "https://www.bilibili.com/video/BV1nx411F7fM/")
+        self.assertEqual(bili["supports"], "公开索引列B站稿件BV1nx411F7fM，标题含《你有本事抢男人》，页面索引显示投稿时间2012年9月5日15:44:32。")
+        self.assertEqual(bili["limitations"], "限搜索索引中的标题和投稿时间，不把它当作已经核对的完整视频、作者原始投稿、全网首发或标题编辑时间。")
+        self.assertEqual((bili["access_level"], self.refs[bili_id]["claims"]), ("metadata", ["platform_usage"]))
+        self.assertEqual(reuse["url"], "https://www.newrank.cn/article/detail/3239")
+        self.assertEqual(reuse["supports"],
+                         "2017年1月18日的文章把《雪姨敲门》称为一段鬼畜旋律，报道百雀羚广告《过年不开心》片首用了这一旋律。")
+        self.assertEqual(reuse["limitations"], "仅用于定位媒体所记的后续广告借用和当时名称，不据此断言广告音轨与2012年改编逐段同一或确定授权。")
+        self.assertEqual((reuse["access_level"], self.refs[reuse_id]["claims"]), ("full", ["meaning", "date"]))
+
+    def test_independent_nodes_leave_publication_and_platform_gaps(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]), (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"].split("。"), [
+            "《联合报》2001年4月3日的档案原稿记载《情深深雨濛濛》当晚在台湾中视的开播安排",
+            "新浪2012年9月14日转载的《新京报》采访报道把敲门镜头的电音改编《你有本事抢男人》归于受访者“男孩臭臭”，并把王琳8月28日转发虚拟专辑封面和后来转发MV分开记载",
+            "B站公开索引另列一条标注2012年9月5日投稿的同名稿件",
+            "2017年新榜报道已用《雪姨敲门》称呼这段鬼畜旋律，并记下广告中的再使用",
+            "",
+        ])
+        self.assertEqual((self.entry["aliases"], self.entry["sensitivity"]), (["开门啊", "你有本事开门啊"], ["催促骚扰"]))
+        row = next(item for item in matrix()["research_queue"] if item["entry_id"] == "early-xueyi-door")
+        self.assertEqual((row["entry_id"], row["status"], row["missing_full_claims"], row["date_precision"]),
+                         ("early-xueyi-door", "partial", ["platform_usage"], "unknown"))
+
+    def test_links_and_rights_do_not_bundle_drama_remix_or_advertisement(self):
+        ledger = json.loads((ROOT / "references" / "rights.json").read_text(encoding="utf-8"))
+        rights = {row["source_id"]: row for row in ledger["sources"]}
+        self.assertEqual(len(self.refs), 4)
+        for source_id in self.refs:
+            with self.subTest(source_id=source_id):
+                self.assertEqual(rights[source_id]["project_use"], "source-metadata-and-project-authored-claim-support")
+                self.assertFalse(rights[source_id]["bundled_full_work"] or rights[source_id]["relicensed_by_project"])
+
+class YuanfangEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+        entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(item for item in entries if item["id"] == "early-yuanfang")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_actor_distinguishes_network_short_phrase_from_script_patterns(self):
+        source_id = "early-src-yuanfang-correction"
+        source = self.sources[source_id]
+        self.assertEqual(source["url"], "https://ent.sina.com.cn/v/m/2012-10-26/13483772999.shtml")
+        self.assertEqual(source["supports"],
+                         "新浪2012年10月26日转载的《新京报》采访报道中，张子健说网络流行的短句“元芳，你怎么看”并非原剧逐字台词，并举“元芳，此事如何如何”“元芳，依你之见”等相近问法；梁冠华回顾了以提问推进推理的固定句式。")
+        self.assertEqual(source["limitations"],
+                         "短句与剧中近似问话的区别归于受访者说明。文章交代的短句和截图不是全系列逐集核对，也不证明网络首用。")
+        self.assertEqual(self.refs[source_id]["claims"], ["meaning", "date"])
+        self.assertEqual(self.refs[source_id]["note"],
+                         "张子健分开网络短句和近似台词，梁冠华解释提问推进推理；10月26日是新浪转载页所标日期。")
+
+    def test_early_reporting_records_actual_wording_and_varied_use(self):
+        october16, october20 = "early-src-yuanfang-huaxi-2012", "early-src-yuanfang-dongnan-2012"
+        self.assertEqual(self.sources[october16]["url"], "https://www.chinanews.com/cul/2012/10-16/4249608.shtml")
+        self.assertEqual(self.sources[october16]["supports"],
+                         "中国新闻网2012年10月16日转载《华西都市报》的文章，记录网友用“元芳，你怎么看”及“元芳，此事你怎么看”搭配玩笑回答。")
+        self.assertEqual(self.sources[october16]["limitations"],
+                         "采新闻所记的两种网络例子，不采同文将流行短句直接等同于原剧对白的概括；刊载日期只是传播记录。")
+        self.assertEqual(self.sources[october20]["url"], "https://www.chinanews.com/cul/2012/10-20/4263167.shtml")
+        self.assertEqual(self.sources[october20]["supports"],
+                         "2012年10月20日的报道转引宣传活动嘉宾亮相和赞美厦门的两则微博，均以“元芳，你怎么看？”结尾。")
+        self.assertEqual(self.sources[october20]["limitations"],
+                         "两则微博来自报道转引；用来说明句式也可调侃式征询或招呼读者，而非只有怀疑案情一种用法。")
+        for source_id in (october16, october20):
+            self.assertEqual(self.refs[source_id]["claims"], ["meaning", "date"])
+
+    def test_different_award_organizers_and_word_forms_stay_separate(self):
+        han, yao = "early-src-yuanfang-hypd-xinhua-2012", "early-src-yuanfang-yaowen-2012"
+        self.assertEqual(self.sources[han]["url"], "https://www.xinhuanet.com/politics/2012-12/20/c_114103045.htm")
+        self.assertEqual(self.sources[han]["supports"],
+                         "2012年12月20日新华社记者报道“汉语盘点2012”当日揭晓；“元芳你怎么看”入选年度十大网络用语，另一个类别的十大新词语列“元芳体”。")
+        self.assertEqual(self.sources[yao]["url"], "https://blog.sina.com.cn/s/blog_4c0596f60101g1o5.html")
+        self.assertEqual(self.sources[yao]["supports"], "编辑部2012年12月30日公布的“2012年十大流行语”列出带逗号的“元芳，你怎么看？”。")
+        self.assertEqual(self.sources[yao]["limitations"],
+                         "采用编辑部公布的入选事实，不采用同页对原剧台词和最初网络评论的归因；这份榜单和12月20日的汉语盘点评选不同。")
+        for source_id in (han, yao):
+            self.assertEqual(self.refs[source_id]["claims"], ["date"])
+
+    def test_bilibili_written_review_is_not_original_dialogue_or_comment(self):
+        source_id = "early-src-yuanfang-bili-zhenhunjie-2020"
+        source = self.sources[source_id]
+        self.assertEqual(source["url"], "https://www.bilibili.com/opus/343823298964879568")
+        self.assertEqual(source["supports"],
+                         "页面标注2020年1月13日的B站专栏，在点评《镇魂街》第二季时，正文图下有作者写的无逗号问句“元芳你怎么看？”。")
+        self.assertEqual(source["limitations"],
+                         "页面日期不是单句写入时间；这里采评论文章现文，不作《镇魂街》或《神探狄仁杰》原声、图像字幕或弹幕证据。")
+        self.assertEqual((source["access_level"], self.refs[source_id]["claims"]), ("full", ["meaning", "platform_usage"]))
+
+    def test_2012_is_a_circulation_year_not_verified_first_use(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]), (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"].split("。"), [
+            "2012年10月16日的《华西都市报》转载已记下网友用长短问句和玩笑答案；10月20日报道又转引了把短句用于活动和赞美的微博",
+            "新浪10月26日转载的《新京报》采访报道中，张子健把网络短句与剧中相近问话区分开",
+            "12月20日“汉语盘点2012”的年度十大网络用语列无逗号写法；12月30日《咬文嚼字》年度十大流行语列带逗号写法",
+            "一篇页面标注2020年1月13日的B站《镇魂街》评论，在正文图下使用无逗号写法",
+            "",
+        ])
+        self.assertEqual(self.entry["aliases"], ["元芳体", "元芳此事你怎么看"])
+        row = next(item for item in matrix()["research_queue"] if item["entry_id"] == "early-yuanfang")
+        self.assertEqual((row["entry_id"], row["status"], row["missing_full_claims"], row["date_precision"]),
+                         ("early-yuanfang", "partial", ["origin"], "unknown"))
+        ledger = json.loads((ROOT / "references" / "rights.json").read_text(encoding="utf-8"))
+        rights = {row["source_id"]: row for row in ledger["sources"]}
+        self.assertEqual(len(self.refs), 6)
+        for source_id in self.refs:
+            with self.subTest(source_id=source_id):
+                self.assertEqual(rights[source_id]["project_use"], "source-metadata-and-project-authored-claim-support")
+                self.assertFalse(rights[source_id]["bundled_full_work"] or rights[source_id]["relicensed_by_project"])
+
+class ArrowKneeEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+        entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(item for item in entries if item["id"] == "early-arrow-knee")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_developer_attributes_literal_line_and_publisher_dates_game_release(self):
+        launch, quote = "early-src-arrow-bethesda-launch-2016", "early-src-arrow-bethesda-quote-2021"
+        self.assertEqual(self.sources[launch]["url"], "https://bethesda.net/zh-CN/news/share-your-skyrimmemories")
+        self.assertEqual(self.sources[launch]["supports"], "Bethesda的回顾记载《上古卷轴5：天际》原版在2011年11月11日全球发行。")
+        self.assertEqual(self.sources[launch]["limitations"], "2011年11月11日指游戏原版发行，不是中文翻译、网络套用或者在B站首用的时间。")
+        self.assertEqual(self.refs[launch]["claims"], ["date"])
+        self.assertEqual({key for key, ref in self.refs.items() if "date" in ref["claims"]}, {launch})
+        self.assertEqual(self.sources[quote]["url"], "https://bethesda.net/en-US/news/how-an-arrow-in-the-knee-made-its-way-to-skyrim")
+        self.assertEqual(self.sources[quote]["supports"],
+                         "Bethesda 2021年11月9日采访回顾，将卫兵对白归于游戏设计师埃米尔·帕利亚鲁洛。官方写法是“an arrow in the knee”；文章据作者说明，意为膝盖确实中箭，不是求婚或结婚的暗语。")
+        self.assertEqual(self.refs[quote]["claims"], ["meaning", "origin"])
+        self.assertEqual(self.sources[quote]["limitations"],
+                         "这是开发者对落笔用意的回顾；文章日期不是台词写作日期，也不用于确认网上最早的帖子或视频。")
+
+    def test_contemporary_english_and_chinese_posts_are_separate_wordings(self):
+        en, zh, press = "early-src-arrow-ars-2011", "early-src-arrow-bangumi-2011", "early-src-arrow"
+        self.assertEqual(self.sources[en]["url"], "https://arstechnica.com/civis/threads/elder-scrolls-v-skyrim-11-11-11.1130618/page-162")
+        self.assertEqual(self.sources[en]["supports"],
+                         "Ars OpenForum第162页标注2011年12月1日的第6459楼转述卫兵句子，把原作中连接两句的“then”换成“until”。")
+        self.assertEqual(self.sources[zh]["url"], "https://bgm.tv/subject/topic/1685")
+        self.assertEqual(self.sources[en]["limitations"],
+                         "日期是这条论坛回复的页面日期，不能用讨论串开帖时间替代；网友转述的连词不替代官方台词，也不代表英语网络首见。")
+        self.assertEqual(self.sources[zh]["supports"], "2011年12月3日13:41标注的中文游戏讨论主题，作者先说自己很少玩游戏、不知道这个梗，再用“直到我膝盖中了一箭”结尾。")
+        self.assertEqual(self.sources[zh]["limitations"], "这是原主题帖的页面时间和作者写下的中文仿句，不是官方中文译本或首用证明；不据末尾链接断定AcFun早期原页内容。")
+        self.assertEqual(self.sources[press]["url"], "https://games.sina.com.cn/j/n/2011-12-07/1031558384.shtml")
+        self.assertEqual(self.sources[press]["supports"],
+                         "2011年12月7日新浪游戏文章记录了“膝盖中箭”简式、中文卫兵译句和网友把意外受阻套入不同语境的造句。")
+        self.assertEqual(self.sources[press]["limitations"],
+                         "采用同期文章中的传播和词形，不把它对某个YouTube小提琴视频评论的归因当作唯一最先的网络用例，也不以其中文措辞替代原作版本。")
+        for source_id in (en, zh, press):
+            self.assertEqual(self.refs[source_id]["claims"], ["meaning"])
+
+    def test_later_bilibili_headline_does_not_supply_original_audio(self):
+        source_id = "early-src-arrow-bili-music-2018"
+        source = self.sources[source_id]
+        self.assertEqual(source["url"], "https://www.bilibili.com/opus/151577264258574712")
+        self.assertEqual(source["supports"],
+                         "标注2018年8月13日的B站专栏现标题用“我的膝盖中了一箭”作《上古卷轴5：天际》主题曲推荐的一部分。")
+        self.assertEqual(source["limitations"], "采现有专栏标题与正文主题，不核定乐曲音轨、稿件标题写入的时间或B站最早的说法。")
+        self.assertEqual((source["access_level"], self.refs[source_id]["claims"]), ("full", ["platform_usage"]))
+
+    def test_match_of_source_date_preserves_first_use_gap(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]), ("2011-11-11", "exact", "uncertain"))
+        self.assertEqual(origin["summary"].split("。"), [
+            "Bethesda记载《上古卷轴5：天际》于2011年11月11日全球发行",
+            "开发者回顾称，埃米尔·帕利亚鲁洛写了卫兵说起曾经冒险、后来膝盖中箭的对白；受访者确认是字面伤势，并非求婚暗语",
+            "2011年12月1日Ars OpenForum的回帖以“until”转述，12月3日Bangumi原帖已经把中文尾句套进自己的话",
+            "新浪游戏12月7日记录中文造句，B站一篇标注2018年8月13日的专栏以该句推荐游戏主题曲",
+            "",
+        ])
+        self.assertEqual(self.entry["aliases"], ["膝盖中箭", "直到我的膝盖中了一箭"])
+        row = next(item for item in matrix()["research_queue"] if item["entry_id"] == "early-arrow-knee")
+        self.assertEqual((row["entry_id"], row["status"], row["missing_full_claims"], row["date_precision"]),
+                         ("early-arrow-knee", "partial", [], "exact"))
+
+    def test_links_do_not_bundle_copyrighted_dialogue_or_game_audio(self):
+        ledger = json.loads((ROOT / "references" / "rights.json").read_text(encoding="utf-8"))
+        rights = {row["source_id"]: row for row in ledger["sources"]}
+        self.assertEqual(len(self.refs), 6)
+        for source_id in self.refs:
+            with self.subTest(source_id=source_id):
+                self.assertEqual(rights[source_id]["project_use"], "source-metadata-and-project-authored-claim-support")
+                self.assertFalse(rights[source_id]["bundled_full_work"] or rights[source_id]["relicensed_by_project"])
+
+class EquipmentOKEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+        entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(item for item in entries if item["id"] == "early-equipment-ok")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_early_chinese_post_distinguishes_question_and_two_answers(self):
+        source_id = "early-src-equipment-ptt-2010"
+        source = self.sources[source_id]
+        self.assertEqual(source["url"], "https://www.ptt.cc/bbs/FJU_Psy95/M.1287243816.A.F96.html")
+        self.assertEqual(source["supports"],
+                         "页面标注2010年10月16日23:43:34的原帖，写出繁体问句“這樣的裝備沒問題嗎”，并用中文叙述自信回答、失败倒带和改求最好装备。")
+        self.assertEqual(source["limitations"],
+                         "所读是发帖者的中文复述及页面时间；帖中所链预告不当作正式中文译本，帖子也不能证明最早中文用例。")
+        self.assertEqual(self.refs[source_id]["claims"], ["meaning"])
+
+    def test_original_trailer_and_japanese_award_are_separate(self):
+        trailer, award = "early-src-equipment-mynavi-2010", "early-src-equipment-hatena-award-2010"
+        self.assertEqual(self.sources[trailer]["url"], "https://news.mynavi.jp/article/20101022-nico_guide/")
+        self.assertEqual(self.sources[trailer]["supports"],
+                         "2010年10月22日报道把《El Shaddai》路西法版标作E3 2010公开的官方预告，并举当时niconico把问题句式改编进作品名的用例。")
+        self.assertEqual(self.sources[trailer]["limitations"],
+                         "依据是报道和其中刊出的标题，不以报道日补预告片的首发日，也不把所列二创当原预告或B站稿件。")
+        self.assertEqual(self.sources[award]["url"], "https://hatenanews.com/articles/201012/2079")
+        self.assertEqual(self.sources[award]["supports"], "2010年12月2日的报道记载同日公布的日本“ネット流行語大賞2010”金奖是日文问句“そんな装備で大丈夫か？”。")
+        self.assertEqual(self.sources[award]["limitations"], "获奖者是日文问句，不是伊诺克的回答或中文空耳；奖项说明当年流行，不说明首用时间。")
+        self.assertEqual(self.refs[award]["claims"], ["date"])
+
+    def test_author_interviews_and_chinese_homophone_do_not_date_the_trailer(self):
+        jp, zh, press = "early-src-equipment-denfami-2021", "early-src-equipment-gcores-2022", "early-src-elshaddai"
+        self.assertEqual(self.sources[jp]["url"], "https://news.denfaminicogamer.jp/interview/210902b")
+        self.assertEqual(self.sources[jp]["supports"],
+                         "2021年9月2日的采访中，导演竹安佐和记回顾自己构思含日文问句和“大丈夫だ、問題ない”答话的E3预告分镜；文章另记载日本家用机原版的发售日为2011年4月28日。")
+        self.assertEqual(self.sources[jp]["limitations"],
+                         "受访者的回忆支持预告台词设计；2011年4月28日是日本家用机原版发售日，不是全球各版同日、预告首发日或中文翻译出现日。")
+        self.assertEqual(self.sources[zh]["url"], "https://www.gcores.com/articles/146618")
+        self.assertEqual(self.sources[zh]["supports"],
+                         "2022年1月22日的机核采访中，采访者用中文问句“这样的装备没问题吗”提问；竹安佐和记在开场问候里使用“大丈夫，萌大奶”。")
+        self.assertEqual(self.sources[zh]["limitations"],
+                         "取采访中的中文译法和空耳用例；采访者写的日语问句助词与日文报道原句不同，不用来改写原预告，也不证明空耳首创。")
+        self.assertEqual(self.sources[press]["url"], "https://www.shoutanjjj.com/archives/8674")
+        self.assertEqual(self.sources[press]["limitations"], "是中文回顾和解释，不当作2010年首发预告原片、官方中文译本、空耳首见或对宣传素材的授权。")
+        self.assertEqual(self.refs[jp]["claims"], ["origin", "meaning"])
+        self.assertEqual(self.refs[zh]["claims"], ["meaning"])
+        self.assertEqual(self.refs[press]["claims"], ["meaning"])
+
+    def test_attested_history_leaves_the_bilibili_path_open(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]), ("2010", "year", "uncertain"))
+        self.assertEqual(origin["summary"].split("。"), [
+            "2010年日文报道将《El Shaddai》路西法版列为E3官方预告，并记录了niconico二创如何套用提问句式",
+            "2010年10月16日的PTT原帖已经写出繁体问句，描述伊诺克先答没问题，失败重来时改为索要最好的装备",
+            "12月2日公布的日本网络流行语大赏，获得金奖的是日语问句",
+            "竹安佐和记2021年回忆在E3预告中设计这段日语问答，2022年又在机核采访的开场问候中使用中文空耳",
+            "",
+        ])
+        self.assertEqual((self.entry["aliases"], self.entry["relations"]), ([], ["early-soramimi"]))
+        self.assertEqual(self.entry["tags"], ["大丈夫，没问题", "大丈夫萌大奶", "给我最好的"])
+        row = next(item for item in matrix()["research_queue"] if item["entry_id"] == "early-equipment-ok")
+        self.assertEqual((row["entry_id"], row["status"], row["missing_full_claims"], row["date_precision"]),
+                         ("early-equipment-ok", "partial", ["platform_usage"], "year"))
+
+    def test_links_and_rights_do_not_bundle_game_or_trailer(self):
+        ledger = json.loads((ROOT / "references" / "rights.json").read_text(encoding="utf-8"))
+        rights = {row["source_id"]: row for row in ledger["sources"]}
+        self.assertEqual(len(self.refs), 6)
+        for source_id in self.refs:
+            with self.subTest(source_id=source_id):
+                self.assertEqual(self.sources[source_id]["access_level"], "full")
+                self.assertEqual(rights[source_id]["project_use"], "source-metadata-and-project-authored-claim-support")
+                self.assertFalse(rights[source_id]["bundled_full_work"] or rights[source_id]["relicensed_by_project"])

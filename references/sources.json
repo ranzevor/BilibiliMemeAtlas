@@ -223,12 +223,12 @@
     "id": "early-src-xueyi",
     "title": "琼瑶剧演员王琳网络走红 毒舌典型遭遇恶搞",
     "url": "https://ent.sina.com.cn/v/m/2012-09-14/17083742189.shtml?from=wap",
-    "publisher": "新浪转载新京报",
+    "publisher": "新京报（新浪转载）",
     "source_type": "secondary",
-    "access_level": "snippet",
-    "checked_at": "2026-10-23",
-    "supports": "2012年雪姨拍门片段被改编为电音作品。",
-    "limitations": "登记读取范围仅为报道摘要；未认定二创最早作者。"
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "新浪2012年9月14日转载的《新京报》采访报道把具体改编《你有本事抢男人》归于受访者“男孩臭臭”：他剪辑《情深深雨濛濛》中雪姨敲门的镜头并配节奏。报道分别记载8月28日王琳转发虚拟专辑封面，以及后来有网友把MV发到微博、王琳又转发视频。",
+    "limitations": "同篇采访的两个转发对象不同。报道提到初拟投一家弹幕网站未过审，未说是哪一家；归属限该改编，不据此定全网首传、B站原作者投稿或精确上传时间。"
   },
   {
     "id": "early-src-zhangquandan",
@@ -632,21 +632,21 @@
     "url": "https://www.shoutanjjj.com/archives/8674",
     "publisher": "手谈姬",
     "source_type": "secondary",
-    "access_level": "snippet",
-    "checked_at": "2026-10-23",
-    "supports": "El Shaddai 2010宣传片中装备问答、失败重来及中文空耳。",
-    "limitations": "2024年回顾；未直接读取2010原宣传片，不把中文空耳当日文翻译。"
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "2024年9月17日的中文回顾区分伊诺克答话的字面意思“放心吧，没问题”和中文按音写成的“大丈夫！萌大奶！”，并描述失败后回到同一问题的预告片结构。",
+    "limitations": "是中文回顾和解释，不当作2010年首发预告原片、官方中文译本、空耳首见或对宣传素材的授权。"
   },
   {
     "id": "early-src-arrow",
-    "title": "膝盖中箭：《上古卷轴5》NPC意外成名",
+    "title": "我膝盖中了一箭：《上古卷轴5》NPC意外成名",
     "url": "https://games.sina.com.cn/j/n/2011-12-07/1031558384.shtml",
     "publisher": "新浪游戏",
     "source_type": "secondary",
     "access_level": "full",
-    "checked_at": "2026-10-23",
-    "supports": "2011年天际卫兵台词、中文模板及广泛玩家传播。",
-    "limitations": "不采纳报道推断的互联网唯一首发帖；B站最早用例未补。"
+    "checked_at": "2026-12-04",
+    "supports": "2011年12月7日新浪游戏文章记录了“膝盖中箭”简式、中文卫兵译句和网友把意外受阻套入不同语境的造句。",
+    "limitations": "采用同期文章中的传播和词形，不把它对某个YouTube小提琴视频评论的归因当作唯一最先的网络用例，也不以其中文措辞替代原作版本。"
   },
   {
     "id": "early-src-excavator-bili",
@@ -674,12 +674,12 @@
     "id": "early-src-yuanfang-correction",
     "title": "元芳扮演者张子健澄清大热台词：剧中无此句",
     "url": "https://ent.sina.com.cn/v/m/2012-10-26/13483772999.shtml",
-    "publisher": "新浪转载新京报",
+    "publisher": "新京报（新浪转载）",
     "source_type": "primary",
     "access_level": "full",
-    "checked_at": "2026-10-23",
-    "supports": "张子健采访明确区分原剧相近问句与网络改写的“元芳，你怎么看”。",
-    "limitations": "引述受访者核查结果，不声称项目逐集核对全剧。"
+    "checked_at": "2026-12-04",
+    "supports": "新浪2012年10月26日转载的《新京报》采访报道中，张子健说网络流行的短句“元芳，你怎么看”并非原剧逐字台词，并举“元芳，此事如何如何”“元芳，依你之见”等相近问法；梁冠华回顾了以提问推进推理的固定句式。",
+    "limitations": "短句与剧中近似问话的区别归于受访者说明。文章交代的短句和截图不是全系列逐集核对，也不证明网络首用。"
   },
   {
     "id": "early-src-2013-treatment",
@@ -727,36 +727,36 @@
   },
   {
     "id": "early-src-bgm-2015",
-    "title": "如果选手自带BGM：盘点适合他们的歌",
+    "title": "如果选手自带BGM ：盘点适合他们的歌",
     "url": "https://lol.17173.com/news/12312015/101010427.shtml",
     "publisher": "17173",
-    "source_type": "secondary",
-    "access_level": "snippet",
-    "checked_at": "2026-10-23",
-    "supports": "2015-12-31已有自带BGM的男人及影视/电竞用法。",
-    "limitations": "不是首创记录，不认定只指一位演员。"
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "2015年12月31日的17173原创文，先把周润发称为“自带BGM的男人”，随后假设电竞选手出场可配什么歌。",
+    "limitations": "影视例子和电竞配乐设想分开；文章没有说这些歌在真实比赛中播放，也不是称谓首创记录。"
   },
   {
     "id": "early-src-bgm-bili",
-    "title": "【夏洛特烦恼CUT】一剪梅BOY袁华 【尹正】",
+    "title": "〖夏洛特烦恼CUT〗一剪梅BOY袁华 〖尹正〗",
     "url": "https://www.bilibili.com/video/av3450230/",
     "publisher": "哔哩哔哩用户投稿",
     "source_type": "primary",
     "access_level": "metadata",
-    "checked_at": "2026-10-23",
-    "supports": "2015-12-25简介将袁华称为自带BGM的男人。",
-    "limitations": "未播放，仅支持该视频用例。"
+    "checked_at": "2026-12-04",
+    "supports": "B站av3450230标注2015年12月25日投稿，现简介称袁华为“自带BGM的男人”，现标题写“一剪梅BOY袁华”。",
+    "limitations": "完整短语在简介而非现标题；投稿日期不能确定标题或简介的文字版本，页面文字不替代视频音轨、原电影对白或弹幕记录。"
   },
   {
     "id": "early-src-chenqie",
     "title": "“臣妾做不到”体走红 蔡少芬搞怪自黑",
     "url": "https://ent.sina.com.cn/v/h/w/2013-05-04/15463913032.shtml?from=wap",
     "publisher": "新浪娱乐",
-    "source_type": "primary",
-    "access_level": "snippet",
-    "checked_at": "2026-10-23",
-    "supports": "2013-05-04蔡少芬使用臣妾做不到体的同期报道。",
-    "limitations": "不据报道误判甄嬛传首播为2013。"
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "新浪娱乐2013年5月4日15:46的报道引述蔡少芬当日上午的微博：她套用“臣妾做不到啊”为另一部剧《金枝欲孽2》作宣传。",
+    "limitations": "微博是由新闻转引；报道日期和报道所称的上午不能用来断定仿写首用，宣传对象也不是这句台词原属的《甄嬛传》。"
   },
   {
     "id": "early-src-chenqie-bili",
@@ -766,8 +766,8 @@
     "source_type": "primary",
     "access_level": "metadata",
     "checked_at": "2026-10-23",
-    "supports": "2013-05-11 B站用例与甄嬛传标签。",
-    "limitations": "未播放，未核原剧集数。"
+    "supports": "既有投稿登记为2013年5月11日，含“甄嬛传”标签；搜索索引所见标题以“可是臣妾做不到啊”开头。",
+    "limitations": "记录的是早期投稿日期和索引所见标题，不证明标题在上传时就是这个版本，也不提供原剧台词或弹幕发送时间。"
   },
   {
     "id": "early-src-synchronization",
@@ -2649,28 +2649,6 @@
     "checked_at": "2026-10-23",
     "supports": "2018-11-03投稿与简介中直接出现IG牛逼。",
     "limitations": "未播放视频，不推断具体地点和所有参与者身份；日期只证明该上传用例。"
-  },
-  {
-    "id": "extra-src-reverse-cnmo",
-    "title": "再无反向Q！韦神宣布退役 10年职业生涯结束 回家带娃",
-    "url": "https://internet.cnmo.com/ent/745870.html",
-    "publisher": "CNMO",
-    "source_type": "secondary",
-    "access_level": "snippet",
-    "checked_at": "2026-10-23",
-    "supports": "回顾2015年S5 LGD对KT、韦神韦鲁斯反向Q的典故。",
-    "limitations": "仅读摘要；不沿用“绝唱”等标题修辞，不据此更新当事人当前职业状态。"
-  },
-  {
-    "id": "extra-src-reverse-18183",
-    "title": "godv反向q是哪一年 lolgodv反向q介绍",
-    "url": "https://www.18183.com/xinwen/202209/4123786.html",
-    "publisher": "18183",
-    "source_type": "secondary",
-    "access_level": "snippet",
-    "checked_at": "2026-10-23",
-    "supports": "与CNMO一致指向2015年LGD对KT的韦鲁斯反向技能。",
-    "limitations": "二手回顾，正文有时距叙述不一致；精确日期未据原录像核定，词条只记年份。"
   },
   {
     "id": "extra-src-dasima-ithome",
@@ -5663,5 +5641,335 @@
     "checked_at": "2026-12-04",
     "supports": "标注2019年9月2日的B站专栏cv3529794，作者现文在游戏全期简介的短评里用“(迫真)”标记调侃语气。",
     "limitations": "词见专栏作者写下的节目简介文字，不作游戏对白、视频画面、编辑历史或弹幕发送记录。"
+  },
+  {
+    "id": "extra-src-reverse-worlds-schedule-2015",
+    "title": "World Championship 2015 match list",
+    "url": "https://gol.gg/tournament/tournament-matchlist/World%20Championship%202015/",
+    "publisher": "Games of Legends",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "赛事资料把2015年10月3日第三比赛日的LGD对KT，与10月4日第四比赛日的TSM对LGD分列；两场不是同一局。",
+    "limitations": "赛程表支持对阵与比赛日期，不呈现技能出手画面，也不记录说法何时出现。"
+  },
+  {
+    "id": "extra-src-reverse-17173-2015",
+    "title": "GodV韦鲁斯反向一Q 显示LGD首周缩影",
+    "url": "https://lol.17173.com/news/10052015/214553535.shtml",
+    "publisher": "17173英雄联盟专区",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "2015年10月5日的赛后报道，把韦神以韦鲁斯打反Q的操作写在LGD的第二场、对手KT一节；文中另列第三场对手TSM。",
+    "limitations": "10月5日是报道日期。采报道对操作和对手的描述，不采作者对输赢原因、选手心态的推断。"
+  },
+  {
+    "id": "extra-src-reverse-chuapp-2019",
+    "title": "我没能采访到韦神",
+    "url": "https://www.chuapp.com/article/286380.html",
+    "publisher": "触乐",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "2019年5月23日的回顾把“反向一箭”写作LGD对KT时韦神的操作，并注明韦鲁斯的Q是“穿刺之箭”。",
+    "limitations": "这是编辑的事后回顾，非选手访谈或赛事录像；所配图片注明来自网络。"
+  },
+  {
+    "id": "extra-src-reverse-bili-2020",
+    "title": "LOL梗",
+    "url": "https://www.bilibili.com/opus/445607667326349802",
+    "publisher": "哔哩哔哩专栏",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "标注2020年10月13日的B站专栏现文以“反向Q”为一节小标题，举LGD对KT作例，另把打反方向的技能和“致敬韦神”的调侃联系起来。",
+    "limitations": "采专栏作者的标题和正文用法，不把它当作2015年站内原始记录、平台首发或最早的玩家用例。"
+  },
+  {
+    "id": "early-src-chenqie-cnr-2013",
+    "title": "甄嬛体后“臣妾做不到啊”走红网友P图表心声",
+    "url": "https://www.cnr.cn/jyxw/20130504/t20130504_512506900.shtml",
+    "publisher": "中国广播网（转载《扬子晚报》）",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "2013年5月4日09:08标注的转载报道，已记载网友用这句台词做配字图、仿写日常减肥和戒微博等做不到的事。",
+    "limitations": "09:08为此转载页的时间；报道展示当时的传播和报道中的网友用例，不把配图认作第一张表情包或替代原帖。"
+  },
+  {
+    "id": "early-src-chenqie-tvb-2024",
+    "title": "甄嬛傳線上看劇情｜後宮甄嬛傳全76集劇透懶人包！後宮大惡鬥 孫儷/陳建斌/蔡少芬/蔣欣",
+    "url": "https://www.tvb.com/dramanews-c/%E7%94%84%E5%AC%9B%E5%82%B3%E7%B7%9A%E4%B8%8A%E7%9C%8B%E5%8A%87%E6%83%85-%E5%BE%8C%E5%AE%AE%E7%94%84%E5%AC%9B%E5%82%B3%E5%85%A876%E9%9B%86%E5%8A%87%E9%80%8F%E6%87%B6%E4%BA%BA%E5%8C%85-%E5%BE%8C%E5%AE%AE%E5%A4%A7%E6%83%A1%E9%AC%A5-%E5%AD%AB%E5%84%B7-%E9%99%B3%E5%BB%BA%E6%96%8C-%E8%94%A1%E5%B0%91%E8%8A%AC-%E8%94%A3%E6%AC%A3-1002721",
+    "publisher": "TVB 無綫集團",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "2024年播映方的回顾写明剧集2011年首播，并把“臣妾做不到啊”归给蔡少芬饰演的皇后在与皇帝摊牌时所说。",
+    "limitations": "2011年对应整部剧首播，不是台词所在一集的首播日，也不是网络仿写出现时间；材料是播映方撰写的剧情介绍。"
+  },
+  {
+    "id": "early-src-chenqie-taisounds-2026",
+    "title": "「臣妾做不到啊」、「皇后殺了皇后」　《甄嬛》過年馬拉松回來了！名場面一次看",
+    "url": "https://www.taisounds.com/news/content/107/239753",
+    "publisher": "太報",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "2026年2月13日的盘点将皇后向皇帝坦陈想恨他却做不到的场面列在第72集，栏目小标题使用“臣妾做不到啊”。",
+    "limitations": "第72集是盘点采用的集号；本页是剧情盘点，不用于设定其他播出版集号、播放器秒数或首播日期。"
+  },
+  {
+    "id": "early-src-chenqie-bili-scene-2019",
+    "title": "盘点《甄嬛传》那些念念不忘的精彩片段",
+    "url": "https://www.bilibili.com/read/cv2188451/",
+    "publisher": "哔哩哔哩专栏",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "标注2019年3月3日的专栏cv2188451，作者现文提到“臣妾做不到”表情包，并把它和第72集的场面联系起来。",
+    "limitations": "采作者现文中的短式和表情包说明，不把作者的转述当作原素材、原视频播出记录或表情包首发。"
+  },
+  {
+    "id": "early-src-chenqie-bili-yixiu-2021",
+    "title": "宜修皇后：佛口蛇心的复仇女神，也不过是后宫的可怜人！",
+    "url": "https://www.bilibili.com/opus/543584040381419109",
+    "publisher": "哔哩哔哩专栏",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "标注2021年7月4日的B站专栏现文，在对宜修的剧情解读中写到完整词形“臣妾做不到啊”。",
+    "limitations": "用于定位B站专栏作者写下的完整词形，不校订原剧整段对白，也不以专栏日期追溯台词或站内首用。"
+  },
+  {
+    "id": "early-src-bgm-sina-2015",
+    "title": "尹正《夏洛》自带BGM 演绎“一剪梅boy”",
+    "url": "https://ent.sina.com.cn/m/c/2015-10-09/doc-ifxirmqc4966914.shtml?from=wap",
+    "publisher": "新浪娱乐",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "2015年10月9日的新浪娱乐标题以短式“自带BGM”写尹正，正文把袁华与其出场伴随的《一剪梅》联系起来。",
+    "limitations": "标题使用“自带BGM”，不是完整的“自带BGM的男人”；日期指这篇报道，不指电影首次上映或该词首用。"
+  },
+  {
+    "id": "early-src-bgm-bjnews-2015",
+    "title": "票房大逆袭 夏洛特高兴",
+    "url": "https://ent.sina.cn/2015-10-14/detail-ifxirmra0125892.d.html",
+    "publisher": "新京报（新浪刊载）",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "2015年10月14日刊载的《新京报》采访把袁华几段出场与《一剪梅》相联系，并引导演闫非说明黄渤和左小祖咒的合唱版本用于片尾。",
+    "limitations": "采访中角色的背景音乐和片尾合唱各有用途；不据此确定角色每次出场的录音版本、逐场秒数或台词。"
+  },
+  {
+    "id": "early-src-bgm-bili-skam-2018",
+    "title": "〖skam〗william一个出场自带BGM的男人",
+    "url": "https://www.bilibili.com/video/BV1ws411A7MD/",
+    "publisher": "哔哩哔哩用户投稿",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-04",
+    "supports": "B站稿件BV1ws411A7MD标注2018年7月26日投稿，现标题为《SKAM》的William使用完整短语。",
+    "limitations": "词形见稿件现标题，不以投稿日倒推标题改动；页面文字不等同原剧配乐、对白或视频音轨。"
+  },
+  {
+    "id": "early-src-xueyi-udn-2001",
+    "title": "瓊瑤小說經典改編！2001年《情深深雨濛濛》開播獲巨大迴響",
+    "url": "https://time.udn.com/udntime/story/122834/7075588?from=udn-last-newnews_ch8009",
+    "publisher": "聯合報系報時光",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "2023年4月6日的报系档案重刊《联合报》2001年4月3日第26版原稿，记载《情深深雨濛濛》当晚在台湾中视开播的排播。",
+    "limitations": "2001年4月3日是原报日期和所载全剧在中视的开播安排；2023年是档案网页日期。两者都不是敲门一幕播出或改编传播的日期。"
+  },
+  {
+    "id": "early-src-xueyi-newrank-2017",
+    "title": "为什么“怼七大姑八大姨”也能成为一种营销卖点？",
+    "url": "https://www.newrank.cn/article/detail/3239",
+    "publisher": "新榜",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "2017年1月18日的文章把《雪姨敲门》称为一段鬼畜旋律，报道百雀羚广告《过年不开心》片首用了这一旋律。",
+    "limitations": "仅用于定位媒体所记的后续广告借用和当时名称，不据此断言广告音轨与2012年改编逐段同一或确定授权。"
+  },
+  {
+    "id": "early-src-xueyi-bili-2012",
+    "title": "雪姨迷幻电音首单MV《你有本事抢男人》",
+    "url": "https://www.bilibili.com/video/BV1nx411F7fM/",
+    "publisher": "哔哩哔哩用户投稿",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-04",
+    "supports": "公开索引列B站稿件BV1nx411F7fM，标题含《你有本事抢男人》，页面索引显示投稿时间2012年9月5日15:44:32。",
+    "limitations": "限搜索索引中的标题和投稿时间，不把它当作已经核对的完整视频、作者原始投稿、全网首发或标题编辑时间。"
+  },
+  {
+    "id": "early-src-yuanfang-huaxi-2012",
+    "title": "继杜甫很忙、包大人很黑之后 “元芳体”走红网络",
+    "url": "https://www.chinanews.com/cul/2012/10-16/4249608.shtml",
+    "publisher": "中国新闻网（转载《华西都市报》）",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "中国新闻网2012年10月16日转载《华西都市报》的文章，记录网友用“元芳，你怎么看”及“元芳，此事你怎么看”搭配玩笑回答。",
+    "limitations": "采新闻所记的两种网络例子，不采同文将流行短句直接等同于原剧对白的概括；刊载日期只是传播记录。"
+  },
+  {
+    "id": "early-src-yuanfang-dongnan-2012",
+    "title": "“最萌和尚”赞美厦门：“元芳，你怎么看？”",
+    "url": "https://www.chinanews.com/cul/2012/10-20/4263167.shtml",
+    "publisher": "中国新闻网（转载东南网）",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "2012年10月20日的报道转引宣传活动嘉宾亮相和赞美厦门的两则微博，均以“元芳，你怎么看？”结尾。",
+    "limitations": "两则微博来自报道转引；用来说明句式也可调侃式征询或招呼读者，而非只有怀疑案情一种用法。"
+  },
+  {
+    "id": "early-src-yuanfang-hypd-xinhua-2012",
+    "title": "“汉语盘点2012”评选揭晓 “梦”“钓鱼岛”“衡”“选举”当选",
+    "url": "https://www.xinhuanet.com/politics/2012-12/20/c_114103045.htm",
+    "publisher": "新华网",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "2012年12月20日新华社记者报道“汉语盘点2012”当日揭晓；“元芳你怎么看”入选年度十大网络用语，另一个类别的十大新词语列“元芳体”。",
+    "limitations": "报道载的是汉语盘点的两个不同类别；不把列出顺序当名次，不与《咬文嚼字》年度十大流行语混为一榜。"
+  },
+  {
+    "id": "early-src-yuanfang-yaowen-2012",
+    "title": "《咬文嚼字》发布“2012年十大流行语”，“正能量”位居榜首",
+    "url": "https://blog.sina.com.cn/s/blog_4c0596f60101g1o5.html",
+    "publisher": "《咬文嚼字》编辑部",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "编辑部2012年12月30日公布的“2012年十大流行语”列出带逗号的“元芳，你怎么看？”。",
+    "limitations": "采用编辑部公布的入选事实，不采用同页对原剧台词和最初网络评论的归因；这份榜单和12月20日的汉语盘点评选不同。"
+  },
+  {
+    "id": "early-src-yuanfang-bili-zhenhunjie-2020",
+    "title": "《镇魂街》第二季全方面吐槽，它到底差在哪？",
+    "url": "https://www.bilibili.com/opus/343823298964879568",
+    "publisher": "哔哩哔哩专栏",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "页面标注2020年1月13日的B站专栏，在点评《镇魂街》第二季时，正文图下有作者写的无逗号问句“元芳你怎么看？”。",
+    "limitations": "页面日期不是单句写入时间；这里采评论文章现文，不作《镇魂街》或《神探狄仁杰》原声、图像字幕或弹幕证据。"
+  },
+  {
+    "id": "early-src-arrow-bethesda-quote-2021",
+    "title": "How an Arrow in the Knee Made Its Way to Skyrim",
+    "url": "https://bethesda.net/en-US/news/how-an-arrow-in-the-knee-made-its-way-to-skyrim",
+    "publisher": "Bethesda",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "Bethesda 2021年11月9日采访回顾，将卫兵对白归于游戏设计师埃米尔·帕利亚鲁洛。官方写法是“an arrow in the knee”；文章据作者说明，意为膝盖确实中箭，不是求婚或结婚的暗语。",
+    "limitations": "这是开发者对落笔用意的回顾；文章日期不是台词写作日期，也不用于确认网上最早的帖子或视频。"
+  },
+  {
+    "id": "early-src-arrow-bethesda-launch-2016",
+    "title": "Share Your #SkyrimMemories",
+    "url": "https://bethesda.net/zh-CN/news/share-your-skyrimmemories",
+    "publisher": "Bethesda",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "Bethesda的回顾记载《上古卷轴5：天际》原版在2011年11月11日全球发行。",
+    "limitations": "2011年11月11日指游戏原版发行，不是中文翻译、网络套用或者在B站首用的时间。"
+  },
+  {
+    "id": "early-src-arrow-ars-2011",
+    "title": "Elder Scrolls V: Skyrim - 11/11/11（第162页回帖）",
+    "url": "https://arstechnica.com/civis/threads/elder-scrolls-v-skyrim-11-11-11.1130618/page-162",
+    "publisher": "Ars OpenForum",
+    "source_type": "community",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "Ars OpenForum第162页标注2011年12月1日的第6459楼转述卫兵句子，把原作中连接两句的“then”换成“until”。",
+    "limitations": "日期是这条论坛回复的页面日期，不能用讨论串开帖时间替代；网友转述的连词不替代官方台词，也不代表英语网络首见。"
+  },
+  {
+    "id": "early-src-arrow-bangumi-2011",
+    "title": "直到我膝盖中了一箭（讨论：The Elder Scrolls V: Skyrim）",
+    "url": "https://bgm.tv/subject/topic/1685",
+    "publisher": "Bangumi 番组计划",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "2011年12月3日13:41标注的中文游戏讨论主题，作者先说自己很少玩游戏、不知道这个梗，再用“直到我膝盖中了一箭”结尾。",
+    "limitations": "这是原主题帖的页面时间和作者写下的中文仿句，不是官方中文译本或首用证明；不据末尾链接断定AcFun早期原页内容。"
+  },
+  {
+    "id": "early-src-arrow-bili-music-2018",
+    "title": "〖游你好听〗 我的膝盖中了一箭 不如来听听这首歌",
+    "url": "https://www.bilibili.com/opus/151577264258574712",
+    "publisher": "哔哩哔哩专栏",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "标注2018年8月13日的B站专栏现标题用“我的膝盖中了一箭”作《上古卷轴5：天际》主题曲推荐的一部分。",
+    "limitations": "采现有专栏标题与正文主题，不核定乐曲音轨、稿件标题写入的时间或B站最早的说法。"
+  },
+  {
+    "id": "early-src-equipment-ptt-2010",
+    "title": "[閒聊] 大丈夫だ　問題ない",
+    "url": "https://www.ptt.cc/bbs/FJU_Psy95/M.1287243816.A.F96.html",
+    "publisher": "批踢踢實業坊",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "页面标注2010年10月16日23:43:34的原帖，写出繁体问句“這樣的裝備沒問題嗎”，并用中文叙述自信回答、失败倒带和改求最好装备。",
+    "limitations": "所读是发帖者的中文复述及页面时间；帖中所链预告不当作正式中文译本，帖子也不能证明最早中文用例。"
+  },
+  {
+    "id": "early-src-equipment-mynavi-2010",
+    "title": "ニコ動で大ブレイク中の「エルシャダイ」動画をまとめてみたが、大丈夫か?",
+    "url": "https://news.mynavi.jp/article/20101022-nico_guide/",
+    "publisher": "マイナビニュース",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "2010年10月22日报道把《El Shaddai》路西法版标作E3 2010公开的官方预告，并举当时niconico把问题句式改编进作品名的用例。",
+    "limitations": "依据是报道和其中刊出的标题，不以报道日补预告片的首发日，也不把所列二创当原预告或B站稿件。"
+  },
+  {
+    "id": "early-src-equipment-hatena-award-2010",
+    "title": "エルシャダイ強し！「ネット流行語大賞2010」トップ10が決定",
+    "url": "https://hatenanews.com/articles/201012/2079",
+    "publisher": "はてなニュース",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "2010年12月2日的报道记载同日公布的日本“ネット流行語大賞2010”金奖是日文问句“そんな装備で大丈夫か？”。",
+    "limitations": "获奖者是日文问句，不是伊诺克的回答或中文空耳；奖项说明当年流行，不说明首用时间。"
+  },
+  {
+    "id": "early-src-equipment-denfami-2021",
+    "title": "「そんな装備で大丈夫か？」が伝説的なネットミームになって10年──Steam版発売を機に聞く、開発者個人が『エルシャダイ』の権利を取得するまでの裏側",
+    "url": "https://news.denfaminicogamer.jp/interview/210902b",
+    "publisher": "電ファミニコゲーマー",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "2021年9月2日的采访中，导演竹安佐和记回顾自己构思含日文问句和“大丈夫だ、問題ない”答话的E3预告分镜；文章另记载日本家用机原版的发售日为2011年4月28日。",
+    "limitations": "受访者的回忆支持预告台词设计；2011年4月28日是日本家用机原版发售日，不是全球各版同日、预告首发日或中文翻译出现日。"
+  },
+  {
+    "id": "early-src-equipment-gcores-2022",
+    "title": "《天使之王：梅塔特隆的飞升 高清复刻版》监督竹安佐和记访谈",
+    "url": "https://www.gcores.com/articles/146618",
+    "publisher": "机核 GCORES",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "2022年1月22日的机核采访中，采访者用中文问句“这样的装备没问题吗”提问；竹安佐和记在开场问候里使用“大丈夫，萌大奶”。",
+    "limitations": "取采访中的中文译法和空耳用例；采访者写的日语问句助词与日文报道原句不同，不用来改写原预告，也不证明空耳首创。"
   }
 ]

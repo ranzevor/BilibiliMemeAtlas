@@ -1685,17 +1685,17 @@
     ],
     "category": "film",
     "era": "2009-2015",
-    "meaning": "借雪姨拍门的急切语气催促回应或更新，也是经典鬼畜素材。",
+    "meaning": "指《情深深雨濛濛》里雪姨拍门找傅文佩的桥段，也指借这段画面、声音做成的电音鬼畜。仿写时可用那种夸张语气催人开门或回应。",
     "origin": {
-      "summary": "《情深深雨濛濛》片段在2012年被剪成电音作品再次传播。",
+      "summary": "《联合报》2001年4月3日的档案原稿记载《情深深雨濛濛》当晚在台湾中视的开播安排。新浪2012年9月14日转载的《新京报》采访报道把敲门镜头的电音改编《你有本事抢男人》归于受访者“男孩臭臭”，并把王琳8月28日转发虚拟专辑封面和后来转发MV分开记载。B站公开索引另列一条标注2012年9月5日投稿的同名稿件。2017年新榜报道已用《雪姨敲门》称呼这段鬼畜旋律，并记下广告中的再使用。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "adaptation"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
-        "熟人催更玩笑",
-        "影视梗辨认"
+        "模仿雪姨的急切口吻催人应答",
+        "辨认反复剪接、配节奏的影视鬼畜"
       ],
       "example": "更新提醒响了，评论区的雪姨已经开始敲门。",
       "avoid": [
@@ -1710,16 +1710,38 @@
     "evidence_status": "partial",
     "evidence": [
       {
+        "source_id": "early-src-xueyi-udn-2001",
+        "claims": [
+          "date"
+        ],
+        "note": "原报的中视全剧开播安排；不用于定位敲门桥段的实际播出日。"
+      },
+      {
         "source_id": "early-src-xueyi",
         "claims": [
           "meaning",
           "origin",
           "date"
         ],
-        "note": "同期报道记录电音改编。"
+        "note": "采访正文区分表情截图、虚拟专辑封面与电音改编；9月14日是转载页所标日期。"
+      },
+      {
+        "source_id": "early-src-xueyi-bili-2012",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "早期B站同名投稿的公开索引元数据，不等于作者原稿或首发记录。"
+      },
+      {
+        "source_id": "early-src-xueyi-newrank-2017",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "媒体当时直接用《雪姨敲门》称呼旋律，报道了广告借用。"
       }
     ],
-    "notes": "2012年电音改编只有同期报道摘要；原片、二创作者及B站首次投稿尚未完整核实。",
+    "notes": "电视剧开播、虚拟封面转载、改编传播和B站索引所示投稿是不同节点。单集实际播出时间、改编最初发布的原页面及同名B站稿件的内容对应关系仍待核对。",
     "tags": [
       "傅文佩"
     ]
@@ -3781,17 +3803,17 @@
     "aliases": [],
     "category": "game",
     "era": "2009-2015",
-    "meaning": "先质疑准备是否充分、再自信回答，却可能迅速失败的反差模板。",
+    "meaning": "先问装备或准备够不够，再用自信回答和随后的失败制造反差。也可套用问句揶揄准备不足；中文空耳写法来自日语答话的声音，不等于字面翻译。",
     "origin": {
-      "summary": "关联《El Shaddai》2010年游戏宣传片的装备问答与重来桥段。",
+      "summary": "2010年日文报道将《El Shaddai》路西法版列为E3官方预告，并记录了niconico二创如何套用提问句式。2010年10月16日的PTT原帖已经写出繁体问句，描述伊诺克先答没问题，失败重来时改为索要最好的装备。12月2日公布的日本网络流行语大赏，获得金奖的是日语问句。竹安佐和记2021年回忆在E3预告中设计这段日语问答，2022年又在机核采访的开场问候中使用中文空耳。",
       "date": "2010",
       "precision": "year",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
-        "游戏装备玩笑",
-        "准备不足的反讽"
+        "用装备问句开玩笑地提醒人准备不足",
+        "模仿先自信后改口的反差"
       ],
       "example": "拿着新手木剑去打Boss，这样的装备没问题吗？",
       "avoid": [
@@ -3809,16 +3831,51 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "early-src-elshaddai",
+        "source_id": "early-src-equipment-mynavi-2010",
         "claims": [
-          "meaning",
-          "origin",
+          "date",
+          "origin"
+        ],
+        "note": "同期报道标识E3 2010预告，并举niconico衍生问句标题。"
+      },
+      {
+        "source_id": "early-src-equipment-ptt-2010",
+        "claims": [
+          "meaning"
+        ],
+        "note": "中文原帖既有繁体问题，也区分失败前后两个回答。"
+      },
+      {
+        "source_id": "early-src-equipment-hatena-award-2010",
+        "claims": [
           "date"
         ],
-        "note": "回顾宣传片桥段并解释空耳。"
+        "note": "金奖授予日文问句，日期是奖项公布日。"
+      },
+      {
+        "source_id": "early-src-equipment-denfami-2021",
+        "claims": [
+          "origin",
+          "meaning"
+        ],
+        "note": "导演谈E3预告问答的创作；发售时间不当作预告或译文时间。"
+      },
+      {
+        "source_id": "early-src-equipment-gcores-2022",
+        "claims": [
+          "meaning"
+        ],
+        "note": "机核采访的中文问法和导演开场空耳是不同表达。"
+      },
+      {
+        "source_id": "early-src-elshaddai",
+        "claims": [
+          "meaning"
+        ],
+        "note": "中文回顾区别空耳与回复原意，不作宣传片授权凭证。"
       }
     ],
-    "notes": "只核2024年回顾摘要；未直接读取2010年宣传片，中文译句与空耳不可混为一谈。",
+    "notes": "2010年指预告和当年传播，日本家用机原版于2011年4月28日发售。中文问句有当年论坛复述；最初中文译文、空耳首用和可定位的早期B站用例仍待考。",
     "tags": [
       "大丈夫，没问题",
       "大丈夫萌大奶",
@@ -3834,17 +3891,18 @@
     ],
     "category": "game",
     "era": "2009-2015",
-    "meaning": "把过去的理想或本领与一个突然的阻碍相接，用作夸张转折或借口。",
+    "meaning": "用过去会做、想做或曾做成的事，接上“直到我的膝盖中了一箭”作夸张转折，常用来开玩笑地解释为什么没继续。",
     "origin": {
-      "summary": "源于《上古卷轴5：天际》卫兵的重复台词，2011年已在中文玩家社区流行。",
-      "date": "2011",
-      "precision": "year",
-      "bilibili_role": "imported"
+      "summary": "Bethesda记载《上古卷轴5：天际》于2011年11月11日全球发行。开发者回顾称，埃米尔·帕利亚鲁洛写了卫兵说起曾经冒险、后来膝盖中箭的对白；受访者确认是字面伤势，并非求婚暗语。2011年12月1日Ars OpenForum的回帖以“until”转述，12月3日Bangumi原帖已经把中文尾句套进自己的话。新浪游戏12月7日记录中文造句，B站一篇标注2018年8月13日的专栏以该句推荐游戏主题曲。",
+      "date": "2011-11-11",
+      "precision": "exact",
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
-        "游戏怀旧",
-        "无伤害自嘲"
+        "调侃一件事半途而废",
+        "用意外当成夸张借口",
+        "向其他玩家提起天际的卫兵对白"
       ],
       "example": "我本来也想做全收集玩家，直到膝盖中了一箭。",
       "avoid": [
@@ -3857,16 +3915,50 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "early-src-arrow",
+        "source_id": "early-src-arrow-bethesda-launch-2016",
         "claims": [
-          "meaning",
-          "origin",
           "date"
         ],
-        "note": "2011年同期游戏报道。"
+        "note": "11月11日对应游戏原版全球发行。"
+      },
+      {
+        "source_id": "early-src-arrow-bethesda-quote-2021",
+        "claims": [
+          "meaning",
+          "origin"
+        ],
+        "note": "作者回忆写作与字面伤势；官方记作in the knee，不是求婚暗语。"
+      },
+      {
+        "source_id": "early-src-arrow-ars-2011",
+        "claims": [
+          "meaning"
+        ],
+        "note": "英语回帖是转述，连接词与官方文本不同；12月1日是该回帖日期。"
+      },
+      {
+        "source_id": "early-src-arrow-bangumi-2011",
+        "claims": [
+          "meaning"
+        ],
+        "note": "2011年12月3日是作者中文仿句的主题帖日期，不决定词条的游戏发行日。"
+      },
+      {
+        "source_id": "early-src-arrow",
+        "claims": [
+          "meaning"
+        ],
+        "note": "同期游戏文章记录中文语式，不把它提到的外站评论当作已定位的首发。"
+      },
+      {
+        "source_id": "early-src-arrow-bili-music-2018",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "专栏作者用在音乐推荐标题，不把页面日期用于断定早期站内传播。"
       }
     ],
-    "notes": "未核B站最早视频；不采用报道推测的唯一首个网络评论。"
+    "notes": "2011年11月11日是游戏原版发行日；英文论坛转述、中文仿句和B站专栏是各自的传播记录。最初网络仿写和早期B站具体投稿仍待考。"
   },
   {
     "id": "early-excavator",
@@ -3929,17 +4021,17 @@
     ],
     "category": "film",
     "era": "2009-2015",
-    "meaning": "借侦探搭档形象询问看法，常带调侃、反问或“这事有疑点”的语气。",
+    "meaning": "先摆出一件事，再用“元芳，你怎么看？”追问。它借狄仁杰向搭档发问的形象，既可打趣征询看法，也可用反问表示疑惑或吐槽。",
     "origin": {
-      "summary": "2012年网友围绕《神探狄仁杰》人物对话改写流传；主演张子健指出流行原句并非剧中逐字台词。",
-      "date": "2012",
-      "precision": "year",
-      "bilibili_role": "imported"
+      "summary": "2012年10月16日的《华西都市报》转载已记下网友用长短问句和玩笑答案；10月20日报道又转引了把短句用于活动和赞美的微博。新浪10月26日转载的《新京报》采访报道中，张子健把网络短句与剧中相近问话区分开。12月20日“汉语盘点2012”的年度十大网络用语列无逗号写法；12月30日《咬文嚼字》年度十大流行语列带逗号写法。一篇页面标注2020年1月13日的B站《镇魂街》评论，在正文图下使用无逗号写法。",
+      "date": null,
+      "precision": "unknown",
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
-        "轻松征询意见",
-        "解释影视误引"
+        "问同伴怎么看，语气带点旧剧角色的玩笑",
+        "在描述后加一个反问，表达质疑或吐槽"
       ],
       "example": "方案有三种，元芳你怎么看？先说成本，再说效果。",
       "avoid": [
@@ -3952,16 +4044,53 @@
     "evidence_status": "partial",
     "evidence": [
       {
+        "source_id": "early-src-yuanfang-huaxi-2012",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "同期转载可见两种问句的网络用法；不作原剧逐字引用。"
+      },
+      {
+        "source_id": "early-src-yuanfang-dongnan-2012",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "记者转引的两则实际宣传和称赞用法；不等于微博原件。"
+      },
+      {
         "source_id": "early-src-yuanfang-correction",
         "claims": [
           "meaning",
-          "origin",
           "date"
         ],
-        "note": "同期采访纠正网络台词与剧中原话混淆。"
+        "note": "张子健分开网络短句和近似台词，梁冠华解释提问推进推理；10月26日是新浪转载页所标日期。"
+      },
+      {
+        "source_id": "early-src-yuanfang-hypd-xinhua-2012",
+        "claims": [
+          "date"
+        ],
+        "note": "12月20日的汉语盘点发布中，词形和别称分别列在不同类别。"
+      },
+      {
+        "source_id": "early-src-yuanfang-yaowen-2012",
+        "claims": [
+          "date"
+        ],
+        "note": "12月30日杂志发布另一份榜单，独立采用带逗号写法。"
+      },
+      {
+        "source_id": "early-src-yuanfang-bili-zhenhunjie-2020",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "现文的无逗号变体用于动画评论；不是原剧台词或弹幕。"
       }
     ],
-    "notes": "该来源能核流行与纠错；早期B站具体投稿仍未补。"
+    "notes": "2012年对应网络传播。原剧问法以受访者说明为依据，年度榜单分别记入选；最初网络评论、逐集可定位的台词及早期B站用例仍待考。"
   },
   {
     "id": "early-unclear-awesome",
@@ -4922,17 +5051,17 @@
     ],
     "category": "film",
     "era": "2009-2015",
-    "meaning": "某人或角色一出场便让人联想到固定音乐，甚至不播放也仿佛听见。",
+    "meaning": "形容某人或角色一出现，就让人联想到一段标志性的背景音乐（BGM）。既可说作品刻意为角色配乐，也可开玩笑给某人的出场想象一段音乐。",
     "origin": {
-      "summary": "影视、游戏和电竞中的共通说法；2015年B站袁华剪辑已有直接用例，不限于袁华。",
+      "summary": "2015年10月9日，新浪娱乐标题以短式“自带BGM”写尹正，正文把他饰演的袁华与《一剪梅》联系起来；10月14日刊载的《新京报》采访把袁华几段出场的背景音乐和片尾的合唱版本分开介绍。B站av3450230标注12月25日投稿，现简介用完整说法称呼袁华。12月31日，17173作者把完整说法用在周润发身上，又假设给电竞选手配出场音乐。另一条标注2018年7月26日投稿的B站稿件，现标题以完整说法形容《SKAM》的William。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
-        "角色出场音乐",
-        "剪辑反差"
+        "辨认角色的标志性出场音乐",
+        "调侃某人气场鲜明，仿佛有出场配乐"
       ],
       "example": "他一出现，我脑子里就自动响起那段配乐。",
       "avoid": [
@@ -4945,23 +5074,45 @@
     "evidence_status": "partial",
     "evidence": [
       {
+        "source_id": "early-src-bgm-sina-2015",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "同期标题只有短式；正文说明袁华关联的配乐。"
+      },
+      {
+        "source_id": "early-src-bgm-bjnews-2015",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "同期采访分别谈角色出场配乐和片尾合唱，不据此补影片音轨或歌词。"
+      },
+      {
+        "source_id": "early-src-bgm-bili",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "完整说法在稿件的现简介；12月25日是投稿日期。"
+      },
+      {
         "source_id": "early-src-bgm-2015",
         "claims": [
           "meaning",
           "date"
         ],
-        "note": "同期媒体说明。"
+        "note": "完整说法用于周润发；给电竞选手选歌是作者的假设。"
       },
       {
-        "source_id": "early-src-bgm-bili",
+        "source_id": "early-src-bgm-bili-skam-2018",
         "claims": [
-          "platform_usage",
-          "date"
+          "platform_usage"
         ],
-        "note": "2015年B站袁华用例。"
+        "note": "完整说法在另一作品角色剪辑的现标题，不限定所指为袁华。"
       }
     ],
-    "notes": "2015年B站袁华用例仅元数据；不能据此认定首创，也不能把共通称谓限定为袁华。",
+    "notes": "已见袁华、周润发和William等不同所指。B站的投稿日期与标题、简介的文字版本分开；完整说法的首用场合和早期站内文案版本仍待查。",
     "tags": [
       "一剪梅BOY"
     ]
@@ -4974,17 +5125,17 @@
     ],
     "category": "film",
     "era": "2009-2015",
-    "meaning": "借宫廷剧夸张语气表示自己难以做到某事，多为自嘲。",
+    "meaning": "用《甄嬛传》皇后宜修的夸张语气表示自己做不到某事；在配图或仿写中常用来自嘲，也可表达不情愿。",
     "origin": {
-      "summary": "关联《甄嬛传》皇后台词，2013年蔡少芬微博与网络二创促进传播。",
+      "summary": "TVB的播映介绍记载《甄嬛传》2011年首播，把这句台词归给扮演宜修皇后的蔡少芬；《太報》的剧情盘点把相应场面列为第72集。2013年5月4日09:08标注的《扬子晚报》转载已报道网友用该句配图和仿写。同日15:46的新浪娱乐报道另转引蔡少芬当日上午套用该句宣传《金枝欲孽2》的微博。B站既有登记中的2013年5月11日是投稿日期；2019年和2021年两篇专栏的现存正文分别见到短式和完整词形。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
-        "自嘲难以坚持",
-        "影视梗说明"
+        "套用宫廷口吻自嘲很难坚持某事",
+        "用图文反差来表达无奈或不情愿"
       ],
       "example": "一集就关掉去睡觉？臣妾做不到啊。",
       "avoid": [
@@ -4997,24 +5148,59 @@
     "evidence_status": "partial",
     "evidence": [
       {
+        "source_id": "early-src-chenqie-tvb-2024",
+        "claims": [
+          "origin",
+          "date"
+        ],
+        "note": "播映方分别记载剧集首播年份及说这句台词的人物。"
+      },
+      {
+        "source_id": "early-src-chenqie-taisounds-2026",
+        "claims": [
+          "origin"
+        ],
+        "note": "名场面盘点标第72集，不提供独立的单集首播记录。"
+      },
+      {
+        "source_id": "early-src-chenqie-cnr-2013",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "同期报道把仿写和配图作为已经出现的网络用法；09:08属转载页。"
+      },
+      {
         "source_id": "early-src-chenqie",
         "claims": [
           "meaning",
           "date"
         ],
-        "note": "2013年同期传播报道。"
+        "note": "同期新闻记录演员本人套用句式，报道对象为《金枝欲孽2》宣传。"
       },
       {
         "source_id": "early-src-chenqie-bili",
         "claims": [
-          "origin",
-          "platform_usage",
-          "date"
+          "platform_usage"
         ],
-        "note": "2013年B站标题与甄嬛传标签。"
+        "note": "2013年投稿登记与标题词形分开，不据投稿时间确定词句写入时间。"
+      },
+      {
+        "source_id": "early-src-chenqie-bili-scene-2019",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "专栏正文提到短式的表情包并作剧集归因，不据此确定具体图片或名称。"
+      },
+      {
+        "source_id": "early-src-chenqie-bili-yixiu-2021",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "专栏作者正文直接写出完整词形，不替代原剧校订。"
       }
     ],
-    "notes": "不把2013年热传时间误写成电视剧首播年。"
+    "notes": "2011年是全剧首播年，2013年5月的日期指同期报道和投稿，属于不同传播节点。台词所在一集的首播日、最初的表情包原帖及早期B站标题的修订时间仍待查。"
   },
   {
     "id": "early-fire-before",
@@ -5645,12 +5831,12 @@
     ],
     "category": "esports",
     "era": "2009-2015",
-    "meaning": "本该朝目标释放的方向技能却反向出手；特定电竞典故指韦神的韦鲁斯反向技能失误。",
+    "meaning": "字面指把Q键对应的方向技能往相反方向放。常见的电竞典故指韦神在《英雄联盟》用韦鲁斯向反方向放出Q技能“穿刺之箭”，也用于调侃类似的操作。",
     "origin": {
-      "summary": "关联2015年S5小组赛LGD对KT的比赛，此后被玩家泛化为方向判断失误。",
-      "date": "2015",
-      "precision": "year",
-      "bilibili_role": "amplifier"
+      "summary": "2015年10月3日，S5全球总决赛小组赛第三比赛日，LGD对阵KT；10月4日TSM对阵LGD是另一场。17173的10月5日同期报道把韦神的韦鲁斯“反向Q”写在对KT的场次。触乐后来以“反向一箭”回顾这一操作。标注2020年10月13日的B站专栏用“反向Q”作为小标题，也解释了打反方向时“致敬韦神”的调侃。",
+      "date": "2015-10-03",
+      "precision": "exact",
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -5671,24 +5857,37 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "extra-src-reverse-cnmo",
+        "source_id": "extra-src-reverse-worlds-schedule-2015",
         "claims": [
-          "meaning",
-          "origin",
           "date"
         ],
-        "note": "回顾比赛与角色。"
+        "note": "赛事资料区分两个对手、两个比赛日；日期对应典故所指的比赛。"
       },
       {
-        "source_id": "extra-src-reverse-18183",
+        "source_id": "extra-src-reverse-17173-2015",
         "claims": [
           "origin",
-          "date"
+          "meaning"
         ],
-        "note": "另一来源同样指向KT。"
+        "note": "同期报道把该操作明确写在对KT场次。10月5日是报道日期，不是比赛日。"
+      },
+      {
+        "source_id": "extra-src-reverse-chuapp-2019",
+        "claims": [
+          "meaning"
+        ],
+        "note": "回顾解释韦鲁斯Q技能并使用别称“反向一箭”；不据此定位逐帧时间。"
+      },
+      {
+        "source_id": "extra-src-reverse-bili-2020",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "B站专栏的现文是后续站内用例，不是比赛直播或弹幕记录。"
       }
     ],
-    "notes": "部分网络稿写成TSM，与多源一致的KT冲突；未核原录像，暂不写精确日时。B站同期用例待补。"
+    "notes": "2015年10月3日对应比赛，不是梗词首用日。赛事原录像中的画面时点和早期B站投稿或弹幕记录仍待定位。"
   },
   {
     "id": "early-millennium-food-song",
