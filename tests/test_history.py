@@ -1995,3 +1995,87 @@ class SeriousLoseEvidenceTests(unittest.TestCase):
                 record = by_source[source_id]
                 self.assertEqual(record["project_use"], "source-metadata-and-project-authored-claim-support")
                 self.assertFalse(record["bundled_full_work"] or record["relicensed_by_project"])
+
+class SiteTreasureEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+        entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.by_id = {entry["id"]: entry for entry in entries}
+        cls.entry = cls.by_id["early-site-treasure"]
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_press_covers_two_distinct_senses_without_setting_an_award(self):
+        qd_id, whb_id = "early-src-site-treasure-qdaily-2016", "early-src-site-treasure-whb-2017"
+        qd, whb = self.sources[qd_id], self.sources[whb_id]
+        self.assertEqual(qd["url"], "https://www.sohu.com/a/60421111_375361")
+        self.assertEqual(qd["supports"],
+                         "页面标注2016年2月25日的转载正文以“镇站之宝”形容B站没有广告这一特色，所指并非一条视频。")
+        self.assertEqual(qd["limitations"], "日期是这一转载页的标注；此条用例只证明作者这样用词，不用来判断平台广告政策，也不证明措辞首用。")
+        self.assertEqual(whb["url"], "https://dzb.whb.cn/images/2017-02/23/9/90223.pdf#page=1")
+        self.assertEqual(whb["supports"],
+                         "《文汇报》2017年2月23日第9版报道把历史正剧二创称为弹幕网站的“镇站之宝”，举到将历史剧台词改编为说唱的作品。")
+        self.assertEqual(whb["limitations"], "报道描述一类二创的口碑，不是平台发布的获奖名单，也没有给出这一称呼的首用记录。")
+        for source_id in (qd_id, whb_id):
+            self.assertEqual(self.refs[source_id]["claims"], ["meaning", "date"])
+
+    def test_bilibili_prose_and_quoted_comment_have_distinct_scope(self):
+        column_id, quotation_id = "early-src-site-treasure-bili-danmu-2017", "early-src-site-treasure-bili-green-2021"
+        column, quotation = self.sources[column_id], self.sources[quotation_id]
+        self.assertEqual(column["url"], "https://www.bilibili.com/opus/39520287604316374")
+        self.assertEqual(column["supports"],
+                         "标注2017年10月15日的哔哩哔哩专栏cv35230，在第三类“契合视频型”的现文中把几件弹幕作品称为“镇站之宝”，并说它们受到不同程度的破坏。")
+        self.assertEqual(column["limitations"], "采的是专栏中的现存文字，不是视频弹幕原记录、逐字修订日期或平台对弹幕规则的正式说明。")
+        self.assertEqual(quotation["url"], "https://www.bilibili.com/opus/593571081674055268")
+        self.assertEqual(quotation["supports"],
+                         "标注2021年11月16日的B站专栏转引一则称《〖穿越〗绿光》为“镇站之宝”的评论，文章将该评论写为2017年留言。")
+        self.assertEqual(quotation["limitations"], "看到的是2021年页面中的转引，不是2017年原评论、原时间戳或视频本身的弹幕，也不是该视频获授称号的记录。")
+        self.assertEqual(self.refs[column_id]["claims"], ["meaning", "platform_usage"])
+        self.assertEqual(self.refs[quotation_id]["claims"], ["meaning"])
+        self.assertEqual([ref["source_id"] for ref in self.refs.values() if "platform_usage" in ref["claims"]], [column_id])
+
+    def test_acfun_title_and_bilibili_retrospective_are_not_origin_records(self):
+        acfun_id, badapple_id = "early-src-site-treasure-acfun-2020", "early-src-badapple-history"
+        acfun = self.sources[acfun_id]
+        self.assertEqual(acfun["url"], "https://m.acfun.cn/v/?ac=17520309")
+        self.assertEqual(acfun["supports"],
+                         "AcFun稿件ac17520309页面标注2020年8月21日，当前标题用“最后镇站之宝？”为同人视频作问句式推荐。")
+        self.assertEqual(acfun["limitations"], "所采为稿件当前题名和页面日期；页面日期不能确定标题写入时间，题名是作者的问句。")
+        self.assertEqual(self.refs[badapple_id]["note"],
+                         "回顾文章以此称赞《Bad Apple!!》的经典地位；标题中的2009年不是可核的首称日期。")
+        self.assertNotIn("early-src-popular-history", self.refs)
+        self.assertIn(badapple_id, {ref["source_id"] for ref in self.by_id["early-bad-apple"]["evidence"]})
+        for source_id in (acfun_id, badapple_id):
+            self.assertEqual(self.refs[source_id]["claims"], ["meaning"])
+
+    def test_timeline_keeps_first_use_unknown_and_preserves_index_links(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]), (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"].split("。"), [
+            "页面标注2016年2月25日的《好奇心日报》转载稿以“镇站之宝”形容B站没有广告这一特色",
+            "2017年2月23日《文汇报》报道以该称谓讨论历史正剧二创；页面标注10月15日的B站专栏cv35230现文用它称赞经典弹幕作品",
+            "页面标注2020年8月21日的一篇AcFun稿件现标题也用该词作推荐",
+            "2021年B站专栏转引一条称《〖穿越〗绿光》为“镇站之宝”的留言，文章称该留言来自2017年",
+            "",
+        ])
+        self.assertEqual(self.entry["notes"],
+                         "已见的用例涵盖B站经典弹幕作品、网站特色和AcFun稿件。作品的上线时间与称谓出现的时间是两个记录；早期首次用词及具体作品最初获称的时间仍待考。")
+        self.assertEqual((self.entry["aliases"], self.entry["relations"]),
+                         (["镇站神作"], ["early-bad-apple", "early-kuroko"]))
+        row = next(item for item in matrix()["research_queue"] if item["entry_id"] == "early-site-treasure")
+        self.assertEqual((row["entry_id"], row["status"], row["missing_full_claims"], row["date_precision"]),
+                         ("early-site-treasure", "partial", ["origin"], "unknown"))
+
+    def test_new_sources_keep_text_and_media_external(self):
+        registry = json.loads((ROOT / "references" / "rights.json").read_text(encoding="utf-8"))
+        rights = {item["source_id"]: item for item in registry["sources"]}
+        self.assertNotIn("early-src-popular-history", self.sources)
+        self.assertNotIn("early-src-popular-history", rights)
+        self.assertIn("early-src-badapple-history", rights)
+        for source_id in (key for key in self.refs if key.startswith("early-src-site-treasure-")):
+            with self.subTest(source_id=source_id):
+                expected_access = "metadata" if source_id.endswith("acfun-2020") else "full"
+                self.assertEqual(self.sources[source_id]["access_level"], expected_access)
+                row = rights[source_id]
+                self.assertEqual(row["project_use"], "source-metadata-and-project-authored-claim-support")
+                self.assertFalse(row["bundled_full_work"] or row["relicensed_by_project"])
