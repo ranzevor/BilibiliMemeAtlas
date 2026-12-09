@@ -461,15 +461,17 @@
   {
     "id": "mid-i-can",
     "term": "我可以",
-    "aliases": [],
+    "aliases": [
+      "我太可以了"
+    ],
     "category": "community",
     "era": "2016-2020",
-    "meaning": "在欣赏人物、物品或作品时表示喜欢、认可或愿意接受；普通句子中的我可以也可能只是在说明能力。",
+    "meaning": "在欣赏人物、角色、作品或设计时，用“我可以”表示喜欢、认可或愿意接受；“我太可以了”加强这种语气。普通叙述中的“我可以”也可能只是在说明自己有能力。",
     "origin": {
-      "summary": "2019年度B站弹幕名单收录；首创与更早演变未核。",
+      "summary": "Dcard一则影视讨论的现题用“這個我可以”表达对演员的欣赏，所连原回复页标2019年7月23日。2019年12月4日的报道记录“我可以”入选B站年度弹幕；同期两份语言文字榜的正式名单都没有收录此式。B站现存稿件索引也保留在游戏造型、语音活动等语境中用“我太可以了”或“太可了”的写法。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -486,23 +488,64 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "mid-src-annual19",
+        "source_id": "mid-src-ican-moe-dict",
         "claims": [
-          "platform_usage",
+          "meaning"
+        ],
+        "note": "普通句的能力义与资料所解释的评价用法各有来源。"
+      },
+      {
+        "source_id": "mid-src-ican-dcard-2019",
+        "claims": [
+          "meaning",
           "date"
         ],
-        "note": "正文列出词名；具体语义为本库按通行语境编写，榜单不直接详释。"
+        "note": "引用话题作者公开文本的措辞，不附参与者个人资料、照片。"
+      },
+      {
+        "source_id": "mid-src-ican-thepaper-award-2019",
+        "claims": [
+          "meaning"
+        ],
+        "note": "区分同期同名文体的榜单，不把落选写成B站未收录。"
+      },
+      {
+        "source_id": "mid-src-ican-wenhui-award-2019",
+        "claims": [
+          "meaning"
+        ],
+        "note": "被当年报道讨论不等于被周报列入评定名单。"
+      },
+      {
+        "source_id": "mid-src-annual19",
+        "claims": [
+          "date"
+        ],
+        "note": "IT之家同期报道所列年度弹幕热词包括“我可以”；榜首及有明确次数的是AWSL，不是本词。"
       },
       {
         "source_id": "mid-src-2019-danmu-ruye",
         "claims": [
-          "meaning",
+          "meaning"
+        ],
+        "note": "该篇二手解说提供欣赏用法和自拟例子；不采其中艺人首创解释，不看作站方原始弹幕。"
+      },
+      {
+        "source_id": "mid-src-ican-bili-mh-2019",
+        "claims": [
           "platform_usage"
         ],
-        "note": "正文将该句对应为对人或物的喜欢，不采用唯一艺人源头说法。"
+        "note": "早期站方索引的游戏审美语境，不属于表达能力或许可。"
+      },
+      {
+        "source_id": "mid-src-ican-bili-fandom-emphasis",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "区别直接可见的标题用词与具体视频的台词传播。"
       }
     ],
-    "notes": "2019年站内偏好表达有正文解释；首次网络转用与不同社群的传播顺序未核定，不能把它自动解释为现实同意。"
+    "notes": "影视讨论页的第7楼日期属于该回复，短句见于主帖现题。两种语言文字榜、B站年度弹幕名单和站内稿件的现题或现简介分别记录。欣赏式的感叹不同于实际能力或承诺；早期站内全文用例与首用仍待定位。"
   },
   {
     "id": "mid-soul-injection",
@@ -556,12 +599,12 @@
     "aliases": [],
     "category": "community",
     "era": "2016-2020",
-    "meaning": "提示视频进入重点、高潮或真正值得看的段落，也可用反差口吻把前面的内容当作铺垫。",
+    "meaning": "字面上提示正式内容开始；用作弹幕时也可提醒期待的段落将至、烘托气氛，或把一个意外细节开玩笑地当作整段的重点。",
     "origin": {
-      "summary": "2019年度B站弹幕名单收录；首创与更早演变未核。",
+      "summary": "B站一份标示2016年4月16日投稿的乒乓球视频索引在简介中显示用该句提示进入正片，稿件日期与简介文字写入时间分开。2019年12月4日的年度弹幕报道列出该词；12月5日，Lens解释观众借它提示值得看的内容，《娱乐硬糖》的采访报道另记粉丝用它调侃创作者的读音。B站页面标2023年1月17日的音游图集在正文以该句作小标题；同年王章华把电竞弹幕表中的该句当作烘托气氛的例子。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -578,23 +621,50 @@
     "evidence_status": "partial",
     "evidence": [
       {
+        "source_id": "mid-src-main-start-table-tennis-2016",
+        "claims": [
+          "meaning"
+        ],
+        "note": "视频简介用该句提示进入正式内容，标示的是播放位置。"
+      },
+      {
         "source_id": "mid-src-annual19",
         "claims": [
-          "platform_usage",
           "date"
         ],
-        "note": "正文列出词名；具体语义为本库按通行语境编写，榜单不直接详释。"
+        "note": "2019年12月4日的结果报道列出本词，不提供该词单项发送量或首见时间。"
       },
       {
         "source_id": "mid-src-2019-danmu-lens",
         "claims": [
-          "meaning",
-          "platform_usage"
+          "meaning"
         ],
-        "note": "正文解释从铺垫转入重点段落的提示用法。"
+        "note": "正文将该句解释为提示值得看的段落，并写到烘托气氛和制造期待。"
+      },
+      {
+        "source_id": "mid-src-main-start-yuying-2019",
+        "claims": [
+          "meaning"
+        ],
+        "note": "作者收到与读音相关的戏谑反馈是文章所述个案，不是字面上的正式段落开始。"
+      },
+      {
+        "source_id": "mid-src-main-start-bili-gallery-2023",
+        "claims": [
+          "platform_usage",
+          "meaning"
+        ],
+        "note": "B站作者在图集正文的开场说明后用该词引入正篇。"
+      },
+      {
+        "source_id": "mid-src-main-start-wang-register-2023",
+        "claims": [
+          "meaning"
+        ],
+        "note": "电竞比赛样例中，该词的功能是烘托观看气氛，不能以论文刊年代替弹幕发送时间。"
       }
     ],
-    "notes": "2019年弹幕语义有正文解释；普通片头提示与戏谑用法需按语境区分，网络转用的最早记录未核。"
+    "notes": "稿件简介和专栏章节标题是作者提示，榜单记录年度传播，采访与论文分别记录观众戏用和弹幕语境。网络转用的最初时间与对应原始弹幕条目仍待考。"
   },
   {
     "id": "mid-standard-ending",
@@ -1099,12 +1169,12 @@
     "aliases": [],
     "category": "community",
     "era": "2016-2020",
-    "meaning": "带亲昵或调侃语气形容人物憨直、蠢萌的表现，不是对真实家庭身份或智力的判定。",
+    "meaning": "借“地主家的傻儿子”调侃人物憨直、逗趣或看起来有些笨拙，也可以带亲昵语气。它在这些场合是比喻或昵称，实际指向由具体语境决定。",
     "origin": {
-      "summary": "2017 B站年度热词有此项；起源未核。",
+      "summary": "凤凰网2016年8月28日所载《京华时报》采访记录了球迷用它称呼马龙、运动员回应这一昵称；9月29日《新文化报》转载稿出现称呼国乒队员的复数式，12月21日新浪娱乐另用它形容节目造型。2017年12月20日公布的B站年度热词已有此项，游研社随后回顾称其排第三。2019年B站游戏评论的现文也用它调侃虚构角色。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -1123,23 +1193,60 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "mid-src-annual17",
+        "source_id": "mid-src-landlord-ifeng-sport-2016",
         "claims": [
-          "platform_usage",
+          "meaning",
           "date"
         ],
-        "note": "榜单列名，未给唯一来源。"
+        "note": "受访者回应的是已在球迷使用的一个昵称。"
+      },
+      {
+        "source_id": "mid-src-landlord-sohu-sport-2016",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "复数写法说明语境不只指一个人。"
+      },
+      {
+        "source_id": "mid-src-landlord-sina-show-2016",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "娱闻文字把公开节目形象与游戏、国乒称呼区分开。"
+      },
+      {
+        "source_id": "mid-src-landlord-bili-game-meta",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "分集现名和整体稿件日各属于不同元数据层。"
+      },
+      {
+        "source_id": "mid-src-annual17",
+        "claims": [
+          "date"
+        ],
+        "note": "2017年12月20日所载结果将本词列为紧随年度弹幕“囍”的热词之一，给出次数的是“囍”。"
       },
       {
         "source_id": "mid-src-2017-danmu-yys",
         "claims": [
+          "meaning"
+        ],
+        "note": "2018年1月2日新浪所载游研社回顾称本词第三，解释为蠢萌表现，而非判定现实身份或智力。"
+      },
+      {
+        "source_id": "mid-src-landlord-bili-game-text-2019",
+        "claims": [
           "meaning",
           "platform_usage"
         ],
-        "note": "正文明确该称呼在榜单语境中侧重蠢萌，而不是字面傻。"
+        "note": "站内当代作者直接用词，与现实球迷用法和公布结果分别保留。"
       }
     ],
-    "notes": "2017年B站用法有正文说明；不将某个角色剪辑认定为唯一源头，首次命名记录仍缺。"
+    "notes": "2016年报道记录球迷称呼和节目造型等用例。现实球迷称呼与虚构角色的调侃各有语境，年度名次不确定任何一处为短语首用。"
   },
   {
     "id": "mid-true-fragrance",
@@ -1325,16 +1432,17 @@
     "term": "人类的本质是复读机",
     "aliases": [
       "复读机",
-      "复读"
+      "复读",
+      "人类的本质就是复读机"
     ],
     "category": "community",
     "era": "2016-2020",
-    "meaning": "调侃人们会重复别人的句子、接龙或机械跟风。",
+    "meaning": "把重复别人发言、跟着接龙或照搬某种做法的人比作复读机。它既可以是顺着大家一起玩的自嘲，也可以讽刺没有独立判断的跟风。",
     "origin": {
-      "summary": "2019前后的社区讨论把复读机、鸽子、真香并列为人类本质梗。",
+      "summary": "2018年10月22日东北大学团委刊文已经写出“人类的本质是复读机”和“就是复读机”，用QQ群聊排队跟说举例；10月25日另一篇文章将此说法联系《信任的进化》。该游戏2017年7月标署的英文版文本可核Copycat角色，却没有提供中文整句的首发。标2018年11月的B站稿件现索引也显示完整词形；2019年文章将它与鸽子、真香等并列讨论。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -1355,15 +1463,59 @@
     "evidence_status": "partial",
     "evidence": [
       {
+        "source_id": "mid-src-copy-ncase-2017",
+        "claims": [
+          "meaning"
+        ],
+        "note": "英文原作支持可核的类比对象，不是中文词形的原始发送记录。"
+      },
+      {
+        "source_id": "mid-src-copy-neu-2018",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "精确刊日属于该篇正文，两种完整句式均可复核。"
+      },
+      {
+        "source_id": "mid-src-copy-dianshu-2018",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "游戏归因与群聊归因分别据原各文；各自明确刊日不意味着有一条定论。"
+      },
+      {
+        "source_id": "mid-src-copy-bili-title-2018",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "现行索引保留完整词形，不采视频原声或用户发送记录。"
+      },
+      {
+        "source_id": "mid-src-copy-huxiu-2019",
+        "claims": [
+          "meaning"
+        ],
+        "note": "多词并列已见于2019年同期媒体，不用其说法替代其他词的起源。"
+      },
+      {
+        "source_id": "mid-src-copy-languageweekly-2019",
+        "claims": [
+          "meaning"
+        ],
+        "note": "话题文章的引述与是否列入年榜分别判断。"
+      },
+      {
         "source_id": "mid-src-acg19",
         "claims": [
           "meaning",
           "platform_usage"
         ],
-        "note": "2020年1月专栏有复读机与鸽子段落。"
+        "note": "标2020年1月10日站内作者正文有“复读机和鸽子”段，解释复述接龙；不采文中没有原帖支持的游戏首创归因。"
       }
     ],
-    "notes": "文中游戏起源归因未补原始材料，不认定唯一源头。"
+    "notes": "2018年有带文章日期的两种完整汉语写法。游戏角色、群聊接龙和流行语首用是不同命题；B站索引的稿件日期不代表现题的写入时间。"
   },
   {
     "id": "mid-human-pigeon",
@@ -1375,12 +1527,12 @@
     ],
     "category": "community",
     "era": "2016-2020",
-    "meaning": "表示爽约、推迟计划或没有按约更新，也常为自嘲。",
+    "meaning": "“鸽了”说自己或别人没按约赴约、交付或更新，既可能是暂时推迟，也可能是作罢。“鸽子精”是对经常爽约者的调侃，“咕咕咕”在延期语境里借鸽子叫声自嘲。",
     "origin": {
-      "summary": "放鸽子的既有说法进入站内更新和约定语境；2020初社区盘点记录其流行。",
+      "summary": "辞书把“放鸽子”的爽约义与真的放飞鸽子分开。标2018年6月、11月的B站专栏现文都用“鸽了”谈自己的更新延期。2019年1月文章将“鸽子精”与复读机、真香怪等并列，5月校园账号文章直接引“人类的本质是鸽子”；同年9月B站手机硬件专栏用“咕咕咕”调侃更新间隔。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -1401,15 +1553,62 @@
     "evidence_status": "partial",
     "evidence": [
       {
+        "source_id": "mid-src-pigeon-moe-dict",
+        "claims": [
+          "meaning"
+        ],
+        "note": "爽约义是基于辞书的词义比较，不是完整网络构词过程。"
+      },
+      {
+        "source_id": "mid-src-pigeon-bili-dnf-2018",
+        "claims": [
+          "meaning",
+          "date",
+          "platform_usage"
+        ],
+        "note": "页面日期归本项公开材料；现文明确是作者自己未按节奏更新。"
+      },
+      {
+        "source_id": "mid-src-pigeon-bili-codol-2018",
+        "claims": [
+          "meaning",
+          "date",
+          "platform_usage"
+        ],
+        "note": "新篇已刊，作者用这个词指延期而不是作品永久取消。"
+      },
+      {
+        "source_id": "mid-src-pigeon-foreign-school-2019",
+        "claims": [
+          "meaning"
+        ],
+        "note": "同文既解释反复爽约者的称呼，也用‘鸽掉了’开篇打趣。"
+      },
+      {
+        "source_id": "mid-src-pigeon-nchu-2019",
+        "claims": [
+          "meaning"
+        ],
+        "note": "原文以长句为底来解释延伸用法，相关词形与“鸽了”的短式分开。"
+      },
+      {
+        "source_id": "mid-src-pigeon-bili-soc-2019",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "直接见拟声变体与发布间隔一道出现。"
+      },
+      {
         "source_id": "mid-src-acg19",
         "claims": [
           "meaning",
           "platform_usage"
         ],
-        "note": "专栏明确鸽子指爽约。"
+        "note": "标2020年1月10日的作者专栏把鸽子解释为爽约，所说辩论为网络笑话，不能定位现实辩论和首次使用。"
       }
     ],
-    "notes": "最早网络用法未核。"
+    "notes": "B站标于2018年的专栏现文提供更新延期用例。既有爽约义、更新说明、比喻性长句和拟声写法分别记录；网络短式的首创仍待定位。"
   },
   {
     "id": "mid-sour",
@@ -2818,16 +3017,18 @@
     "id": "mid-no-way",
     "term": "不会吧，不会吧",
     "aliases": [
-      "不会真有人"
+      "不会真有人",
+      "不会真的有人",
+      "不会吧不会吧"
     ],
     "category": "community",
     "era": "2016-2020",
-    "meaning": "连续反问以制造夸张难以置信感，常带阴阳怪气或反讽。",
+    "meaning": "连说“不会吧”，常接或回接“不会真有人……吧”，把惊讶说得夸张；可拿自己或场面开玩笑，也可用反问讥讽别人的做法。",
     "origin": {
-      "summary": "2020游戏直播与网络语报道记录这一句式的流行。",
+      "summary": "2020年7月10日标日的TapTap《冒险与挖矿》进度帖现正文以三连问打趣预约情况；7月25日新浪转载的跳海大院文章讨论双连式、自嘲和挖苦。B站8月9日标日的绘画稿现简介以双连式调侃有人看简介。11月3日新浪刊载的《半月谈》用整组反问作标题；12月17173把这一句式联系到游戏直播，《语言文字周报》把它作为相近反问举例而非入选流行语。B站2022年12月一篇卡牌游戏专栏现正文也有先问“不会真的有人”、再连说“不会吧”的倒序写法。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -2848,23 +3049,58 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "mid-src-game20",
+        "source_id": "mid-src-no-way-taptap-progress-2020",
         "claims": [
           "meaning",
-          "origin",
           "date"
         ],
-        "note": "不会吧段落。"
+        "note": "游戏团队的公开进度帖现正文在游戏预约处使用三连问。"
+      },
+      {
+        "source_id": "mid-src-no-way-tiaohai-2020",
+        "claims": [
+          "meaning"
+        ],
+        "note": "转载页标日和评论者举例与直播原录分开。"
+      },
+      {
+        "source_id": "mid-src-no-way-bili-drawing-2020",
+        "claims": [
+          "meaning"
+        ],
+        "note": "作者简介的玩笑指向读简介这件事。"
+      },
+      {
+        "source_id": "mid-src-no-way-banyuetan-2020",
+        "claims": [
+          "meaning"
+        ],
+        "note": "报道关注反讽语境，不是具体主播原言。"
+      },
+      {
+        "source_id": "mid-src-game20",
+        "claims": [
+          "meaning"
+        ],
+        "note": "17173的2020年游戏流行语专题列出连问，并归为一位游戏主播的常用句式；未列录播原件或首次使用时间。"
       },
       {
         "source_id": "mid-src-words20",
         "claims": [
           "meaning"
         ],
-        "note": "反问式阴阳怪气用法。"
+        "note": "2020年12月16日评选报道在入选词“你品，你细品”条目下用“不会吧，不会吧，不会真的有人××？”举相近句式，十项正式名单没有本词。"
+      },
+      {
+        "source_id": "mid-src-no-way-bili-cards-2022",
+        "claims": [
+          "platform_usage",
+          "meaning"
+        ],
+        "note": "站内现正文是先加具体反问、再双连的倒序例。"
       }
     ],
-    "notes": "首创与B站最早实例未核。"
+    "notes": "双连、三连与只保留后半问句的写法均有文字用例，反讽与自嘲依语境区分。两篇媒体对直播口头语的转述缺少可以核对的首发直播时间和原录。"
   },
   {
     "id": "mid-cabinet",
@@ -3885,12 +4121,12 @@
     ],
     "category": "community",
     "era": "2016-2020",
-    "meaning": "学到意外、偏门或似乎没用的信息时，用表情或句子表示知识面被扩展。",
+    "meaning": "发现意外、冷门或看似没什么用的信息时，用这句话打趣自己又多懂了一点；它也可作介绍冷知识的标题，并不特指某张配图。",
     "origin": {
-      "summary": "2020年MUR猫配文在B站传播；图像上游谱系与中文配文是两个问题。",
-      "date": "2020",
-      "precision": "year",
-      "bilibili_role": "amplifier"
+      "summary": "既有索引把一份含“又双叒叕”变体的猫表情视频标为2020年2月19日投稿。3月15日标日的B站图集现题和作者正文开头均有本词，记录了配图语境。4月16日DT财经在B站学习内容报道中直接使用这句话，同日消费最前线另记知乎测试的B乎把它用作栏目名；9月22日刊载的访谈中，徐默凡把它列作自己对当年上半年印象深的流行语。B站2024年12月3日标为编辑的一篇同人称呼介绍，现正文以“奇怪的知识又增加了”收束。",
+      "date": null,
+      "precision": "unknown",
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -3910,23 +4146,61 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "mid-src-knowledge",
-        "claims": [
-          "meaning",
-          "platform_usage"
-        ],
-        "note": "专栏摘要释义。"
-      },
-      {
         "source_id": "mid-src-knowledge-bili",
         "claims": [
-          "date",
-          "platform_usage"
+          "meaning"
         ],
-        "note": "2020-02-19标题锚点。"
+        "note": "既有题名索引同时标出猫表情和“又双叒叕”变体；投稿日不等于题名文字写入时间。"
+      },
+      {
+        "source_id": "mid-src-odd-knowledge-bili-caption-2020",
+        "claims": [
+          "date",
+          "platform_usage",
+          "meaning"
+        ],
+        "note": "可直读作者现正文开头的完整词形，证实一处猫表情配文语境。"
+      },
+      {
+        "source_id": "mid-src-knowledge",
+        "claims": [
+          "meaning"
+        ],
+        "note": "专栏检索摘要描述配文和鬼畜使用；未取得支持图像谱系或词语首见的原件。"
+      },
+      {
+        "source_id": "mid-src-odd-knowledge-dt-2020",
+        "claims": [
+          "date",
+          "meaning"
+        ],
+        "note": "媒体把原句用在讨论知识视频的语境中。"
+      },
+      {
+        "source_id": "mid-src-odd-knowledge-bhu-2020",
+        "claims": [
+          "date",
+          "meaning"
+        ],
+        "note": "引作外部平台试验栏目名称的媒体报道。"
+      },
+      {
+        "source_id": "mid-src-odd-knowledge-ecnu-2020",
+        "claims": [
+          "date"
+        ],
+        "note": "访谈中的个人年度观察，不是公布榜单或书目收录依据。"
+      },
+      {
+        "source_id": "mid-src-odd-knowledge-bili-fandom-2024",
+        "claims": [
+          "platform_usage",
+          "meaning"
+        ],
+        "note": "当作了解偏门知识后的感叹，使用带“又”的句式。"
       }
     ],
-    "notes": "未核完整图像来源链；仅收文字释义，不分发原表情图。",
+    "notes": "2020年材料分别记录图集配文、科普写法及栏目名，较晚的站内专栏用作收束。中文配文首用、最早的图文搭配和上游图像来历是不同问题。",
     "tags": [
       "MUR猫"
     ]
@@ -4495,12 +4769,12 @@
     ],
     "category": "community",
     "era": "2016-2020",
-    "meaning": "用反问推荐更划算或更喜欢的选项，语气可能亲切也可能强硬。",
+    "meaning": "用“某个选择＋它不香吗”或“某个选择＋不香吗”的反问，突出自己更看好的做法；可用来推荐、比较或自嘲，语气强时也会让人觉得在替对方做决定。",
     "origin": {
-      "summary": "由真香相关表达衍生，2019前后社区专栏已有解释。",
+      "summary": "B站标示2019年9月14日投稿的成语课程里，现有第二分集标题借该句推荐记忆方法；12月1日标日的TapTap攻略现正文用它比较两种游戏内选择。2020年6月，公路商店列举自嘲和强势推荐等用法，并举短视频口语例；同年12月《语言文字周报》把它作为相近反问举例，不是该榜单的入选条目。B站2021年3月标日的球鞋测评正文用它推荐替代选择；2023年王婷婷、曾立英的论文前言把这一句式与“真香”联系起来。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -4520,22 +4794,51 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "mid-src-acg19",
+        "source_id": "mid-src-nice-smell-bili-idioms-2019",
         "claims": [
-          "meaning",
-          "platform_usage"
+          "meaning"
         ],
-        "note": "真香段落解释该变体。"
+        "note": "分集题名用该反问介绍一个值得选的记忆方法。"
+      },
+      {
+        "source_id": "mid-src-nice-smell-taptap-guide-2019",
+        "claims": [
+          "date",
+          "meaning"
+        ],
+        "note": "论坛攻略正文使用完整句式，页面日期记该贴。"
+      },
+      {
+        "source_id": "mid-src-nice-smell-roadstore-2020",
+        "claims": [
+          "meaning"
+        ],
+        "note": "两种语气及短视频传播例是评论作者的归纳与转述。"
       },
       {
         "source_id": "mid-src-words20",
         "claims": [
           "meaning"
         ],
-        "note": "反问语气的使用说明。"
+        "note": "2020年12月16日评选报道在入选词“你品，你细品”的释义后列出“××它不香吗？”作为相近反问；它并不在这份十项名单中。"
+      },
+      {
+        "source_id": "mid-src-nice-smell-bili-shoes-2021",
+        "claims": [
+          "platform_usage",
+          "meaning"
+        ],
+        "note": "完整词形在站内作者文章的价格比较段落可见。"
+      },
+      {
+        "source_id": "mid-src-nice-smell-clsw-2023",
+        "claims": [
+          "meaning"
+        ],
+        "note": "释源是论文作者的理解，不是由已定位原帖串起的传播链。"
       }
     ],
-    "notes": "与真香的态度反转义不同，单独存为句式。"
+    "notes": "这句强调一项选择的吸引力，“真香”常写先拒绝、后转为认同，两者分列。短视频口语例和论文前言提供两种传播解释，早期句式仍以可核文字用例为据。"
   },
   {
     "id": "mid-has-flavour",
