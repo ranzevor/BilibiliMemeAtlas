@@ -123,8 +123,8 @@ class HistoricalEvidenceTests(unittest.TestCase):
 
     def test_song_and_pv_keep_separate_dates(self):
         entry = self.by_id['early-millennium-food-song']
-        self.assertEqual(entry['origin']['date'], '2012-06-29')
-        self.assertIn('2012-07-13', entry['origin']['summary'])
+        self.assertIsNone(entry['origin']['date'])
+        self.assertIn('2012年6月29日、7月13日分别投稿', entry['origin']['summary'])
         self.assertNotEqual(entry['id'], self.by_id['early-food-princess']['id'])
         self.assertEqual(self.sources['early-src-luotianyi-character']['access_level'], 'full')
         self.assertIn('未列原曲和PV的具体投稿日期',
@@ -136,7 +136,7 @@ class HistoricalEvidenceTests(unittest.TestCase):
         self.assertIn('3月3日', self.sources['early-src-platinum-official']['supports'])
         self.assertIn('2012年7月25日', self.sources['early-src-platinum-disc']['supports'])
         self.assertEqual(self.by_id['early-love-circulation']['origin']['date'], None)
-        self.assertEqual(self.by_id['early-platinum-disco']['origin']['date'], '2012')
+        self.assertIsNone(self.by_id['early-platinum-disco']['origin']['date'])
 
     def test_upgraded_meanings_are_available_to_default_search(self):
         from atlas import search
@@ -3809,14 +3809,15 @@ class KurokoSoundMadEvidenceTests(unittest.TestCase):
         self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
                          ("early-kuroko", "partial", ["platform_usage"], "exact"))
 
-    def test_shared_retrospective_stays_in_use_for_its_other_entry(self):
+    def test_used_kuroko_sources_keep_their_claims_and_link_only_rights(self):
         sid = "early-src-bili-17"
         self.assertNotIn(sid, self.refs)
-        self.assertEqual({e["id"] for e in self.entries if any(r["source_id"] == sid for r in e["evidence"])},
-                         {"early-bad-apple"})
+        self.assertFalse(any(r["source_id"] == sid for e in self.entries for r in e["evidence"]))
+        self.assertNotIn(sid, self.sources)
         self.assertEqual(self.refs["early-src-kuroko-materials"]["claims"], ["meaning"])
         rights = json.loads((ROOT/"references"/"rights.json").read_text(encoding="utf-8"))["sources"]
-        for source_id in ({sid} | set(self.refs)):
+        self.assertNotIn(sid, {r["source_id"] for r in rights})
+        for source_id in self.refs:
             with self.subTest(source_id=source_id):
                 registered = [r for r in rights if r["source_id"] == source_id]
                 self.assertEqual(len(registered), 1)
@@ -4264,3 +4265,655 @@ class AmotEvidenceTests(unittest.TestCase):
                 self.assertFalse(matches[0]["relicensed_by_project"])
                 self.assertFalse(matches[0]["bundled_full_work"])
         self.assertEqual(self.entry["sensitivity"], ["宗教语境", "真人素材再归因", "群体污名化"])
+
+class BadAppleEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(item for item in cls.entries if item["id"] == "early-bad-apple")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_source_scope_distinguishes_the_music_pv_repost_and_technical_versions(self):
+        rows = (
+            ("early-src-badapple-zun-soundtrack", "https://www6.big.or.jp/~zun/html/mcdtop.html", "metadata",
+             "上海アリス幻樂団把该盘标为《東方幻想郷 ～ Lotus Land Story》原声，在第7轨列“Bad Apple!!”，并给出ZUN的作曲／编曲署名。",
+             "这是游戏原声的曲目登记，不是游戏原版发行时间、有人声的改编或黑白PV。", ["origin"]),
+            ("early-src-badapple-alst-label", "https://alst.net/arcd0061/", "metadata",
+             "Alstroemeria Records的ARCD0061曲目表把“Bad Apple!! feat.nomico”对应到《東方幻想郷》原曲，并注明收录自ARCD0018《Lovelight》。",
+             "该页是后发选集的官方曲目回溯；其发行时间不是《Lovelight》首发或PV投稿日。", ["origin"]),
+            ("early-src-badapple-lovelight-catalog", "https://gensokyoradio.net/music/album/10103/", "metadata",
+             "Gensokyo Radio的专辑目录把《Lovelight》发行标为2007年5月20日，并列该曲的编曲Masayoshi Minoshima、演唱nomico、作词Haruka。",
+             "这是唱片目录资料，不把日期或人员署名归给游戏原曲、分镜或PV。", ["origin"]),
+            ("early-src-badapple-deim-2010", "https://db-event.jpn.org/deim2010/proceedings/files/C3-5.pdf#page=5", "full",
+             "DEIM 2010研究表3分列分镜征集稿nm3601701（2008年6月8日）与影绘PV sm8628149（2009年10月27日）的题名和投稿日期。",
+             "表中日期属于两条Niconico投稿；论文的实验排名不是B站排名或首创证明，不据此认定原PV每个角色的制作分工。", ["origin"]),
+            ("early-src-badapple-bili-2009", "https://www.bilibili.com/list/ml3207206343?bvid=BV1xx411c79H&oid=706", "metadata",
+             "B站av706（BV1xx411c79H）的既有索引题名指影绘PV，所标投稿日为2009年10月31日；索引所见简介引用sm8628149，另记2011年9月25日追记。",
+             "只登记既有索引题名、投稿日期和所见简介；原始题名、简介的写入日期及中国最早上传各为独立问题。", ["platform_usage"]),
+            ("early-src-badapple-bili-essay-2019", "https://www.bilibili.com/opus/314819427761127264", "full",
+             "标于2019年10月27日的B站作者正文直接使用“Bad Apple!! PV”，区分《Lovelight》的nomico演唱版、Mμ的早期分镜和后来署あにら投稿的影绘PV，并写出日本稿号和av706。",
+             "这是B站专栏作者的回顾正文；不采其中榜单、完整歌词、独家首创或所有二创授权的推论。", ["meaning","platform_usage"]),
+            ("early-src-badapple-simpleavr-2010", "https://simpleavr.github.io/old_projects/bad_apple/", "full",
+             "simpleavr项目页把2010年11月标为初次撰写，以自制装置重现该网络影片的画面和声音。",
+             "页面日期属于该项目写作记录，不是这一技术用法的头一例；装置方案和上下游音像许可分别看待。", ["meaning"]),
+            ("early-src-badapple-teletext-2017", "https://bitshifters.github.io/posts/prods/bs-badapple.html", "full",
+             "Bitshifters在项目页记录2017年发布面向BBC Micro Model B的Teletext版，介绍字符图形重现和另作的芯片音乐。",
+             "这是具体机型的再实现，既不是通用设备能力证明，也不把再制音乐视为nomico原曲音轨。", ["meaning"]),
+            ("early-src-badapple-alst-reissue-2026", "https://alst.net/acvs0018-lovelight-acvs/", "metadata",
+             "厂牌把ACVS0018《Lovelight ACVS.》标于2026年10月4日秋季例大祭，第2轨列nomico演唱版及《东方幻想乡》原曲，第11轨列伴奏版；专辑总署名分列词、演唱和编曲。",
+             "曲目和总署名对应2026年版本；不据页面日期推定2007年原盘发行、旧版各轨编曲分工或影绘投稿日期。", ["origin"]),
+        )
+        legacy = "early-src-badapple-history"
+        self.assertEqual(set(self.refs), {r[0] for r in rows} | {legacy})
+        self.assertEqual(self.refs[legacy]["claims"], ["meaning"])
+        self.assertEqual(self.sources[legacy]["access_level"], "snippet")
+        for sid, url, access, supports, limits, claims in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, access))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual(self.refs[sid]["claims"], claims)
+
+    def test_historical_time_nodes_do_not_assert_a_single_first_use(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "imported"))
+        self.assertEqual(origin["summary"].split("。"), [
+            "上海爱丽丝幻乐团的官方原声曲目列有ZUN的游戏配乐“Bad Apple!!”",
+            "Alstroemeria Records把nomico演唱的同名改编列为出自《Lovelight》，唱片目录标注原盘于2007年5月20日发行，厂牌另有2026年版",
+            "DEIM 2010论文将2008年6月8日的分镜征集稿与2009年10月27日的日方影绘PV分别列出",
+            "B站av706既有索引标2009年10月31日，索引所见简介引用同一日方稿号；2019年发表于B站的影绘PV十周年专栏也区分了歌曲版本、分镜稿和影绘",
+            "技术演示另有2010年作者记录的自制播放装置，以及2017年Bitshifters面向BBC Micro的字符图形版本",
+            "",
+        ])
+        self.assertEqual(self.entry["meaning"], "既可指东方Project旧作《东方幻想乡》的原曲，也常指nomico演唱的同人改编和以它配乐的黑白影绘PV。后来还有用旧电脑、字符图形或专门硬件重新呈现剪影的技术演示。")
+        self.assertEqual(self.entry["notes"], "游戏原曲、唱片、分镜、影绘、转载和技术再现各有独立的作品与日期。B站索引所见简介另有追记，带日本稿号不能证明它是中国最早的上传；可复核的技术演示只对应登记的具体装置和作品。")
+        self.assertEqual(self.entry["aliases"], ["Bad Apple", "黑白苹果", "烂苹果"])
+        self.assertEqual(self.entry["relations"], ["early-site-treasure"])
+        result = matrix()
+        self.assertFalse(any("early-bad-apple" in c["date_supported_entry_ids"] for c in result["cells"]))
+        queue = next(item for item in result["research_queue"] if item["entry_id"] == "early-bad-apple")
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("early-bad-apple", "partial", [], "unknown"))
+
+    def test_link_only_rights_and_another_terms_shared_registry(self):
+        rights = json.loads((ROOT/"references"/"rights.json").read_text(encoding="utf-8"))["sources"]
+        old = "early-src-bili-17"
+        users = {e["id"] for e in self.entries if any(r["source_id"] == old for r in e["evidence"])}
+        self.assertTrue(users <= {"early-kuroko"})
+        self.assertEqual(old in self.sources, bool(users))
+        self.assertEqual(any(r["source_id"] == old for r in rights), bool(users))
+        for sid in set(self.refs) | ({old} if users else set()):
+            with self.subTest(source_id=sid):
+                matches = [r for r in rights if r["source_id"] == sid]
+                self.assertEqual(len(matches), 1)
+                self.assertFalse(matches[0]["relicensed_by_project"])
+                self.assertFalse(matches[0]["bundled_full_work"])
+
+class CirnoClassroomEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(item for item in cls.entries if item["id"] == "early-cirno-classroom")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_track_roles_dance_credits_and_search_listing_are_source_bounded(self):
+        rows = (
+            ("early-src-cirno-catalog", "https://danmaku.jp/archive/music/m017/", "metadata",
+             "《東方ダンマクカグラ》官方曲目页分别列IOSYS、编曲ARM、作词夕野ヨシミ、演唱miko，以及ZUN原曲《おてんば恋娘》。",
+             "这是收录游戏提供的曲目及分工信息，不是原作、MV或舞蹈的发行记录。", ["origin"]),
+            ("early-src-cirno-description-2025", "https://deo-piano.com/score/page/963", "full",
+             "2025年3月5日标注公开的钢琴谱商品说明，概括琪露诺在教室出算术题、解说时显出笨拙的反差。",
+             "只使用文本介绍，不收录歌词、乐谱、配乐或舞蹈动作；商品公开日期属于这份谱例。", ["meaning"]),
+            ("early-src-cirno-dance-archive-2008", "https://www.nicolog.jp/watch/sm5193002", "metadata",
+             "ニコログ列sm5193002为2008年11月9日投稿，署恐怖。与kuu.；稿件简介存本说两人共同构思该舞的编排。",
+             "日期属于舞蹈投稿；简介有后加内容，联合编舞表述不能用来确定首次编排日、所有版本归属或IOSYS原MV分工。", ["origin","meaning"]),
+            ("early-src-cirno-hokudai-2014", "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/57352/1/Kyungjae_Jang.pdf", "full",
+             "北海道大学2014年收录的張慶在博士论文印刷页码第107页讨论北海道同好在2009年1月组织的集体舞；脚注117另记现场影像于1月19日上传Niconico。",
+             "论文把聚会精确日写作推定，1月19日是录像上传时间，不直接当作现场活动日、舞步创作日期或中国首传日期。", ["meaning","origin"]),
+            ("early-src-cirno-bili-2015-index", "https://www.bilibili.com/video/BV1ds411U7tq/", "metadata",
+             "站方公开索引为BV1ds411U7tq列2015年6月30日及题名《〖东方PV〗琪露诺的完美算数教室〖IOSYS〗》。",
+             "只采公开索引所见的稿件日期和题名，不据此认定同日写入题名、核对画面或断定站内最早上传。", ["platform_usage"]),
+            ("early-src-cirno-bili-essay-2024", "https://www.bilibili.com/opus/995486244312973315", "full",
+             "B站专栏现正文将歌曲写作“琪露诺的完美算术教室”，把对应的翻跳称为“⑨舞”；页面标2024年11月3日编辑。",
+             "这里是作者现有文字用法及后见回顾，不据此判定早期稿件首日、首次跳舞或上传频率。", ["platform_usage","meaning"]),
+            ("early-src-iosys-partycastle-2009", "https://www.4gamer.net/games/097/G009768/20091127025/", "full",
+             "4Gamer于2009年11月27日刊载Square Enix公告，列《琪露诺的完美算术教室》和《魔理沙偷走了重要的东西》为IOSYS提供的东方改编曲，计划在《Party Castle》活动播放。",
+             "公告给出12月2日至16日的活动安排；未记录实际播放、曲目首发或普遍转载权利。", ["meaning"]),
+        )
+        self.assertEqual(set(self.refs), {r[0] for r in rows} | {"early-src-iosys", "early-src-cirno-cover"})
+        for sid, url, access, supports, limits, claims in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, access))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual(self.refs[sid]["claims"], claims)
+
+    def test_mv_date_does_not_become_the_date_of_choreography_or_bilibili(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         ("2008-10-25", "exact", "uncertain"))
+        self.assertEqual(origin["summary"], "IOSYS作品史记2008年10月25日公开MV，曲目页另列ZUN原曲及IOSYS改编的各项分工。2008年11月9日所标的Niconico舞蹈稿，保存的简介列恐怖。与kuu.共同编排。北海道大学论文记载2009年1月有北海道同好集体翻跳，并把录像上传日另记为1月19日。Square Enix的2009年活动公告将曲目列入游戏内拟用音乐。B站公开索引见2015年6月30日的“算数”题名稿件，标2024年11月3日编辑的B站专栏现正文也使用“⑨舞”。2019年IOSYS另有翻唱和混音专辑。")
+        self.assertEqual(self.entry["meaning"], "IOSYS将ZUN的《おてんば恋娘》改编成的东方同人曲，用琪露诺在出题与解说算术时显出的笨拙制造角色反差；中文圈也将用这首歌翻跳的舞蹈称为“⑨舞”。")
+        self.assertEqual(self.entry["notes"], "2008年10月25日仅对应官方MV公开。联合编排的署名针对登记的舞蹈版，北海道活动日与录像上传日分开。站内当前文字与旧稿件存目已可定位，B站首传时间、旧稿题名写入时刻和各地版本的编排分别待考。")
+        self.assertEqual(self.entry["aliases"], ["琪露诺的完美算数教室", "⑨舞"])
+        self.assertEqual(self.entry["relations"], ["early-cirno-nine"])
+        self.assertEqual({s for s,r in self.refs.items() if "date" in r["claims"]}, {"early-src-iosys"})
+        self.assertEqual(self.refs["early-src-cirno-cover"]["claims"], ["meaning"])
+        result = matrix()
+        self.assertFalse(any("early-cirno-classroom" in c["date_supported_entry_ids"] for c in result["cells"]))
+        queue = next(item for item in result["research_queue"] if item["entry_id"] == "early-cirno-classroom")
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("early-cirno-classroom", "partial", [], "exact"))
+
+    def test_link_only_rights_and_sharing_keep_other_music_sources_intact(self):
+        rights = json.loads((ROOT/"references"/"rights.json").read_text(encoding="utf-8"))["sources"]
+        old = "early-src-cirno-song-meaning"
+        self.assertNotIn(old, self.sources)
+        self.assertFalse(any(r["source_id"] == old for r in rights))
+        source_users = {e["id"] for e in self.entries
+                        if any(r["source_id"] == "early-src-iosys" for r in e["evidence"])}
+        self.assertTrue({"early-cirno-classroom", "early-marisa-stole"} <= source_users)
+        for sid in self.refs:
+            with self.subTest(source_id=sid):
+                matches = [r for r in rights if r["source_id"] == sid]
+                self.assertEqual(len(matches), 1)
+                self.assertFalse(matches[0]["relicensed_by_project"])
+                self.assertFalse(matches[0]["bundled_full_work"])
+
+class FoodPrincessEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(item for item in cls.entries if item["id"] == "early-food-princess")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_original_forum_exact_use_and_later_bilibili_variant(self):
+        rows = (
+            ("early-src-foodsong-forum-2012", "https://www.ourdmworld.com/forum.php?mod=viewthread&tid=7932", "full",
+             "《千年食谱颂 - 洛天依》讨论串的一条回帖标2012年7月13日23时11分48秒，回帖正文使用“世界第一的吃货殿下”。",
+             "这是独立论坛交流时间，不能代替B站稿件首发日期、简介版本或称呼首创时间。", ["date","meaning"]),
+            ("early-src-food-princess-bili-essay-2018", "https://www.bilibili.com/opus/156243767699017847", "full",
+             "B站2018年8月26日的作者专栏，在洛天依段落将“世界第一吃货殿下”列为别称。",
+             "只登记作者正文使用的无“的”变体，不据该列名给官方人设或2012年B站首用定时。", ["meaning","platform_usage"]),
+            ("early-src-foodsong-sina-profile-2021", "https://tech.sina.com.cn/roll/2021-08-31/doc-iktzqtyt3223826.shtml", "full",
+             "新浪科技2021年8月31日刊载界面新闻报道称，H.K.君等人在2012年7月13日于B站发布《千年食谱颂》视频，粉丝将歌里的美食主题用作洛天依的吃货设定。",
+             "回顾所述7月13日对应视频发布，不给出6月试听稿日期、版本标识、昵称最早写入或完整创作授权。", ["meaning"]),
+        )
+        for sid, url, access, supports, limits, claims in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, access))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual(self.refs[sid]["claims"], claims)
+
+    def test_post_dates_do_not_date_shared_source_descriptions(self):
+        sources = (
+            ("early-src-foodsong-original", "metadata",
+             ["platform_usage"], "既有索引标试听稿件于2012年6月29日投稿，所见简介载“世界第一的吃货殿下”；投稿日与简介用词的写入时刻分开。"),
+            ("early-src-foodsong-pv", "metadata",
+             ["platform_usage"], "既有索引为原曲加PV稿件标2012年7月13日；简介用完整称呼标注演唱，不把它当台词或上传当日的已核文案。"),
+            ("early-src-luotianyi-character", "full",
+             ["meaning","origin"], "2018年36氪把粉丝称呼与H.K.君制作的《千年食谱颂》联系起来；这是后来的媒体归因。"),
+        )
+        self.assertEqual(set(self.refs), {r[0] for r in sources} |
+                         {"early-src-foodsong-forum-2012", "early-src-food-princess-bili-essay-2018",
+                          "early-src-foodsong-sina-profile-2021"})
+        for sid, access, claims, note in sources:
+            with self.subTest(source_id=sid):
+                self.assertEqual(self.sources[sid]["access_level"], access)
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+        rights = json.loads((ROOT/"references"/"rights.json").read_text(encoding="utf-8"))["sources"]
+        for sid in self.refs:
+            matched = [r for r in rights if r["source_id"] == sid]
+            self.assertEqual(len(matched), 1)
+            self.assertFalse(matched[0]["relicensed_by_project"])
+            self.assertFalse(matched[0]["bundled_full_work"])
+
+    def test_2012_dated_circulation_does_not_set_a_bilibili_origin(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"], "《千年食谱颂》的两份B站稿件，既有索引分别标于2012年6月29日和7月13日，简介中的称呼与投稿日期分开。2012年7月13日23时11分48秒，数码宝贝世界论坛的同名歌曲讨论已有“世界第一的吃货殿下”的回帖。B站2018年专栏列出不带“的”的写法，36氪同年把粉丝称呼与H.K.君制作的同人歌曲联系起来。2021年界面新闻的回顾另说明粉丝从歌曲主题引申出吃货设定。")
+        self.assertEqual(self.entry["meaning"], "洛天依同人圈用于突出她爱吃美食形象的昵称，常见全称“世界第一的吃货殿下”，也见省去“的”的写法。《千年食谱颂》是这一称呼关联的早期同人作品。")
+        self.assertEqual(self.entry["notes"], "2012年为可见的称呼传播年份；论坛回帖日期与两份B站稿件的投稿日期、简介用字分别登记。旧稿文案的写入时刻、称呼最初出现的地方与日期仍待考。")
+        self.assertEqual(self.entry["aliases"], ["世界第一的吃货殿下"])
+        self.assertEqual(self.entry["relations"], ["early-millennium-food-song"])
+        self.assertEqual({sid for sid, ref in self.refs.items() if "date" in ref["claims"]},
+                         {"early-src-foodsong-forum-2012"})
+        self.assertEqual({sid for sid, ref in self.refs.items()
+                          if "platform_usage" in ref["claims"] and self.sources[sid]["access_level"] == "full"},
+                         {"early-src-food-princess-bili-essay-2018"})
+        result = matrix()
+        self.assertFalse(any("early-food-princess" in c["date_supported_entry_ids"] for c in result["cells"]))
+        queue = next(item for item in result["research_queue"] if item["entry_id"] == "early-food-princess")
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("early-food-princess", "partial", [], "unknown"))
+
+class GangnamEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(item for item in cls.entries if item["id"] == "early-gangnam-style")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_six_sources_keep_release_circulation_and_bilibili_separate(self):
+        rows = (
+            ("early-src-gangnam-youtube", "https://blog.youtube/creator-and-artist-stories/10-years-of-youtubes-billion-views-club-psy-gangnam-style/", "full",
+             "YouTube回顾PSY的《Gangnam Style》MV于2012年7月15日在该平台上线，并于同年12月21日成为该平台首部达到十亿次播放的音乐视频。",
+             "上线日只对应YouTube上的原MV，十亿次是该平台的历史节点；两者都不是中文翻跳或B站首传记录。", ["origin","date"]),
+            ("early-src-gangnam-cn-holiday-2012", "https://www.chinanews.com/cul/2012/10-04/4226770.shtml", "full",
+             "2012年10月4日的转载报道把骑马动作与《江南Style》MV相连，并举中文改词、重剪影像和仿拍为国庆前后的传播用法。",
+             "只取报道区分的改编类型，不采用各网站流量、排名或未复核的最早上传时间。", ["meaning"]),
+            ("early-src-gangnam-cn-xida-2012", "https://www.chinanews.com/shipin/cnstv/2012/10-11/news105353.shtml", "full",
+             "2012年10月11日刊出的中新网采访文字记载，西南大学学生将《江南Style》的舞蹈和场景改为校园版《西大Style》。",
+             "10月11日是报道发布日期，正文另记记者于10月10日见到团队；不以采访时间、刊日或未复核的播放数字代替原短片上线。", ["meaning"]),
+            ("early-src-kneel-hypd-2012", "https://www.cp.com.cn/Content/2013/11-10/1549175292.html", "full",
+             "主办方正文记录2012年12月20日揭晓，“给跪了”入选“2012年度中国媒体十大网络用语”。 同榜还列有“江南Style”；同日的“2012年度中国媒体十大新词语”列“骑马舞”。",
+             "事件日期来自正文与页面日期，不取网址目录年份。榜单反映当年传播，不代表这个词在该年首创。", ["date"]),
+            ("early-src-gangnam-bili-bts-2012", "https://www.bilibili.com/video/BV1Yx411F7rX/", "metadata",
+             "站方公开索引把BV1Yx411F7rX的稿件名列为《江南Style拍摄花絮(完整版)》，所示投稿日期为2012年10月31日。",
+             "只采索引的标题和稿件日期；花絮的原出处、实际画面和标题最早写入时间不由索引证明。", ["platform_usage"]),
+            ("early-src-gangnam-bili-skyrim-2013", "https://www.bilibili.com/video/av616818/", "metadata",
+             "B站av616818稿件页标2013年6月25日，现题含“骑马舞”，现简介称自制并说明在《上古卷轴》游戏语境下拼接声轨。",
+             "只登记稿件页题名、日期和作者当前简介；不是原MV、最初站内改编或旧标题写入日期。", ["platform_usage"]),
+        )
+        self.assertEqual(set(self.refs), {r[0] for r in rows})
+        for sid, url, access, supports, limits, claims in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, access))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual(self.refs[sid]["claims"], claims)
+
+    def test_original_premiere_and_two_chinese_award_lists_keep_separate_roles(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "adaptation"))
+        self.assertEqual(origin["summary"], "YouTube官方回顾把PSY的原MV上线记为2012年7月15日，同年12月21日另有平台播放里程碑。2012年10月中文报道记有中文改词及校园翻拍《西大Style》。B站2012年10月31日的公开索引见花絮稿件，2013年6月25日所标的《天际style》稿件现简介自述为游戏混剪。2012年12月20日，汉语盘点分别将“江南Style”列入年度十大网络用语、“骑马舞”列入年度十大新词语。")
+        self.assertEqual(self.entry["meaning"], "PSY演唱的《Gangnam Style》及其MV带红的“骑马舞”。中文网络把歌名、舞步和相关模仿一起讨论，也以改词、翻拍或游戏混剪重新演绎。")
+        self.assertEqual(self.entry["notes"], "2012年7月15日是原MV在YouTube上线之日。中文称呼与骑马舞的用例、年度入选和站内混剪另有各自日期。站内现行标题与页面标注的投稿时间分别采用，B站首传仍待考。")
+        self.assertEqual(self.entry["aliases"], ["Gangnam Style", "骑马舞"])
+        self.assertEqual({sid for sid, ref in self.refs.items() if "date" in ref["claims"]},
+                         {"early-src-gangnam-youtube", "early-src-kneel-hypd-2012"})
+        self.assertEqual({sid for sid, ref in self.refs.items() if "origin" in ref["claims"]},
+                         {"early-src-gangnam-youtube"})
+        result = matrix()
+        self.assertFalse(any("early-gangnam-style" in c["date_supported_entry_ids"] for c in result["cells"]))
+        queue = next(item for item in result["research_queue"] if item["entry_id"] == "early-gangnam-style")
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("early-gangnam-style", "partial", ["platform_usage"], "unknown"))
+
+    def test_primary_listing_replaces_exclusive_late_retrospective_and_keeps_link_only_scope(self):
+        rights = json.loads((ROOT/"references"/"rights.json").read_text(encoding="utf-8"))["sources"]
+        self.assertNotIn("early-src-gangnam", self.sources)
+        self.assertNotIn("early-src-gangnam", {r["source_id"] for r in rights})
+        for sid in self.refs:
+            with self.subTest(source_id=sid):
+                matches = [r for r in rights if r["source_id"] == sid]
+                self.assertEqual(len(matches), 1)
+                self.assertFalse(matches[0]["relicensed_by_project"])
+                self.assertFalse(matches[0]["bundled_full_work"])
+
+class LeekspinEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(item for item in cls.entries if item["id"] == "early-leekspin")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_each_source_has_one_precise_version_and_time_scope(self):
+        rows = (
+            ("early-src-leek-loituma", "https://www.loituma.fi/en/ievan-polkka-en/", "full",
+             "Loituma在官网区分传统曲调、1928年发表的Eino Kettunen词、乐团1995年首张专辑收录的版本，并把Loituma Girl循环动画的传播记在2006年。",
+             "1928年属于词的发表、1995年是乐团首张专辑的年份，不是录制日期；2006年是动画传开年份。乐团解释即兴无语义音节，不把全部芬兰语歌词视为无意义。", ["meaning","origin"]),
+            ("early-src-leek-oto-note", "https://www.otomania.net/index.php?e=129", "full",
+             "Otomania本人页面标2007年9月3日，写明用VOCALOID2做《Ievan Polkka》；现页的追记另提たまご协作并链接Niconico完成版。",
+             "页面标日属于作者记事；未标时间的追记不能证成完成版在同日上线。", ["origin"]),
+            ("early-src-leek-oto-account", "https://www.otomania.net/index.php?e=130", "full",
+             "Otomania于2007年9月5日记述自己制作歌声与动画、たまご绘制角色，以及先发布试作再上传完成版的过程。",
+             "这是参与者记录的分工；试作、完成版和更早的甩葱动画不能合称同一原作，也不据参与记录推断转载授权。", ["origin"]),
+            ("early-src-leek-jstage-2008", "https://www.jstage.jst.go.jp/article/jasmin/2008s/0/2008s_0_82/_pdf", "full",
+             "梅本克在经营信息学会2008年春季研究发表会论文中列出Niconico稿件sm982882题名与2007年9月4日投稿日。",
+             "时点针对该具体Niconico稿件，不是作者预告、芬兰民歌的年代或B站首发。", ["origin"]),
+            ("early-src-leek", "https://games.sina.com.cn/x/n/2011-05-26/1048500931.shtml", "full",
+             "新浪游戏2011年5月26日的报道说明中文“甩葱歌”对应《Ievan Polkka》，并把Loituma Girl及Otomania的初音未来版分为不同传播环节。",
+             "此处采用当时的中文叫法和版本区分；文章对早期作词年代、源动画戏中歌声和音节的概括不用来核定原貌。", ["meaning"]),
+            ("early-src-leek-bili-2014", "https://www.bilibili.com/video/BV15s411Z7a8/", "metadata",
+             "B站公开索引显示BV15s411Z7a8标为2014年2月8日投稿，索引题名含“甩葱歌”。",
+             "只采题名和稿件日期，题名中关于动画史的用语不是独立事实；不凭索引核定实际配乐、画面或首传。", ["platform_usage"]),
+            ("early-src-leek-bili-essay-2022", "https://www.bilibili.com/opus/704582534564937812", "full",
+             "B站专栏现正文把初音未来演唱版《Ievan Polkka》写作“甩葱歌”，并在游戏教程曲语境中使用；页上标2022年9月11日。",
+             "当前专栏用例并不补足早期B站搬运史，文章的游戏记述不替代逐作发行与曲目档案。", ["meaning","platform_usage"]),
+        )
+        self.assertEqual(set(self.refs), {r[0] for r in rows})
+        for sid, url, access, supports, limits, claims in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, access))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual(self.refs[sid]["claims"], claims)
+
+    def test_exact_known_times_do_not_collapse_into_one_creation_date(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"], "Loituma官网区分传统曲调、1928年发表的词和乐团1995年首张专辑收录的版本，并记Loituma Girl在2006年传开。Otomania在2007年9月3日标记的作者笔记写到初音版；其9月5日笔记记录了与たまご的协作和试作、完成版的先后。2008年论文所记完成稿sm982882标2007年9月4日投稿。2011年新浪游戏已用“甩葱歌”作中文称呼；B站2014年稿件索引与页面标2022年9月11日的专栏现文也见该词。")
+        self.assertEqual(self.entry["meaning"], "芬兰歌曲《Ievan Polkka》与甩葱循环动画结合后在中文网络流行的名字，也可专指Otomania用初音未来合成演唱的版本。Loituma即兴演唱的无语义音节不同于歌曲的芬兰语歌词。")
+        self.assertEqual(self.entry["notes"], "乐团专辑版本、Loituma Girl循环、初音试作及完成版、中文名称各有独立证据。早期循环动画的首传与B站最早投稿仍待考，不能从乐团回顾、旧索引标题或中文用语推定。")
+        self.assertEqual(self.entry["aliases"], ["Ievan Polkka", "Leekspin"])
+        self.assertFalse(any("date" in r["claims"] for r in self.refs.values()))
+        result = matrix()
+        self.assertFalse(any("early-leekspin" in c["date_supported_entry_ids"] for c in result["cells"]))
+        queue = next(item for item in result["research_queue"] if item["entry_id"] == "early-leekspin")
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("early-leekspin", "partial", [], "unknown"))
+
+    def test_text_only_evidence_keeps_media_out_of_the_corpus(self):
+        rights = json.loads((ROOT/"references"/"rights.json").read_text(encoding="utf-8"))["sources"]
+        self.assertEqual({sid for sid, ref in self.refs.items()
+                          if "platform_usage" in ref["claims"] and self.sources[sid]["access_level"] == "full"},
+                         {"early-src-leek-bili-essay-2022"})
+        for sid in self.refs:
+            with self.subTest(source_id=sid):
+                matches = [r for r in rights if r["source_id"] == sid]
+                self.assertEqual(len(matches), 1)
+                self.assertFalse(matches[0]["relicensed_by_project"])
+                self.assertFalse(matches[0]["bundled_full_work"])
+
+class MarisaStoleEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(item for item in cls.entries if item["id"] == "early-marisa-stole")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_credits_title_template_and_early_bilibili_metadata_are_bounded(self):
+        rows = (
+            ("early-src-marisa-label-reissue", "https://booth.pm/zh-cn/items/8331726", "metadata",
+             "IOSYS《東方乙女囃子》新装版第2轨列原曲《人形裁判 ～ 人の形弄びし少女》、ARM编曲及藤咲かりん演唱；专辑总说明另为全部所列原曲署名ZUN。",
+             "使用再版曲目及署名，不以商品页或再版日期推断2006年原盘、MV或伴随舞蹈的发行。", ["origin"]),
+            ("early-src-marisa-album-catalog", "https://gensokyoradio.net/music/album/10619/", "metadata",
+             "Gensokyo Radio的《東方乙女囃子》目录标2006年8月13日、Comic Market 70，并将《魔理沙は大変なものを盗んでいきました》列为第2轨。",
+             "这是唱片目录所标发行，不是官方MV公开日期、Niconico发稿日期或早期中文译名的时间。", ["origin"]),
+            ("early-src-marisa-ascii-kagi-2008", "https://ascii.jp/elem/000/000/096/96036/", "full",
+             "ASCII.jp标2008年1月7日更新的采访，将受访者カギ列为该宣传Flash的制作者，并讨论IOSYS的Flash在Niconico上的MAD使用。",
+             "这是页面更新标记，不是采访发生日或原片首发日；作者谈及传播的态度不等于向所有人授权。", ["origin","meaning"]),
+            ("early-src-marisa-nicoten", "https://w.atwiki.jp/nicoten/pages/155.html", "full",
+             "旧社区辞典现文区分IOSYS歌曲与宣传Flash，并把相同形式的MAD归称“盗んでいきましたシリーズ”，列有Niconico稿号sm511。",
+             "只取分类写法与所列稿号，不据词典认定标签首次使用、原稿精确投稿日、删除原因或全部仿作权利。", ["meaning","origin"]),
+            ("early-src-marisa-bili-metro-2015", "https://www.bilibili.com/video/BV1Cs411S7hd/", "metadata",
+             "B站公开索引为BV1Cs411S7hd列2015年3月14日，题名将主语换成“魔都地铁”，并以“音MAD”标示。",
+             "只采现存索引题名与稿件日期；不认定同日写入题名、实际采样音轨或B站首次使用。", ["platform_usage"]),
+            ("early-src-marisa-bili-essay-2026", "https://www.bilibili.com/opus/1247499957231943702", "full",
+             "页面标2026年9月13日的B站专栏，现正文以“魔理沙偷走了重要的东西”指IOSYS版本，并举2024年麦当劳日文改编为后续例子。",
+             "仅记作者直接使用的中文作品名与改编语境；不以本文确认合作审批、下架原因、首发日期或普遍授权。", ["meaning","platform_usage"]),
+            ("early-src-iosys-partycastle-2009", "https://www.4gamer.net/games/097/G009768/20091127025/", "full",
+             "4Gamer于2009年11月27日刊载Square Enix公告，列《琪露诺的完美算术教室》和《魔理沙偷走了重要的东西》为IOSYS提供的东方改编曲，计划在《Party Castle》活动播放。",
+             "公告给出12月2日至16日的活动安排；未记录实际播放、曲目首发或普遍转载权利。", ["meaning"]),
+        )
+        legacy = {"early-src-iosys", "early-src-marisa-remix"}
+        self.assertEqual(set(self.refs), {r[0] for r in rows} | legacy)
+        self.assertEqual(self.refs["early-src-marisa-remix"]["claims"], ["platform_usage"])
+        self.assertEqual(self.sources["early-src-marisa-remix"]["access_level"], "metadata")
+        for sid, url, access, supports, limits, claims in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, access))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual(self.refs[sid]["claims"], claims)
+
+    def test_album_release_mv_original_and_later_bilibili_works_keep_their_own_dates(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         ("2006-11-01", "exact", "adaptation"))
+        self.assertEqual(origin["summary"], "唱片目录把收录这首改编的《東方乙女囃子》标于2006年8月13日；IOSYS官方作品史另记同年11月1日公开MV。ASCII.jp于2008年标注更新的采访称カギ参与制作宣传Flash，并讨论其在Niconico上的MAD改编；旧社区辞典称相关作品为“盗んでいきましたシリーズ”。Square Enix的2009年游戏活动公告将本曲列入播放计划。B站公开索引有标于2015年3月14日的地铁音MAD仿题，2020年手书的现题另换角色、简介注明IOSYS原作，2026年B站文章正文仍使用完整中文名。")
+        self.assertEqual(self.entry["meaning"], "IOSYS以ZUN曲目为基础制作的东方同人曲及宣传Flash，也指模仿它的音乐、手书和MAD。换掉题名中的“魔理沙”仍保留“偷走了重要的东西”时，可以用作致敬标题。")
+        self.assertEqual(self.entry["notes"], "2006年11月1日是官方MV的公开日；唱片发行、日方稿号、站内衍生稿件及其现行题名分别登记。2015年可定位的中文仿题不等于B站首传、原片搬运或原作者授权。")
+        self.assertEqual(self.entry["aliases"], ["魔理沙は大変なものを盗んでいきました", "魔理莎偷走了重要的东西"])
+        self.assertEqual(self.entry["relations"], ["early-cirno-classroom", "early-otomad"])
+        self.assertEqual({s for s,r in self.refs.items() if "date" in r["claims"]}, {"early-src-iosys"})
+        result = matrix()
+        self.assertFalse(any("early-marisa-stole" in c["date_supported_entry_ids"] for c in result["cells"]))
+        queue = next(item for item in result["research_queue"] if item["entry_id"] == "early-marisa-stole")
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("early-marisa-stole", "partial", [], "exact"))
+
+    def test_replaced_exclusive_snippet_and_shared_iosys_rights(self):
+        rights = json.loads((ROOT/"references"/"rights.json").read_text(encoding="utf-8"))["sources"]
+        old = "early-src-marisa-song"
+        self.assertNotIn(old, self.sources)
+        self.assertFalse(any(r["source_id"] == old for r in rights))
+        source_users = {e["id"] for e in self.entries
+                        if any(r["source_id"] == "early-src-iosys" for r in e["evidence"])}
+        self.assertTrue({"early-cirno-classroom", "early-marisa-stole"} <= source_users)
+        for sid in self.refs:
+            with self.subTest(source_id=sid):
+                matches = [r for r in rights if r["source_id"] == sid]
+                self.assertEqual(len(matches), 1)
+                self.assertFalse(matches[0]["relicensed_by_project"])
+                self.assertFalse(matches[0]["bundled_full_work"])
+
+class MillenniumFoodSongEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(item for item in cls.entries if item["id"] == "early-millennium-food-song")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_song_versions_and_credits_match_independent_source_layers(self):
+        rows = (
+            ("early-src-foodsong-forum-versions-2012", "https://www.dmdjz.com/post/114747", "full",
+             "标2012年7月17日15时53分的论坛报道分别列“试听版”和“完整版”，说完整版PV已公开，并把词曲、编曲和调教列给H.K.君。",
+             "日期属于论坛报道，不能认作两个版本的上架日；只采该帖的版本区分与署名文字，不收录歌词或媒体。", ["origin","meaning"]),
+            ("early-src-foodsong-newsweekly", "https://www.jiemian.com/article/620086.html", "full",
+             "界面新闻2016年4月22日刊载中国新闻周刊报道，称《千年食谱颂》曾作洛天依的官方试听曲，并引述词曲作者H.K.君说明创作出发点。",
+             "保留对试听用途和创作的归属，不用后来的报道日期替换原稿日期，不把官方采用视为作品全体权利已开放。", ["meaning","origin"]),
+            ("early-src-foodsong-stage-2019", "https://ycpai.ycwb.com/ycppad/content/2019-05/19/content_405134.html", "full",
+             "羊城派2019年5月19日刊发的现场报道把《千年食谱颂》列入5月18日荔枝声音节的全息演出曲目。",
+             "5月18日是所报演出日期，5月19日是发稿日期；演出不等于2012年曲目首发、PV版本或授权声明。", ["meaning"]),
+            ("early-src-foodsong-bili-retro-2020", "https://www.bilibili.com/opus/387664005841219259", "full",
+             "B站专栏页面标2020年5月10日，其作者正文用“千年食谱颂”作条目标题，并把2012年7月13日的记录和《原曲+PV》卡片联系。",
+             "仅采用站内作者现有文字与明确所指的稿件；不据排行榜复原历史观看数据或把其记载当原投稿当日文案。", ["platform_usage"]),
+            ("early-src-foodsong-sina-profile-2021", "https://tech.sina.com.cn/roll/2021-08-31/doc-iktzqtyt3223826.shtml", "full",
+             "新浪科技2021年8月31日刊载界面新闻报道称，H.K.君等人在2012年7月13日于B站发布《千年食谱颂》视频，粉丝将歌里的美食主题用作洛天依的吃货设定。",
+             "回顾所述7月13日对应视频发布，不给出6月试听稿日期、版本标识、昵称最早写入或完整创作授权。", ["meaning"]),
+        )
+        existing = (
+            ("early-src-foodsong-original", "metadata",
+             ["origin","date","platform_usage"], "既有索引标BV1Lx411F7cQ于2012年6月29日投稿，试听用途由同期版本报道及后来的新闻周刊报道佐证；日期只对应这份稿件。"),
+            ("early-src-foodsong-pv", "metadata",
+             ["origin","platform_usage"], "BV1Jx411F7tf索引标2012年7月13日，题名为原曲加PV，简介把词曲和视频企划分别列给H.K.君与平安夜的噩梦；该日期不替代试听稿件日期。"),
+            ("early-src-luotianyi-character", "full",
+             ["meaning","origin"], "36氪将H.K.君的歌曲和粉丝称呼关联起来；角色称呼不是作品标题，报道也没有原帖日期。"),
+        )
+        self.assertEqual(set(self.refs), {r[0] for r in rows + existing})
+        for sid, url, access, supports, limits, claims in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, access))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual(self.refs[sid]["claims"], claims)
+        for sid, access, claims, note in existing:
+            with self.subTest(source_id=sid):
+                self.assertEqual(self.sources[sid]["access_level"], access)
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+
+    def test_demo_metadata_does_not_admit_unsupported_full_origin_time(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"], "哔哩哔哩既有索引标2012年6月29日、7月13日分别投稿，后者题名注明原曲加PV。同期7月17日动漫大家族的报道分列试听版和完整版，并列H.K.君的创作分工；PV索引另署视频企划平安夜的噩梦。2016年中国新闻周刊的报道引述词曲作者，并记载该曲曾作官方试听曲，36氪后来将歌曲和粉丝称呼联系起来。羊城派的2019年报道另记舞台演出，B站标2020年的专栏现正文直接列出歌名和PV关联，2021年界面新闻的回顾另记7月13日视频与粉丝设定。")
+        self.assertEqual(self.entry["meaning"], "H.K.君为洛天依创作的美食主题歌曲及相关PV，也曾用作洛天依的试听曲。它与“吃货殿下”昵称关系密切，但作品题名和角色称呼各指不同对象。")
+        self.assertEqual(self.entry["notes"], "2012年6月29日仅作所登记的试听稿件日期；7月13日是另一份原曲加PV稿件，7月17日是区分二者的同期报道。可核节点不能确定歌曲第一次公开、原稿完整内容、旧说明的写入时间或全部创作授权。")
+        self.assertEqual(self.refs["early-src-foodsong-newsweekly"]["note"], "报道引述词曲作者，另记该曲曾作官方试听曲。")
+        self.assertEqual(self.entry["aliases"], ["千年食譜頌"])
+        self.assertEqual(self.entry["relations"], ["early-food-princess"])
+        self.assertEqual({s for s,r in self.refs.items() if "date" in r["claims"]},
+                         {"early-src-foodsong-original"})
+        result = matrix()
+        self.assertFalse(any("early-millennium-food-song" in c["date_supported_entry_ids"]
+                             for c in result["cells"]))
+        queue = next(item for item in result["research_queue"] if item["entry_id"] == "early-millennium-food-song")
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("early-millennium-food-song", "partial", [], "unknown"))
+
+    def test_shared_sources_stay_link_only_and_do_not_become_platform_body(self):
+        rights = json.loads((ROOT/"references"/"rights.json").read_text(encoding="utf-8"))["sources"]
+        self.assertEqual({sid for sid, ref in self.refs.items()
+                          if "platform_usage" in ref["claims"] and self.sources[sid]["access_level"] == "full"},
+                         {"early-src-foodsong-bili-retro-2020"})
+        for sid in self.refs:
+            with self.subTest(source_id=sid):
+                matches = [r for r in rights if r["source_id"] == sid]
+                self.assertEqual(len(matches), 1)
+                self.assertFalse(matches[0]["relicensed_by_project"])
+                self.assertFalse(matches[0]["bundled_full_work"])
+
+class OrdinaryDiscoEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(item for item in cls.entries if item["id"] == "early-ordinary-disco")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_sources_separate_original_date_credit_and_reinterpretations(self):
+        rows = (
+            ("early-src-disco-tsinghua", "https://qxcm.tsjc.tsinghua.edu.cn/pc/folder120/folder128/2018-12-08/1055.html", "full",
+             "清新时报2018年12月8日署名报道将原曲在B站出现记为2015年3月21日，区分洛天依和言和两套合成声库，并描述作品反复使用“普通”一词。",
+             "是对歌曲及其传播的文字回顾；不以报道验证逐句歌词、播放总量或跨平台最早记录。", ["meaning","origin","date"]),
+            ("early-src-disco-sanwu-apple", "https://music.apple.com/us/album/%E6%99%AE%E9%80%9Adisco-single/1762798507", "metadata",
+             "Apple Music现行唱片条目把同名人声单曲列在三无Marblue名下，页面标2015年3月21日。",
+             "只记该目录现行署名和标示日期；不推断上架时间、首录、原音轨或先于其他版本。", ["meaning"]),
+            ("early-src-disco-huatong-2015", "https://ent.sina.com.cn/y/yneidi/2015-08-12/doc-ifxftvni8970842.shtml", "full",
+             "2015年8月12日新浪报道说近日发行花僮演唱的重新编曲版本，同时明确原作词曲由ilem负责。",
+             "8月12日是报道所标日期，不是该版精确发行日；报道不判定哪位歌手最早翻唱。", ["meaning"]),
+            ("early-src-disco-new-year", "https://ent.sina.com.cn/music/zy/2016-01-01/doc-ifxneept3487597.shtml", "full",
+             "2016年1月1日刊出的现场报道记载，李宇春在12月31日湖南卫视跨年演唱会上演出改编版《普通Disco》。",
+             "报道刊日与2015年12月31日的演出日不同；节目改编不等于真人首唱或原曲的再发行。", ["meaning"]),
+            ("early-src-disco-ciwei", "https://www.jiemian.com/article/3013111.html", "full",
+             "刺猬公社采访中，ilem回忆灵感来自机械课把普通螺钉郑重介绍的反差；文中另称张亚东制作李宇春跨年所唱的改编版本。",
+             "灵感是受访者回忆，不是创作时刻；节目名称中的2016年不替代现场报道的实际演出日。", ["meaning","origin"]),
+            ("early-src-disco-bili-interview", "https://www.bilibili.com/opus/411726740503166524", "full",
+             "B站所刊情报姬访谈页面标2020年7月14日，正文将《普通DISCO》列为ilem于2015年创作的作品，并记录他回顾该曲带来的机会。",
+             "该站是访谈刊载处，稿首自报公众号首发；不以这篇访谈证明原曲精确发稿、歌词文本或关于《达拉崩吧》的创作答语同样适用于此曲。", ["meaning","origin","platform_usage"]),
+        )
+        original = "early-src-disco-bili"
+        self.assertEqual(set(self.refs), {r[0] for r in rows} | {original})
+        self.assertEqual((self.sources[original]["access_level"], self.refs[original]["claims"]),
+                         ("metadata", ["origin", "date", "platform_usage"]))
+        for sid, url, access, supports, limits, claims in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, access))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual(self.refs[sid]["claims"], claims)
+
+    def test_prose_and_matrix_use_only_original_submission_date(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         ("2015-03-21", "exact", "uncertain"))
+        self.assertEqual(origin["summary"], "ilem的B站原投稿标2015-03-21，清新时报的回顾独立记同日及两套合成声库。刺猬公社采访中，ilem把灵感归于机械课郑重介绍普通螺钉的反差；情报姬在B站刊载的访谈另记2015年的创作关系。Apple Music现行目录署名三无Marblue；新浪当年8月报道花僮重新编曲后的演唱，并于次年1月1日报道李宇春在2015年12月31日湖南卫视跨年演出改编版。")
+        self.assertEqual(self.entry["meaning"], "ilem作词作曲、使用洛天依和言和两套声库合成歌声的中文DISCO歌曲。歌里反复出现“普通”，作品名也用来指花僮、三无Marblue、李宇春等人声版本，具体版本随署名和演出语境区分。")
+        self.assertEqual(self.entry["notes"], "2015-03-21指B站原投稿日期；Apple Music人声单曲的标示日期、花僮版报道日及李宇春跨年演出日各属不同版本或载体。两套声库与人声版本分列，保存来源所见文字和目录信息。")
+        self.assertEqual(self.entry["aliases"], ["普通的DISCO"])
+        self.assertEqual({s for s,r in self.refs.items() if "date" in r["claims"]},
+                         {"early-src-disco-bili", "early-src-disco-tsinghua"})
+        result = matrix()
+        queue = next(item for item in result["research_queue"] if item["entry_id"] == "early-ordinary-disco")
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("early-ordinary-disco", "partial", [], "exact"))
+        self.assertTrue(any("early-ordinary-disco" in c["date_supported_entry_ids"] for c in result["cells"]))
+
+    def test_single_interview_and_rights_for_each_referenced_source(self):
+        rights_path = ROOT/"references"/"rights.json"
+        rights = {r["source_id"]:r for r in json.loads(rights_path.read_text(encoding="utf-8"))["sources"]}
+        old = "early-src-disco-interview"
+        self.assertNotIn(old, self.sources)
+        self.assertNotIn(old, rights)
+        self.assertFalse(any(old == r["source_id"] for e in self.entries for r in e["evidence"]))
+        self.assertEqual(self.sources["early-src-disco-bili-interview"]["source_type"], "primary")
+        for sid in self.refs:
+            with self.subTest(source_id=sid):
+                self.assertFalse(rights[sid]["relicensed_by_project"])
+                self.assertFalse(rights[sid]["bundled_full_work"])
+
+class PlatinumDiscoEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(item for item in cls.entries if item["id"] == "early-platinum-disco")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_credits_dance_and_outside_remix_claims_are_independently_scoped(self):
+        rows = (
+            ("early-src-platinum-monaca", "https://monaca.jp/wiki/%E7%99%BD%E9%87%91%E3%83%87%E3%82%A3%E3%82%B9%E3%82%B3", "full",
+             "音乐制作方MONACA的作品页列meg rock作词、神前暁作曲与编曲，演唱标阿良々木月火（井口裕香）。",
+             "用于作品职务署名和片头曲对应；不从此页推定电视首播时刻、宅舞作者或许可范围。", ["meaning","origin"]),
+            ("early-src-platinum-nico-2012", "https://www.nicozon.net/watch/sm17135289", "metadata",
+             "存档给sm17135289标2012年3月3日，现简介将《白金ディスコ》与吉幾三《俺ら東京さ行ぐだ》并列说明混合改编。",
+             "取站外标题、投稿字段及现简介；简介含后续更新，不据此核原音、编辑时间、最早改编或B站记录。", ["meaning"]),
+            ("early-src-platinum-dance-original", "https://www.bilibili.com/video/av227625/", "metadata",
+             "B站av227625稿件页显示2012年3月9日；作者现简介称部分动作是原创，现题名把作品称为自己的第七作。",
+             "节目曲与用户编舞分别署名；不把现题名或自述的写入时刻等同投稿日，也不据此确定整套编舞首创、站内首传或动作细节。", ["meaning","platform_usage"]),
+            ("early-src-platinum-thepaper-dance", "https://www.thepaper.cn/newsDetail_forward_23100398", "full",
+             "2023年5月17日的澎湃新闻评论将《白金迪斯科》和《恋爱循环》并列讨论，写两首热门曲子对大众宅舞印象的影响。",
+             "这是记者回顾和评论，不证明某一版的编舞来源、当时用户覆盖人数或明确放大路径。", ["meaning"]),
+            ("early-src-platinum-bili-dance-text", "https://www.bilibili.com/opus/1139173726657445888", "full",
+             "B站页面标2025年11月25日，专栏现标题及舞蹈BGM标目并列“白金ディスコ”“白金Disco”“白金迪斯科”，并明确指《伪物语》片头。",
+             "取作者的舞蹈配乐标目及作品对应；不引歌词、不采用时间轴或附件，也不以此追溯2012年用语写入日。", ["meaning","platform_usage"]),
+        )
+        shared = "early-src-love-dance"
+        official, disc = "early-src-platinum-official", "early-src-platinum-disc"
+        self.assertEqual(set(self.refs), {r[0] for r in rows} | {official, disc, shared})
+        self.assertEqual((self.sources[official]["title"], self.sources[official]["supports"]),
+                         ("阿良々木月火(CV:井口裕香）が歌う「白金ディスコ」着うた（R）配信！", "Aniplex在2012年3月2日说明《白金ディスコ》是つきひフェニックス篇片头曲，由阿良々木月火（井口裕香）演唱，3月3日开始铃声配信。"))
+        self.assertEqual((self.sources[disc]["title"], self.sources[disc]["supports"], self.sources[disc]["limitations"]),
+                         ("偽物語 第四巻 / つきひフェニックス（上）", "Aniplex商品页列2012年7月25日发行第四卷《つきひフェニックス（上）》，限量版所附特典CD收录篇章主题歌《白金ディスコ》。", "第四卷特典是不同于3月铃声的发行节点，不当作歌曲唯一首次公开或电视首播。"))
+        self.assertEqual(self.refs[official]["claims"], ["meaning", "origin", "date"])
+        self.assertEqual(self.refs[disc]["claims"], ["origin", "date"])
+        self.assertEqual((self.sources[shared]["access_level"], self.refs[shared]["claims"], self.refs[shared]["note"]),
+                         ("metadata", ["platform_usage"], "2012年4月13日的后续《恋爱循环》稿件现简介把av227625标为前作“白金迪斯科”。"))
+        for sid, url, access, supports, limits, claims in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, access))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual(self.refs[sid]["claims"], claims)
+
+    def test_separate_2012_nodes_and_platform_adaptation(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "adaptation"))
+        self.assertEqual(origin["summary"], "Aniplex在2012年3月2日公布篇章片头曲及3月3日铃声配信；7月25日收录本曲的是《伪物语》第四卷上篇限量版的特典CD。MONACA另列原曲词、曲与演唱署名。同年3月3日已有日本站外混音稿件存档；咬人猫的B站宅舞av227625稿件页标2012年3月9日，现简介只自述部分动作原创，4月13日的后续稿件现简介又以“白金迪斯科”指回该前作。澎湃新闻评论讨论这首歌的宅舞印象，B站2025年配乐专栏现文并列三种题名。")
+        self.assertEqual(self.entry["meaning"], "《伪物语》つきひフェニックス篇的片头曲，由角色阿良良木月火（声优井口裕香）演唱，meg rock作词，神前暁作曲、编曲。中文语境中的“白金迪斯科”也可指使用这首歌的宅舞或混音改编。")
+        self.assertEqual(self.entry["notes"], "2012年对应动画片头曲和早期改编的不同记录。3月3日的铃声配信、3月9日的宅舞投稿及7月25日第四卷特典各有自己的载体；宅舞稿件的现题名、自述及后作链接不等于原始编辑时间或整套编舞首创。")
+        self.assertEqual(self.entry["aliases"], ["白金ディスコ", "白金Disco"])
+        self.assertEqual(self.entry["relations"], ["early-ordinary-disco"])
+        result = matrix()
+        queue = next(item for item in result["research_queue"] if item["entry_id"] == "early-platinum-disco")
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("early-platinum-disco", "partial", [], "unknown"))
+        self.assertFalse(any("early-platinum-disco" in c["date_supported_entry_ids"] for c in result["cells"]))
+
+    def test_exclusive_redundant_metadata_retires_without_changing_shared_registration(self):
+        ledger = ROOT/"references"/"rights.json"
+        rights = {r["source_id"]:r for r in json.loads(ledger.read_text(encoding="utf-8"))["sources"]}
+        self.assertNotIn("early-src-platinum", self.sources)
+        self.assertNotIn("early-src-platinum", rights)
+        shared = "early-src-love-dance"
+        consumers = {e["id"] for e in self.entries if any(ref["source_id"] == shared for ref in e["evidence"])}
+        self.assertTrue({"early-love-circulation", self.entry["id"]} <= consumers)
+        for sid in self.refs:
+            with self.subTest(source_id=sid):
+                self.assertFalse(rights[sid]["relicensed_by_project"])
+                self.assertFalse(rights[sid]["bundled_full_work"])

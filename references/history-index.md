@@ -15,10 +15,10 @@
 | 2009 | 0 | 本索引条件未命中；需继续研究，不表示不存在材料 |
 | 2010 | 3 | 日和中文配音（early-hiyori-dub）；危险的黑子（early-kuroko）；这样的装备没问题吗（early-equipment-ok） |
 | 2011 | 3 | 和我签订契约，成为魔法少女吧（early-madoka-contract）；已经没什么好害怕的了（early-nothing-to-fear）；膝盖中了一箭（early-arrow-knee）；千本樱（early-senbonzakura） |
-| 2012 | 1 | 白金迪斯科（early-platinum-disco） |
+| 2012 | 0 | 本索引条件未命中；需继续研究，不表示不存在材料 |
 | 2013 | 0 | 本索引条件未命中；需继续研究，不表示不存在材料 |
 | 2014 | 1 | 张全蛋（early-zhang-quandan） |
-| 2015 | 2 | Duang（early-duang）；Are you OK（early-are-you-ok）；反向Q（extra-reverse-q） |
+| 2015 | 3 | Duang（early-duang）；Are you OK（early-are-you-ok）；普通DISCO（early-ordinary-disco）；反向Q（extra-reverse-q） |
 | 2016 | 4 | 感觉身体被掏空（mid-body-empty）；葛优躺（mid-geyou-recline）；先定一个小目标（mid-small-goal）；洪荒之力（mid-flood-power） |
 | 2017 | 3 | 皮皮虾，我们走（mid-prawn）；正方形打野（extra-square-jungle）；你有freestyle吗（mid-freestyle）；大碗宽面（mid-big-bowl） |
 | 2018 | 3 | 橘里橘气（mid-orange-yuri）；skr（mid-skr）；这只竹鼠中暑了（mid-heatstroke） |
@@ -102,15 +102,15 @@
 | 61 | 吴克 | `early-wuke` | 2009-2015 / guichu | 部分核实 | platform_usage | 现存社区转录与新闻回顾保存了故事、用语和部分作品线索；原录像首发时间、B站早期原稿及称呼第一次引申的时间仍待考。站内两份稿件的发布日期与现行题名分开。 |
 | 62 | 张全蛋 | `early-zhang-quandan` | 2009-2015 / guichu | 部分核实 | platform_usage | 起源年份对应表演者所回忆的角色亮相，2014年10月已有同期报道记录其传播。原节目精确首播及B站早期独立投稿时间仍待考，合集分集表不能反推角色条目的添加时间。节目中的测试与企业说法属于表演。 |
 | 63 | 必須アモト酸 | `extra-amot` | 2009-2015 / guichu | 部分核实 | 无 | 2007年是文章所称前身作品的投稿日期，2008年论坛正文记录了标签用例；B站稿件的编号引用和专栏编辑时间另记。日本首作与定名时间、B站首传仍待考；音MAD标签不能用来认定现实人物的宗教归属。 |
-| 64 | Bad Apple!! | `early-bad-apple` | 2009-2015 / music | 部分核实 | meaning、origin、platform_usage | 不采纳“所有设备都能播”的夸张泛化。 |
-| 65 | 琪露诺的完美算术教室 | `early-cirno-classroom` | 2009-2015 / music | 部分核实 | platform_usage | 官方活动史支持2008年10月25日MV公开，歌曲主题有专业社区摘要、后续改编有官方专辑说明；舞蹈原编舞及早期B站传播仍待补。 |
-| 66 | 吃货殿下 | `early-food-princess` | 2009-2015 / music | 部分核实 | 无 | 正文已补称呼、洛天依与H.K.君歌曲的对应关系；2012年原曲与PV日期仍来自投稿元数据，两次投稿不能合并成同一首发节点。 |
-| 67 | 江南Style | `early-gangnam-style` | 2009-2015 / music | 部分核实 | meaning、origin、platform_usage | 缺现有材料直接支持的早期B站投稿。 |
-| 68 | 甩葱歌 | `early-leekspin` | 2009-2015 / music | 部分核实 | meaning、origin、platform_usage | 未核B站最早投稿；不把“甩葱”只归于初音。 |
-| 69 | 魔理沙偷走了重要的东西 | `early-marisa-stole` | 2009-2015 / music | 部分核实 | meaning、platform_usage | 2006为MV公开日；现有材料未核实2015年前具体B站投稿，因此平台历史证据仍有缺口。 |
-| 70 | 千年食谱颂 | `early-millennium-food-song` | 2009-2015 / music | 部分核实 | 无 | 正文已补歌曲、创作者与吃货殿下设定的关系；2012年6月29日原曲与7月13日PV仍按各自投稿元数据记录，未核完整原曲及全部创作署名。 |
-| 71 | 普通DISCO | `early-ordinary-disco` | 2009-2015 / music | 部分核实 | platform_usage | 原作元数据支持投稿日期，2020年访谈转载正文支持作者创作关系。现有材料未独立支持原作音画、精确投稿时区、“反复强调普通”的释义及翻唱改编概括。 |
-| 72 | 白金迪斯科 | `early-platinum-disco` | 2009-2015 / music | 部分核实 | platform_usage | 官方公告已补动画篇章、演唱角色及2012年配信和特典发行；早期B站宅舞仍只有投稿元数据，原编舞与首次站内传播待补。 |
+| 64 | Bad Apple!! | `early-bad-apple` | 2009-2015 / music | 部分核实 | 无 | 游戏原曲、唱片、分镜、影绘、转载和技术再现各有独立的作品与日期。B站索引所见简介另有追记，带日本稿号不能证明它是中国最早的上传；可复核的技术演示只对应登记的具体装置和作品。 |
+| 65 | 琪露诺的完美算术教室 | `early-cirno-classroom` | 2009-2015 / music | 部分核实 | 无 | 2008年10月25日仅对应官方MV公开。联合编排的署名针对登记的舞蹈版，北海道活动日与录像上传日分开。站内当前文字与旧稿件存目已可定位，B站首传时间、旧稿题名写入时刻和各地版本的编排分别待考。 |
+| 66 | 吃货殿下 | `early-food-princess` | 2009-2015 / music | 部分核实 | 无 | 2012年为可见的称呼传播年份；论坛回帖日期与两份B站稿件的投稿日期、简介用字分别登记。旧稿文案的写入时刻、称呼最初出现的地方与日期仍待考。 |
+| 67 | 江南Style | `early-gangnam-style` | 2009-2015 / music | 部分核实 | platform_usage | 2012年7月15日是原MV在YouTube上线之日。中文称呼与骑马舞的用例、年度入选和站内混剪另有各自日期。站内现行标题与页面标注的投稿时间分别采用，B站首传仍待考。 |
+| 68 | 甩葱歌 | `early-leekspin` | 2009-2015 / music | 部分核实 | 无 | 乐团专辑版本、Loituma Girl循环、初音试作及完成版、中文名称各有独立证据。早期循环动画的首传与B站最早投稿仍待考，不能从乐团回顾、旧索引标题或中文用语推定。 |
+| 69 | 魔理沙偷走了重要的东西 | `early-marisa-stole` | 2009-2015 / music | 部分核实 | 无 | 2006年11月1日是官方MV的公开日；唱片发行、日方稿号、站内衍生稿件及其现行题名分别登记。2015年可定位的中文仿题不等于B站首传、原片搬运或原作者授权。 |
+| 70 | 千年食谱颂 | `early-millennium-food-song` | 2009-2015 / music | 部分核实 | 无 | 2012年6月29日仅作所登记的试听稿件日期；7月13日是另一份原曲加PV稿件，7月17日是区分二者的同期报道。可核节点不能确定歌曲第一次公开、原稿完整内容、旧说明的写入时间或全部创作授权。 |
+| 71 | 普通DISCO | `early-ordinary-disco` | 2009-2015 / music | 部分核实 | 无 | 2015-03-21指B站原投稿日期；Apple Music人声单曲的标示日期、花僮版报道日及李宇春跨年演出日各属不同版本或载体。两套声库与人声版本分列，保存来源所见文字和目录信息。 |
+| 72 | 白金迪斯科 | `early-platinum-disco` | 2009-2015 / music | 部分核实 | 无 | 2012年对应动画片头曲和早期改编的不同记录。3月3日的铃声配信、3月9日的宅舞投稿及7月25日第四卷特典各有自己的载体；宅舞稿件的现题名、自述及后作链接不等于原始编辑时间或整套编舞首创。 |
 | 73 | 全员迪化 | `mid-dihua` | 2016-2020 / acg | 部分核实 | 无 | 社区文章支持释义；原作片段与更早命名链没有来源支持。 |
 | 74 | 不要停下来啊 | `mid-dont-stop` | 2016-2020 / acg | 部分核实 | meaning、origin、platform_usage | 原片未看，首个中文二创未核；希望之花是相关音乐联想，未列作同义别名。 |
 | 75 | 颜表立 | `mid-face-position` | 2016-2020 / acg | 部分核实 | origin | 2018年站内用法与颜色应援含义有正文支持；最早造词、标签和跨站传播顺序仍缺原始记录。 |
