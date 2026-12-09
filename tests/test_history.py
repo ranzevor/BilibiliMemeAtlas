@@ -4917,3 +4917,406 @@ class PlatinumDiscoEvidenceTests(unittest.TestCase):
             with self.subTest(source_id=sid):
                 self.assertFalse(rights[sid]["relicensed_by_project"])
                 self.assertFalse(rights[sid]["bundled_full_work"])
+
+class DihuaEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(item for item in cls.entries if item["id"] == "mid-dihua")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_literal_variants_and_actual_bilibili_text_are_distinct(self):
+        rows = (
+            ("mid-src-dihua-overlord-characters", "https://overlord-anime.com/_season2/character/",
+             "动画官网角色介绍列安兹为公会领袖，并称迪米乌哥斯是纳萨力克第七层的守护者，对莫莫伽忠诚。",
+             "角色身份与从属关系用来定位背景；人物介绍不定位误读桥段的集数或台词，也不记载中文称呼的形成。", ["origin"]),
+            ("mid-src-dihua-jjwxc", "https://wap.jjwxc.net/book2/4704489",
+             "晋江小说《妖妃死于一百天后》现简介以“全员迪化”说明作品叙事，并把“迪化”释为角色对他人行为脑补、自我说服。",
+             "只采原站作品简介中的用词与解释，不用小说开载、更新或章节日期替代简介写入时刻。", ["meaning"]),
+            ("mid-src-dihua-thepaper", "https://www.thepaper.cn/newsDetail_forward_10706365",
+             "2021年1月9日澎湃刊发的2020年网文书单，以“全员迪化”描述《我真不是邪神走狗》，并将“迪化流”解释为借人物脑补制造叙事反差的写法。",
+             "2020是所回顾年度，2021年1月9日是本文标示日期；书单对流派热度的判断不等于首创或首传证据。", ["meaning"]),
+            ("mid-src-dihua-chinawriter", "https://www.chinawriter.com.cn/n1/2021/0412/c404027-32075717.html",
+             "中国作家网2021年4月12日刊载报道，以起点读书2020年度TOP热词为例，列有“思想迪化”。",
+             "只支持该平台榜单所列相关词形与流行语境，不将“思想迪化”当作完整“全员迪化”同一次入榜，也不推定首用。", ["date"]),
+            ("mid-src-dihua-bili-pku-literature", "https://www.bilibili.com/opus/694993620519878674",
+             "北大网络文学论坛在B站的页面标2022年8月16日，谭天在正文用“迪化”解释《亏成首富从游戏开始》中员工把主角的亏钱决定理解成商业远见。",
+             "这是站内署名文章的简称用例，并非原作连载时即使用该简称、视频弹幕记录或流行度统计。", ["meaning", "platform_usage"]),
+        )
+        shared = "mid-src-layer-cow"
+        self.assertEqual(set(self.refs), {r[0] for r in rows} | {shared})
+        self.assertEqual((self.sources[shared]["access_level"], self.refs[shared]["claims"], self.refs[shared]["note"]),
+                         ("full", ["meaning", "origin", "date"], "奶牛关页面标发布于2020年5月6日；题名编号是20200502。正文直接写“全员迪化”，把命名解释为《OVERLORD》中迪米乌哥斯对安兹的脑补；有关B站弹幕是作者描述，不是弹幕原条。"))
+        for sid, url, supports, limits, claims in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, "full"))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual(self.refs[sid]["claims"], claims)
+
+    def test_commentary_date_does_not_become_an_origin_date(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"], "奶牛关标2020年5月6日的文章使用“全员迪化”，将名称与《OVERLORD》中迪米乌哥斯对安兹言行的过度解读相联系。动画官网的人物介绍交代两人的身份与从属关系。澎湃2021年刊出的2020年网文书单把该词用于小说并解释“迪化流”；中国作家网报道的起点2020年度热词列的是“思想迪化”。晋江的作品简介现文使用完整词形。B站页面标2022年8月16日的北大网络文学论坛文章则用简称“迪化”分析一部网文的反转。")
+        self.assertEqual(self.entry["meaning"], "把别人无意或普通的举动脑补成高明布局。“全员迪化”强调多个人都这样过度解读；网文评论也借“迪化流”指用这种误读推动反转的写法。")
+        self.assertEqual(self.entry["notes"], "2020年5月6日是奶牛关所标文章发布时间，题名中的20200502是题名编号。《OVERLORD》关联来自评论者对情节的解释；动画官网只提供角色背景。奶牛关转述早期B站弹幕；现有直接的站内文字用例为后续专栏中的简称。")
+        self.assertEqual(self.entry["aliases"], ["迪化", "迪化严重"])
+        self.assertEqual(self.entry["relations"], ["mid-layer-cake"])
+        self.assertEqual({s for s,r in self.refs.items() if "date" in r["claims"]}, {"mid-src-dihua-chinawriter", "mid-src-layer-cow"})
+        result = matrix()
+        queue = next(item for item in result["research_queue"] if item["entry_id"] == self.entry["id"])
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("mid-dihua", "partial", [], "unknown"))
+        self.assertFalse(any("mid-dihua" in c["date_supported_entry_ids"] for c in result["cells"]))
+
+    def test_shared_article_registration_and_rights_remain_usable_by_other_term(self):
+        ledger = ROOT/"references"/"rights.json"
+        rights = {r["source_id"]:r for r in json.loads(ledger.read_text(encoding="utf-8"))["sources"]}
+        shared = "mid-src-layer-cow"
+        consumers = {e["id"] for e in self.entries if any(ref["source_id"] == shared for ref in e["evidence"])}
+        self.assertTrue({"mid-layer-cake", self.entry["id"]} <= consumers)
+        for sid in self.refs:
+            with self.subTest(source_id=sid):
+                self.assertFalse(rights[sid]["relicensed_by_project"])
+                self.assertFalse(rights[sid]["bundled_full_work"])
+
+class DontStopEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(item for item in cls.entries if item["id"] == "mid-dont-stop")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_episode_awards_translation_and_platform_reuse_have_different_claims(self):
+        rows = (
+            ("mid-src-dont-stop-official-ep48", "https://www.g-tekketsu.com/2nd/story/48.php", "full",
+             "动画官网《约束》条目列为全剧第48话，标2017年3月19日播出。",
+             "此页给出集数、标题和播出日，不是逐字台本、中文翻译版本或任何平台发稿日期。", ["origin", "date"]),
+            ("mid-src-dont-stop-mbs", "https://www.mbs.jp/g-tekketsu/sp/select/list2/13307.shtml", "full",
+             "日本播出方MBS的名场面回顾在“背中”和“鉄華団団長”条目描述奥尔加继续前行。",
+             "此为播出方的剧情概述，不是逐字台本，也不定位中文译句或站内用字。", ["origin"]),
+            ("mid-src-dont-stop-getnews-2017", "https://getnews.jp/archives/1985197", "full",
+             "主办方2017年12月1日公布自家动画流行语大赏，以日文短句“止まるんじゃねぇぞ…”列铜奖，正文归为奥尔加的台词。",
+             "此为ガジェット通信的2017一般投票，不是ニコニコ×pixiv的2018榜或词形首次使用。", ["meaning"]),
+            ("mid-src-dont-stop-gcores-2018", "https://www.gcores.com/articles/98241", "full",
+             "机核2018年5月8日的中文署名评论列“不要停下来啊”与日语短句对应，归于奥尔加临终，并讨论观众据场景作二创。",
+             "用同期评论中的译法与所述改编，不采用其个人评价、投票因果、初次传播结论或伤情细节。", ["meaning", "origin"]),
+            ("mid-src-dont-stop-bili-slime", "https://www.bilibili.com/video/BV1bW41117qL/", "metadata",
+             "哔哩哔哩索引列BV1bW41117qL题为《停不下来的奥尔加·史莱姆团长》，稿件日期2018年10月10日。",
+             "索引支持稿件题名、日期和角色移用线索，不据此核视频剧情、题名初次写入、站内首传或当年弹幕数。", ["platform_usage"]),
+            ("mid-src-dont-stop-bili-parody", "https://www.bilibili.com/opus/373631810810589177", "full",
+             "B站页面标2020年4月2日，作者在奥尔加的拟制游戏技能说明中写“不要停下来啊”，把台词移用到虚构角色设定。",
+             "站内作者现正文是戏仿用例，不是游戏生产或官方删减资料，不证明首个中文二创。", ["meaning", "platform_usage"]),
+            ("mid-src-dont-stop-uru-press", "https://prtimes.jp/main/html/rd/p/000000550.000013546.html", "full",
+             "Sony Music Labels在2017年1月15日的公告注明，Uru《フリージア》作为动画新片尾曲当日开始播出，并预告2月15日发行歌曲单曲。",
+             "歌名、片尾采用与单曲发行是分开的事实；不据此校对第48话混音、复制歌词或把其当作台词的等义词。", ["meaning"]),
+        )
+        self.assertEqual(set(self.refs), {r[0] for r in rows})
+        for sid, url, access, supports, limits, claims in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, access))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual(self.refs[sid]["claims"], claims)
+
+    def test_useful_original_airing_and_exact_alias_do_not_backdate_chinese_reuse(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         ("2017-03-19", "exact", "adaptation"))
+        self.assertEqual(origin["summary"], "动画官网将全剧第48话《约束》的播出日列为2017年3月19日；MBS的名场面回顾描述奥尔加继续向前的场景。2017年12月，ガジェット通信在自办大赏中把奥尔加的日文短句列为铜奖。2018年5月机核署名评论并列了中日短句；B站有2018年10月稿件的仿题索引，页面标2020年4月的一篇站内文章把完整中文短句写进虚构游戏的角色技能。")
+        self.assertEqual(self.entry["meaning"], "《机动战士高达 铁血的奥尔芬斯》中奥尔加临终话语的中文流传说法，对应日语“止まるんじゃねぇぞ”。二创可把他持续前行的反差挪到其他作品、游戏或配音中。")
+        self.assertEqual(self.entry["notes"], "2017年3月19日是原动画第48话的播出日；场景、日语短句的媒体归属和中文用例分别有来源。中文译句首见及站内首次使用未定位。与场景相联的“希望之花”是音乐联想，官方音乐资料登记片尾曲为Uru《フリージア》，不列作台词别名。")
+        self.assertEqual(self.entry["aliases"], ["止まるんじゃねぇぞ"])
+        self.assertEqual(self.entry["tags"], ["团长你在干什么啊"])
+        self.assertEqual({s for s,r in self.refs.items() if "date" in r["claims"]}, {"mid-src-dont-stop-official-ep48"})
+        result = matrix()
+        queue = next(item for item in result["research_queue"] if item["entry_id"] == self.entry["id"])
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("mid-dont-stop", "partial", [], "exact"))
+        self.assertTrue(any("mid-dont-stop" in c["date_supported_entry_ids"] for c in result["cells"]))
+
+    def test_retired_snippet_and_new_provenance_have_consistent_rights(self):
+        ledger = ROOT/"references"/"rights.json"
+        rights = {r["source_id"]:r for r in json.loads(ledger.read_text(encoding="utf-8"))["sources"]}
+        self.assertNotIn("mid-src-olgab", self.sources)
+        self.assertNotIn("mid-src-olgab", rights)
+        for sid in self.refs:
+            with self.subTest(source_id=sid):
+                self.assertFalse(rights[sid]["relicensed_by_project"])
+                self.assertFalse(rights[sid]["bundled_full_work"])
+
+class FacePositionEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(item for item in cls.entries if item["id"] == "mid-face-position")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_historical_definition_rank_and_platform_text_have_distinct_scope(self):
+        rows = (
+            ("mid-src-face-position-17173-2015", "https://news.17173.com/content/05062015/161003355.shtml", "full",
+             "17173标2015年5月6日的游戏文章已把“颜表立”解释为用弹幕颜色表达支持，举拳皇直播中海蓝色弹幕与莉安娜的对应为例。",
+             "日期属于文章，举例不是单条弹幕原件；不把游戏活动、角色或文章当作该词命名来源。", ["meaning"]),
+            ("mid-src-face-position-rwby-2015", "https://yunlu18.net/?p=3416", "full",
+             "2015年11月15日首映观后文现正文把B站“颜表立”使用与《RWBY》播映相联系。",
+             "只采作者同期观察；首映、原作播出与撰文日期各属不同事件，文章不定位首条弹幕或首创者。", ["meaning"]),
+            ("mid-src-face-position-bili-rwby-meta", "https://www.bilibili.com/video/av2734906/", "metadata",
+             "B站av2734906稿件页显示2015年8月14日，现行《RWBY》日配预告页面有“颜表立”标签。",
+             "只读页面元数据；标签不是弹幕，也不随稿件日期自动获得2015年写入时间。", ["platform_usage"]),
+            ("mid-src-face-position-bili-re-2020", "https://www.bilibili.com/opus/417006419244027287", "full",
+             "B站页面标2020年7月28日，作者在《Re:从零开始的异世界生活》人物讨论中以“颜表立”称观众对雷姆的支持。",
+             "只记录专栏现正文的直接词例及作者对弹幕的叙述，不据此定位弹幕、发送日期或统计人数。", ["meaning", "platform_usage"]),
+        )
+        self.assertEqual(self.refs["mid-src-face-position-17173-2015"]["note"],
+                         "17173标2015年5月6日的文章已写下完整词形，语境包括拳皇直播；文章日期不代表创词时间。")
+        annual, ifanr = "mid-src-annual18", "mid-src-2018-danmu-ifanr"
+        self.assertEqual(set(self.refs), {r[0] for r in rows} | {annual, ifanr, "early-src-high-energy-annual18-rank"})
+        self.assertEqual((self.refs[annual]["claims"], self.refs[annual]["note"]),
+                         (["date"], "IT之家同日报道列“颜表立”，支持入榜日期；共享报道的“真实”数据不移植给本词。"))
+        self.assertEqual((self.refs[ifanr]["claims"], self.refs[ifanr]["note"]),
+                         (["meaning"], "爱范儿以动画角色的发色、服饰和弹幕应援解释词义；文中的《RWBY》起源说不是可定位原件。"))
+        sina = self.sources["early-src-high-energy-annual18-rank"]
+        self.assertEqual((sina["url"], sina["access_level"]),
+                         ("https://tech.sina.com.cn/i/2018-12-27/doc-ihqhqcis0756592.shtml", "full"))
+        self.assertIn("同一发送量榜单的第三名为“颜表立”。", sina["supports"])
+        self.assertIn("47.7065万次也不是“颜表立”的发送次数；", sina["limitations"])
+        self.assertEqual(self.refs["early-src-high-energy-annual18-rank"]["claims"], ["date"])
+        for sid, url, access, supports, limits, claims in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, access))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual(self.refs[sid]["claims"], claims)
+
+    def test_dated_attestation_and_rank_do_not_fill_origin_date(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"], "2015年5月6日的17173游戏文章已使用并解释“颜表立”，用拳皇赛事的海蓝色弹幕举例。同年11月的首映观后文将B站用法与《RWBY》联系起来；2015年8月的《RWBY》站内稿件现页也有该标签。2018-12-27公布的B站年度弹幕数量榜把“颜表立”列第三。标2020年7月的B站文章现正文又用该词讨论对雷姆的支持。")
+        self.assertEqual(self.entry["meaning"], "“颜色表明立场”的缩写。观众选择与所支持角色相应的弹幕颜色，例如角色的发色、服饰色或约定的应援色，在同一画面上表示支持。")
+        self.assertEqual(self.entry["notes"], "2018-12-27记录年度榜发布；2015年文章先已有明确用字。《RWBY》与拳皇是早期文字所述场景，现行稿件标签不等于早期弹幕或标注日，词形首见和首次发送仍未定位。")
+        self.assertEqual(self.entry["aliases"], ["颜色表明立场"])
+        self.assertEqual({s for s,r in self.refs.items() if "date" in r["claims"]},
+                         {"early-src-high-energy-annual18-rank", "mid-src-annual18"})
+        result = matrix()
+        queue = next(item for item in result["research_queue"] if item["entry_id"] == self.entry["id"])
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("mid-face-position", "partial", ["origin"], "unknown"))
+        for cell in result["cells"]:
+            self.assertNotIn("mid-face-position", cell["date_supported_entry_ids"])
+            self.assertNotIn("mid-face-position", cell["dated_but_not_full_supported_ids"])
+
+    def test_shared_annual_sources_keep_independent_consumers_and_rights(self):
+        ledger = ROOT/"references"/"rights.json"
+        rights = {r["source_id"]:r for r in json.loads(ledger.read_text(encoding="utf-8"))["sources"]}
+        for sid in ("mid-src-annual18", "mid-src-2018-danmu-ifanr"):
+            with self.subTest(source_id=sid):
+                consumers = {e["id"] for e in self.entries if any(ref["source_id"] == sid for ref in e["evidence"])}
+                self.assertTrue({"mid-take-photo", self.entry["id"]} <= consumers)
+        for sid in self.refs:
+            with self.subTest(source_id=sid):
+                self.assertFalse(rights[sid]["relicensed_by_project"])
+                self.assertFalse(rights[sid]["bundled_full_work"])
+
+class InterestingWomanEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(item for item in cls.entries if item["id"] == "mid-interesting-woman")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_manga_tv_preview_and_chinese_use_keep_separate_timestamps(self):
+        rows = (
+            ("mid-src-interesting-woman-webnewtype-screening", "https://webnewtype.com/report/anime/196827.html", "full",
+             "先行上映会报道记2019年6月30日放映了第1话和第2话，电视动画于7月5日开播。",
+             "报道确认活动发生与实际放映集数；不转录现场版本台词，也不把它当作漫画初刊或中文用法的日期。", ["date"]),
+            ("mid-src-interesting-woman-kadokawa-v3", "https://www.kadokawa.co.jp/product/321701000426/", "metadata",
+             "KADOKAWA书目列ビーノ《女子高生の無駄づかい》第3卷，标纸版及电子版2017年5月10日发行。",
+             "这是单行本书目日期，不能替代漫画章节连载日、画格原话或中文首次写法。", ["origin"]),
+            ("mid-src-interesting-woman-anime-official", "https://jyoshimuda.com/news.html?id=n004", "full",
+             "动画官网新闻标第1话《すごい》，公布2019年7月5日起电视播出；另公布同年6月30日先行上映活动。",
+             "官网排播与活动预告不是逐字台本，不能把7月5日当作早于试映、漫画或所有平台的初次出现。", ["date", "origin"]),
+            ("mid-src-interesting-woman-akazaki", "https://webnewtype.com/report/cast/196824.html", "full",
+             "WebNewtype于2019年7月10日刊出的访谈中，田中望声优赤﨑千夏说动画第1话后半反复出现“おもしれー女”；编注指原漫画第3卷的“かれし”一章。",
+             "动画段落与用字来自声优描述，卷内章名来自编辑注；不以访谈校对漫画画格、章节初刊或中文首用。", ["meaning", "origin"]),
+            ("mid-src-interesting-woman-acgx", "https://www.jiemian.com/article/3437477.html", "full",
+             "2019年8月23日ACGx评论写“真是个有趣的女人”，说明田中望想象不同男子因她的非常规举动心动，并记录以《恋与制作人》和《明日方舟》角色替换的二创例子。",
+             "用作者写下的中文词形、叙事解释和所举作品，不把文中弹幕刷屏说法当单条记录或翻译首发，不以不同转载页构成多重证据。", ["meaning"]),
+            ("mid-src-interesting-woman-bili-arknights", "https://www.bilibili.com/video/BV14t411F7aq/", "metadata",
+             "B站公开索引列2019年8月2日的稿件《〖明日方舟〗有趣的女人》，现简介把《明日方舟》和《女高中生的虚度日常》分别列作游戏和动漫素材。",
+             "只采题名、稿件日期和索引简介；不确认视频画面、简介写入时间或该类型的首次站内投稿。", ["platform_usage"]),
+            ("mid-src-interesting-woman-bili-essay", "https://www.bilibili.com/opus/371977007155469761", "full",
+             "B站专栏现正文列《女高中生的虚度日常》时直接用“有趣的女人水陆两栖”，页头标编辑于2020年7月29日。",
+             "取署名文章的完整短语用例；编辑标记不等于发布日期、初次写入日期或原动画字幕。", ["meaning", "platform_usage"]),
+        )
+        self.assertEqual(set(self.refs), {r[0] for r in rows})
+        for sid, url, access, supports, limits, claims in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, access))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual(self.refs[sid]["claims"], claims)
+
+    def test_tv_and_screening_dates_do_not_become_an_origin_date(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"], "KADOKAWA书目标《女子高生的虚度日常》第3卷于2017年5月10日发行；WebNewtype访谈的编注把日语桥段关联到该卷“かれし”一章。田中望声优赤﨑千夏在访谈中说，动画第1话后半反复出现“おもしれー女”。第1话和第2话于2019年6月30日先行上映，动画于7月5日开始电视播出。同年8月有B站游戏二创的索引题名；ACGx写出“真是个有趣的女人”并记录角色替换的用法。B站一篇标于2020年7月编辑的专栏现文使用完整中文短式。")
+        self.assertEqual(self.entry["meaning"], "戏仿恋爱故事里因对方的意外举动而突然着迷的口吻。《女高中生的虚度日常》里，田中望想象不同男子对她动心时都用相近的评语，形成重复和反差；后来也被借作角色调侃。")
+        self.assertEqual(self.entry["notes"], "漫画单行本、动画先行上映、电视开播与中文二创分别计时。该作是可定位的固定桥段；日语说法或中文梗义的首见，以及B站最早发送记录均未定位。")
+        self.assertEqual(self.entry["aliases"], ["おもしれー女","真是个有趣的女人"])
+        self.assertEqual({s for s,r in self.refs.items() if "date" in r["claims"]},
+                         {"mid-src-interesting-woman-anime-official", "mid-src-interesting-woman-webnewtype-screening"})
+        result = matrix()
+        queue = next(item for item in result["research_queue"] if item["entry_id"] == self.entry["id"])
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("mid-interesting-woman", "partial", [], "unknown"))
+        self.assertFalse(any("mid-interesting-woman" in c["date_supported_entry_ids"] for c in result["cells"]))
+
+    def test_old_collection_can_still_serve_its_other_entries(self):
+        ledger = ROOT/"references"/"rights.json"
+        rights = {r["source_id"]:r for r in json.loads(ledger.read_text(encoding="utf-8"))["sources"]}
+        shared = "mid-src-acg19"
+        consumers = {e["id"] for e in self.entries if any(ref["source_id"] == shared for ref in e["evidence"])}
+        self.assertNotIn(self.entry["id"], consumers)
+        self.assertEqual(bool(consumers), shared in self.sources)
+        self.assertEqual(bool(consumers), shared in rights)
+        for sid in self.refs:
+            with self.subTest(source_id=sid):
+                self.assertFalse(rights[sid]["relicensed_by_project"])
+                self.assertFalse(rights[sid]["bundled_full_work"])
+
+class OrangeYuriEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(item for item in cls.entries if item["id"] == "mid-orange-yuri")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_work_lexical_examples_and_two_platform_tiers_do_not_mix(self):
+        rows = (
+            ("mid-src-orange-yuri-happinet", "https://happinet-p.com/jp3/releases/BIBA-3251", "full",
+             "发行目录记《citrus》改编自サブロウタ在一迅社《コミック百合姫》的连载，并列2018年1月6日从AT-X开始播出。",
+             "原作和日本动画排播只说明作品背景，不证明中文词形、弹幕或原作中的逐字说法。", ["origin"]),
+            ("mid-src-orange-yuri-sina-2018", "https://k.sina.cn/article_6420820866_17eb5f3820010052yd.html", "full",
+             "新浪页面标2018年2月23日，文章以“橘里橘气”指《citrus》及其他动画中被读作百合的氛围，并将“橘势稳定”等谐音列为扩展用法。",
+             "2月23日是现页标示日，不是动画播放、创词或弹幕发送日期；文中构词来源说是作者解释，不是可核首帖。", ["meaning", "date", "origin"]),
+            ("mid-src-orange-yuri-acgx-2018", "https://www.jiemian.com/article/1987443.html", "full",
+             "2018年3月13日的ACGx文章同时记载《Citrus》观众以同一短语称作品或其他同类配对，并由作者把它用于对联名香水的自我调侃。",
+             "保留文中直接用字和可区分的语境；不把作者对所有弹幕、受众或国产译词的概括当成普遍规律。", ["meaning"]),
+            ("mid-src-orange-yuri-bili-cantonese", "https://www.bilibili.com/video/BV1pW411s7YG/", "metadata",
+             "B站BV1pW411s7YG页面标2018年3月11日21:18:02；作者在现简介里称《citrus》为“橘里橘气的百合番”，并自述为粤语配音。",
+             "只记可见题名、稿件日期、简介和改编自述，不播放也不从投稿日推定现简介写入时刻或改编授权。", ["platform_usage"]),
+            ("mid-src-orange-yuri-bangumi-2019", "https://bgm.tv/group/topic/351635", "full",
+             "2019年7月18日的社区原帖以完整词形讨论不同节目中的刷词现象，有发帖者表示反复使用会打断观看体验。",
+             "仅采该贴的公开用字与发帖者感受，不概括全部观众，也不当作2018年的平台发送或热度统计。", ["meaning"]),
+            ("mid-src-orange-yuri-bili-essay", "https://www.bilibili.com/opus/563271972893714928", "full",
+             "B站专栏现题名直接使用短式“橘气”；正文又以全式“橘里橘气”讨论女性角色之间的感情与观众用语。",
+             "取作者撰文所用词形；作者回忆的屏幕弹幕不是可定位原记录，短式题名也不提供初次写入日。", ["meaning", "platform_usage"]),
+        )
+        self.assertEqual(set(self.refs), {r[0] for r in rows})
+        for sid, url, access, supports, limits, claims in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, access))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual(self.refs[sid]["claims"], claims)
+
+    def test_chinese_text_and_bilibili_metadata_do_not_supply_an_origin_date(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"], "发行方资料列《citrus》从2018年1月6日开始在日本播出。页面标2月23日的中文文章用“橘里橘气”描述该作及其他动画的百合氛围，3月ACGx又记录观众称呼和香水报道中的双关。一条页面标3月11日的B站粤配稿件，其现简介直接用完整词形；后来的站内专栏以“橘气”和“橘里橘气”讨论多部作品。2019年Bangumi原帖记录了观众对刷词的不同感受。")
+        self.assertEqual(self.entry["meaning"], "ACG观众对女性角色间被读作亲密、暧昧或恋爱的氛围所作的调侃；“橘气”是相近短式。它表达观众的解读，不等于作品已确认角色关系。")
+        self.assertEqual(self.entry["notes"], "2018-02-23是所列中文文章的现页日期；日本电视排播、B站稿件日期及其现简介分开。《citrus》属于同期文章明确联系的流行语境，最早中文原帖或弹幕、发送时刻和字幕版本仍未定位。")
+        self.assertEqual(self.entry["aliases"], ["橘气"])
+        self.assertEqual({s for s,r in self.refs.items() if "date" in r["claims"]}, {"mid-src-orange-yuri-sina-2018"})
+        result = matrix()
+        queue = next(item for item in result["research_queue"] if item["entry_id"] == self.entry["id"])
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("mid-orange-yuri", "partial", [], "unknown"))
+        self.assertFalse(any("mid-orange-yuri" in c["date_supported_entry_ids"] for c in result["cells"]))
+
+    def test_shared_retrospective_remains_available_while_other_entries_use_it(self):
+        ledger = ROOT/"references"/"rights.json"
+        rights = {r["source_id"]:r for r in json.loads(ledger.read_text(encoding="utf-8"))["sources"]}
+        shared = "mid-src-index20"
+        consumers = {e["id"] for e in self.entries if any(ref["source_id"] == shared for ref in e["evidence"])}
+        self.assertNotIn(self.entry["id"], consumers)
+        self.assertEqual(bool(consumers), shared in self.sources)
+        self.assertEqual(bool(consumers), shared in rights)
+        for sid in self.refs:
+            with self.subTest(source_id=sid):
+                self.assertFalse(rights[sid]["relicensed_by_project"])
+                self.assertFalse(rights[sid]["bundled_full_work"])
+
+class ThanksTreatEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(item for item in cls.entries if item["id"] == "mid-thanks-treat")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_episode_locator_visible_examples_and_annual_list_are_bounded(self):
+        rows = (
+            ("mid-src-thanks-yicai-2018", "https://www.yicai.com/news/100003281.html", "full",
+             "第一财经APP页面标2018年7月28日，引述B站副董事长称“多谢款待”是当时《人生一串》弹幕中出现频次最高的一条，并记第一季末集旁白回应片尾弹幕。",
+             "日期属于报道载体；文中弹幕总量不是该短语的独立计数，节目内流行不等于这句餐后致谢的创词或首次发送。", ["meaning", "date"]),
+            ("mid-src-thanks-bili-player-demo", "https://static.ucloud.cn/9e53521b2b86413180ce786add891e29.pdf#page=16", "full",
+             "封面署名哔哩哔哩唐君行的演示文档第16页，画面直接展示多条“多谢款待”；同页列《人生一串》第六集、ep234533及进度条提示“36:19 - 弹幕密集”。",
+             "图上的36:19是进度条内容位置，不是弹幕的发送或截图时间；保留文字定位与短语，不收录截图、画面或用户数据。", ["platform_usage"]),
+            ("mid-src-thanks-xinhua-season2", "https://www.cac.gov.cn/2019-08/21/c_1124898818.htm", "full",
+             "中国网信网2019年8月21日刊载新华社8月20日电，报道《人生一串2》片尾复用“多谢款待”，并引述导演陈英杰对这种观众回应的感受。",
+             "新闻网刊载日、电头日期、片尾位置和弹幕发送是不同信息；第二季案例不替代第一季出现的证据。", ["meaning"]),
+            ("mid-src-thanks-bili-dance-2022", "https://www.bilibili.com/opus/674908588222709792", "full",
+             "B站页面标2022年6月23日，舞蹈稿件盘点直接以“多谢款待”为题首；所列统计区间为6月15日至16日。",
+             "仅证明短语进入非美食的站内文章标题；不把统计区间当作文章发布时间，也不据标题推断观众的弹幕原条。", ["platform_usage"]),
+        )
+        shared_notes = (
+            ("mid-src-annual18", "当年榜单入选为后续传播旁证；同一报道中的总量与“真实”次数均不属于本词。"),
+            ("mid-src-2018-danmu-huxiu", "采用共用来源关于美食纪录片片尾借用致谢语的释义，不认作首创或弹幕原件。"),
+        )
+        self.assertEqual(set(self.refs), {r[0] for r in rows} | {r[0] for r in shared_notes})
+        for sid, note in shared_notes:
+            claims = ["date"] if sid == "mid-src-annual18" else ["meaning"]
+            self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+        for sid, url, access, supports, limits, claims in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, access))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual(self.refs[sid]["claims"], claims)
+
+    def test_report_and_annual_list_do_not_supply_an_origin_date(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"], "页面标2018年7月28日的第一财经报道引述B站人员，称“多谢款待”是当时《人生一串》中出现频次最高的弹幕；报道另记第一季片尾的旁白回应。署名B站的演示文档展示《人生一串》第6集画面中的完整词形，36:19是播放位置。2018年12月年度弹幕榜也收录完整词形。新华社2019年报道《人生一串2》片尾延续这个用法；一篇B站页面标于2022年6月的舞区稿件盘点把它放在标题开头。")
+        self.assertEqual(self.entry["meaning"], "借餐后的致谢语，表达看完视频的满足和对创作者的感谢。《人生一串》等美食纪录片的片尾是可定位的用例，后来也可作为其他内容的回应或标题。")
+        self.assertEqual(self.entry["notes"], "2018年7月28日是报道页面日期；《人生一串》和《人生一串2》是先后两个节目用例。演示中的36:19是播放位置，不能确定单条弹幕的发送时间或画面采集日期。旁白回应是另一个表达，年度入榜与节目中的出现频次各有范围。致谢语首用与最早站内用例仍待定位。")
+        self.assertEqual(self.entry["aliases"], [])
+        self.assertEqual({s for s,r in self.refs.items() if "date" in r["claims"]}, {"mid-src-annual18", "mid-src-thanks-yicai-2018"})
+        result = matrix()
+        queue = next(item for item in result["research_queue"] if item["entry_id"] == self.entry["id"])
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("mid-thanks-treat", "partial", ["origin"], "unknown"))
+        self.assertFalse(any("mid-thanks-treat" in c["date_supported_entry_ids"] for c in result["cells"]))
+
+    def test_existing_shared_sources_and_new_registration_rights_are_independent(self):
+        ledger = ROOT/"references"/"rights.json"
+        rights = {r["source_id"]:r for r in json.loads(ledger.read_text(encoding="utf-8"))["sources"]}
+        for sid in ("mid-src-annual18","mid-src-2018-danmu-huxiu"):
+            with self.subTest(source_id=sid):
+                users = {e["id"] for e in self.entries if any(r["source_id"]==sid for r in e["evidence"])}
+                self.assertTrue({"mid-battle-song","mid-thanks-treat"} <= users)
+        for sid in self.refs:
+            with self.subTest(source_id=sid):
+                self.assertFalse(rights[sid]["relicensed_by_project"])
+                self.assertFalse(rights[sid]["bundled_full_work"])
