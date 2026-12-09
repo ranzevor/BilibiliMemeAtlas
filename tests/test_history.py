@@ -5860,3 +5860,568 @@ class HeartPiercedEvidenceTests(unittest.TestCase):
             with self.subTest(source_id=sid):
                 self.assertFalse(rights[sid]["relicensed_by_project"])
                 self.assertFalse(rights[sid]["bundled_full_work"])
+
+class HumanCopyEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(e for e in cls.entries if e["id"] == "mid-human-copy")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_scope_and_provenance_of_each_source(self):
+        rows = (
+            ("mid-src-copy-ncase-2017", "https://github.com/ncase/trust/blob/gh-pages/words.html", "full",
+             "作者公开的英文游戏文字稿自署2017年7月，角色段称Copycat从合作开始，此后模仿对方上一轮的选择。",
+             "仅核英文原作里的规则和自署时间；角色机制不等于中文流行语，不能把功能发布日期移给整句。",
+             ["meaning"], "英文原作支持可核的类比对象，不是中文词形的原始发送记录。"),
+            ("mid-src-copy-neu-2018", "https://www.sohu.com/a/270517789_210346", "full",
+             "2018年10月22日东北大学团委账号的文章正文写出“人类的本质是复读机”与“人类的本质就是复读机”，用QQ群聊里的同句跟说举例。",
+             "是作者的同期用词与社群解释；文中把来路归于QQ群功能，不提供该功能或完整口号各自的首发记录。",
+             ["meaning","date"], "精确刊日属于该篇正文，两种完整句式均可复核。"),
+            ("mid-src-copy-dianshu-2018", "https://www.sohu.com/a/271273020_100086222", "full",
+             "2018年10月25日的点述文章以“人类的本质就是复读机”为题，正文还举论坛盖楼和《信任的进化》中复制上轮选择为例。",
+             "采纳文章对游戏角色和网络接龙的并置，不把他所称游戏来路视为中文第一条可定位记录。",
+             ["meaning","date"], "游戏归因与群聊归因分别据原各文；各自明确刊日不意味着有一条定论。"),
+            ("mid-src-copy-bili-title-2018", "https://www.bilibili.com/video/BV1Jt41117Sp/", "metadata",
+             "B站稿件索引标2018-11-18投稿，现题用“人类的本质是复读机”作创作者标题。",
+             "可见的是题名和稿件时间，不能以此给题名写入定时，或当成画面里当事人的话。",
+             ["platform_usage"], "现行索引保留完整词形，不采视频原声或用户发送记录。"),
+            ("mid-src-copy-huxiu-2019", "https://www.huxiu.com/article/291792.html", "full",
+             "2019年3月29日虎嗅文章将复读机与鸽子精、真香怪、柠檬精一并讨论，同时指出游戏中的复制选择与传播语境的复读含义不同。",
+             "记录作者组织的并列表达和意义区别；其来路叙述不代替原帖，也不是年度流行语正式名次。",
+             ["meaning"], "多词并列已见于2019年同期媒体，不用其说法替代其他词的起源。"),
+            ("mid-src-copy-languageweekly-2019", "https://www.sohu.com/a/358750388_652594", "full",
+             "语言文字周报账号标2019年12月6日发表的文章，以完整句形解释当年网络用语被模仿与转发的现象，并说“复读”是重复他人话语。",
+             "采用该账号现文的用例及解释；文章标题是拿此句解读年度榜，不等于本句正式入选该榜。",
+             ["meaning"], "话题文章的引述与是否列入年榜分别判断。"),
+        )
+        shared = (
+            ("mid-src-acg19", ["meaning","platform_usage"], "标2020年1月10日站内作者正文有“复读机和鸽子”段，解释复述接龙；不采文中没有原帖支持的游戏首创归因。"),
+        )
+        self.assertEqual(set(self.refs), {r[0] for r in rows} | {r[0] for r in shared})
+        for sid, url, access, supports, limits, claims, note in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, access))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+        for sid, claims, note in shared:
+            with self.subTest(source_id=sid):
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+
+    def test_summary_and_index_do_not_promote_dates_or_transmission(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"], "2018年10月22日东北大学团委刊文已经写出“人类的本质是复读机”和“就是复读机”，用QQ群聊排队跟说举例；10月25日另一篇文章将此说法联系《信任的进化》。该游戏2017年7月标署的英文版文本可核Copycat角色，却没有提供中文整句的首发。标2018年11月的B站稿件现索引也显示完整词形；2019年文章将它与鸽子、真香等并列讨论。")
+        self.assertEqual(self.entry["meaning"], "把重复别人发言、跟着接龙或照搬某种做法的人比作复读机。它既可以是顺着大家一起玩的自嘲，也可以讽刺没有独立判断的跟风。")
+        self.assertEqual(self.entry["notes"], "2018年有带文章日期的两种完整汉语写法。游戏角色、群聊接龙和流行语首用是不同命题；B站索引的稿件日期不代表现题的写入时间。")
+        self.assertEqual(self.entry["aliases"], ["复读机","复读","人类的本质就是复读机"])
+        result = matrix()
+        queue = next(item for item in result["research_queue"] if item["entry_id"] == self.entry["id"])
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("mid-human-copy", "partial", ["origin"], "unknown"))
+        cells = [c for c in result["cells"] if "mid-human-copy" in c["date_supported_entry_ids"]]
+        self.assertEqual([(c["year"], c["category"]) for c in cells], [])
+
+    def test_rights_remain_attributed_and_link_only(self):
+        ledger = ROOT / "references" / "rights.json"
+        rights = {r["source_id"]: r for r in json.loads(ledger.read_text(encoding="utf-8"))["sources"]}
+        for sid in self.refs:
+            with self.subTest(source_id=sid):
+                self.assertFalse(rights[sid]["relicensed_by_project"])
+                self.assertFalse(rights[sid]["bundled_full_work"])
+
+class HumanPigeonEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(e for e in cls.entries if e["id"] == "mid-human-pigeon")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_scope_and_provenance_of_each_source(self):
+        rows = (
+            ("mid-src-pigeon-moe-dict", "https://dict.revised.moe.edu.tw/dictView.jsp?ID=36626&la=0&powerMode=0", "full",
+             "辞典“放鴿子”第3义为赴约上的爽约，与前两个实际放飞鸽子的义项分列。",
+             "以辞书作普通说法的释义依据，不用词典的版本时间给网络短式、拟声词或最早来源定年。",
+             ["meaning"], "爽约义是基于辞书的词义比较，不是完整网络构词过程。"),
+            ("mid-src-pigeon-bili-dnf-2018", "https://www.bilibili.com/opus/132502395374417012", "full",
+             "B站页面标2018年6月23日，作者现文在对每日更新频率的说明中，为“昨天鸽了”向读者道歉。",
+             "只采作者更新说明内可见短句，不把标题中的周年日期当消息日期，也不使用所列作品的图片。",
+             ["meaning","date","platform_usage"], "页面日期归本项公开材料；现文明确是作者自己未按节奏更新。"),
+            ("mid-src-pigeon-bili-codol-2018", "https://www.bilibili.com/opus/188013464693703326", "full",
+             "B站页面标2018年11月19日，作者在新篇开头写自己原计划较早更新，却“鸽了那么久”。",
+             "采用正文的更新延期用法，不据日期判断短语第一次写下，也不把分析文章发布时间当相关游戏章节的更新日。",
+             ["meaning","date","platform_usage"], "新篇已刊，作者用这个词指延期而不是作品永久取消。"),
+            ("mid-src-pigeon-foreign-school-2019", "https://www.sohu.com/a/290230870_810288", "full",
+             "标2019年1月19日的账号文章把“鸽子精”、复读机和真香怪等并列，还在相关段落开头用“鸽掉了”作玩笑。",
+             "采用可复核的作者用词、并列和释义，不采文章列举的上海彩票、北京养鸽或鸽信等互未证实的词源说法。",
+             ["meaning"], "同文既解释反复爽约者的称呼，也用‘鸽掉了’开篇打趣。"),
+            ("mid-src-pigeon-nchu-2019", "https://www.sohu.com/a/316458669_657408", "full",
+             "标2019年5月25日的青春昌航账号文章以“人类的本质是鸽子”说明“自鸽选手”，后者说的是不履行自己计划。",
+             "只取同一篇对长句和向自己爽约的具体解释，不从文章的派生叙述推导词形发明或多种版本的先后。",
+             ["meaning"], "原文以长句为底来解释延伸用法，相关词形与“鸽了”的短式分开。"),
+            ("mid-src-pigeon-bili-soc-2019", "https://www.bilibili.com/opus/299231226214746004", "full",
+             "B站页面标2019年9月15日，作者提到两个多月未见更新，以括号里面的“咕咕咕”打趣自己的更新间隔。",
+             "此处拟声由具体上下文判归更新自嘲，不把所有鸽叫拟声或图表标题都当作同一个模因；不收录图表。",
+             ["meaning","platform_usage"], "直接见拟声变体与发布间隔一道出现。"),
+        )
+        shared = (
+            ("mid-src-acg19", ["meaning","platform_usage"], "标2020年1月10日的作者专栏把鸽子解释为爽约，所说辩论为网络笑话，不能定位现实辩论和首次使用。"),
+        )
+        self.assertEqual(set(self.refs), {r[0] for r in rows} | {r[0] for r in shared})
+        for sid, url, access, supports, limits, claims, note in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, access))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+        for sid, claims, note in shared:
+            with self.subTest(source_id=sid):
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+
+    def test_summary_and_index_do_not_promote_dates_or_transmission(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"], "辞书把“放鸽子”的爽约义与真的放飞鸽子分开。标2018年6月、11月的B站专栏现文都用“鸽了”谈自己的更新延期。2019年1月文章将“鸽子精”与复读机、真香怪等并列，5月校园账号文章直接引“人类的本质是鸽子”；同年9月B站手机硬件专栏用“咕咕咕”调侃更新间隔。")
+        self.assertEqual(self.entry["meaning"], "“鸽了”说自己或别人没按约赴约、交付或更新，既可能是暂时推迟，也可能是作罢。“鸽子精”是对经常爽约者的调侃，“咕咕咕”在延期语境里借鸽子叫声自嘲。")
+        self.assertEqual(self.entry["notes"], "B站标于2018年的专栏现文提供更新延期用例。既有爽约义、更新说明、比喻性长句和拟声写法分别记录；网络短式的首创仍待定位。")
+        self.assertEqual(self.entry["aliases"], ["鸽子精","咕咕咕","人类的本质是鸽子"])
+        result = matrix()
+        queue = next(item for item in result["research_queue"] if item["entry_id"] == self.entry["id"])
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("mid-human-pigeon", "partial", ["origin"], "unknown"))
+        cells = [c for c in result["cells"] if "mid-human-pigeon" in c["date_supported_entry_ids"]]
+        self.assertEqual([(c["year"], c["category"]) for c in cells], [])
+
+    def test_rights_remain_attributed_and_link_only(self):
+        ledger = ROOT / "references" / "rights.json"
+        rights = {r["source_id"]: r for r in json.loads(ledger.read_text(encoding="utf-8"))["sources"]}
+        for sid in self.refs:
+            with self.subTest(source_id=sid):
+                self.assertFalse(rights[sid]["relicensed_by_project"])
+                self.assertFalse(rights[sid]["bundled_full_work"])
+
+class ICanPreferenceEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(e for e in cls.entries if e["id"] == "mid-i-can")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_scope_and_provenance_of_each_source(self):
+        rows = (
+            ("mid-src-ican-moe-dict", "https://dict.revised.moe.edu.tw/dictView.jsp?ID=76228&la=0&powerMode=0", "full",
+             "辞书把“可以”的“能够”义和“尚好”等义项分开；说明普通能力用法不等于网络里的偏好感叹。",
+             "这里只用字典的传统义项作对照，不把辞书上的其他句式视为网络表达的最早记录。",
+             ["meaning"], "普通句的能力义与资料所解释的评价用法各有来源。"),
+            ("mid-src-ican-dcard-2019", "https://www.dcard.tw/f/tvepisode/p/231725723/b/7", "full",
+             "原帖现题“這個我可以”，正文明确说喜欢相关演员；同页第7楼显示2019年7月23日并继续该欣赏话题。",
+             "日期属于第7楼，短句来自原帖现题，不把它说成第7楼文字、精确写入时刻或当事人的现实同意。",
+             ["meaning","date"], "引用话题作者公开文本的措辞，不附参与者个人资料、照片。"),
+            ("mid-src-ican-thepaper-award-2019", "https://www.thepaper.cn/newsDetail_forward_5119368", "full",
+             "澎湃2019年12月2日报道称《咬文嚼字》编辑部12月1日公布结果，并把“可/我可以”列为编辑解释的落选例。",
+             "这里的落选只指该刊当届评选，不影响站内弹幕榜另行收录，不据此认定其他名单或词源。",
+             ["meaning"], "区分同期同名文体的榜单，不把落选写成B站未收录。"),
+            ("mid-src-ican-wenhui-award-2019", "https://wenhui.whb.cn/zhuzhan/xinwen/20191203/306612.html", "full",
+             "文汇网2019年12月3日报道《语言文字周报》当年十大流行语，完整名单无“我可以”，采访段另提“可/我可以”在部分网民中流行。",
+             "只记录当日公布名单和被报道的观察，不把未列榜写成所有评选落选，也不把年龄层观察写成使用限制。",
+             ["meaning"], "被当年报道讨论不等于被周报列入评定名单。"),
+            ("mid-src-ican-bili-mh-2019", "https://www.bilibili.com/video/BV1FJ411i79w/", "metadata",
+             "站方索引显示标2019年12月5日的《怪物猎人》稿件，现简介用“我又可以了”“太可了”表示喜欢游戏造型。",
+             "只采用索引所见简介与稿件日期，不从投稿日推定这些字句何时写入、片中言语或弹幕发送。",
+             ["platform_usage"], "早期站方索引的游戏审美语境，不属于表达能力或许可。"),
+            ("mid-src-ican-bili-fandom-emphasis", "https://www.bilibili.com/video/BV1YJ411L749/", "metadata",
+             "B站稿件索引现题在语音抽卡话题中另写完整的加强式“我太可以了”。",
+             "只记录索引现题中的加强式，不据此核对原视频、标题创作时间或原有声素材。",
+             ["platform_usage"], "区别直接可见的标题用词与具体视频的台词传播。"),
+        )
+        shared = (
+            ("mid-src-annual19", ["date"], "IT之家同期报道所列年度弹幕热词包括“我可以”；榜首及有明确次数的是AWSL，不是本词。"),
+            ("mid-src-2019-danmu-ruye", ["meaning"], "该篇二手解说提供欣赏用法和自拟例子；不采其中艺人首创解释，不看作站方原始弹幕。"),
+        )
+        self.assertEqual(set(self.refs), {r[0] for r in rows} | {r[0] for r in shared})
+        for sid, url, access, supports, limits, claims, note in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, access))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+        for sid, claims, note in shared:
+            with self.subTest(source_id=sid):
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+
+    def test_summary_and_index_do_not_promote_dates_or_transmission(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"], "Dcard一则影视讨论的现题用“這個我可以”表达对演员的欣赏，所连原回复页标2019年7月23日。2019年12月4日的报道记录“我可以”入选B站年度弹幕；同期两份语言文字榜的正式名单都没有收录此式。B站现存稿件索引也保留在游戏造型、语音活动等语境中用“我太可以了”或“太可了”的写法。")
+        self.assertEqual(self.entry["meaning"], "在欣赏人物、角色、作品或设计时，用“我可以”表示喜欢、认可或愿意接受；“我太可以了”加强这种语气。普通叙述中的“我可以”也可能只是在说明自己有能力。")
+        self.assertEqual(self.entry["notes"], "影视讨论页的第7楼日期属于该回复，短句见于主帖现题。两种语言文字榜、B站年度弹幕名单和站内稿件的现题或现简介分别记录。欣赏式的感叹不同于实际能力或承诺；早期站内全文用例与首用仍待定位。")
+        self.assertEqual(self.entry["aliases"], ["我太可以了"])
+        result = matrix()
+        queue = next(item for item in result["research_queue"] if item["entry_id"] == self.entry["id"])
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("mid-i-can", "partial", ["origin","platform_usage"], "unknown"))
+        cells = [c for c in result["cells"] if "mid-i-can" in c["date_supported_entry_ids"]]
+        self.assertEqual([(c["year"], c["category"]) for c in cells], [])
+
+    def test_rights_remain_attributed_and_link_only(self):
+        ledger = ROOT / "references" / "rights.json"
+        rights = {r["source_id"]: r for r in json.loads(ledger.read_text(encoding="utf-8"))["sources"]}
+        for sid in self.refs:
+            with self.subTest(source_id=sid):
+                self.assertFalse(rights[sid]["relicensed_by_project"])
+                self.assertFalse(rights[sid]["bundled_full_work"])
+
+class LandlordSonEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(e for e in cls.entries if e["id"] == "mid-landlord-son")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_scope_and_provenance_of_each_source(self):
+        rows = (
+            ("mid-src-landlord-ifeng-sport-2016", "https://isports.ifeng.com/c/7fHBBd1GgKR", "full",
+             "凤凰网2016年8月28日所载《京华时报》采访，把“地主家的傻儿子”列为网友称呼马龙的爱称之一，并记录马龙说比较喜欢这一称呼。",
+             "日期是所载报道的页面日期；采用运动员公开采访中对昵称的回应，不推断身份、身体或智力，也不把昵称归为本人创造。",
+             ["meaning","date"], "受访者回应的是已在球迷使用的一个昵称。"),
+            ("mid-src-landlord-sohu-sport-2016", "https://news.sohu.com/20160929/n469370356.shtml", "full",
+             "搜狐2016年9月29日所载《新文化报》新闻，标题用复数式“地主家的傻儿子们”，正文说明是网友对国乒队员的昵称。",
+             "只采用刊页、所记球迷用语与标题复数形式；不认作选手实名、家世或行为评定，也不凭一篇报道断来路。",
+             ["meaning","date"], "复数写法说明语境不只指一个人。"),
+            ("mid-src-landlord-sina-show-2016", "https://ent.sina.com.cn/z/v/2016-12-21/doc-ifxytqaw0199066.shtml", "full",
+             "新浪娱乐标2016年12月21日的综艺报道，标题用省略‘的’的短写，正文以完整‘地主家的傻儿子’形容节目里的小太阳造型。",
+             "比喻是这篇报道对造型的用词，不采原视频、嘉宾对白或实际人格判断。",
+             ["meaning","date"], "娱闻文字把公开节目形象与游戏、国乒称呼区分开。"),
+            ("mid-src-landlord-bili-game-meta", "https://www.bilibili.com/video/BV1AW41187BH/", "metadata",
+             "站方索引所见稿件标2017年12月18日，分集内容名中显示“〖地主家的傻儿子〗勇者斗恶龙7（3ds）娱乐实况解说第十三期”。",
+             "只采用索引所见分集标题和整体稿件时间，不给第十三期独立定日，也不据此认定游戏对白或弹幕。",
+             ["platform_usage"], "分集现名和整体稿件日各属于不同元数据层。"),
+            ("mid-src-landlord-bili-game-text-2019", "https://www.bilibili.com/opus/214125104921889597", "full",
+             "B站页面标2019年1月29日，游戏评论的现行正文用“地主家的傻儿子”调侃游戏故事中的虚构人物。",
+             "采用作者自行叙述的比喻，不将它归为游戏原对白，也不据虚构人物绰号判定现实人物。",
+             ["meaning","platform_usage"], "站内当代作者直接用词，与现实球迷用法和公布结果分别保留。"),
+        )
+        shared = (
+            ("mid-src-annual17", ["date"], "2017年12月20日所载结果将本词列为紧随年度弹幕“囍”的热词之一，给出次数的是“囍”。"),
+            ("mid-src-2017-danmu-yys", ["meaning"], "2018年1月2日新浪所载游研社回顾称本词第三，解释为蠢萌表现，而非判定现实身份或智力。"),
+        )
+        self.assertEqual(set(self.refs), {r[0] for r in rows} | {r[0] for r in shared})
+        for sid, url, access, supports, limits, claims, note in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, access))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+        for sid, claims, note in shared:
+            with self.subTest(source_id=sid):
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+
+    def test_summary_and_index_do_not_promote_dates_or_transmission(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"], "凤凰网2016年8月28日所载《京华时报》采访记录了球迷用它称呼马龙、运动员回应这一昵称；9月29日《新文化报》转载稿出现称呼国乒队员的复数式，12月21日新浪娱乐另用它形容节目造型。2017年12月20日公布的B站年度热词已有此项，游研社随后回顾称其排第三。2019年B站游戏评论的现文也用它调侃虚构角色。")
+        self.assertEqual(self.entry["meaning"], "借“地主家的傻儿子”调侃人物憨直、逗趣或看起来有些笨拙，也可以带亲昵语气。它在这些场合是比喻或昵称，实际指向由具体语境决定。")
+        self.assertEqual(self.entry["notes"], "2016年报道记录球迷称呼和节目造型等用例。现实球迷称呼与虚构角色的调侃各有语境，年度名次不确定任何一处为短语首用。")
+        self.assertEqual(self.entry["aliases"], [])
+        result = matrix()
+        queue = next(item for item in result["research_queue"] if item["entry_id"] == self.entry["id"])
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("mid-landlord-son", "partial", ["origin"], "unknown"))
+        cells = [c for c in result["cells"] if "mid-landlord-son" in c["date_supported_entry_ids"]]
+        self.assertEqual([(c["year"], c["category"]) for c in cells], [])
+
+    def test_rights_remain_attributed_and_link_only(self):
+        ledger = ROOT / "references" / "rights.json"
+        rights = {r["source_id"]: r for r in json.loads(ledger.read_text(encoding="utf-8"))["sources"]}
+        for sid in self.refs:
+            with self.subTest(source_id=sid):
+                self.assertFalse(rights[sid]["relicensed_by_project"])
+                self.assertFalse(rights[sid]["bundled_full_work"])
+
+class MainStartEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(e for e in cls.entries if e["id"] == "mid-main-start")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_scope_and_provenance_of_each_source(self):
+        rows = (
+            ("mid-src-main-start-table-tennis-2016", "https://www.bilibili.com/video/BV1Cs411z7F3/", "metadata",
+             "公开索引将稿件投稿标为2016年4月16日11:53:04，简介含“1分41秒正片开始”。",
+             "仅采用索引所见稿件日期与简介元数据；1分41秒是简介给出的播放位置，不是投稿、简介写入或弹幕发送时间。",
+             ["meaning"], "视频简介用该句提示进入正式内容，标示的是播放位置。"),
+            ("mid-src-main-start-yuying-2019", "https://tech.sina.com.cn/csj/2019-12-05/doc-iihnzhfz3737241.shtml", "full",
+             "2019年12月5日的文章记有一位视频作者发现粉丝在他读音出错时，借“正片开始”来调侃。",
+             "仅采用文章所记的一种戏谑场景；未定位对应视频、弹幕记录或发送时间。",
+             ["meaning"], "作者收到与读音相关的戏谑反馈是文章所述个案，不是字面上的正式段落开始。"),
+            ("mid-src-main-start-bili-gallery-2023", "https://www.bilibili.com/opus/752119554821324822", "full",
+             "B站音游图集页面标2023年1月17日；作者在正文开场说明后使用“正片开始”作小标题。",
+             "只采用可读的章节标题、前后文字和页面日期；标题是作者写的章节引导，不是观众弹幕或所链接视频的原话。",
+             ["platform_usage","meaning"], "B站作者在图集正文的开场说明后用该词引入正篇。"),
+            ("mid-src-main-start-wang-register-2023", "https://pdf.hanspub.org/ML20231100000_92958978.pdf#page=5", "full",
+             "王章华2023年研究在PDF第5页（印刷5526页）讨论图5(a)中的电竞弹幕，把“正片开始”列为营造气氛的用例；图位于PDF第6页（印刷5527页）。",
+             "采用作者的语境分析；相关图表未标明能够定位该词的原稿件或原弹幕发送时间。",
+             ["meaning"], "电竞比赛样例中，该词的功能是烘托观看气氛，不能以论文刊年代替弹幕发送时间。"),
+        )
+        shared = (
+            ("mid-src-annual19", ["date"], "2019年12月4日的结果报道列出本词，不提供该词单项发送量或首见时间。"),
+            ("mid-src-2019-danmu-lens", ["meaning"], "正文将该句解释为提示值得看的段落，并写到烘托气氛和制造期待。"),
+        )
+        self.assertEqual(set(self.refs), {r[0] for r in rows} | {r[0] for r in shared})
+        for sid, url, access, supports, limits, claims, note in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, access))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+        for sid, claims, note in shared:
+            with self.subTest(source_id=sid):
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+
+    def test_summary_and_index_do_not_promote_dates_or_transmission(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"], "B站一份标示2016年4月16日投稿的乒乓球视频索引在简介中显示用该句提示进入正片，稿件日期与简介文字写入时间分开。2019年12月4日的年度弹幕报道列出该词；12月5日，Lens解释观众借它提示值得看的内容，《娱乐硬糖》的采访报道另记粉丝用它调侃创作者的读音。B站页面标2023年1月17日的音游图集在正文以该句作小标题；同年王章华把电竞弹幕表中的该句当作烘托气氛的例子。")
+        self.assertEqual(self.entry["meaning"], "字面上提示正式内容开始；用作弹幕时也可提醒期待的段落将至、烘托气氛，或把一个意外细节开玩笑地当作整段的重点。")
+        self.assertEqual(self.entry["notes"], "稿件简介和专栏章节标题是作者提示，榜单记录年度传播，采访与论文分别记录观众戏用和弹幕语境。网络转用的最初时间与对应原始弹幕条目仍待考。")
+        self.assertEqual(self.entry["aliases"], [])
+        result = matrix()
+        queue = next(item for item in result["research_queue"] if item["entry_id"] == self.entry["id"])
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("mid-main-start", "partial", ["origin"], "unknown"))
+        cells = [c for c in result["cells"] if "mid-main-start" in c["date_supported_entry_ids"]]
+        self.assertEqual([(c["year"], c["category"]) for c in cells], [])
+
+    def test_rights_remain_attributed_and_link_only(self):
+        ledger = ROOT / "references" / "rights.json"
+        rights = {r["source_id"]: r for r in json.loads(ledger.read_text(encoding="utf-8"))["sources"]}
+        for sid in self.refs:
+            with self.subTest(source_id=sid):
+                self.assertFalse(rights[sid]["relicensed_by_project"])
+                self.assertFalse(rights[sid]["bundled_full_work"])
+
+class NiceSmellQuestionEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(e for e in cls.entries if e["id"] == "mid-nice-smell-question")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_scope_and_provenance_of_each_source(self):
+        rows = (
+            ("mid-src-nice-smell-bili-idioms-2019", "https://www.bilibili.com/video/av67773747/", "metadata",
+             "投稿页标2019年9月14日23:32:56；现选集第2项标题为“这么快的成语记忆方法，它不香吗？”。",
+             "只采整体稿件投稿日期和当前分集题名；分集标题并非整个稿件标题或简介，整体投稿日不确定分集加入或题名写入时间。",
+             ["meaning"], "分集题名用该反问介绍一个值得选的记忆方法。"),
+            ("mid-src-nice-smell-taptap-guide-2019", "https://www.taptap.cn/moment/15221263681193711", "full",
+             "2019年12月1日标日的攻略现正文在讨论角色解锁时用“抽卡它不香吗？”，用作两种游戏内选择的比较。",
+             "只采正文反问及页上日期；正文用例不构成对游戏内消费的建议，也不提供措辞最初写入时间。",
+             ["date","meaning"], "论坛攻略正文使用完整句式，页面日期记该贴。"),
+            ("mid-src-nice-smell-roadstore-2020", "https://www.huxiu.com/article/362104.html", "full",
+             "虎嗅2020年6月10日刊载的署名评论使用手机选择举例，并区分自嘲与强势推荐，也转述一条短视频口语形式。",
+             "标题是作者的评价，不是评奖结果；转述的短视频用语不能确定该句由谁首创、何时首次发布。",
+             ["meaning"], "两种语气及短视频传播例是评论作者的归纳与转述。"),
+            ("mid-src-nice-smell-bili-shoes-2021", "https://www.bilibili.com/opus/498628785196693949", "full",
+             "页面标2021年3月5日；B站作者在正文比较几款球鞋后，用“它不香吗”反问为何不选其他价格较低的鞋。",
+             "仅以现正文为B站作者使用完整句式的例子；它不是该句式的原始弹幕、初出证明或商品推荐。",
+             ["platform_usage","meaning"], "完整词形在站内作者文章的价格比较段落可见。"),
+            ("mid-src-nice-smell-clsw-2023", "https://www.colips.org/conferences/clsw2023/proceedings/papers/138.pdf#page=1", "full",
+             "王婷婷、曾立英2023年论文第1页前言以“XX 它不香吗”为例，把它和“真香定律”联系起来，解释为引导比较的反问。",
+             "这是论文前言给出的释源说法；该段没有提供形成过程、首发记录或可定位到具体视频的历史材料。",
+             ["meaning"], "释源是论文作者的理解，不是由已定位原帖串起的传播链。"),
+        )
+        shared = (
+            ("mid-src-words20", ["meaning"], "2020年12月16日评选报道在入选词“你品，你细品”的释义后列出“××它不香吗？”作为相近反问；它并不在这份十项名单中。"),
+        )
+        self.assertEqual(set(self.refs), {r[0] for r in rows} | {r[0] for r in shared})
+        for sid, url, access, supports, limits, claims, note in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, access))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+        for sid, claims, note in shared:
+            with self.subTest(source_id=sid):
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+
+    def test_summary_and_index_do_not_promote_dates_or_transmission(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"], "B站标示2019年9月14日投稿的成语课程里，现有第二分集标题借该句推荐记忆方法；12月1日标日的TapTap攻略现正文用它比较两种游戏内选择。2020年6月，公路商店列举自嘲和强势推荐等用法，并举短视频口语例；同年12月《语言文字周报》把它作为相近反问举例，不是该榜单的入选条目。B站2021年3月标日的球鞋测评正文用它推荐替代选择；2023年王婷婷、曾立英的论文前言把这一句式与“真香”联系起来。")
+        self.assertEqual(self.entry["meaning"], "用“某个选择＋它不香吗”或“某个选择＋不香吗”的反问，突出自己更看好的做法；可用来推荐、比较或自嘲，语气强时也会让人觉得在替对方做决定。")
+        self.assertEqual(self.entry["notes"], "这句强调一项选择的吸引力，“真香”常写先拒绝、后转为认同，两者分列。短视频口语例和论文前言提供两种传播解释，早期句式仍以可核文字用例为据。")
+        self.assertEqual(self.entry["aliases"], ["不香吗"])
+        result = matrix()
+        queue = next(item for item in result["research_queue"] if item["entry_id"] == self.entry["id"])
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("mid-nice-smell-question", "partial", ["origin"], "unknown"))
+        cells = [c for c in result["cells"] if "mid-nice-smell-question" in c["date_supported_entry_ids"]]
+        self.assertEqual([(c["year"], c["category"]) for c in cells], [])
+
+    def test_rights_remain_attributed_and_link_only(self):
+        ledger = ROOT / "references" / "rights.json"
+        rights = {r["source_id"]: r for r in json.loads(ledger.read_text(encoding="utf-8"))["sources"]}
+        for sid in self.refs:
+            with self.subTest(source_id=sid):
+                self.assertFalse(rights[sid]["relicensed_by_project"])
+                self.assertFalse(rights[sid]["bundled_full_work"])
+
+class NoWayEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(e for e in cls.entries if e["id"] == "mid-no-way")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_scope_and_provenance_of_each_source(self):
+        rows = (
+            ("mid-src-no-way-taptap-progress-2020", "https://www.taptap.cn/moment/30695071003183040", "full",
+             "2020年7月10日标日的《冒险与挖矿》进度帖正文在说游戏预约时连用三次“不会吧”，随后问“不会真有人还没预约吧”。",
+             "采用贴文的反问用法和页面标日；其语境是打趣预约，所预告的时间是宣布回归公测上线时间的日期，不是上线日或句子的初出日期。",
+             ["meaning","date"], "游戏团队的公开进度帖现正文在游戏预约处使用三连问。"),
+            ("mid-src-no-way-tiaohai-2020", "https://k.sina.cn/article_1841881793_v6dc8e2c101900pcte.html", "full",
+             "2020年7月25日所载文章在标题用无逗号双连式，正文比较挖苦和自嘲，也将口头语的来历归于游戏主播。",
+             "只采句式、例示和归属为评论作者的说法；标题是文章评价，并没有公布评选，文中没有可据以核定首次说出时间的直播原件。",
+             ["meaning"], "转载页标日和评论者举例与直播原录分开。"),
+            ("mid-src-no-way-bili-drawing-2020", "https://www.bilibili.com/video/BV1Tf4y197cv/", "metadata",
+             "投稿页标2020年8月9日10:08:03；当前绘画视频简介用“不会吧不会吧，不会真的有人看简介吧”与读者开玩笑。",
+             "只采稿件页投稿日及当前简介；不把它写成标题、视频台词或弹幕，也不据投稿日推定简介措辞的写入时间。",
+             ["meaning"], "作者简介的玩笑指向读简介这件事。"),
+            ("mid-src-no-way-banyuetan-2020", "https://news.sina.cn/2020-11-03/detail-iiznctkc9208067.d.html", "full",
+             "新浪页面标2020年11月3日，注明来源《半月谈》2020年第20期；文章标题使用完整反问，正文把“不会吧”列为夸张设问的例子。",
+             "11月3日是转载页面所标日期；文中谈网络直播对一类反讽话语的助推，未指称本句首发人、首发期或B站传入路径。",
+             ["meaning"], "报道关注反讽语境，不是具体主播原言。"),
+            ("mid-src-no-way-bili-cards-2022", "https://www.bilibili.com/opus/741687328338083844", "full",
+             "B站卡牌游戏专栏页面标2022年12月20日；作者在单卡评价中先写“不会真的有人”反问，再接“不会吧不会吧”。",
+             "只采用作者关于游戏卡牌的现正文句式；不据此断定首次使用日期、此前各写法的先后或其他传播平台。",
+             ["platform_usage","meaning"], "站内现正文是先加具体反问、再双连的倒序例。"),
+        )
+        shared = (
+            ("mid-src-game20", ["meaning"], "17173的2020年游戏流行语专题列出连问，并归为一位游戏主播的常用句式；未列录播原件或首次使用时间。"),
+            ("mid-src-words20", ["meaning"], "2020年12月16日评选报道在入选词“你品，你细品”条目下用“不会吧，不会吧，不会真的有人××？”举相近句式，十项正式名单没有本词。"),
+        )
+        self.assertEqual(set(self.refs), {r[0] for r in rows} | {r[0] for r in shared})
+        for sid, url, access, supports, limits, claims, note in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, access))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+        for sid, claims, note in shared:
+            with self.subTest(source_id=sid):
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+
+    def test_summary_and_index_do_not_promote_dates_or_transmission(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"], "2020年7月10日标日的TapTap《冒险与挖矿》进度帖现正文以三连问打趣预约情况；7月25日新浪转载的跳海大院文章讨论双连式、自嘲和挖苦。B站8月9日标日的绘画稿现简介以双连式调侃有人看简介。11月3日新浪刊载的《半月谈》用整组反问作标题；12月17173把这一句式联系到游戏直播，《语言文字周报》把它作为相近反问举例而非入选流行语。B站2022年12月一篇卡牌游戏专栏现正文也有先问“不会真的有人”、再连说“不会吧”的倒序写法。")
+        self.assertEqual(self.entry["meaning"], "连说“不会吧”，常接或回接“不会真有人……吧”，把惊讶说得夸张；可拿自己或场面开玩笑，也可用反问讥讽别人的做法。")
+        self.assertEqual(self.entry["notes"], "双连、三连与只保留后半问句的写法均有文字用例，反讽与自嘲依语境区分。两篇媒体对直播口头语的转述缺少可以核对的首发直播时间和原录。")
+        self.assertEqual(self.entry["aliases"], ["不会真有人","不会真的有人","不会吧不会吧"])
+        result = matrix()
+        queue = next(item for item in result["research_queue"] if item["entry_id"] == self.entry["id"])
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("mid-no-way", "partial", ["origin"], "unknown"))
+        cells = [c for c in result["cells"] if "mid-no-way" in c["date_supported_entry_ids"]]
+        self.assertEqual([(c["year"], c["category"]) for c in cells], [])
+
+    def test_rights_remain_attributed_and_link_only(self):
+        ledger = ROOT / "references" / "rights.json"
+        rights = {r["source_id"]: r for r in json.loads(ledger.read_text(encoding="utf-8"))["sources"]}
+        for sid in self.refs:
+            with self.subTest(source_id=sid):
+                self.assertFalse(rights[sid]["relicensed_by_project"])
+                self.assertFalse(rights[sid]["bundled_full_work"])
+
+class OddKnowledgeEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(e for e in cls.entries if e["id"] == "mid-odd-knowledge")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_scope_and_provenance_of_each_source(self):
+        rows = (
+            ("mid-src-odd-knowledge-bili-caption-2020", "https://www.bilibili.com/opus/366846234927636705", "full",
+             "平台页面标2020年3月15日；图集现题把完整词形和“mur猫表情包”并列，作者开头也用完整词形向读者介绍图集。",
+             "只采用当前题名、作者开头文字和页面日期；不将汇集者当作图像或中文配文作者，不以该页确定图像上游或首发。",
+             ["date","platform_usage","meaning"], "可直读作者现正文开头的完整词形，证实一处猫表情配文语境。"),
+            ("mid-src-odd-knowledge-dt-2020", "https://tech.sina.com.cn/csj/2020-04-16/doc-iircuyvh8046538.shtml", "full",
+             "2020年4月16日，DT财经在介绍B站学习视频的正文中直接使用完整词形，解释它可以表达看过科普后发现还有很多事情不了解。",
+             "正文用语与文章研究的视频样本是两类材料；视频采样量不是这句话出现的次数或弹幕来源。",
+             ["date","meaning"], "媒体把原句用在讨论知识视频的语境中。"),
+            ("mid-src-odd-knowledge-bhu-2020", "https://m.thepaper.cn/newsDetail_forward_6999958", "full",
+             "2020年4月16日刊发的文章记载知乎当年愚人节测试B乎，并把“奇怪的知识增加了”列为其中一个栏目名。",
+             "采用报道中的页面观察；它不是B站栏目的名称，也不等于保存了当时的知乎原界面或确认长期上线。",
+             ["date","meaning"], "引作外部平台试验栏目名称的媒体报道。"),
+            ("mid-src-odd-knowledge-ecnu-2020", "https://sghexport.shobserver.com/html/toutiao/2020/09/22/266963.html", "full",
+             "2020年9月22日刊载的正文问答里，徐默凡把“奇怪的知识增加了”举为自己对2020年上半年印象深刻的流行语之一。",
+             "仅作为受访者当年举例；与同文介绍的《前排吃瓜——流行语百词榜》收录和语言年度评选相区分。",
+             ["date"], "访谈中的个人年度观察，不是公布榜单或书目收录依据。"),
+            ("mid-src-odd-knowledge-bili-fandom-2024", "https://www.bilibili.com/opus/789121922163015716", "full",
+             "B站专栏标编辑于2024年12月3日；在介绍一组同人称呼后，作者以“所以说，奇怪的知识又增加了”收束正文。",
+             "只采用作者现正文的收束句；日期是页面编辑时间，不据文中外链、截图推定该句或配图的来源。",
+             ["platform_usage","meaning"], "当作了解偏门知识后的感叹，使用带“又”的句式。"),
+        )
+        shared = (
+            ("mid-src-knowledge-bili", ["meaning"], "既有题名索引同时标出猫表情和“又双叒叕”变体；投稿日不等于题名文字写入时间。"),
+            ("mid-src-knowledge", ["meaning"], "专栏检索摘要描述配文和鬼畜使用；未取得支持图像谱系或词语首见的原件。"),
+        )
+        self.assertEqual(set(self.refs), {r[0] for r in rows} | {r[0] for r in shared})
+        for sid, url, access, supports, limits, claims, note in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, access))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+        for sid, claims, note in shared:
+            with self.subTest(source_id=sid):
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+
+    def test_summary_and_index_do_not_promote_dates_or_transmission(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"], "既有索引把一份含“又双叒叕”变体的猫表情视频标为2020年2月19日投稿。3月15日标日的B站图集现题和作者正文开头均有本词，记录了配图语境。4月16日DT财经在B站学习内容报道中直接使用这句话，同日消费最前线另记知乎测试的B乎把它用作栏目名；9月22日刊载的访谈中，徐默凡把它列作自己对当年上半年印象深的流行语。B站2024年12月3日标为编辑的一篇同人称呼介绍，现正文以“奇怪的知识又增加了”收束。")
+        self.assertEqual(self.entry["meaning"], "发现意外、冷门或看似没什么用的信息时，用这句话打趣自己又多懂了一点；它也可作介绍冷知识的标题，并不特指某张配图。")
+        self.assertEqual(self.entry["notes"], "2020年材料分别记录图集配文、科普写法及栏目名，较晚的站内专栏用作收束。中文配文首用、最早的图文搭配和上游图像来历是不同问题。")
+        self.assertEqual(self.entry["aliases"], ["知识增加","奇怪的知识又增加了"])
+        result = matrix()
+        queue = next(item for item in result["research_queue"] if item["entry_id"] == self.entry["id"])
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("mid-odd-knowledge", "partial", ["origin"], "unknown"))
+        cells = [c for c in result["cells"] if "mid-odd-knowledge" in c["date_supported_entry_ids"]]
+        self.assertEqual([(c["year"], c["category"]) for c in cells], [] )
+
+    def test_rights_remain_attributed_and_link_only(self):
+        ledger = ROOT / "references" / "rights.json"
+        rights = {r["source_id"]: r for r in json.loads(ledger.read_text(encoding="utf-8"))["sources"]}
+        for sid in self.refs:
+            with self.subTest(source_id=sid):
+                self.assertFalse(rights[sid]["relicensed_by_project"])
+                self.assertFalse(rights[sid]["bundled_full_work"])
