@@ -53,12 +53,12 @@
     ],
     "category": "community",
     "era": "2016-2020",
-    "meaning": "说内容准确戳中自己的经验或心情，也可认可夸张表现的贴切。",
+    "meaning": "普通词义指实在、不虚假。弹幕和评论中的“真实”“太真实了”“过于真实”可表示情节或言论让人想起自身经历，连虚构场面也能引发共鸣；带上“引起不适”等话时也常用来调侃。",
     "origin": {
-      "summary": "2018年度B站弹幕记录其共鸣含义；普通词语没有可据此认定的单一首创。",
+      "summary": "2018年10月28日标日的Bangumi影评以“过于真实，引起不适”作题，正文把虚构动画的情节和青春经历联系起来。12月27日发布的2018年B站年度弹幕中，“真实”居首，署名为哔哩哔哩的发布材料给出477065次。B站2020年7月22日标日的作者专栏现正文在谈直播间粉丝勋章改版时用“太真实了”自嘲。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -76,16 +76,45 @@
     "evidence_status": "partial",
     "evidence": [
       {
+        "source_id": "mid-src-real-moe-dict",
+        "claims": [
+          "meaning"
+        ],
+        "note": "可核普通义，区别于网络上用它表示被内容戳中。"
+      },
+      {
+        "source_id": "mid-src-real-bangumi-review-2018",
+        "claims": [
+          "date",
+          "meaning"
+        ],
+        "note": "年度发布前标日的站外影评用该变体评价过于贴近生活的虚构情节。"
+      },
+      {
         "source_id": "mid-src-annual18",
         "claims": [
-          "meaning",
-          "platform_usage",
+          "date",
+          "meaning"
+        ],
+        "note": "IT之家2018年12月27日报道中的年度名单和委员会释义，支持年度流行及共鸣义，不是逐条弹幕原件。"
+      },
+      {
+        "source_id": "mid-src-real-gamersky-release-2018",
+        "claims": [
           "date"
         ],
-        "note": "2018榜单及委员会释义均在正文。"
+        "note": "署名站方的刊载记录年度结果与次数，两个变体另由影评和B站作者现文举证。"
+      },
+      {
+        "source_id": "mid-src-real-bili-badge-2020",
+        "claims": [
+          "platform_usage",
+          "meaning"
+        ],
+        "note": "直接站内用例是作者自己的括号感叹，不借统计推论单独弹幕时点。"
       }
     ],
-    "notes": "全文确认释义和当年B站使用；缺更早起源链，故不将年榜记录等同于已核起源。"
+    "notes": "辞典的普通义与弹幕中的共鸣义分开。477065记录年度活动报告的弹幕次数，不是独立用户数，也没有公布两种变体各自的计数；榜单日期不作最初用法的时间。"
   },
   {
     "id": "mid-awsl",
@@ -304,12 +333,12 @@
     "aliases": [],
     "category": "community",
     "era": "2016-2020",
-    "meaning": "表示被内容触动到眼中含泪，常用于感动、伤感或怀旧的片段。",
+    "meaning": "用来表达看到情节、听到音乐或想起旧事后眼中含泪的感受；在弹幕里也可以只是用两个字表示自己被触动。",
     "origin": {
-      "summary": "2019年度B站弹幕名单收录；首创与更早演变未核。",
+      "summary": "Bangumi一条2012年11月11日的讨论用“游戏党泪目”写被改编情节打动，2016年8月8日另一剧集的评论用它形容听到配乐的反应。2018年3月4日标日的B站影评现正文在对照片段时写“让我泪目”；同年7月20日《光明日报》散文也用这个词形容观看电视场面的感受。2019年12月4日年度弹幕报道列词，Lens同月正文解释其表示眼中含泪的反应。日语辞书所列“涙目”是可对照的近形词。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -326,23 +355,61 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "mid-src-annual19",
+        "source_id": "mid-src-teary-jp-dictionary",
+        "claims": [
+          "meaning"
+        ],
+        "note": "日语有近形普通词，不能据此把中文网络义直接定为借词。"
+      },
+      {
+        "source_id": "mid-src-teary-bangumi-busters-2012",
+        "claims": [
+          "date",
+          "meaning"
+        ],
+        "note": "讨论页原文把短语用于动画改编所带来的情感。"
+      },
+      {
+        "source_id": "mid-src-teary-bangumi-mushishi-2016",
+        "claims": [
+          "date",
+          "meaning"
+        ],
+        "note": "原讨论中用该词写配乐引发的感受。"
+      },
+      {
+        "source_id": "mid-src-teary-bili-gintama-2018",
         "claims": [
           "platform_usage",
+          "date",
+          "meaning"
+        ],
+        "note": "这是站内作者在影评正文里的直接用法。"
+      },
+      {
+        "source_id": "mid-src-teary-guangming-2018",
+        "claims": [
+          "date",
+          "meaning"
+        ],
+        "note": "报纸正文已经在描写观看感受时使用该词。"
+      },
+      {
+        "source_id": "mid-src-annual19",
+        "claims": [
           "date"
         ],
-        "note": "正文列出词名；具体语义为本库按通行语境编写，榜单不直接详释。"
+        "note": "2019年12月4日的年度弹幕结果报道列出本词，不提供该词单项发送量或首用时间。"
       },
       {
         "source_id": "mid-src-2019-danmu-lens",
         "claims": [
-          "meaning",
-          "platform_usage"
+          "meaning"
         ],
-        "note": "正文解释含泪的情感反应。"
+        "note": "Lens正文将“泪目”解释为受到内容触动、眼中含泪的反应；不是观众原弹幕。"
       }
     ],
-    "notes": "2019年弹幕释义有正文支持；首次造词和更早跨平台转用未核，不据一条弹幕推断全部观众感受。"
+    "notes": "论坛时间属于具体评论，不是原作出版或弹幕发送日；日语词义与现代中文网络用例分列，文字相似不决定传播路径。"
   },
   {
     "id": "mid-excellent",
@@ -672,12 +739,12 @@
     "aliases": [],
     "category": "community",
     "era": "2016-2020",
-    "meaning": "看到符合熟悉套路、既定剧情或观众预期的收尾时使用的评论，不表示所有作品都有同一结局。",
+    "meaning": "看到符合熟悉套路或自己预期的收尾时，用“标准结局”作评论；在一些动画二创的题名里，它也和“未完待续／To Be Continued”等并列，用来标记一种剪辑收尾方式。",
     "origin": {
-      "summary": "2019年度B站弹幕名单收录；首创与更早演变未核。",
+      "summary": "DanmakuFlame项目2017年1月17日版说明文的XML示例保存了完整“标准结局”，其中一条的日期字段换算为2015年1月26日（UTC+8）。一份标为2018年5月30日投稿的B站JOJO二创合集索引把它和“未完待续／To Be Continued”并列在题名。2019年2月8日标日的B站《中华小子》评论现正文则用“标准结局”和该剧不按套路的结尾作对照。2019年12月4日年度弹幕报道列出该词；同月的社区文章解释它如何指向符合剧情或观众预期的结尾。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -694,23 +761,45 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "mid-src-annual19",
+        "source_id": "mid-src-standard-ending-danmaku-sample-2017",
+        "claims": [
+          "date",
+          "meaning"
+        ],
+        "note": "2017年是所链接README版本的日期，2015年是样例字段换算的日期。"
+      },
+      {
+        "source_id": "mid-src-standard-ending-bili-zhonghua-2019",
         "claims": [
           "platform_usage",
+          "date",
+          "meaning"
+        ],
+        "note": "2019年站内作者讨论动画结尾时直接把“标准结局”用于有惯例的收尾。"
+      },
+      {
+        "source_id": "mid-src-standard-ending-bili-jojo-index-2018",
+        "claims": [
+          "meaning"
+        ],
+        "note": "二创合集在题名中并列称呼，是文字标签而非动画原文。"
+      },
+      {
+        "source_id": "mid-src-annual19",
+        "claims": [
           "date"
         ],
-        "note": "正文列出词名；具体语义为本库按通行语境编写，榜单不直接详释。"
+        "note": "2019年12月4日的年度结果报道列出“标准结局”，不支持该词单项发送量或其最早时间。"
       },
       {
         "source_id": "mid-src-2019-danmu-ruye",
         "claims": [
-          "meaning",
-          "platform_usage"
+          "meaning"
         ],
-        "note": "正文解释符合剧情或观众预期的结尾。"
+        "note": "社区文章按符合剧情走向和观众预期解释该词；释义和年榜非可定位的弹幕原件。"
       }
     ],
-    "notes": "2019年正文解释了熟悉套路式收尾；不同系列的具体结局和最早用语记录需分别核对。"
+    "notes": "2017年说明文中的样本和当年平台原弹幕分开；2015年是样例所记时间值，未以原弹幕核定。聊天语境和二创剪辑的称呼分别可见，不据题名确定单一来源或首次使用时间。"
   },
   {
     "id": "mid-deja-vu",
@@ -854,15 +943,17 @@
   {
     "id": "mid-take-photo",
     "term": "合影",
-    "aliases": [],
+    "aliases": [
+      "合影留念"
+    ],
     "category": "community",
     "era": "2016-2020",
-    "meaning": "在经典、精彩或值得留念的视频位置发弹幕，表示自己曾在这里参与观看，类似到此一游式留念。",
+    "meaning": "普通词义是一起拍照或共同拍下的照片。视频里发“合影”或“合影留念”，是借拍照来比喻用弹幕在值得记住的场面留下看过的记号。",
     "origin": {
-      "summary": "2018年度B站弹幕名单收录；不是该年首创的证明。",
+      "summary": "新浪科技2018年3月29日的报道记载，前一天B站上市宣传视频里出现“合影留念”弹幕。12月27日年度弹幕结果把“合影”列在第五项；爱范儿同日报道用经典桥段和视频片尾解释这种文字打卡，与现实合照不同。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -879,23 +970,37 @@
     "evidence_status": "partial",
     "evidence": [
       {
+        "source_id": "mid-src-take-photo-moe-dict",
+        "claims": [
+          "meaning"
+        ],
+        "note": "普通词既是动作也可指照片，与弹幕中的比喻用法分开。"
+      },
+      {
         "source_id": "mid-src-annual18",
         "claims": [
-          "platform_usage",
           "date"
         ],
-        "note": "正文列名，语义未逐词展开。"
+        "note": "2018年12月27日的年榜报道列出本词；不是原弹幕的发送记录。"
       },
       {
         "source_id": "mid-src-2018-danmu-ifanr",
         "claims": [
-          "meaning",
-          "platform_usage"
+          "date",
+          "meaning"
         ],
-        "note": "正文解释经典场面和视频末尾的合影式参与。"
+        "note": "报道列本词为2018十大弹幕中的第五项，另以经典桥段和视频片尾说明发“合影留念”的用途；报道未给该词单项发送量。"
+      },
+      {
+        "source_id": "mid-src-take-photo-sina-ipo-2018",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "同期报道把“合影留念”放在B站上市宣传视频的观众打卡情境中。"
       }
     ],
-    "notes": "2018年正文说明视频名场面及片尾的弹幕留念用法；不是现实合照，最早网络转用仍未核定。"
+    "notes": "年度榜记当年入选，报道记观看场景，辞典区分拍照动作和照片。弹幕“合影”不用真的同框；可定位的站内原文或弹幕条目和短语首用仍待补证。"
   },
   {
     "id": "mid-singing-awe",
@@ -1253,16 +1358,17 @@
     "term": "真香",
     "aliases": [
       "真香警告",
-      "大型真香现场"
+      "大型真香现场",
+      "真香定律"
     ],
     "category": "community",
     "era": "2016-2020",
-    "meaning": "先拒绝或贬低，之后却喜欢、采用或享受同一事物，形成态度反转。",
+    "meaning": "用来调侃先拒绝或贬低，后来却喜欢、采用或享受同一事物的态度反转；“真香警告”也可提前调侃这种反转，“真香定律”是对这类反转的戏称。",
     "origin": {
-      "summary": "王境泽节目片段被做成表情包；2018 B站榜单和当年媒体报道可核其传播。",
+      "summary": "芒果TV的《变形计》第八季目录列湖南卫视与芒果TV，并显示更新至2014年6月30日期次；2018年媒体把梗联系到节目里王境泽先拒绝吃饭、后来称赞饭菜的反差。2018年2月23日V2EX原帖的第13条回复已用“真香”描述想制作的动图，发布工具的主帖题名则是另一模板；同年8月游研社采访工具开发者的报道说王境泽模板是随后加入的。B站一部标2018年7月10日的投稿现题把“真香定律”用在另一部剧的角色反转上；12月27日IT之家报道所列当年B站十大弹幕中，“真香”排在名单第七项。2019年贵州广播电视台把“大型真香现场”借用于观剧改观，B站2022年一篇作者专栏现正文又用“真香”写自己改选发型。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -1283,29 +1389,77 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "mid-src-annual18",
-        "claims": [
-          "platform_usage",
-          "date"
-        ],
-        "note": "2018年度弹幕列名。"
-      },
-      {
-        "source_id": "mid-src-xiang",
+        "source_id": "mid-src-true-fragrance-mgtv-season",
         "claims": [
           "origin"
         ],
-        "note": "摘要提及王境泽与表情包模板。"
+        "note": "节目季与年份由节目目录定位，场景关联由后来文字报道另证。"
+      },
+      {
+        "source_id": "mid-src-true-fragrance-v2ex-2018",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "同日原帖说明的工具和回复中提出的“真香”动图是两个证据。"
+      },
+      {
+        "source_id": "mid-src-true-fragrance-bili-2018",
+        "claims": [
+          "platform_usage",
+          "meaning"
+        ],
+        "note": "B站稿件现题用衍生词形描述另外一段剧情；页面时间不日期化题名。"
+      },
+      {
+        "source_id": "mid-src-true-fragrance-yys-template-2018",
+        "claims": [
+          "date",
+          "meaning"
+        ],
+        "note": "工具模板先后由同期报道转述，不能用回忆推算精确上线时刻。"
+      },
+      {
+        "source_id": "mid-src-true-fragrance-jiemian-2018",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "报道把情节和网络用法并列，不据此精确标记节目片段或词语首用。"
+      },
+      {
+        "source_id": "mid-src-annual18",
+        "claims": [
+          "date"
+        ],
+        "note": "2018年12月27日IT之家报道所录B站当年十大弹幕，第七项是“真香”；报道所列次数属于“真实”。"
+      },
+      {
+        "source_id": "mid-src-true-fragrance-gztv-2019",
+        "claims": [
+          "date",
+          "meaning"
+        ],
+        "note": "现题和正文用两个衍生词形书写观剧态度反转。"
+      },
+      {
+        "source_id": "mid-src-true-fragrance-bili-haircut-2022",
+        "claims": [
+          "platform_usage",
+          "meaning",
+          "date"
+        ],
+        "note": "作者在正文里直接用“真香”概括自己的反转，非转述另一条评论。"
       },
       {
         "source_id": "mid-src-acg19",
         "claims": [
           "meaning"
         ],
-        "note": "社区盘点解释相关反转表达。"
+        "note": "B站社区专栏在“真香”一节举“它不香吗”“它突然不香了”等相关写法；不是节目场面或最早记录。"
       }
     ],
-    "notes": "原节目准确首播日期未核。"
+    "notes": "节目目录的日期、表情制作工具的公开讨论、具体B站投稿的页面时间和年度榜报道日期分别对应不同记录。节目场面的准确播出日、模板的准确上线时刻与最早B站弹幕另需原始材料。"
   },
   {
     "id": "mid-rich-power",
@@ -1615,16 +1769,17 @@
     "term": "我酸了",
     "aliases": [
       "柠檬精",
-      "酸了"
+      "酸了",
+      "我柠檬了"
     ],
     "category": "community",
     "era": "2016-2020",
-    "meaning": "对他人的好运或美好事物表示羡慕，也可能是嫉妒或讽刺。",
+    "meaning": "用味觉的“酸”打趣自己看到别人得到好东西时的羡慕，也可能带轻微嫉妒。“我柠檬了”是同类说法，“柠檬精”则称呼表现出这种情绪的人。",
     "origin": {
-      "summary": "2019社区热词盘点明确柠檬、酸与羡慕嫉妒的关联。",
+      "summary": "清华大学新闻与传播学院《清新时报》2019年3月页面的标题和正文已用“我酸了”说明羡慕、自嘲与轻微嫉妒。4月8日标日的B站音游剧情整理现正文在感情情节后以它作作者旁白；11月2日标日的TapTap帖子也直接用作标题。《封面新闻》报道所列《咬文嚼字》2019年度榜的入选词是“柠檬精”，12月3日《语言文字周报》发布的十大网络流行语则单列“我酸了”。2020年1月7日商务印书馆页面的翻译热词榜把它放在“柠檬精”后的括号里，B站1月10日标日的社区盘点则解释了几种不同的情绪。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -1642,16 +1797,62 @@
     "evidence_status": "partial",
     "evidence": [
       {
+        "source_id": "mid-src-sour-tsinghua-2019",
+        "claims": [
+          "date",
+          "meaning"
+        ],
+        "note": "当月校媒正文已有准确词形和多种情绪的用法解释。"
+      },
+      {
+        "source_id": "mid-src-sour-bili-cytus-2019",
+        "claims": [
+          "platform_usage",
+          "date",
+          "meaning"
+        ],
+        "note": "站内作者用短语对故事里的人物关系表达羡慕式感叹。"
+      },
+      {
+        "source_id": "mid-src-sour-taptap-player-2019",
+        "claims": [
+          "date",
+          "meaning"
+        ],
+        "note": "站外发帖者用这个标题表达对无法证明自己是测试玩家的郁闷。"
+      },
+      {
+        "source_id": "mid-src-sour-yw-coverage-2019",
+        "claims": [
+          "meaning"
+        ],
+        "note": "《咬文嚼字》选的是“柠檬精”，“我酸了”作为相关说法出现在解说里。"
+      },
+      {
+        "source_id": "mid-src-sour-yyz-weekly-2019",
+        "claims": [
+          "date",
+          "meaning"
+        ],
+        "note": "正式名单用完整第一人称句式；释义把它和“我柠檬了”并列讨论。"
+      },
+      {
+        "source_id": "mid-src-sour-cp-translation-2019",
+        "claims": [
+          "date",
+          "meaning"
+        ],
+        "note": "翻译榜把两种形式合为一项，与《语言文字周报》单列“我酸了”不同。"
+      },
+      {
         "source_id": "mid-src-acg19",
         "claims": [
-          "meaning",
-          "platform_usage",
-          "date"
+          "meaning"
         ],
-        "note": "专栏我酸了段落。"
+        "note": "2020年1月10日标日的社区专栏回顾2019年用法，以“酸了”“我好酸啊”举羡慕、嫉妒和吃醋三种语境；不是原评论的发送记录。"
       }
     ],
-    "notes": "无唯一首创证据。"
+    "notes": "两种年度流行语名单和一份翻译热词表的收录写法各不相同。游戏剧情整理中的用语是作者反应，纸媒、校园文章和榜单释义提供传播记录。"
   },
   {
     "id": "mid-peach",
@@ -1662,12 +1863,12 @@
     ],
     "category": "community",
     "era": "2016-2020",
-    "meaning": "以中英谐音否定不现实愿望，常有嘲讽意味。",
+    "meaning": "把“想屁吃”用近音英语 peach 改写，再把 peach 写成汉语词义“桃子”，借此打趣愿望不切实际；也可用于自嘲。",
     "origin": {
-      "summary": "“想屁吃”经 peach 与桃子的混合双关形成变体；2019流行梗盘点收录。",
+      "summary": "B站标为2019年5月20日投稿的稿件现题是“你在想peach”。7月5日闽南网转载的释义已并列解释英文混写、中文谐音和“桃子”，并转述游戏直播的口头语说法。10月7日标日的B站游戏设定专栏现图注用“你在想桃子”作括号调侃。2020年1月社区盘点记载该词入围B站2019年度流行梗大赏，与2019年12月公布的年度弹幕是两份盘点。同月B站作者回顾其收到的三种写法留言，2月的站内粉丝问答也把这三种词形并列解释。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -1688,16 +1889,53 @@
     "evidence_status": "partial",
     "evidence": [
       {
+        "source_id": "mid-src-peach-bili-av-2019",
+        "claims": [
+          "meaning"
+        ],
+        "note": "2019年标日的稿件，现题直接可见英文混写。"
+      },
+      {
+        "source_id": "mid-src-peach-mnw-2019",
+        "claims": [
+          "date",
+          "meaning"
+        ],
+        "note": "正文确认三种形式间的近音与词义关系；主播归因保留为转述。"
+      },
+      {
+        "source_id": "mid-src-peach-bili-fiction-setting-2019",
+        "claims": [
+          "date",
+          "platform_usage",
+          "meaning"
+        ],
+        "note": "作者文章中的当前图注直接用有“桃子”的中文形式。"
+      },
+      {
         "source_id": "mid-src-memes19",
         "claims": [
-          "meaning",
-          "platform_usage",
-          "date"
+          "date",
+          "meaning"
         ],
-        "note": "盘点详细说明谐音关系。"
+        "note": "新浪看点页面标2020年1月11日，正文报道1月9日的2019年度流行梗公布并列出本词；该活动与2019年12月4日的年度弹幕区分。"
+      },
+      {
+        "source_id": "mid-src-acg19",
+        "claims": [
+          "meaning"
+        ],
+        "note": "B站作者在2020年1月10日标日的文章现文回顾网友以中文、英文混写和谐音三种形式留言，未定位那些留言原帖和时间。"
+      },
+      {
+        "source_id": "mid-src-peach-bili-vtuber-gloss-2020",
+        "claims": [
+          "meaning"
+        ],
+        "note": "站内问答说明粉丝语境中的“桃子”可作为该句简称。"
       }
     ],
-    "notes": "盘点提供用法，不证明首创者。"
+    "notes": "近音关系发生在 peach 和“屁吃”之间，“桃子”是词义替换。可见文字用例与媒体转述分列；主播口头语、最早的英语混写与首次改写成“桃子”的时间不能互代。"
   },
   {
     "id": "mid-chicken-beauty",
@@ -2284,12 +2522,12 @@
     ],
     "category": "community",
     "era": "2016-2020",
-    "meaning": "提醒对方注意言外之意、细节或反差，也可能是故弄玄虚的玩笑。",
+    "meaning": "让对方再想一遍细节或言外之意。也可以故作神秘、暗示有反差，或只是提醒别人别略过某个细节。",
     "origin": {
-      "summary": "2020网络流行语报道给出用法与一段搞笑短视频的传播归因。",
+      "summary": "2019年12月14日数英的短视频热词文章已写出“你品，你细品”，并转述了一段以买包和买房为选择的搞笑短视频；12月16日微热点年度盘点以短式“你品”列第十，正文另写出完整句。2020年1月8日标日的一份B站演唱视频索引已见现题使用整句；5月6日标日的B站影视专栏现正文用“你品～你细品～”引导读者琢磨角色细节。2020年12月16日《语言文字周报》的十大网络流行语单列完整词形。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -2307,15 +2545,47 @@
     "evidence_status": "partial",
     "evidence": [
       {
+        "source_id": "mid-src-taste-digitaling-2019",
+        "claims": [
+          "date",
+          "meaning"
+        ],
+        "note": "2019年的短视频热词盘点已经写出完整词形及买包买房转述。"
+      },
+      {
+        "source_id": "mid-src-taste-wrd-index-2019",
+        "claims": [
+          "date",
+          "meaning"
+        ],
+        "note": "2019年商业热度榜的第十项是短式，不是2020年报刊名单。"
+      },
+      {
+        "source_id": "mid-src-taste-bili-singing-2020",
+        "claims": [
+          "meaning"
+        ],
+        "note": "索引题名使用完整词形吸引读者留意视频内容。"
+      },
+      {
+        "source_id": "mid-src-taste-bili-strange-2020",
+        "claims": [
+          "platform_usage",
+          "date",
+          "meaning"
+        ],
+        "note": "站内作者使用波浪号变体引导读者留意剧情细节。"
+      },
+      {
         "source_id": "mid-src-words20",
         "claims": [
-          "meaning",
-          "date"
+          "date",
+          "meaning"
         ],
-        "note": "你品你细品段落。"
+        "note": "2020年12月16日《语言文字周报》当年的十大网络流行语单列“你品，你细品”；正文的买包买房场景是转述，不是原视频。"
       }
     ],
-    "notes": "原视频未取得，不认定该视频为唯一源头；B站首发未核。"
+    "notes": "2019年短视频热词文章、商业热度盘点与2020年报刊评选各有范围和写法。买包与买房的故事保留为转述，未定位能核定该句首出时间的原视频。"
   },
   {
     "id": "mid-good-grief",
