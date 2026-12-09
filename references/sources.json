@@ -242,17 +242,6 @@
     "limitations": "未播放；部分集合页时区显示不同，本条只记日期。"
   },
   {
-    "id": "early-src-disco-interview",
-    "title": "情报Talk丨专访音乐教主ilem：从《普通DISCO》到《达拉崩吧》",
-    "url": "https://www.sohu.com/a/407831001_120447563",
-    "publisher": "情报姬／搜狐",
-    "source_type": "primary",
-    "access_level": "full",
-    "checked_at": "2026-10-23",
-    "supports": "作者访谈确认2015年作品及其创作关系。",
-    "limitations": "已读访谈转载正文，确认作品与创作关系；未观看原作音画，不据此核实当前播放量。"
-  },
-  {
     "id": "early-src-foodsong-original",
     "title": "【洛天依】千年食谱颂",
     "url": "https://www.bilibili.com/video/BV1Lx411F7cQ/",
@@ -260,8 +249,8 @@
     "source_type": "primary",
     "access_level": "metadata",
     "checked_at": "2026-10-23",
-    "supports": "检索显示2012-06-29原曲投稿，简介称世界第一的吃货殿下。",
-    "limitations": "原曲与7月13日PV为不同投稿；不据单一PV日期断定首发日。"
+    "supports": "既有索引标《千年食谱颂》于2012年6月29日投稿，所见现简介用“世界第一的吃货殿下”。",
+    "limitations": "索引日期对应这份投稿，试听用途由独立文字资料记录；7月13日的原曲加PV是另一稿件。"
   },
   {
     "id": "early-src-foodsong-pv",
@@ -313,10 +302,10 @@
     "url": "https://games.sina.com.cn/x/n/2011-05-26/1048500931.shtml",
     "publisher": "新浪游戏",
     "source_type": "secondary",
-    "access_level": "snippet",
-    "checked_at": "2026-10-23",
-    "supports": "2011年中文报道解释甩葱歌、Otomania初音版本与芬兰歌曲的关系。",
-    "limitations": "报道不是原作者来源；关于最早走红日期的细节未核。"
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "新浪游戏2011年5月26日的报道说明中文“甩葱歌”对应《Ievan Polkka》，并把Loituma Girl及Otomania的初音未来版分为不同传播环节。",
+    "limitations": "此处采用当时的中文叫法和版本区分；文章对早期作词年代、源动画戏中歌声和音节的概括不用来核定原貌。"
   },
   {
     "id": "early-src-love-dance",
@@ -330,17 +319,6 @@
     "limitations": "仅核元数据，不认定该舞蹈编舞首创。"
   },
   {
-    "id": "early-src-platinum",
-    "title": "【白金迪斯科/伪物语】【中日字幕】",
-    "url": "https://www.bilibili.com/video/BV1vx411h72o/",
-    "publisher": "哔哩哔哩用户投稿",
-    "source_type": "community",
-    "access_level": "metadata",
-    "checked_at": "2026-10-23",
-    "supports": "白金迪斯科、井口裕香、伪物语、2012年歌曲的对应说明。",
-    "limitations": "后期转载的作品说明仅作元数据；不能作为最早B站传播证据，也不替代版权方发行资料。"
-  },
-  {
     "id": "early-src-skate-shoes",
     "title": "后现代语境下我国“神曲”现象研究",
     "url": "https://media.people.com.cn/n1/2016/0928/c407409-28747100.html",
@@ -352,17 +330,6 @@
     "limitations": "检索摘要；原始创作/发行日期与2014走红时间不可混同。"
   },
   {
-    "id": "early-src-gangnam",
-    "title": "古有元芳今有“屌丝” 亲，你怎么看网络语言",
-    "url": "https://www.cflac.org.cn/gn/201302/t20130223_170256.html",
-    "publisher": "中国文艺网",
-    "source_type": "secondary",
-    "access_level": "snippet",
-    "checked_at": "2026-10-23",
-    "supports": "2012年江南Style、骑马舞的中文网络传播。",
-    "limitations": "是年度回顾，不是B站首发或歌词版权许可。"
-  },
-  {
     "id": "early-src-kuroko",
     "title": "危险的黑子",
     "url": "https://www.bilibili.com/video/BV1Bx411c7hB/",
@@ -372,17 +339,6 @@
     "checked_at": "2026-10-30",
     "supports": "B站稿件BV1Bx411c7hB既有登记列上传者冴羽獠、2010年12月18日投稿和“入站必刷”标识；简介标注Niconico编号sm13060333。",
     "limitations": "依题名、简介和投稿元数据区分站内上传者与日方投稿署名；没有用两站显示日期推算相隔时间，也不据此核定原片或完整权利。"
-  },
-  {
-    "id": "early-src-bili-17",
-    "title": "17年只做一件事，为什么B站越活越扎实？",
-    "url": "https://tech.sina.com.cn/csj/2026-06-28/doc-iniexucw0703847.shtml",
-    "publisher": "新浪创事记",
-    "source_type": "secondary",
-    "access_level": "snippet",
-    "checked_at": "2026-10-23",
-    "supports": "折射2009年Bad Apple、冴羽獠2010年危险的黑子等早期作品。",
-    "limitations": "2026年回顾二手来源；不沿用文中商业结论与播放数。"
   },
   {
     "id": "early-src-cirno",
@@ -781,17 +737,6 @@
     "limitations": "只采索引的题名、投稿时间和现简介；稿件时间不用于确定日方原稿时间，也不把上传者等同该MAD原作者。"
   },
   {
-    "id": "early-src-marisa-song",
-    "title": "魔理沙偷走了重要的东西",
-    "url": "https://moegirl.icu/%E9%AD%94%E7%90%86%E6%B2%99%E5%81%B7%E8%B5%B0%E4%BA%86%E9%87%8D%E8%A6%81%E7%9A%84%E4%B8%9C%E8%A5%BF",
-    "publisher": "萌娘百科镜像",
-    "source_type": "community",
-    "access_level": "snippet",
-    "checked_at": "2026-10-23",
-    "supports": "IOSYS歌曲、东方原曲、niconico衍生MAD和B站投稿线索。",
-    "limitations": "不采用条目对视频删除原因的推测；B站早期首传时间未核。"
-  },
-  {
     "id": "early-src-marisa-remix",
     "title": "【明日方舟手书】拉普兰德偷走了重要的东西",
     "url": "https://www.bilibili.com/video/BV13z411B7AU/",
@@ -799,8 +744,8 @@
     "source_type": "primary",
     "access_level": "metadata",
     "checked_at": "2026-10-23",
-    "supports": "创作者简介明确标注魔理沙原作和IOSYS，展示偷走了重要的东西模板在B站的后续衍生。",
-    "limitations": "是2020年后续用例，只证明平台传播和模板化，不能据此证明2015年前已上传。"
+    "supports": "2020年B站手书的现题将主语换成“拉普兰德”，现简介注明魔理沙原作与IOSYS。",
+    "limitations": "只登记现题和现简介中的作品对应，不核音轨、题名写入时间、首次搬运或转载授权。"
   },
   {
     "id": "mid-src-annual17",
@@ -3179,17 +3124,6 @@
     "limitations": "页面更新日期与榜单统计月份及视频投稿时间各有含义；只登记榜单中的投稿元数据，不由名次或标题证明作品内容、作者或权利。"
   },
   {
-    "id": "early-src-cirno-song-meaning",
-    "title": "チルノのパーフェクトさんすう教室",
-    "url": "https://danmakuwiki.com/%E3%83%81%E3%83%AB%E3%83%8E%E3%81%AE%E3%83%91%E3%83%BC%E3%83%95%E3%82%A7%E3%82%AF%E3%83%88%E3%81%95%E3%82%93%E3%81%99%E3%81%86%E6%95%99%E5%AE%A4",
-    "publisher": "東方ダンマクカグラ有志攻略Wiki",
-    "source_type": "community",
-    "access_level": "snippet",
-    "checked_at": "2026-10-30",
-    "supports": "检索摘要解释琪露诺试图教授算术却暴露笨拙的歌曲主题，并将作品与IOSYS同人曲关联。",
-    "limitations": "内容页返回403，未取得正文；只登记摘要所支持的歌曲主题，不借此核实歌词、舞蹈动作或B站传播。"
-  },
-  {
     "id": "early-src-cirno-cover",
     "title": "みんなのパーフェクトチルパ天国 - チルノのパーフェクトさんすう教室カバーアルバム",
     "url": "https://armageddong.wixsite.com/cirnolove",
@@ -3235,25 +3169,25 @@
   },
   {
     "id": "early-src-platinum-official",
-    "title": "「白金ディスコ」着うた配信開始！",
+    "title": "阿良々木月火(CV:井口裕香）が歌う「白金ディスコ」着うた（R）配信！",
     "url": "https://www.aniplex.co.jp/lineup/nisemonogatari/news/detail/?id=13490",
     "publisher": "Aniplex／《伪物语》官方",
     "source_type": "primary",
     "access_level": "full",
-    "checked_at": "2026-10-30",
-    "supports": "2012年3月2日公告说明阿良良木月火（井口裕香）演唱的《白金ディスコ》是つきひフェニックス篇片头曲，铃声自3月3日配信。",
+    "checked_at": "2026-12-04",
+    "supports": "Aniplex在2012年3月2日说明《白金ディスコ》是つきひフェニックス篇片头曲，由阿良々木月火（井口裕香）演唱，3月3日开始铃声配信。",
     "limitations": "铃声配信公告不等于电视首次播出、完整单曲首次发行或B站首传。"
   },
   {
     "id": "early-src-platinum-disc",
-    "title": "偽物語 第五巻／つきひフェニックス（下）",
+    "title": "偽物語 第四巻 / つきひフェニックス（上）",
     "url": "https://www.aniplex.co.jp/lineup/nisemonogatari/products/detail/?id=2763",
     "publisher": "Aniplex",
     "source_type": "primary",
     "access_level": "full",
-    "checked_at": "2026-10-30",
-    "supports": "官方商品说明列出2012年7月25日第五卷及其特典CD收录《白金ディスコ》。",
-    "limitations": "影碟特典发行晚于3月的铃声配信节点，不能称为歌曲唯一首次公开时间。"
+    "checked_at": "2026-12-04",
+    "supports": "Aniplex商品页列2012年7月25日发行第四卷《つきひフェニックス（上）》，限量版所附特典CD收录篇章主题歌《白金ディスコ》。",
+    "limitations": "第四卷特典是不同于3月铃声的发行节点，不当作歌曲唯一首次公开或电视首播。"
   },
   {
     "id": "early-src-senbonzakura-official",
@@ -4836,7 +4770,7 @@
     "source_type": "primary",
     "access_level": "full",
     "checked_at": "2026-12-06",
-    "supports": "主办方正文记录2012年12月20日揭晓，“给跪了”入选“2012年度中国媒体十大网络用语”。",
+    "supports": "主办方正文记录2012年12月20日揭晓，“给跪了”入选“2012年度中国媒体十大网络用语”。 同榜还列有“江南Style”；同日的“2012年度中国媒体十大新词语”列“骑马舞”。",
     "limitations": "事件日期来自正文与页面日期，不取网址目录年份。榜单反映当年传播，不代表这个词在该年首创。"
   },
   {
@@ -6587,5 +6521,566 @@
     "checked_at": "2026-12-08",
     "supports": "页面标注2016年9月10日及2018年1月8日。“頭がパーンとは？”一节回顾一件MAD标作2007年11月30日投稿；另段将“必須アモト酸”的读音联系到“ひさもとさん”。",
     "limitations": "2007年日期属于文中的前身作品回顾；用语的历史用例另见2008年论坛，未定位标签首次写入时间。"
+  },
+  {
+    "id": "early-src-badapple-zun-soundtrack",
+    "title": "幺樂団の歴史１　～ Akyu's Untouched Score vol.1",
+    "url": "https://www6.big.or.jp/~zun/html/mcdtop.html",
+    "publisher": "上海アリス幻樂団",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-04",
+    "supports": "上海アリス幻樂団把该盘标为《東方幻想郷 ～ Lotus Land Story》原声，在第7轨列“Bad Apple!!”，并给出ZUN的作曲／编曲署名。",
+    "limitations": "这是游戏原声的曲目登记，不是游戏原版发行时间、有人声的改编或黑白PV。"
+  },
+  {
+    "id": "early-src-badapple-alst-label",
+    "title": "ARCD0061 / nomico – μοναξιά",
+    "url": "https://alst.net/arcd0061/",
+    "publisher": "Alstroemeria Records",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-04",
+    "supports": "Alstroemeria Records的ARCD0061曲目表把“Bad Apple!! feat.nomico”对应到《東方幻想郷》原曲，并注明收录自ARCD0018《Lovelight》。",
+    "limitations": "该页是后发选集的官方曲目回溯；其发行时间不是《Lovelight》首发或PV投稿日。"
+  },
+  {
+    "id": "early-src-badapple-lovelight-catalog",
+    "title": "Lovelight",
+    "url": "https://gensokyoradio.net/music/album/10103/",
+    "publisher": "Gensokyo Radio",
+    "source_type": "secondary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-04",
+    "supports": "Gensokyo Radio的专辑目录把《Lovelight》发行标为2007年5月20日，并列该曲的编曲Masayoshi Minoshima、演唱nomico、作词Haruka。",
+    "limitations": "这是唱片目录资料，不把日期或人员署名归给游戏原曲、分镜或PV。"
+  },
+  {
+    "id": "early-src-badapple-deim-2010",
+    "title": "投稿型サイトにおける影響伝播を利用したコンテンツのクオリティを考慮したランキング手法",
+    "url": "https://db-event.jpn.org/deim2010/proceedings/files/C3-5.pdf#page=5",
+    "publisher": "DEIM Forum 2010",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "DEIM 2010研究表3分列分镜征集稿nm3601701（2008年6月8日）与影绘PV sm8628149（2009年10月27日）的题名和投稿日期。",
+    "limitations": "表中日期属于两条Niconico投稿；论文的实验排名不是B站排名或首创证明，不据此认定原PV每个角色的制作分工。"
+  },
+  {
+    "id": "early-src-badapple-bili-2009",
+    "title": "〖東方〗Bad Apple!! ＰＶ〖影絵〗",
+    "url": "https://www.bilibili.com/list/ml3207206343?bvid=BV1xx411c79H&oid=706",
+    "publisher": "哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-04",
+    "supports": "B站av706（BV1xx411c79H）的既有索引题名指影绘PV，所标投稿日为2009年10月31日；索引所见简介引用sm8628149，另记2011年9月25日追记。",
+    "limitations": "只登记既有索引题名、投稿日期和所见简介；原始题名、简介的写入日期及中国最早上传各为独立问题。"
+  },
+  {
+    "id": "early-src-badapple-bili-essay-2019",
+    "title": "英雄十年志：Bad Apple!! PV〖影绘〗的前世&今生&后继者",
+    "url": "https://www.bilibili.com/opus/314819427761127264",
+    "publisher": "东方二创作品资讯博／哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "标于2019年10月27日的B站作者正文直接使用“Bad Apple!! PV”，区分《Lovelight》的nomico演唱版、Mμ的早期分镜和后来署あにら投稿的影绘PV，并写出日本稿号和av706。",
+    "limitations": "这是B站专栏作者的回顾正文；不采其中榜单、完整歌词、独家首创或所有二创授权的推论。"
+  },
+  {
+    "id": "early-src-badapple-simpleavr-2010",
+    "title": "Bad Apple",
+    "url": "https://simpleavr.github.io/old_projects/bad_apple/",
+    "publisher": "simpleavr",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "simpleavr项目页把2010年11月标为初次撰写，以自制装置重现该网络影片的画面和声音。",
+    "limitations": "页面日期属于该项目写作记录，不是这一技术用法的头一例；装置方案和上下游音像许可分别看待。"
+  },
+  {
+    "id": "early-src-badapple-teletext-2017",
+    "title": "TELETEXT BAD APPLE",
+    "url": "https://bitshifters.github.io/posts/prods/bs-badapple.html",
+    "publisher": "Bitshifters",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "Bitshifters在项目页记录2017年发布面向BBC Micro Model B的Teletext版，介绍字符图形重现和另作的芯片音乐。",
+    "limitations": "这是具体机型的再实现，既不是通用设备能力证明，也不把再制音乐视为nomico原曲音轨。"
+  },
+  {
+    "id": "early-src-badapple-alst-reissue-2026",
+    "title": "ACVS0018 / Lovelight ACVS.",
+    "url": "https://alst.net/acvs0018-lovelight-acvs/",
+    "publisher": "Alstroemeria Records",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-08",
+    "supports": "厂牌把ACVS0018《Lovelight ACVS.》标于2026年10月4日秋季例大祭，第2轨列nomico演唱版及《东方幻想乡》原曲，第11轨列伴奏版；专辑总署名分列词、演唱和编曲。",
+    "limitations": "曲目和总署名对应2026年版本；不据页面日期推定2007年原盘发行、旧版各轨编曲分工或影绘投稿日期。"
+  },
+  {
+    "id": "early-src-cirno-catalog",
+    "title": "チルノのパーフェクトさんすう教室",
+    "url": "https://danmaku.jp/archive/music/m017/",
+    "publisher": "東方ダンマクカグラ官方网站",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-04",
+    "supports": "《東方ダンマクカグラ》官方曲目页分别列IOSYS、编曲ARM、作词夕野ヨシミ、演唱miko，以及ZUN原曲《おてんば恋娘》。",
+    "limitations": "这是收录游戏提供的曲目及分工信息，不是原作、MV或舞蹈的发行记录。"
+  },
+  {
+    "id": "early-src-cirno-description-2025",
+    "title": "〖ピアノ楽譜〗チルノのパーフェクトさんすう教室 (ソロ 初中級) / IOSYS",
+    "url": "https://deo-piano.com/score/page/963",
+    "publisher": "楽譜ストアDeoCOM",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "2025年3月5日标注公开的钢琴谱商品说明，概括琪露诺在教室出算术题、解说时显出笨拙的反差。",
+    "limitations": "只使用文本介绍，不收录歌词、乐谱、配乐或舞蹈动作；商品公开日期属于这份谱例。"
+  },
+  {
+    "id": "early-src-cirno-dance-archive-2008",
+    "title": "〖恐怖。×kuu.〗チルノのパーフェクトさんすう教室〖踊ってみた〗",
+    "url": "https://www.nicolog.jp/watch/sm5193002",
+    "publisher": "ニコログ",
+    "source_type": "secondary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-04",
+    "supports": "ニコログ列sm5193002为2008年11月9日投稿，署恐怖。与kuu.；稿件简介存本说两人共同构思该舞的编排。",
+    "limitations": "日期属于舞蹈投稿；简介有后加内容，联合编舞表述不能用来确定首次编排日、所有版本归属或IOSYS原MV分工。"
+  },
+  {
+    "id": "early-src-cirno-hokudai-2014",
+    "title": "観光空間の構造とオーセンティシティに関する研究",
+    "url": "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/57352/1/Kyungjae_Jang.pdf",
+    "publisher": "北海道大学",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "北海道大学2014年收录的張慶在博士论文印刷页码第107页讨论北海道同好在2009年1月组织的集体舞；脚注117另记现场影像于1月19日上传Niconico。",
+    "limitations": "论文把聚会精确日写作推定，1月19日是录像上传时间，不直接当作现场活动日、舞步创作日期或中国首传日期。"
+  },
+  {
+    "id": "early-src-cirno-bili-2015-index",
+    "title": "〖东方PV〗琪露诺的完美算数教室〖IOSYS〗",
+    "url": "https://www.bilibili.com/video/BV1ds411U7tq/",
+    "publisher": "哔哩哔哩公开索引",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-04",
+    "supports": "站方公开索引为BV1ds411U7tq列2015年6月30日及题名《〖东方PV〗琪露诺的完美算数教室〖IOSYS〗》。",
+    "limitations": "只采公开索引所见的稿件日期和题名，不据此认定同日写入题名、核对画面或断定站内最早上传。"
+  },
+  {
+    "id": "early-src-cirno-bili-essay-2024",
+    "title": "〖东方同人视频发展史〗东方在AB站的的崛起与演变",
+    "url": "https://www.bilibili.com/opus/995486244312973315",
+    "publisher": "哔哩哔哩专栏",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "B站专栏现正文将歌曲写作“琪露诺的完美算术教室”，把对应的翻跳称为“⑨舞”；页面标2024年11月3日编辑。",
+    "limitations": "这里是作者现有文字用法及后见回顾，不据此判定早期稿件首日、首次跳舞或上传频率。"
+  },
+  {
+    "id": "early-src-iosys-partycastle-2009",
+    "title": "「パーティーキャッスル」，東方のBGMが流れる広場でお祭り騒ぎ",
+    "url": "https://www.4gamer.net/games/097/G009768/20091127025/",
+    "publisher": "Square Enix／4Gamer",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-08",
+    "supports": "4Gamer于2009年11月27日刊载Square Enix公告，列《琪露诺的完美算术教室》和《魔理沙偷走了重要的东西》为IOSYS提供的东方改编曲，计划在《Party Castle》活动播放。",
+    "limitations": "公告给出12月2日至16日的活动安排；未记录实际播放、曲目首发或普遍转载权利。"
+  },
+  {
+    "id": "early-src-foodsong-forum-2012",
+    "title": "〖VOCALOID〗千年食谱颂 - 洛天依",
+    "url": "https://www.ourdmworld.com/forum.php?mod=viewthread&tid=7932",
+    "publisher": "数码宝贝世界论坛",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "《千年食谱颂 - 洛天依》讨论串的一条回帖标2012年7月13日23时11分48秒，回帖正文使用“世界第一的吃货殿下”。",
+    "limitations": "这是独立论坛交流时间，不能代替B站稿件首发日期、简介版本或称呼首创时间。"
+  },
+  {
+    "id": "early-src-food-princess-bili-essay-2018",
+    "title": "［中V］成员介绍，给新人省时间系列",
+    "url": "https://www.bilibili.com/opus/156243767699017847",
+    "publisher": "哔哩哔哩专栏",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "B站2018年8月26日的作者专栏，在洛天依段落将“世界第一吃货殿下”列为别称。",
+    "limitations": "只登记作者正文使用的无“的”变体，不据该列名给官方人设或2012年B站首用定时。"
+  },
+  {
+    "id": "early-src-foodsong-sina-profile-2021",
+    "title": "流量明星“塌房”，洛天依们会取而代之？",
+    "url": "https://tech.sina.com.cn/roll/2021-08-31/doc-iktzqtyt3223826.shtml",
+    "publisher": "界面新闻／新浪科技",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-08",
+    "supports": "新浪科技2021年8月31日刊载界面新闻报道称，H.K.君等人在2012年7月13日于B站发布《千年食谱颂》视频，粉丝将歌里的美食主题用作洛天依的吃货设定。",
+    "limitations": "回顾所述7月13日对应视频发布，不给出6月试听稿日期、版本标识、昵称最早写入或完整创作授权。"
+  },
+  {
+    "id": "early-src-gangnam-youtube",
+    "title": "Psy’s Gangnam Style's 10 Years: YouTube's Billion View",
+    "url": "https://blog.youtube/creator-and-artist-stories/10-years-of-youtubes-billion-views-club-psy-gangnam-style/",
+    "publisher": "YouTube 官方博客",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "YouTube回顾PSY的《Gangnam Style》MV于2012年7月15日在该平台上线，并于同年12月21日成为该平台首部达到十亿次播放的音乐视频。",
+    "limitations": "上线日只对应YouTube上的原MV，十亿次是该平台的历史节点；两者都不是中文翻跳或B站首传记录。"
+  },
+  {
+    "id": "early-src-gangnam-cn-holiday-2012",
+    "title": "网民节日疯狂演绎《江南Style》 演绎版超原版",
+    "url": "https://www.chinanews.com/cul/2012/10-04/4226770.shtml",
+    "publisher": "北京晚报／中新网",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "2012年10月4日的转载报道把骑马动作与《江南Style》MV相连，并举中文改词、重剪影像和仿拍为国庆前后的传播用法。",
+    "limitations": "只取报道区分的改编类型，不采用各网站流量、排名或未复核的最早上传时间。"
+  },
+  {
+    "id": "early-src-gangnam-cn-xida-2012",
+    "title": "重庆高校学子翻拍《江南Style》",
+    "url": "https://www.chinanews.com/shipin/cnstv/2012/10-11/news105353.shtml",
+    "publisher": "中国新闻网",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "2012年10月11日刊出的中新网采访文字记载，西南大学学生将《江南Style》的舞蹈和场景改为校园版《西大Style》。",
+    "limitations": "10月11日是报道发布日期，正文另记记者于10月10日见到团队；不以采访时间、刊日或未复核的播放数字代替原短片上线。"
+  },
+  {
+    "id": "early-src-gangnam-bili-bts-2012",
+    "title": "江南Style拍摄花絮(完整版)",
+    "url": "https://www.bilibili.com/video/BV1Yx411F7rX/",
+    "publisher": "哔哩哔哩公开索引",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-04",
+    "supports": "站方公开索引把BV1Yx411F7rX的稿件名列为《江南Style拍摄花絮(完整版)》，所示投稿日期为2012年10月31日。",
+    "limitations": "只采索引的标题和稿件日期；花絮的原出处、实际画面和标题最早写入时间不由索引证明。"
+  },
+  {
+    "id": "early-src-gangnam-bili-skyrim-2013",
+    "title": "鸟叔突破天际，图留斯和乌弗瑞克同归于好跳骑马舞？——天际style完整版！",
+    "url": "https://www.bilibili.com/video/av616818/",
+    "publisher": "哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-04",
+    "supports": "B站av616818稿件页标2013年6月25日，现题含“骑马舞”，现简介称自制并说明在《上古卷轴》游戏语境下拼接声轨。",
+    "limitations": "只登记稿件页题名、日期和作者当前简介；不是原MV、最初站内改编或旧标题写入日期。"
+  },
+  {
+    "id": "early-src-leek-loituma",
+    "title": "Ievan polkka",
+    "url": "https://www.loituma.fi/en/ievan-polkka-en/",
+    "publisher": "Loituma官方网站",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "Loituma在官网区分传统曲调、1928年发表的Eino Kettunen词、乐团1995年首张专辑收录的版本，并把Loituma Girl循环动画的传播记在2006年。",
+    "limitations": "1928年属于词的发表、1995年是乐团首张专辑的年份，不是录制日期；2006年是动画传开年份。乐团解释即兴无语义音节，不把全部芬兰语歌词视为无意义。"
+  },
+  {
+    "id": "early-src-leek-oto-note",
+    "title": "「Ievan Polkka」を初音ミクに歌わせてみました",
+    "url": "https://www.otomania.net/index.php?e=129",
+    "publisher": "Otomania.net",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "Otomania本人页面标2007年9月3日，写明用VOCALOID2做《Ievan Polkka》；现页的追记另提たまご协作并链接Niconico完成版。",
+    "limitations": "页面标日属于作者记事；未标时间的追记不能证成完成版在同日上线。"
+  },
+  {
+    "id": "early-src-leek-oto-account",
+    "title": "『VOCALOID2 初音ミクに「Ievan Polkka」を歌わせてみた』に関するちょっとしたお話",
+    "url": "https://www.otomania.net/index.php?e=130",
+    "publisher": "Otomania.net",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "Otomania于2007年9月5日记述自己制作歌声与动画、たまご绘制角色，以及先发布试作再上传完成版的过程。",
+    "limitations": "这是参与者记录的分工；试作、完成版和更早的甩葱动画不能合称同一原作，也不据参与记录推断转载授权。"
+  },
+  {
+    "id": "early-src-leek-jstage-2008",
+    "title": "創作活動の普及におけるウェブ・コミュニティの役割：「初音ミク」はいかにアイドルになりえたか",
+    "url": "https://www.jstage.jst.go.jp/article/jasmin/2008s/0/2008s_0_82/_pdf",
+    "publisher": "経営情報学会／J-STAGE",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "梅本克在经营信息学会2008年春季研究发表会论文中列出Niconico稿件sm982882题名与2007年9月4日投稿日。",
+    "limitations": "时点针对该具体Niconico稿件，不是作者预告、芬兰民歌的年代或B站首发。"
+  },
+  {
+    "id": "early-src-leek-bili-2014",
+    "title": "当世界上第一部动画遭遇甩葱歌时",
+    "url": "https://www.bilibili.com/video/BV15s411Z7a8/",
+    "publisher": "哔哩哔哩公开索引",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-04",
+    "supports": "B站公开索引显示BV15s411Z7a8标为2014年2月8日投稿，索引题名含“甩葱歌”。",
+    "limitations": "只采题名和稿件日期，题名中关于动画史的用语不是独立事实；不凭索引核定实际配乐、画面或首传。"
+  },
+  {
+    "id": "early-src-leek-bili-essay-2022",
+    "title": "〖初音未来15周年〗一万字盘点初音未来电子游戏！有你玩过的吗？",
+    "url": "https://www.bilibili.com/opus/704582534564937812",
+    "publisher": "哔哩哔哩专栏",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "B站专栏现正文把初音未来演唱版《Ievan Polkka》写作“甩葱歌”，并在游戏教程曲语境中使用；页上标2022年9月11日。",
+    "limitations": "当前专栏用例并不补足早期B站搬运史，文章的游戏记述不替代逐作发行与曲目档案。"
+  },
+  {
+    "id": "early-src-marisa-label-reissue",
+    "title": "IOAC-0100_新装版 東方乙女囃子",
+    "url": "https://booth.pm/zh-cn/items/8331726",
+    "publisher": "イオシスショップ／BOOTH",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-04",
+    "supports": "IOSYS《東方乙女囃子》新装版第2轨列原曲《人形裁判 ～ 人の形弄びし少女》、ARM编曲及藤咲かりん演唱；专辑总说明另为全部所列原曲署名ZUN。",
+    "limitations": "使用再版曲目及署名，不以商品页或再版日期推断2006年原盘、MV或伴随舞蹈的发行。"
+  },
+  {
+    "id": "early-src-marisa-album-catalog",
+    "title": "東方乙女囃子",
+    "url": "https://gensokyoradio.net/music/album/10619/",
+    "publisher": "Gensokyo Radio",
+    "source_type": "secondary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-04",
+    "supports": "Gensokyo Radio的《東方乙女囃子》目录标2006年8月13日、Comic Market 70，并将《魔理沙は大変なものを盗んでいきました》列为第2轨。",
+    "limitations": "这是唱片目录所标发行，不是官方MV公开日期、Niconico发稿日期或早期中文译名的时间。"
+  },
+  {
+    "id": "early-src-marisa-ascii-kagi-2008",
+    "title": "ニコニコ動画の無断転載に「ありがとう」──「魔理沙は～」「ウサテイ」のFlash作者が語る本音",
+    "url": "https://ascii.jp/elem/000/000/096/96036/",
+    "publisher": "ASCII.jp",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "ASCII.jp标2008年1月7日更新的采访，将受访者カギ列为该宣传Flash的制作者，并讨论IOSYS的Flash在Niconico上的MAD使用。",
+    "limitations": "这是页面更新标记，不是采访发生日或原片首发日；作者谈及传播的态度不等于向所有人授权。"
+  },
+  {
+    "id": "early-src-marisa-nicoten",
+    "title": "魔理沙は大変なものを盗んでいきました",
+    "url": "https://w.atwiki.jp/nicoten/pages/155.html",
+    "publisher": "ニコニコ動画用語辞典（旧ページ）",
+    "source_type": "community",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "旧社区辞典现文区分IOSYS歌曲与宣传Flash，并把相同形式的MAD归称“盗んでいきましたシリーズ”，列有Niconico稿号sm511。",
+    "limitations": "只取分类写法与所列稿号，不据词典认定标签首次使用、原稿精确投稿日、删除原因或全部仿作权利。"
+  },
+  {
+    "id": "early-src-marisa-bili-metro-2015",
+    "title": "〖地铁音MAD〗〖上海地铁〗魔都地铁偷走了重要的东西",
+    "url": "https://www.bilibili.com/video/BV1Cs411S7hd/",
+    "publisher": "哔哩哔哩公开索引",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-04",
+    "supports": "B站公开索引为BV1Cs411S7hd列2015年3月14日，题名将主语换成“魔都地铁”，并以“音MAD”标示。",
+    "limitations": "只采现存索引题名与稿件日期；不认定同日写入题名、实际采样音轨或B站首次使用。"
+  },
+  {
+    "id": "early-src-marisa-bili-essay-2026",
+    "title": "东方Project商业化发展史",
+    "url": "https://www.bilibili.com/opus/1247499957231943702",
+    "publisher": "哔哩哔哩专栏",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "页面标2026年9月13日的B站专栏，现正文以“魔理沙偷走了重要的东西”指IOSYS版本，并举2024年麦当劳日文改编为后续例子。",
+    "limitations": "仅记作者直接使用的中文作品名与改编语境；不以本文确认合作审批、下架原因、首发日期或普遍授权。"
+  },
+  {
+    "id": "early-src-foodsong-forum-versions-2012",
+    "title": "H.K.君的洛天依调教新曲·中文吃货歌「千年食谱颂」完整版放送",
+    "url": "https://www.dmdjz.com/post/114747",
+    "publisher": "动漫大家族",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "标2012年7月17日15时53分的论坛报道分别列“试听版”和“完整版”，说完整版PV已公开，并把词曲、编曲和调教列给H.K.君。",
+    "limitations": "日期属于论坛报道，不能认作两个版本的上架日；只采该帖的版本区分与署名文字，不收录歌词或媒体。"
+  },
+  {
+    "id": "early-src-foodsong-newsweekly",
+    "title": "〖中国新闻周刊〗洛天依：虚拟偶像经济学",
+    "url": "https://www.jiemian.com/article/620086.html",
+    "publisher": "中国新闻周刊／界面新闻",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "界面新闻2016年4月22日刊载中国新闻周刊报道，称《千年食谱颂》曾作洛天依的官方试听曲，并引述词曲作者H.K.君说明创作出发点。",
+    "limitations": "保留对试听用途和创作的归属，不用后来的报道日期替换原稿日期，不把官方采用视为作品全体权利已开放。"
+  },
+  {
+    "id": "early-src-foodsong-stage-2019",
+    "title": "洛天依首登荔枝声音节，全息演唱惊艳亚运城",
+    "url": "https://ycpai.ycwb.com/ycppad/content/2019-05/19/content_405134.html",
+    "publisher": "羊城派",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "羊城派2019年5月19日刊发的现场报道把《千年食谱颂》列入5月18日荔枝声音节的全息演出曲目。",
+    "limitations": "5月18日是所报演出日期，5月19日是发稿日期；演出不等于2012年曲目首发、PV版本或授权声明。"
+  },
+  {
+    "id": "early-src-foodsong-bili-retro-2020",
+    "title": "VOCALOID中文传说曲用时排行榜",
+    "url": "https://www.bilibili.com/opus/387664005841219259",
+    "publisher": "哔哩哔哩专栏",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "B站专栏页面标2020年5月10日，其作者正文用“千年食谱颂”作条目标题，并把2012年7月13日的记录和《原曲+PV》卡片联系。",
+    "limitations": "仅采用站内作者现有文字与明确所指的稿件；不据排行榜复原历史观看数据或把其记载当原投稿当日文案。"
+  },
+  {
+    "id": "early-src-disco-tsinghua",
+    "title": "创造洛天依",
+    "url": "https://qxcm.tsjc.tsinghua.edu.cn/pc/folder120/folder128/2018-12-08/1055.html",
+    "publisher": "清新时报／清华大学新闻与传播学院",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "清新时报2018年12月8日署名报道将原曲在B站出现记为2015年3月21日，区分洛天依和言和两套合成声库，并描述作品反复使用“普通”一词。",
+    "limitations": "是对歌曲及其传播的文字回顾；不以报道验证逐句歌词、播放总量或跨平台最早记录。"
+  },
+  {
+    "id": "early-src-disco-sanwu-apple",
+    "title": "普通DISCO - Single",
+    "url": "https://music.apple.com/us/album/%E6%99%AE%E9%80%9Adisco-single/1762798507",
+    "publisher": "Apple Music",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-04",
+    "supports": "Apple Music现行唱片条目把同名人声单曲列在三无Marblue名下，页面标2015年3月21日。",
+    "limitations": "只记该目录现行署名和标示日期；不推断上架时间、首录、原音轨或先于其他版本。"
+  },
+  {
+    "id": "early-src-disco-huatong-2015",
+    "title": "歌手花僮全新单曲《普通Disco》发布",
+    "url": "https://ent.sina.com.cn/y/yneidi/2015-08-12/doc-ifxftvni8970842.shtml",
+    "publisher": "新浪娱乐",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "2015年8月12日新浪报道说近日发行花僮演唱的重新编曲版本，同时明确原作词曲由ilem负责。",
+    "limitations": "8月12日是报道所标日期，不是该版精确发行日；报道不判定哪位歌手最早翻唱。"
+  },
+  {
+    "id": "early-src-disco-new-year",
+    "title": "网瘾少女？李宇春芒果跨年唱二次元神曲",
+    "url": "https://ent.sina.com.cn/music/zy/2016-01-01/doc-ifxneept3487597.shtml",
+    "publisher": "新浪娱乐",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "2016年1月1日刊出的现场报道记载，李宇春在12月31日湖南卫视跨年演唱会上演出改编版《普通Disco》。",
+    "limitations": "报道刊日与2015年12月31日的演出日不同；节目改编不等于真人首唱或原曲的再发行。"
+  },
+  {
+    "id": "early-src-disco-ciwei",
+    "title": "他写出汪峰翻唱的《普通disco》，但却说次元破壁没有那么简单",
+    "url": "https://www.jiemian.com/article/3013111.html",
+    "publisher": "刺猬公社／界面新闻",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "刺猬公社采访中，ilem回忆灵感来自机械课把普通螺钉郑重介绍的反差；文中另称张亚东制作李宇春跨年所唱的改编版本。",
+    "limitations": "灵感是受访者回忆，不是创作时刻；节目名称中的2016年不替代现场报道的实际演出日。"
+  },
+  {
+    "id": "early-src-disco-bili-interview",
+    "title": "情报Talk.12丨专访音乐教主ilem：从《普通DISCO》到《达拉崩吧》，V家的次元破壁人",
+    "url": "https://www.bilibili.com/opus/411726740503166524",
+    "publisher": "情报姬／哔哩哔哩专栏",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "B站所刊情报姬访谈页面标2020年7月14日，正文将《普通DISCO》列为ilem于2015年创作的作品，并记录他回顾该曲带来的机会。",
+    "limitations": "该站是访谈刊载处，稿首自报公众号首发；不以这篇访谈证明原曲精确发稿、歌词文本或关于《达拉崩吧》的创作答语同样适用于此曲。"
+  },
+  {
+    "id": "early-src-platinum-monaca",
+    "title": "白金ディスコ",
+    "url": "https://monaca.jp/wiki/%E7%99%BD%E9%87%91%E3%83%87%E3%82%A3%E3%82%B9%E3%82%B3",
+    "publisher": "MONACA",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "音乐制作方MONACA的作品页列meg rock作词、神前暁作曲与编曲，演唱标阿良々木月火（井口裕香）。",
+    "limitations": "用于作品职务署名和片头曲对应；不从此页推定电视首播时刻、宅舞作者或许可范围。"
+  },
+  {
+    "id": "early-src-platinum-nico-2012",
+    "title": "〖IKZO〗 白金ディスコも無ェ(Fuli ver) 〖偽物語〗",
+    "url": "https://www.nicozon.net/watch/sm17135289",
+    "publisher": "nicozon／Niconico稿件存档",
+    "source_type": "secondary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-04",
+    "supports": "存档给sm17135289标2012年3月3日，现简介将《白金ディスコ》与吉幾三《俺ら東京さ行ぐだ》并列说明混合改编。",
+    "limitations": "取站外标题、投稿字段及现简介；简介含后续更新，不据此核原音、编辑时间、最早改编或B站记录。"
+  },
+  {
+    "id": "early-src-platinum-dance-original",
+    "title": "〖咬人猫〗伪物语OP❤白金ディスコ~の第七作~原创舞蹈~喵",
+    "url": "https://www.bilibili.com/video/av227625/",
+    "publisher": "咬人猫／哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-04",
+    "supports": "B站av227625稿件页显示2012年3月9日；作者现简介称部分动作是原创，现题名把作品称为自己的第七作。",
+    "limitations": "节目曲与用户编舞分别署名；不把现题名或自述的写入时刻等同投稿日，也不据此确定整套编舞首创、站内首传或动作细节。"
+  },
+  {
+    "id": "early-src-platinum-thepaper-dance",
+    "title": "美依礼芽意外破圈，宅舞要“复兴”了吗？",
+    "url": "https://www.thepaper.cn/newsDetail_forward_23100398",
+    "publisher": "澎湃新闻·有戏",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "2023年5月17日的澎湃新闻评论将《白金迪斯科》和《恋爱循环》并列讨论，写两首热门曲子对大众宅舞印象的影响。",
+    "limitations": "这是记者回顾和评论，不证明某一版的编舞来源、当时用户覆盖人数或明确放大路径。"
+  },
+  {
+    "id": "early-src-platinum-bili-dance-text",
+    "title": "〖四眼〗舞蹈bgm时间轴：白金ディスコ (白金Disco、白金迪斯科) 原唱版",
+    "url": "https://www.bilibili.com/opus/1139173726657445888",
+    "publisher": "哔哩哔哩专栏",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "B站页面标2025年11月25日，专栏现标题及舞蹈BGM标目并列“白金ディスコ”“白金Disco”“白金迪斯科”，并明确指《伪物语》片头。",
+    "limitations": "取作者的舞蹈配乐标目及作品对应；不引歌词、不采用时间轴或附件，也不以此追溯2012年用语写入日。"
   }
 ]

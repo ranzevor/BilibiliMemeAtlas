@@ -2162,21 +2162,21 @@
     ],
     "category": "music",
     "era": "2009-2015",
-    "meaning": "ilem创作的洛天依、言和中文歌曲名称；原投稿与作者访谈可定位该作品。",
+    "meaning": "ilem作词作曲、使用洛天依和言和两套声库合成歌声的中文DISCO歌曲。歌里反复出现“普通”，作品名也用来指花僮、三无Marblue、李宇春等人声版本，具体版本随署名和演出语境区分。",
     "origin": {
-      "summary": "原作于2015-03-21在B站投稿。",
+      "summary": "ilem的B站原投稿标2015-03-21，清新时报的回顾独立记同日及两套合成声库。刺猬公社采访中，ilem把灵感归于机械课郑重介绍普通螺钉的反差；情报姬在B站刊载的访谈另记2015年的创作关系。Apple Music现行目录署名三无Marblue；新浪当年8月报道花僮重新编曲后的演唱，并于次年1月1日报道李宇春在2015年12月31日湖南卫视跨年演出改编版。",
       "date": "2015-03-21",
       "precision": "exact",
-      "bilibili_role": "origin"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
-        "中文Vocaloid文化",
-        "普通却特别的自嘲"
+        "中文VOCALOID原创曲",
+        "人声翻唱和跨年改编版本辨认"
       ],
-      "example": "只是一次普通练习，怎么评论区已经开起DISCO了。",
+      "example": "这版是洛天依和言和合唱的《普通DISCO》，不是李宇春的跨年版。",
       "avoid": [
-        "不能把原创词曲、翻唱者和虚拟声库混为一人。"
+        "分开词曲作者、原曲声库、人声翻唱者及改编制作人。"
       ]
     },
     "lifecycle": "classic",
@@ -2191,18 +2191,57 @@
           "date",
           "platform_usage"
         ],
-        "note": "原作元数据。"
+        "note": "原投稿索引所列标题、作者和日期；本词的精确日只记原投稿，不等于录制或首听日期。"
       },
       {
-        "source_id": "early-src-disco-interview",
+        "source_id": "early-src-disco-tsinghua",
+        "claims": [
+          "meaning",
+          "origin",
+          "date"
+        ],
+        "note": "报道所记的2015-03-21对应原投稿；合成声库和重复用语分别据该文。"
+      },
+      {
+        "source_id": "early-src-disco-sanwu-apple",
+        "claims": [
+          "meaning"
+        ],
+        "note": "现目录署名是另一版本的识别线索，其同日字段不作为原投稿日期凭据。"
+      },
+      {
+        "source_id": "early-src-disco-huatong-2015",
+        "claims": [
+          "meaning"
+        ],
+        "note": "同期报道提供花僮另版和原词曲署名，未提供该版的精确发行日。"
+      },
+      {
+        "source_id": "early-src-disco-new-year",
+        "claims": [
+          "meaning"
+        ],
+        "note": "12月31日的跨年演出与次日的报道是不同日期。"
+      },
+      {
+        "source_id": "early-src-disco-ciwei",
         "claims": [
           "meaning",
           "origin"
         ],
-        "note": "访谈正文确认作品身份、ilem创作关系和2015年创作；不据此证明歌词风格、翻唱频率或精确投稿日。"
+        "note": "普通螺钉是作者后来讲述的创作灵感；张亚东的制作署名只用于跨年改编。"
+      },
+      {
+        "source_id": "early-src-disco-bili-interview",
+        "claims": [
+          "meaning",
+          "origin",
+          "platform_usage"
+        ],
+        "note": "这是B站正文中的作品名与作者访谈；转载同一采访的搜狐页不作另一独立来源。"
       }
     ],
-    "notes": "原作元数据支持投稿日期，2020年访谈转载正文支持作者创作关系。现有材料未独立支持原作音画、精确投稿时区、“反复强调普通”的释义及翻唱改编概括。"
+    "notes": "2015-03-21指B站原投稿日期；Apple Music人声单曲的标示日期、花僮版报道日及李宇春跨年演出日各属不同版本或载体。两套声库与人声版本分列，保存来源所见文字和目录信息。"
   },
   {
     "id": "early-food-princess",
@@ -2212,12 +2251,12 @@
     ],
     "category": "music",
     "era": "2009-2015",
-    "meaning": "洛天依同人中以爱吃美食为特征的称呼，《千年食谱颂》是重要早期关联作品。",
+    "meaning": "洛天依同人圈用于突出她爱吃美食形象的昵称，常见全称“世界第一的吃货殿下”，也见省去“的”的写法。《千年食谱颂》是这一称呼关联的早期同人作品。",
     "origin": {
-      "summary": "2012年原曲和PV投稿均使用“吃货殿下”描述，角色形象通过作品传播。",
-      "date": "2012",
-      "precision": "year",
-      "bilibili_role": "origin"
+      "summary": "《千年食谱颂》的两份B站稿件，既有索引分别标于2012年6月29日和7月13日，简介中的称呼与投稿日期分开。2012年7月13日23时11分48秒，数码宝贝世界论坛的同名歌曲讨论已有“世界第一的吃货殿下”的回帖。B站2018年专栏列出不带“的”的写法，36氪同年把粉丝称呼与H.K.君制作的同人歌曲联系起来。2021年界面新闻的回顾另说明粉丝从歌曲主题引申出吃货设定。",
+      "date": null,
+      "precision": "unknown",
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -2239,32 +2278,50 @@
       {
         "source_id": "early-src-foodsong-original",
         "claims": [
-          "meaning",
-          "date",
           "platform_usage"
         ],
-        "note": "6月29日原曲元数据。"
+        "note": "既有索引标试听稿件于2012年6月29日投稿，所见简介载“世界第一的吃货殿下”；投稿日与简介用词的写入时刻分开。"
       },
       {
         "source_id": "early-src-foodsong-pv",
         "claims": [
-          "origin",
-          "date",
           "platform_usage"
         ],
-        "note": "7月13日原曲+PV元数据。"
+        "note": "既有索引为原曲加PV稿件标2012年7月13日；简介用完整称呼标注演唱，不把它当台词或上传当日的已核文案。"
+      },
+      {
+        "source_id": "early-src-foodsong-forum-2012",
+        "claims": [
+          "date",
+          "meaning"
+        ],
+        "note": "日期对应论坛回帖中的完整称呼，不以B站投稿日期反推首次写法。"
       },
       {
         "source_id": "early-src-luotianyi-character",
         "claims": [
           "meaning",
-          "origin",
+          "origin"
+        ],
+        "note": "2018年36氪把粉丝称呼与H.K.君制作的《千年食谱颂》联系起来；这是后来的媒体归因。"
+      },
+      {
+        "source_id": "early-src-food-princess-bili-essay-2018",
+        "claims": [
+          "meaning",
           "platform_usage"
         ],
-        "note": "报道明确将吃货殿下称呼归于B站UP主H.K.君的《千年食谱颂》。"
+        "note": "站内公开文字直接以无“的”变体称呼洛天依，与早期论坛回帖词形对照。"
+      },
+      {
+        "source_id": "early-src-foodsong-sina-profile-2021",
+        "claims": [
+          "meaning"
+        ],
+        "note": "报道将粉丝赋予洛天依的吃货设定归于歌曲主题，未给出完整昵称首次出现时间。"
       }
     ],
-    "notes": "正文已补称呼、洛天依与H.K.君歌曲的对应关系；2012年原曲与PV日期仍来自投稿元数据，两次投稿不能合并成同一首发节点。",
+    "notes": "2012年为可见的称呼传播年份；论坛回帖日期与两份B站稿件的投稿日期、简介用字分别登记。旧稿文案的写入时刻、称呼最初出现的地方与日期仍待考。",
     "tags": [
       "千年食谱颂"
     ]
@@ -2279,9 +2336,9 @@
     ],
     "category": "music",
     "era": "2009-2015",
-    "meaning": "东方Project相关同人歌曲和黑白剪影PV的常用称呼；技术播放变体另待专门证据。",
+    "meaning": "既可指东方Project旧作《东方幻想乡》的原曲，也常指nomico演唱的同人改编和以它配乐的黑白影绘PV。后来还有用旧电脑、字符图形或专门硬件重新呈现剪影的技术演示。",
     "origin": {
-      "summary": "来自东方原曲的同人改编与PV，2009年已在B站传播。",
+      "summary": "上海爱丽丝幻乐团的官方原声曲目列有ZUN的游戏配乐“Bad Apple!!”。Alstroemeria Records把nomico演唱的同名改编列为出自《Lovelight》，唱片目录标注原盘于2007年5月20日发行，厂牌另有2026年版。DEIM 2010论文将2008年6月8日的分镜征集稿与2009年10月27日的日方影绘PV分别列出。B站av706既有索引标2009年10月31日，索引所见简介引用同一日方稿号；2019年发表于B站的影绘PV十周年专栏也区分了歌曲版本、分镜稿和影绘。技术演示另有2010年作者记录的自制播放装置，以及2017年Bitshifters面向BBC Micro的字符图形版本。",
       "date": null,
       "precision": "unknown",
       "bilibili_role": "imported"
@@ -2304,25 +2361,78 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "early-src-badapple-history",
+        "source_id": "early-src-badapple-zun-soundtrack",
         "claims": [
-          "meaning",
-          "origin",
-          "date",
-          "platform_usage"
+          "origin"
         ],
-        "note": "回顾早期传播。"
+        "note": "ZUN官方曲目表对应原游戏配乐，不归入之后同人歌曲或影绘。"
       },
       {
-        "source_id": "early-src-bili-17",
+        "source_id": "early-src-badapple-alst-label",
         "claims": [
-          "date",
+          "origin"
+        ],
+        "note": "实际曲目表分别列有人声改编题名、原游戏和原专辑。"
+      },
+      {
+        "source_id": "early-src-badapple-lovelight-catalog",
+        "claims": [
+          "origin"
+        ],
+        "note": "唱片日期与声音版本的分工来自唱片目录；与官方选集对《Lovelight》的指向相互参照。"
+      },
+      {
+        "source_id": "early-src-badapple-deim-2010",
+        "claims": [
+          "origin"
+        ],
+        "note": "接近当时的研究样本提供两份不同的日方投稿日期和编号。"
+      },
+      {
+        "source_id": "early-src-badapple-bili-2009",
+        "claims": [
           "platform_usage"
         ],
-        "note": "补充折射2009年投稿线索。"
+        "note": "既有索引的投稿日和简介追记为不同时间，现存稿号指向日方影绘PV。"
+      },
+      {
+        "source_id": "early-src-badapple-bili-essay-2019",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "现文把题名用于黑白影绘，并回顾它与同人歌曲及征集分镜的关系；不据转述单独核定原稿。"
+      },
+      {
+        "source_id": "early-src-badapple-simpleavr-2010",
+        "claims": [
+          "meaning"
+        ],
+        "note": "作者用再现画面与声音作为硬件演示题材。"
+      },
+      {
+        "source_id": "early-src-badapple-teletext-2017",
+        "claims": [
+          "meaning"
+        ],
+        "note": "第二个作者项目转换剪影画面并另外编配声音，说明技术再现并非原视频转载。"
+      },
+      {
+        "source_id": "early-src-badapple-history",
+        "claims": [
+          "meaning"
+        ],
+        "note": "此文使用中文称呼“烂苹果”，把影绘列为早期经典；不采未复核的站内排名。"
+      },
+      {
+        "source_id": "early-src-badapple-alst-reissue-2026",
+        "claims": [
+          "origin"
+        ],
+        "note": "2026年厂牌曲目表分别列人声和伴奏；早期原盘日期见原盘目录。"
       }
     ],
-    "notes": "不采纳“所有设备都能播”的夸张泛化。"
+    "notes": "游戏原曲、唱片、分镜、影绘、转载和技术再现各有独立的作品与日期。B站索引所见简介另有追记，带日本稿号不能证明它是中国最早的上传；可复核的技术演示只对应登记的具体装置和作品。"
   },
   {
     "id": "early-senbonzakura",
@@ -2394,12 +2504,12 @@
     ],
     "category": "music",
     "era": "2009-2015",
-    "meaning": "与角色甩葱动作结合的芬兰波尔卡歌曲网络称呼；初音未来翻唱版在ACG圈传播广。",
+    "meaning": "芬兰歌曲《Ievan Polkka》与甩葱循环动画结合后在中文网络流行的名字，也可专指Otomania用初音未来合成演唱的版本。Loituma即兴演唱的无语义音节不同于歌曲的芬兰语歌词。",
     "origin": {
-      "summary": "歌曲早于初音未来；初音版和甩葱动画是后来的网络再创作。",
+      "summary": "Loituma官网区分传统曲调、1928年发表的词和乐团1995年首张专辑收录的版本，并记Loituma Girl在2006年传开。Otomania在2007年9月3日标记的作者笔记写到初音版；其9月5日笔记记录了与たまご的协作和试作、完成版的先后。2008年论文所记完成稿sm982882标2007年9月4日投稿。2011年新浪游戏已用“甩葱歌”作中文称呼；B站2014年稿件索引与页面标2022年9月11日的专栏现文也见该词。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -2417,16 +2527,58 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "early-src-leek",
+        "source_id": "early-src-leek-loituma",
         "claims": [
           "meaning",
-          "origin",
-          "date"
+          "origin"
         ],
-        "note": "2011年报道解释来源链。"
+        "note": "芬兰歌曲、演唱版本和后来循环动画是不同对象。"
+      },
+      {
+        "source_id": "early-src-leek-oto-note",
+        "claims": [
+          "origin"
+        ],
+        "note": "9月3日是创作者笔记页的标注，不是完成稿投稿时间。"
+      },
+      {
+        "source_id": "early-src-leek-oto-account",
+        "claims": [
+          "origin"
+        ],
+        "note": "直接作者文字区分先发布音乐试作、后加入角色画面完成。"
+      },
+      {
+        "source_id": "early-src-leek-jstage-2008",
+        "claims": [
+          "origin"
+        ],
+        "note": "同期研究的具体视频记录与作者两天的记事分开。"
+      },
+      {
+        "source_id": "early-src-leek",
+        "claims": [
+          "meaning"
+        ],
+        "note": "2011年中文报道把题名用于选秀场合的表演，并以之说明两个网络版本；不采有冲突的年代细节。"
+      },
+      {
+        "source_id": "early-src-leek-bili-2014",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "中文称呼出现在站方稿件索引的现存题名中。"
+      },
+      {
+        "source_id": "early-src-leek-bili-essay-2022",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "站内作者直接用中文版称呼对应具体翻唱版本。"
       }
     ],
-    "notes": "未核B站最早投稿；不把“甩葱”只归于初音。"
+    "notes": "乐团专辑版本、Loituma Girl循环、初音试作及完成版、中文名称各有独立证据。早期循环动画的首传与B站最早投稿仍待考，不能从乐团回顾、旧索引标题或中文用语推定。"
   },
   {
     "id": "early-love-circulation",
@@ -2510,21 +2662,21 @@
     ],
     "category": "music",
     "era": "2009-2015",
-    "meaning": "《伪物语》つきひフェニックス篇由阿良良木月火（井口裕香）演唱的片头曲；在中文ACG语境中也指围绕该曲的宅舞和音MAD改编。",
+    "meaning": "《伪物语》つきひフェニックス篇的片头曲，由角色阿良良木月火（声优井口裕香）演唱，meg rock作词，神前暁作曲、编曲。中文语境中的“白金迪斯科”也可指使用这首歌的宅舞或混音改编。",
     "origin": {
-      "summary": "2012年作品在中文ACG圈传播，咬人猫后续投稿已链接其白金迪斯科前作。",
-      "date": "2012",
-      "precision": "year",
-      "bilibili_role": "amplifier"
+      "summary": "Aniplex在2012年3月2日公布篇章片头曲及3月3日铃声配信；7月25日收录本曲的是《伪物语》第四卷上篇限量版的特典CD。MONACA另列原曲词、曲与演唱署名。同年3月3日已有日本站外混音稿件存档；咬人猫的B站宅舞av227625稿件页标2012年3月9日，现简介只自述部分动作原创，4月13日的后续稿件现简介又以“白金迪斯科”指回该前作。澎湃新闻评论讨论这首歌的宅舞印象，B站2025年配乐专栏现文并列三种题名。",
+      "date": null,
+      "precision": "unknown",
+      "bilibili_role": "adaptation"
     },
     "usage": {
       "contexts": [
-        "宅舞怀旧",
-        "角色歌曲辨认"
+        "原动画的片头曲",
+        "宅舞配乐和曲目改编"
       ],
-      "example": "熟悉的白金迪斯科前奏一出来，大家就想起那套动作。",
+      "example": "这个宅舞用的是《伪物语》的《白金迪斯科》，不是ilem的《普通DISCO》。",
       "avoid": [
-        "不要与中文原创《普通DISCO》混淆。"
+        "日本原曲、站内舞蹈投稿和后续混音使用各自的曲目与署名。"
       ]
     },
     "lifecycle": "classic",
@@ -2535,29 +2687,13 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "early-src-platinum",
-        "claims": [
-          "meaning",
-          "origin",
-          "date"
-        ],
-        "note": "作品资料。"
-      },
-      {
-        "source_id": "early-src-love-dance",
-        "claims": [
-          "platform_usage"
-        ],
-        "note": "2012年投稿指向既有白金迪斯科前作。"
-      },
-      {
         "source_id": "early-src-platinum-official",
         "claims": [
           "meaning",
           "origin",
           "date"
         ],
-        "note": "正文明确片头曲归属与2012年3月铃声配信。"
+        "note": "2012年3月2日公告次日开始铃声配信，确证篇章和演唱角色。"
       },
       {
         "source_id": "early-src-platinum-disc",
@@ -2565,10 +2701,55 @@
           "origin",
           "date"
         ],
-        "note": "2012年7月影碟特典是另一发行节点，不能替代3月配信。"
+        "note": "2012年7月25日发行的是第四卷上篇及其收录该曲的特典CD，不是第五卷或3月铃声。"
+      },
+      {
+        "source_id": "early-src-platinum-monaca",
+        "claims": [
+          "meaning",
+          "origin"
+        ],
+        "note": "原词、曲、编曲与演唱声优分别记载，不属于二创舞者的署名。"
+      },
+      {
+        "source_id": "early-src-platinum-nico-2012",
+        "claims": [
+          "meaning"
+        ],
+        "note": "日本站外混合改编和B站宅舞是两条不同的作品流传线。"
+      },
+      {
+        "source_id": "early-src-platinum-dance-original",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "前作可定位到作品页，作者仅自述部分动作原创。"
+      },
+      {
+        "source_id": "early-src-love-dance",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "2012年4月13日的后续《恋爱循环》稿件现简介把av227625标为前作“白金迪斯科”。"
+      },
+      {
+        "source_id": "early-src-platinum-thepaper-dance",
+        "claims": [
+          "meaning"
+        ],
+        "note": "报道讨论宅舞的接受印象，不把两首歌认作同一曲。"
+      },
+      {
+        "source_id": "early-src-platinum-bili-dance-text",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "三种题名是站内作者正文对舞蹈配乐的直接称呼。"
       }
     ],
-    "notes": "官方公告已补动画篇章、演唱角色及2012年配信和特典发行；早期B站宅舞仍只有投稿元数据，原编舞与首次站内传播待补。"
+    "notes": "2012年对应动画片头曲和早期改编的不同记录。3月3日的铃声配信、3月9日的宅舞投稿及7月25日第四卷特典各有自己的载体；宅舞稿件的现题名、自述及后作链接不等于原始编辑时间或整套编舞首创。"
   },
   {
     "id": "early-skate-shoes",
@@ -2643,12 +2824,12 @@
     ],
     "category": "music",
     "era": "2009-2015",
-    "meaning": "PSY歌曲和骑马舞动作构成的全球网络梗，中文平台有模仿、改编和鬼畜。",
+    "meaning": "PSY演唱的《Gangnam Style》及其MV带红的“骑马舞”。中文网络把歌名、舞步和相关模仿一起讨论，也以改词、翻拍或游戏混剪重新演绎。",
     "origin": {
-      "summary": "韩国流行音乐作品在2012年跨平台传播，不起源于B站。",
-      "date": "2012",
-      "precision": "year",
-      "bilibili_role": "imported"
+      "summary": "YouTube官方回顾把PSY的原MV上线记为2012年7月15日，同年12月21日另有平台播放里程碑。2012年10月中文报道记有中文改词及校园翻拍《西大Style》。B站2012年10月31日的公开索引见花絮稿件，2013年6月25日所标的《天际style》稿件现简介自述为游戏混剪。2012年12月20日，汉语盘点分别将“江南Style”列入年度十大网络用语、“骑马舞”列入年度十大新词语。",
+      "date": null,
+      "precision": "unknown",
+      "bilibili_role": "adaptation"
     },
     "usage": {
       "contexts": [
@@ -2666,16 +2847,50 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "early-src-gangnam",
+        "source_id": "early-src-gangnam-youtube",
         "claims": [
-          "meaning",
           "origin",
           "date"
         ],
-        "note": "2013年回顾2012传播。"
+        "note": "平台自己的历史记载把原MV上线和其后的传播里程碑分开。"
+      },
+      {
+        "source_id": "early-src-gangnam-cn-holiday-2012",
+        "claims": [
+          "meaning"
+        ],
+        "note": "中文同期报道记录模仿、重剪及改词，区别于PSY的原MV。"
+      },
+      {
+        "source_id": "early-src-gangnam-cn-xida-2012",
+        "claims": [
+          "meaning"
+        ],
+        "note": "原报道文字中的具名翻拍例子，题材独立于网络改词报道。"
+      },
+      {
+        "source_id": "early-src-kneel-hypd-2012",
+        "claims": [
+          "date"
+        ],
+        "note": "两种说法进入不同类别，揭晓时间按主办方页内日期、不是URL中的年月。"
+      },
+      {
+        "source_id": "early-src-gangnam-bili-bts-2012",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "早期站内稿件标题含中文称呼；日期不是原MV上传日期。"
+      },
+      {
+        "source_id": "early-src-gangnam-bili-skyrim-2013",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "站内稿件自述是游戏混剪，和2012花絮索引、国外官方MV分开。"
       }
     ],
-    "notes": "缺现有材料直接支持的早期B站投稿。"
+    "notes": "2012年7月15日是原MV在YouTube上线之日。中文称呼与骑马舞的用例、年度入选和站内混剪另有各自日期。站内现行标题与页面标注的投稿时间分别采用，B站首传仍待考。"
   },
   {
     "id": "early-kuroko",
@@ -2837,12 +3052,12 @@
     ],
     "category": "music",
     "era": "2009-2015",
-    "meaning": "以琪露诺算术和笨蛋反差为主题的东方同人曲及舞蹈、二创系列。",
+    "meaning": "IOSYS将ZUN的《おてんば恋娘》改编成的东方同人曲，用琪露诺在出题与解说算术时显出的笨拙制造角色反差；中文圈也将用这首歌翻跳的舞蹈称为“⑨舞”。",
     "origin": {
-      "summary": "IOSYS制作，官方作品史记载其MV于2008-10-25公开。",
+      "summary": "IOSYS作品史记2008年10月25日公开MV，曲目页另列ZUN原曲及IOSYS改编的各项分工。2008年11月9日所标的Niconico舞蹈稿，保存的简介列恐怖。与kuu.共同编排。北海道大学论文记载2009年1月有北海道同好集体翻跳，并把录像上传日另记为1月19日。Square Enix的2009年活动公告将曲目列入游戏内拟用音乐。B站公开索引见2015年6月30日的“算数”题名稿件，标2024年11月3日编辑的B站专栏现正文也使用“⑨舞”。2019年IOSYS另有翻唱和混音专辑。",
       "date": "2008-10-25",
       "precision": "exact",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -2867,24 +3082,69 @@
           "origin",
           "date"
         ],
-        "note": "作者官方活动史。"
+        "note": "IOSYS官方作品史的2008年10月25日对应MV公开，不是唱片初次发行、舞蹈投稿或B站上传。"
       },
       {
-        "source_id": "early-src-cirno-song-meaning",
+        "source_id": "early-src-cirno-catalog",
+        "claims": [
+          "origin"
+        ],
+        "note": "有声同人曲和原游戏配乐的署名分开。"
+      },
+      {
+        "source_id": "early-src-cirno-description-2025",
         "claims": [
           "meaning"
         ],
-        "note": "摘要明确描述算术教学与角色反差，非仅以⑨绰号代替歌曲释义。"
+        "note": "歌曲主题是算术教学和角色反差，不能用后来的谱面日期给原曲定年。"
+      },
+      {
+        "source_id": "early-src-cirno-dance-archive-2008",
+        "claims": [
+          "origin",
+          "meaning"
+        ],
+        "note": "舞蹈题名与投稿者文字登记，不重建动作或把编舞归入同人音乐制作。"
+      },
+      {
+        "source_id": "early-src-cirno-hokudai-2014",
+        "claims": [
+          "meaning",
+          "origin"
+        ],
+        "note": "线下集体舞与上传记录是研究区分的两件事。"
+      },
+      {
+        "source_id": "early-src-cirno-bili-2015-index",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "以索引记录说明早期中文题名“算数”形式的投稿线索。"
+      },
+      {
+        "source_id": "early-src-cirno-bili-essay-2024",
+        "claims": [
+          "platform_usage",
+          "meaning"
+        ],
+        "note": "在站内作者正文直接见到歌曲中文名与翻跳简称。"
       },
       {
         "source_id": "early-src-cirno-cover",
         "claims": [
           "meaning"
         ],
-        "note": "官方介绍直接确认翻唱、重新编曲和混音系列。"
+        "note": "IOSYS后续专辑为2019翻唱、重新编曲和混音，另有独立曲目分工。"
+      },
+      {
+        "source_id": "early-src-iosys-partycastle-2009",
+        "claims": [
+          "meaning"
+        ],
+        "note": "公告列本曲为IOSYS提供、计划在游戏内使用的东方改编曲。"
       }
     ],
-    "notes": "官方活动史支持2008年10月25日MV公开，歌曲主题有专业社区摘要、后续改编有官方专辑说明；舞蹈原编舞及早期B站传播仍待补。"
+    "notes": "2008年10月25日仅对应官方MV公开。联合编排的署名针对登记的舞蹈版，北海道活动日与录像上传日分开。站内当前文字与旧稿件存目已可定位，B站首传时间、旧稿题名写入时刻和各地版本的编排分别待考。"
   },
   {
     "id": "early-nyanpasu",
@@ -5913,12 +6173,12 @@
     ],
     "category": "music",
     "era": "2009-2015",
-    "meaning": "东方同人曲及其PV引出的音乐、手书和换角色二创系列；“某人偷走了重要的东西”可作为致敬标题。",
+    "meaning": "IOSYS以ZUN曲目为基础制作的东方同人曲及宣传Flash，也指模仿它的音乐、手书和MAD。换掉题名中的“魔理沙”仍保留“偷走了重要的东西”时，可以用作致敬标题。",
     "origin": {
-      "summary": "IOSYS作品，官方活动史记载MV于2006-11-01公开；后在niconico及中文ACG社区衍生二创。",
+      "summary": "唱片目录把收录这首改编的《東方乙女囃子》标于2006年8月13日；IOSYS官方作品史另记同年11月1日公开MV。ASCII.jp于2008年标注更新的采访称カギ参与制作宣传Flash，并讨论其在Niconico上的MAD改编；旧社区辞典称相关作品为“盗んでいきましたシリーズ”。Square Enix的2009年游戏活动公告将本曲列入播放计划。B站公开索引有标于2015年3月14日的地铁音MAD仿题，2020年手书的现题另换角色、简介注明IOSYS原作，2026年B站文章正文仍使用完整中文名。",
       "date": "2006-11-01",
       "precision": "exact",
-      "bilibili_role": "imported"
+      "bilibili_role": "adaptation"
     },
     "usage": {
       "contexts": [
@@ -5940,30 +6200,74 @@
     "evidence_status": "partial",
     "evidence": [
       {
+        "source_id": "early-src-marisa-label-reissue",
+        "claims": [
+          "origin"
+        ],
+        "note": "原配乐和唱片改编署名分开；不采商品音频。"
+      },
+      {
+        "source_id": "early-src-marisa-album-catalog",
+        "claims": [
+          "origin"
+        ],
+        "note": "唱片目录日期与同年11月的官方MV节点分开。"
+      },
+      {
         "source_id": "early-src-iosys",
         "claims": [
           "origin",
           "date"
         ],
-        "note": "官方MV公开日。"
+        "note": "只将IOSYS活动史的2006年11月1日用于本曲MV公开。"
       },
       {
-        "source_id": "early-src-marisa-song",
+        "source_id": "early-src-marisa-ascii-kagi-2008",
+        "claims": [
+          "origin",
+          "meaning"
+        ],
+        "note": "Flash制作者另有署名；文章谈的是用户改编行为，不是许可凭据。"
+      },
+      {
+        "source_id": "early-src-marisa-nicoten",
         "claims": [
           "meaning",
           "origin"
         ],
-        "note": "社区说明同人曲与衍生MAD。"
+        "note": "日语社区文本明确把复用句式列为一个仿作系列。"
+      },
+      {
+        "source_id": "early-src-marisa-bili-metro-2015",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "2015年有可定位的中文套用，不把这个分支等同日本原MV。"
       },
       {
         "source_id": "early-src-marisa-remix",
         "claims": [
           "platform_usage"
         ],
-        "note": "作者简介直接说明后续仿作关系。"
+        "note": "既有站内登记显示2020年另一份手书以拉普兰德换主语，简介明确提到魔理沙作品及IOSYS；只支持后续创作指向。"
+      },
+      {
+        "source_id": "early-src-marisa-bili-essay-2026",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "直接见于B站正文的作品称呼，商业联动是作者举例而非项目授权。"
+      },
+      {
+        "source_id": "early-src-iosys-partycastle-2009",
+        "claims": [
+          "meaning"
+        ],
+        "note": "公告把该曲列入游戏内拟用的IOSYS东方改编曲。"
       }
     ],
-    "notes": "2006为MV公开日；现有材料未核实2015年前具体B站投稿，因此平台历史证据仍有缺口。"
+    "notes": "2006年11月1日是官方MV的公开日；唱片发行、日方稿号、站内衍生稿件及其现行题名分别登记。2015年可定位的中文仿题不等于B站首传、原片搬运或原作者授权。"
   },
   {
     "id": "extra-yajusenpai",
@@ -6285,12 +6589,12 @@
     ],
     "category": "music",
     "era": "2009-2015",
-    "meaning": "洛天依的食物主题歌曲及其PV，也是解释“吃货殿下”同人称呼时常见的关联作品。歌名和角色称呼指不同对象。",
+    "meaning": "H.K.君为洛天依创作的美食主题歌曲及相关PV，也曾用作洛天依的试听曲。它与“吃货殿下”昵称关系密切，但作品题名和角色称呼各指不同对象。",
     "origin": {
-      "summary": "现有投稿元数据显示原曲页日期为2012-06-29，原曲+PV页为2012-07-13；后一个日期不能代替原曲投稿日。",
-      "date": "2012-06-29",
-      "precision": "exact",
-      "bilibili_role": "origin"
+      "summary": "哔哩哔哩既有索引标2012年6月29日、7月13日分别投稿，后者题名注明原曲加PV。同期7月17日动漫大家族的报道分列试听版和完整版，并列H.K.君的创作分工；PV索引另署视频企划平安夜的噩梦。2016年中国新闻周刊的报道引述词曲作者，并记载该曲曾作官方试听曲，36氪后来将歌曲和粉丝称呼联系起来。羊城派的2019年报道另记舞台演出，B站标2020年的专栏现正文直接列出歌名和PV关联，2021年界面新闻的回顾另记7月13日视频与粉丝设定。",
+      "date": null,
+      "precision": "unknown",
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -6316,32 +6620,66 @@
       {
         "source_id": "early-src-foodsong-original",
         "claims": [
-          "meaning",
           "origin",
           "date",
           "platform_usage"
         ],
-        "note": "原曲投稿标题、日期与简介的元数据，支持作品和2012-06-29节点。"
+        "note": "既有索引标BV1Lx411F7cQ于2012年6月29日投稿，试听用途由同期版本报道及后来的新闻周刊报道佐证；日期只对应这份稿件。"
       },
       {
         "source_id": "early-src-foodsong-pv",
         "claims": [
           "origin",
-          "date",
           "platform_usage"
         ],
-        "note": "原曲+PV为另一投稿，日期2012-07-13。"
+        "note": "BV1Jx411F7tf索引标2012年7月13日，题名为原曲加PV，简介把词曲和视频企划分别列给H.K.君与平安夜的噩梦；该日期不替代试听稿件日期。"
+      },
+      {
+        "source_id": "early-src-foodsong-forum-versions-2012",
+        "claims": [
+          "origin",
+          "meaning"
+        ],
+        "note": "同期可见文字独立区分试听版和完整版PV；是论坛记录，不是发行档案。"
+      },
+      {
+        "source_id": "early-src-foodsong-newsweekly",
+        "claims": [
+          "meaning",
+          "origin"
+        ],
+        "note": "报道引述词曲作者，另记该曲曾作官方试听曲。"
       },
       {
         "source_id": "early-src-luotianyi-character",
         "claims": [
           "meaning",
-          "origin",
+          "origin"
+        ],
+        "note": "36氪将H.K.君的歌曲和粉丝称呼关联起来；角色称呼不是作品标题，报道也没有原帖日期。"
+      },
+      {
+        "source_id": "early-src-foodsong-stage-2019",
+        "claims": [
+          "meaning"
+        ],
+        "note": "可核的后续舞台节目节点，与录制稿或B站早期投稿不同。"
+      },
+      {
+        "source_id": "early-src-foodsong-bili-retro-2020",
+        "claims": [
           "platform_usage"
         ],
-        "note": "正文说明歌曲由B站UP主H.K.君制作，并形成洛天依的吃货称呼；没有给出投稿日。"
+        "note": "作者正文用歌名指称PV相关记录，有别于当前稿件元数据与原作音频。"
+      },
+      {
+        "source_id": "early-src-foodsong-sina-profile-2021",
+        "claims": [
+          "meaning"
+        ],
+        "note": "此处采用报道所述歌曲主题及7月13日视频，不据报道把同日视频直接称为试听稿或证明首次发布。"
       }
     ],
-    "notes": "正文已补歌曲、创作者与吃货殿下设定的关系；2012年6月29日原曲与7月13日PV仍按各自投稿元数据记录，未核完整原曲及全部创作署名。"
+    "notes": "2012年6月29日仅作所登记的试听稿件日期；7月13日是另一份原曲加PV稿件，7月17日是区分二者的同期报道。可核节点不能确定歌曲第一次公开、原稿完整内容、旧说明的写入时间或全部创作授权。"
   }
 ]
