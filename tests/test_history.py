@@ -5320,3 +5320,543 @@ class ThanksTreatEvidenceTests(unittest.TestCase):
             with self.subTest(source_id=sid):
                 self.assertFalse(rights[sid]["relicensed_by_project"])
                 self.assertFalse(rights[sid]["bundled_full_work"])
+
+class AbaInterjectionEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(e for e in cls.entries if e["id"] == "mid-aba")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_native_writing_and_attributed_recollection_are_distinct(self):
+        rows = (
+            ("mid-src-aba-cyol-2020", "https://zqb.cyol.com/html/2020-08/03/nw.D110000zgqnb_20200803_1-08.htm",
+             "《中国青年报》2020年8月3日第08版报道记录三叠式“阿巴阿巴阿巴”的朋友间用例，受访者谈到自嘲和表达无话可答。",
+             "刊日属于报道；只采用受访者描述的交际用法，不以她回忆的交谈推定第一次使用的时间或人物。",
+             ["meaning","date"], "纸版的三叠式和所描述的自嘲、无话可答有别于双叠式原帖。"),
+            ("mid-src-aba-v2ex-2020", "https://www.v2ex.com/t/720441",
+             "原帖第27楼页面标2020-11-05 09:31:07 +08:00，以“阿巴阿巴”开头回应楼主写的段子。",
+             "采用论坛第27楼的文字与时间；主帖日期、其他回复及发帖人资料与该项用例无关。",
+             ["meaning","date"], "直接核对双叠式回复；2020年11月5日是该楼时间，不用主楼日期替代。"),
+            ("mid-src-aba-bili-2022", "https://www.bilibili.com/opus/720615759189901333",
+             "B站页面标2022年10月24日；同人小说推荐的作者在正文用“阿巴阿巴”调侃自己不知道相关作品的剧情。",
+             "只证明作者现文的自嘲用法；页面日期不等于该句写入时间，也不是弹幕原始记录。",
+             ["meaning","platform_usage"], "双叠式见于站内作者正文，不是其所推荐作品的引文。"),
+        )
+        self.assertEqual(set(self.refs), {r[0] for r in rows})
+        for sid, url, supports, limits, claims, note in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["source_type"], source["access_level"]),
+                                 (url, "primary", "full"))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+
+    def test_early_public_use_and_modern_site_usage_do_not_choose_an_origin(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"], "2020年8月3日《中国青年报》刊载的访问记录了朋友间三叠式的交流、自嘲和无话可答。V2EX第27楼的2020年11月5日回复用双叠式开头，接着评论楼主写的段子。标2022年10月24日的B站同人推荐专栏在正文用双叠式调侃自己。")
+        self.assertEqual(self.entry["meaning"], "用重复的拟声词表现一时说不出话、不知如何回应，也可用来自嘲或装糊涂。双叠式“阿巴阿巴”和三叠式“阿巴阿巴阿巴”都有文字用例。")
+        self.assertEqual(self.entry["notes"], "《中国青年报》的刊日、V2EX第27楼的时间和B站专栏的页面日期分别属于各自材料。三叠式见于报道所记的交谈，双叠式见于论坛和后续专栏现文；写法首用和传入路径仍待定位。")
+        self.assertEqual(self.entry["aliases"], ["阿巴","阿巴阿巴阿巴"])
+        self.assertEqual(self.entry["sensitivity"], ["残障冒犯风险"])
+        self.assertEqual(self.entry["usage"]["avoid"], ["不模拟残障者取乐，不据模因推断任何人的健康状况。"])
+        result = matrix()
+        queue = next(item for item in result["research_queue"] if item["entry_id"] == self.entry["id"])
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("mid-aba", "partial", ["origin"], "unknown"))
+        self.assertFalse(any("mid-aba" in c["date_supported_entry_ids"] for c in result["cells"]))
+
+    def test_new_sources_are_links_and_shared_old_article_is_unchanged_in_scope(self):
+        ledger = ROOT / "references" / "rights.json"
+        rights = {r["source_id"]: r for r in json.loads(ledger.read_text(encoding="utf-8"))["sources"]}
+        shared = "mid-src-game20"
+        users = {e["id"] for e in self.entries if any(r["source_id"] == shared for r in e["evidence"])}
+        self.assertTrue(users)
+        self.assertNotIn("mid-aba", users)
+        self.assertIn(shared, rights)
+        for sid in self.refs:
+            with self.subTest(source_id=sid):
+                self.assertFalse(rights[sid]["relicensed_by_project"])
+                self.assertFalse(rights[sid]["bundled_full_work"])
+
+class AsExpectedMeEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(e for e in cls.entries if e["id"] == "mid-as-expected-me")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_original_text_displayed_metadata_and_media_attribution_stay_separate(self):
+        rows = (
+            ("mid-src-expected-me-jjwxc-2017", "https://wap.jjwxc.net/book2/3370159/6", "full",
+             "晋江章节页标题标最新更新为2017-10-12；第6章现文中，人物为弟弟的表现得意，用独立句“不愧是我”夸自己。",
+             "日期只据网页所标最新更新，所采为章节现文的独立句，不把普通自夸句解释成后来表情包的首发。",
+             ["meaning"], "把文学现文中的自夸独立句与具体同人表情包分开。"),
+            ("mid-src-expected-me-bili-fan-2019", "https://www.bilibili.com/video/BV1qt411n7cv/", "metadata",
+             "站方索引在题名中显示“不愧是我”，稿件标2019-07-20；索引所列作者简介说自己没有找到原梗出处而做了整理。",
+             "仅采索引所见题名、稿件时间与作者说明；稿件时间不等于题名或简介写入时刻，作者二次整理不代替源片。",
+             ["platform_usage"], "索引中的题名、稿件时间与作者说明用来辨别二次整理，不算早期片段原件。"),
+            ("mid-src-expected-me-mnw-2019", "https://www.mnw.cn/tv/guonei/2185377.html", "full",
+             "闽南网转载页标2019年8月2日；正文谈王一博表情包，并把中文配字归为粉丝对《陪你到世界之巅》剧组相关片段中英文自指的处理。",
+             "8月2日为转载页标示日期。只确认报道讲述的表情包流传和归因，不把传述核定为原声、首次配字或日常句式来源。",
+             ["meaning","date"], "报道归因与原片不是同一证据；仅以2019年支撑所记表情包已在流传。"),
+            ("mid-src-expected-me-mgtv-interview", "https://w.mgtv.com/b/329692/6905510.html?lang=zh-cn", "metadata",
+             "芒果TV片目现标题用“不愧是我”介绍王一博与其角色季向空相关的采访。",
+             "标题是频道编辑文案；所能定位的是季向空采访片目，而非报道所说的剧组摩托片段、原声或采访日期。",
+             ["meaning"], "原方采访标题是媒体文案用法，不与表情包的据传素材合为一条。"),
+            ("mid-src-expected-me-bili-captions-2020", "https://www.bilibili.com/opus/359892468130456408", "full",
+             "B站页面标2020年2月25日；作者整理另一创作者相关表情用法，在复活篇正文添加独立一行“不愧是我！”。",
+             "仅采用专栏现行文字，不读取或收录图像；标题讨论对象不是王一博，不能据这条配文确定某张图的原始来源。",
+             ["meaning","platform_usage"], "站内现文可直接看到独立配字，不沿用原表情包人物归因。"),
+            ("mid-src-expected-me-bili-author-2022", "https://www.bilibili.com/opus/688672287672500294", "full",
+             "B站页面标2022年7月30日；作者在篇末说明改了原本较伤感的情节走向，用“不愧是我”调侃自己的选择。",
+             "仅采用作者现行附言的短句，不把二创叙事归为游戏文案；页面日期不表示这句附言的写入时刻。",
+             ["meaning","platform_usage"], "借自夸语气调侃自己的创作选择。"),
+        )
+        annual = "mid-src-memes19"
+        self.assertEqual(set(self.refs), {r[0] for r in rows} | {annual})
+        self.assertEqual((self.refs[annual]["claims"], self.refs[annual]["note"]),
+                         (["meaning"], "2020年1月11日所见转载页称1月9日发布的2019年度流行梗有此项；与同文所列2019年度弹幕AWSL分开。"))
+        for sid, url, access, supports, limits, claims, note in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, access))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+
+    def test_bounded_date_support_and_different_meaning_contexts(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"], "晋江一部同人小说第六章页面标2017年10月12日更新，现文把“不愧是我”作为独立的自夸句。站方索引收有标2019年7月20日投稿的王一博同人稿件；闽南网2019年8月2日转载的文章已讨论其表情包，并把配字归为粉丝对英文自指的处理。其后有关2019年度流行梗的报道记录其入围，2020和2022年的B站作者正文也有别的作品语境。")
+        self.assertEqual(self.entry["meaning"], "用“不愧是我”夸赞自己，有时也借自夸的语气调侃失误或改动。2019年还出现了以这句话配字的王一博表情包；表情包和普通句式是两种材料。")
+        self.assertEqual(self.entry["notes"], "2019年报道记录表情包流传，2017年是晋江章节所标更新年，自夸句见于章节现文。剧组花絮的原始字幕及最早配图未定位，芒果TV片目是季向空采访的频道题名。")
+        self.assertEqual(self.entry["aliases"], [])
+        self.assertEqual({sid for sid, ref in self.refs.items() if "date" in ref["claims"]},
+                         {"mid-src-expected-me-mnw-2019"})
+        result = matrix()
+        queue = next(item for item in result["research_queue"] if item["entry_id"] == self.entry["id"])
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("mid-as-expected-me", "partial", ["origin"], "unknown"))
+        cells = [c for c in result["cells"] if "mid-as-expected-me" in c["date_supported_entry_ids"]]
+        self.assertEqual([(c["year"], c["category"]) for c in cells], [])
+
+    def test_annual_report_remains_shared_without_relicensing_third_party_works(self):
+        ledger = ROOT / "references" / "rights.json"
+        rights = {r["source_id"]: r for r in json.loads(ledger.read_text(encoding="utf-8"))["sources"]}
+        shared = "mid-src-memes19"
+        users = {e["id"] for e in self.entries if any(r["source_id"] == shared for r in e["evidence"])}
+        self.assertTrue({"mid-as-expected-me", "mid-peach", "mid-pan"} <= users)
+        for sid in self.refs:
+            with self.subTest(source_id=sid):
+                self.assertFalse(rights[sid]["relicensed_by_project"])
+                self.assertFalse(rights[sid]["bundled_full_work"])
+
+class AwslEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(e for e in cls.entries if e["id"] == "mid-awsl")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_original_replies_author_text_and_annual_figures_are_distinct(self):
+        rows = (
+            ("mid-src-awsl-bangumi-2019", "https://bangumi.tv/group/topic/349528", "full",
+             "Bangumi回帖#62页面标2019-02-01 01:27，把“awsl”列作拼音首字母缩写；随后2020年1月25日的#62-6明确讨论“啊，我死了”和“阿伟死了”两种写法。",
+             "只采用对应两则回帖的词形与其各自时间；同一主题有后续回复，不按主题开帖日或前一楼时间来给它们定年。",
+             ["meaning","date"], "2019年2月的缩写与2020年明说两种写法的回复分开，不把后者倒推到2019年2月。"),
+            ("mid-src-awsl-bili-hanfu-2019", "https://www.bilibili.com/opus/324617467938709040", "full",
+             "B站汉服推荐文章页面标2019年11月22日，标题用“awsl”，现正文也把这一小写形式用在对模特的赞叹。",
+             "只采用作者正文和现题中的词形；展示配图未使用，也不把页面日期当作弹幕发送或具体字句写入的时刻。",
+             ["meaning","platform_usage"], "直接见作者在非虚拟主播的汉服推荐语境用这个词。"),
+            ("mid-src-awsl-cnr-2019", "https://tech.cnr.cn/techgd/20191204/t20191204_524884520.shtml", "full",
+             "央广网2019年12月4日报道B站发布2019年度弹幕“AWSL”，在超14亿条弹幕中该词有3,296,443次；正文还列“阿伟死了”是衍生解读。",
+             "两项计数分别为报道所载全站总量与单词发送量，不指人数，也不提供该词的首发时间或弹幕原条。",
+             ["meaning","date"], "12月4日是年度结果的公开节点，统计与词义溯源是不同命题。"),
+            ("mid-src-awsl-acgx-2019", "https://www.jiemian.com/article/3747639.html", "full",
+             "标2019年12月4日的ACGx文章回顾物述有栖相关视频中的早期汉字写法、随后虚拟主播圈的缩写传播，并把“阿伟死了”介绍为改写。",
+             "回顾将较早用法归给网络考据及圈层观察，没有定位可复核的首条弹幕或原始发送时间；汉字式、缩写、再解读分别记录。",
+             ["meaning"], "只采对不同写法和使用圈层的归属叙述，不把Vtuber或某部动画确定为首创。"),
+        )
+        annual = "mid-src-annual19"
+        self.assertEqual(set(self.refs), {r[0] for r in rows} | {annual})
+        self.assertEqual((self.refs[annual]["claims"], self.refs[annual]["note"]),
+                         (["meaning"], "共用的同期榜单报道支持释义和多个改写；直接站内文字和两类数量分别另有来源。"))
+        for sid, url, access, supports, limits, claims, note in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, access))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+
+    def test_dated_use_and_annual_results_do_not_supply_an_origin_date(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"], "2019年2月1日的Bangumi讨论已用“awsl”作为拼音首字母缩写的例子；标11月22日的B站汉服推荐把它写进标题和作者正文。12月4日B站年度弹幕公布，央广网记“AWSL”获年度弹幕、发送3,296,443次。同期ACGx文章回顾了虚拟主播圈的汉字用例与缩写扩散，早期圈层传播是作者转述。")
+        self.assertEqual(self.entry["meaning"], "“啊我死了”的拼音首字母缩写，通常夸张地表达对可爱、惊喜或喜爱事物的强烈反应。“阿伟死了”是套用同组首字母的改写。")
+        self.assertEqual(self.entry["notes"], "2019年的公开文字用例和年度结果支持当时已经使用并走红；“阿伟死了”是同一缩写的改写。媒体回顾所说的2018年弹幕尚无可定位的原条或发送时间，跨圈传播的具体路径也有待核对。")
+        self.assertEqual(self.entry["aliases"], ["awsl","啊我死了","阿伟死了"])
+        self.assertEqual({sid for sid, ref in self.refs.items() if "date" in ref["claims"]},
+                         {"mid-src-awsl-bangumi-2019", "mid-src-awsl-cnr-2019"})
+        result = matrix()
+        queue = next(item for item in result["research_queue"] if item["entry_id"] == self.entry["id"])
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("mid-awsl", "partial", ["origin"], "unknown"))
+        cells = [c for c in result["cells"] if "mid-awsl" in c["date_supported_entry_ids"]]
+        self.assertEqual([(c["year"], c["category"]) for c in cells], [])
+
+    def test_link_rights_remain_with_the_original_publishers(self):
+        ledger = ROOT / "references" / "rights.json"
+        rights = {r["source_id"]: r for r in json.loads(ledger.read_text(encoding="utf-8"))["sources"]}
+        for sid in self.refs:
+            with self.subTest(source_id=sid):
+                self.assertFalse(rights[sid]["relicensed_by_project"])
+                self.assertFalse(rights[sid]["bundled_full_work"])
+
+class DreamCrossoverEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(e for e in cls.entries if e["id"] == "mid-dream-crossover")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_scope_and_provenance_of_each_source(self):
+        rows = (
+            ("mid-src-dream-bili-arknights-2019", "https://www.bilibili.com/video/BV1bJ411r7yE/", "metadata",
+             "站方当前索引以“梦幻联动”标识一条《明日方舟》与《碧蓝航线》同人绘画稿，显示2019-12-14投稿；简介以玩笑介绍假想联动干员。",
+             "采用现存索引所示题名、简介和稿件日期；题名、简介的首次写入不由投稿日决定，粉丝作品不代表官方联动。",
+             ["platform_usage"], "只记录索引里用户的同人创作用词，不以假想干员证明游戏实际发行。"),
+            ("mid-src-dream-ifeng-esports-2020", "https://i.ifeng.com/c/7zL9AKIg4Ff", "full",
+             "凤凰网刊体育产业生态圈2020年8月29日文章，记录御坂美琴作为名誉选手的正式跨界合作，并转述评论用“梦幻联动”形容。",
+             "刊日是报道页面日期；人物是动漫角色、名义为名誉选手，正文转引的泛称不是可定位的评论原条或确定发送时间。",
+             ["meaning","date"], "实际合作与网友措辞各有明确归属，不当作B站创造该短语。"),
+            ("mid-src-dream-jjwxc-2020", "https://wap.jjwxc.net/book2/5234363/1", "full",
+             "晋江第1章页面标最新更新为2020-10-14，作品现题用“梦幻联动”，第一章标题把四字逐字分写。",
+             "这里是同人章节现文与所标更新日期；小说的虚构事件不认作互动游戏已经发行或已获官方授权。",
+             ["meaning"], "真实作者用语指跨作品想象，而非联动项目官方新闻。"),
+            ("mid-src-dream-bili-math-2021", "https://www.bilibili.com/opus/489267208183198997", "full",
+             "B站专栏页面标2021年2月8日，作者把“梦幻联动”置于标题，用它概括读书时发现的数学教育文献间联系。",
+             "标题与正文是作者对内容的比较，不能据此推出出版社、作者之间有正式合作。",
+             ["meaning","platform_usage"], "实际站内作者用语不局限于游戏或娱乐。"),
+            ("mid-src-dream-thepaper-culture-2022", "https://www.thepaper.cn/newsDetail_forward_19563413", "full",
+             "标2022年8月22日的政务稿题名和正文均用“梦幻联动”，说明《梦幻西游》与连云港花果山景区开展的跨界合作。",
+             "只记该新闻发布和文旅合作的语境，不由新闻标题推定词语首用，也不推定合作启动或权益签订的精确日期。",
+             ["meaning"], "地方公开文旅报道使用该词描述实际的跨行业联动。"),
+        )
+        shared = (
+            ("mid-src-lol20", ["meaning","date"], "品玩11月2日的报道转录一位B站用户对古筝演奏电竞主题曲的留言；没有给出留言原条或发送时刻。"),
+        )
+        self.assertEqual(set(self.refs), {r[0] for r in rows} | {r[0] for r in shared})
+        for sid, url, access, supports, limits, claims, note in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, access))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+        for sid, claims, note in shared:
+            with self.subTest(source_id=sid):
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+
+    def test_summary_and_index_do_not_promote_dates_or_transmission(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"], "标2019年12月14日投稿的B站绘画稿件索引题名已可见“梦幻联动”，作者简介用玩笑介绍假想跨游戏角色。2020年8月29日的体育报道转录了动漫角色与战队正式合作时的评论，11月2日品玩文章另转录一位用户对墨韵古筝版电竞主题曲的留言。2021年B站数学读书笔记把它用于不同书目间的联系；2022年政务稿用它描述游戏与现实景区的正式合作。")
+        self.assertEqual(self.entry["meaning"], "把原本分属不同作品、圈子或领域的元素放在一起，由此产生惊喜。可指正式的跨界合作，也可形容粉丝创作的虚构联动，或两件事意外相似。")
+        self.assertEqual(self.entry["notes"], "2019年稿件索引的投稿时间和现存题名、简介分别记录。品玩所引的是一位用户的留言，未定位到原评论或发送时刻。粉丝想象、事物间巧合和正式合作是不同用法，短语首用仍待定位。")
+        self.assertEqual(self.entry["aliases"], [])
+        result = matrix()
+        queue = next(item for item in result["research_queue"] if item["entry_id"] == self.entry["id"])
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("mid-dream-crossover", "partial", ["origin"], "unknown"))
+        cells = [c for c in result["cells"] if "mid-dream-crossover" in c["date_supported_entry_ids"]]
+        self.assertEqual([(c["year"], c["category"]) for c in cells], [])
+
+    def test_rights_remain_attributed_and_link_only(self):
+        ledger = ROOT / "references" / "rights.json"
+        rights = {r["source_id"]: r for r in json.loads(ledger.read_text(encoding="utf-8"))["sources"]}
+        for sid in self.refs:
+            with self.subTest(source_id=sid):
+                self.assertFalse(rights[sid]["relicensed_by_project"])
+                self.assertFalse(rights[sid]["bundled_full_work"])
+
+class ExcellentInterjectionEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(e for e in cls.entries if e["id"] == "mid-excellent")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_scope_and_provenance_of_each_source(self):
+        rows = (
+            ("mid-src-excellent-hlm-ch28", "https://www.shidianguji.com/book/SWX0009/chapter/1kzxtljtdx3ck", "full",
+             "识典古籍的《红楼梦》第二十八回写席间众人拍手说“妙啊”，赞同提出的新酒令。",
+             "只采用当前古籍整理文本所见的赞许用词，不给原版确定刊刻或措辞写入时间，也不主张该回是网络用语的传播来源。",
+             ["meaning"], "早于网络的日常赞叹举例；古籍词形与2019年弹幕统计是不同材料。"),
+            ("mid-src-excellent-bili-editor-2018", "https://www.bilibili.com/opus/116048405725286135", "full",
+             "B站页面标2018年5月9日，作者团队的“点评”栏目使用“这句话妙啊”作为对选取内容的评语。",
+             "现文可见署名点评；原来选取的评论图及各条发送时间不是本项证据。",
+             ["meaning","platform_usage"], "在平台作者专栏的编辑点评中直接使用，不把所点评的原条或截图复作证据。"),
+            ("mid-src-excellent-bili-liz-2018", "https://www.bilibili.com/opus/199517916849465866", "full",
+             "B站页面标2018年12月20日，作者正文用“妙啊”赞叹《利兹与青鸟》用一个故事说明另一个故事的叙事结构。",
+             "只采用作者现文文字；不把截图作为证据，也不认作影片台词、弹幕或词语首见。",
+             ["meaning","platform_usage"], "真实站内作者正文的赞叹语境。"),
+        )
+        shared = (
+            ("mid-src-annual19", ["date"], "IT之家2019年12月4日同期报道将“妙啊”列入年度十大热词；获年度弹幕及3,296,443次的是AWSL，不是本词。"),
+            ("mid-src-2019-danmu-lens", ["meaning"], "标2019年12月5日的Lens文章解释赞叹出人意料而合理的设计，也可带礼貌应和和简单敷衍；不是可定位的弹幕原条。"),
+        )
+        self.assertEqual(set(self.refs), {r[0] for r in rows} | {r[0] for r in shared})
+        for sid, url, access, supports, limits, claims, note in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, access))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+        for sid, claims, note in shared:
+            with self.subTest(source_id=sid):
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+
+    def test_summary_and_index_do_not_promote_dates_or_transmission(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"], "识典古籍所载《红楼梦》第二十八回已以“妙啊”写众人对席间酒令提议的赞许。标2018年5月和12月的B站专栏分别用它点评一句话和一部动画的叙事安排。2019年12月4日的同期报道把它列为B站年度十大弹幕之一；12月5日Lens文章另解释了这个表达可带简单敷衍的语气。")
+        self.assertEqual(self.entry["meaning"], "感叹设计或处理办法巧妙，例如伏笔呼应、故事结构或说话机智；在特定情境下，也可用来简短应和，礼貌地表示赞许而不作深入评价。")
+        self.assertEqual(self.entry["notes"], "古典对白与网络使用分别记录。两篇2018年专栏的页面时间不是原评论或弹幕的时间，年度入选也不是短语的创用节点。")
+        self.assertEqual(self.entry["aliases"], [])
+        result = matrix()
+        queue = next(item for item in result["research_queue"] if item["entry_id"] == self.entry["id"])
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("mid-excellent", "partial", ["origin"], "unknown"))
+        cells = [c for c in result["cells"] if "mid-excellent" in c["date_supported_entry_ids"]]
+        self.assertEqual([(c["year"], c["category"]) for c in cells], [])
+
+    def test_rights_remain_attributed_and_link_only(self):
+        ledger = ROOT / "references" / "rights.json"
+        rights = {r["source_id"]: r for r in json.loads(ledger.read_text(encoding="utf-8"))["sources"]}
+        for sid in self.refs:
+            with self.subTest(source_id=sid):
+                self.assertFalse(rights[sid]["relicensed_by_project"])
+                self.assertFalse(rights[sid]["bundled_full_work"])
+
+class ForgiveMemeEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(e for e in cls.entries if e["id"] == "mid-forgive")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_scope_and_provenance_of_each_source(self):
+        rows = (
+            ("mid-src-forgive-huxiu-2017", "https://www.huxiu.com/article/191753.html", "full",
+             "虎嗅标2017年4月24日的文章以“当然是选择原谅他”为题名的一部分，借玩笑口吻写微软推出ARM架构电脑对英特尔的影响。",
+             "题名是作者的拟人化表达，不作为英特尔人员原话或该句首见，报道不涉及私人关系案例。",
+             ["meaning","date"], "精确日期属于已读文章；这是感情题材之外的早期书面借用。"),
+            ("mid-src-forgive-sina-esports-2017", "https://dj.sina.com.cn/article/fyeycfp9343263.shtml", "full",
+             "新浪电竞页面标2017年5月8日，游戏文章标题使用“当然是选择原谅她啊”，正文展示转到游戏语境的“当然是选择原谅他啊”。",
+             "仅记录同一载体实际出现的两种写法与页面日期，不用此文给视频、歌词或两个变体排创作先后。",
+             ["meaning","date"], "标题的‘她’式与正文的‘他’式来自同一篇文章，不能合并成两个首见事件。"),
+            ("mid-src-forgive-acfun-cover-2017", "https://m.acfun.cn/v/?ac=3692920", "metadata",
+             "AcFun ac3692920页面标2017年5月12日，现题作“当然是选择原谅他”，简介把原唱和翻唱分开列名。",
+             "只采用题名、页面投稿时间和署名；其翻唱标记不授权收录歌曲，不将翻唱说成该短语或原曲的创作。",
+             ["meaning"], "这是具原唱、翻唱两栏的作品登记，提供跨站传播与精确人称。"),
+            ("mid-src-forgive-bili-animation-2017", "https://www.bilibili.com/video/BV1tx411a7xs/", "metadata",
+             "B站视频对象BV1tx411a7xs现题把完整‘他’式与动画场景盘点并列，站方页标2017年6月7日投稿。",
+             "只采稿件元数据；投稿日不证明题名写入日，也不据题名判断片中台词或弹幕。",
+             ["platform_usage"], "用户题名中的动画用法与片中对白、观众原条分别处理。"),
+            ("mid-src-forgive-jiemian-2018", "https://www.jiemian.com/article/2015626.html", "full",
+             "界面新闻2018年3月27日文章分别记录“当然是选择原谅TA”以及商品以“原谅色”“原谅绿”命名的现象。",
+             "采用报道中的表达和营销语境；不把颜色词登记为整句的同义词，不从颜色推断现实中的关系。",
+             ["meaning"], "同一报道把完整口语句与相关的商品命名分开。"),
+            ("mid-src-forgive-bili-folklore-2025", "https://www.bilibili.com/opus/1104542765400719400", "full",
+             "B站页面标编辑于2025年8月24日；作者在讲述处容传说时，把“当然是选择原谅他”用作自己的当代概括。",
+             "只采专栏作者现行用字，不把现行措辞当传统文献引语，也不据编辑时间确定句子写入时刻。",
+             ["meaning","platform_usage"], "直接站内作者用法，只索引现代概括短句，不把民俗故事当模因首出。"),
+        )
+        shared = (
+            ("mid-src-annual17", ["date"], "2017年12月20日政务转载说本句与另一项紧随年度弹幕“囍”；218,062次属于“囍”，并非本句。"),
+            ("mid-src-2017-danmu-yys", ["meaning"], "2018年1月2日新浪页所载游研社回顾中的感情语境为转述，直接站内文字另列。"),
+        )
+        self.assertEqual(set(self.refs), {r[0] for r in rows} | {r[0] for r in shared})
+        for sid, url, access, supports, limits, claims, note in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, access))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+        for sid, claims, note in shared:
+            with self.subTest(source_id=sid):
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+
+    def test_summary_and_index_do_not_promote_dates_or_transmission(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"], "2017年4月24日虎嗅已在科技报道标题借用“当然是选择原谅他”；同年5月8日新浪电竞标题与正文分别用“她”“他”式，5月12日AcFun翻唱和6月7日B站动画盘点的现题使用“他”式。12月20日成都高新转载的年度消息列它入选B站年度弹幕热词；2018年界面新闻另记相关绿色商品命名。此后B站作者亦将短句借作民俗故事的说法。")
+        self.assertEqual(self.entry["meaning"], "借劝人原谅的口吻表示无奈、自嘲或调侃，常见于感情和虚构剧情，也可借用于别的分歧。“原谅色”或“原谅绿”是相关的颜色用语，与完整句式不是同义词。")
+        self.assertEqual(self.entry["notes"], "2017年的同期报道记录两种人称，稿件发布日期、现题和翻唱署名分别记录。年度榜单和后来商品命名反映的用法不同，首用及各变体形成先后仍待定位。")
+        self.assertEqual(self.entry["aliases"], ["选择原谅他","当然是选择原谅她"])
+        result = matrix()
+        queue = next(item for item in result["research_queue"] if item["entry_id"] == self.entry["id"])
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("mid-forgive", "partial", ["origin"], "unknown"))
+        cells = [c for c in result["cells"] if "mid-forgive" in c["date_supported_entry_ids"]]
+        self.assertEqual([(c["year"], c["category"]) for c in cells], [])
+
+    def test_rights_remain_attributed_and_link_only(self):
+        ledger = ROOT / "references" / "rights.json"
+        rights = {r["source_id"]: r for r in json.loads(ledger.read_text(encoding="utf-8"))["sources"]}
+        for sid in self.refs:
+            with self.subTest(source_id=sid):
+                self.assertFalse(rights[sid]["relicensed_by_project"])
+                self.assertFalse(rights[sid]["bundled_full_work"])
+
+class GoodGriefInterjectionEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(e for e in cls.entries if e["id"] == "mid-good-grief")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_scope_and_provenance_of_each_source(self):
+        rows = (
+            ("mid-src-good-grief-jstage-1961", "https://www.jstage.jst.go.jp/article/chuugokugogaku1955/1961/116/1961_116_1/_pdf/-char/ja#page=2", "full",
+             "緒方一男刊于1961年12月15日《中国语学》第116号的论文，PDF第2页（印刷页第2页）在解释一个例句时，将“好家伙”与“我的天”并举为感叹语。",
+             "记录论文正文用于比较的现成感叹语；J-STAGE公开日2010年11月26日与纸刊日期不同，二者都不是词语创作时间。",
+             ["meaning"], "原文以该词说明语气，不从所引用的旧小说倒推这一词形见于原作。"),
+            ("mid-src-good-grief-moe-dict", "https://dict.revised.moe.edu.tw/dictView.jsp?ID=80915&la=0&powerMode=0", "full",
+             "辞典把“好傢伙”分为对人戏谑称呼以及表示惊讶或感叹两个义项。",
+             "只取词典公开义项的区分；词典的版本标题不是词条始用时间，也不把网络感叹都解释为指人。",
+             ["meaning"], "当前条目讨论感叹式的网络使用，不把指人义混入。"),
+            ("mid-src-good-grief-bili-dialogue-2018", "https://www.bilibili.com/opus/146435982246650238", "full",
+             "B站页面标2018年7月30日，作者的同人小说现文用“好家伙”写人物得知开销时暗自惊叹。",
+             "只取现文虚构人物的感叹，不当成交谈对白或现实当事人的发言；页面日期不指弹幕或具体写入时间。",
+             ["meaning","platform_usage"], "2018页面承载站内作者写人物暗自惊叹的虚构描写。"),
+            ("mid-src-good-grief-douban-review-2020", "https://music.douban.com/review/13075851/", "full",
+             "豆瓣乐评页面标2020-12-23 08:51:14，标题用“我直接好家伙”回应评分，正文也用“好家伙”表达感叹。",
+             "只取作者对评分与评论语境的用词，不以唱片发行日期为乐评题名日期，也不收录文中歌词。",
+             ["meaning"], "直接明写加强式，能与早期普通感叹区分。"),
+            ("mid-src-good-grief-bili-feather-2021", "https://www.bilibili.com/opus/496037408085658807", "full",
+             "B站专栏页面标编辑于2021年3月14日；作者遇到图鉴未收录的幼鸟羽毛后，在正文用“好家伙，我直接当场好家伙”表达意外。",
+             "词例只采作者现行辨识叙事，不把编辑日当成该句写入日或弹幕发送时刻，也不收录文章图片。",
+             ["meaning","platform_usage"], "增加‘当场’的站内实证与乐评的无插入式并存。"),
+        )
+        shared = (
+            ("mid-src-2020-language-cp", ["meaning","date"], "页头与正文均标2020年12月4日，发布说明列入十大网络用语并列相声的口头语境；未给出相声原始使用记录。"),
+        )
+        self.assertEqual(set(self.refs), {r[0] for r in rows} | {r[0] for r in shared})
+        for sid, url, access, supports, limits, claims, note in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, access))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+        for sid, claims, note in shared:
+            with self.subTest(source_id=sid):
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+
+    def test_summary_and_index_do_not_promote_dates_or_transmission(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"], "1961年绪方一男的论文已把“好家伙”与“我的天”并举为感叹语。标2018年7月30日的B站同人专栏现文用它写人物暗自惊叹。2020年12月4日公布的十大网络用语收录此词，商务印书馆说明相声是常见口头场景；同月豆瓣乐评以“我直接好家伙”表达对评分的反应。2021年B站羽毛辨识文章现文出现“我直接当场好家伙”。")
+        self.assertEqual(self.entry["meaning"], "“好家伙”在这里是表达惊讶、感叹或吐槽的感叹语，褒贬由上下文决定。“我直接好家伙”是加重惊讶语气的用法，也可连同句首再次说出“好家伙”。")
+        self.assertEqual(self.entry["notes"], "1961是论文刊期，2018是B站页面所标日期，2020是年度网络用语公布年，分别记录释义、站内用字和传播。相声用法与普通感叹词的首见并非一回事。")
+        self.assertEqual(self.entry["aliases"], ["我直接好家伙"])
+        result = matrix()
+        queue = next(item for item in result["research_queue"] if item["entry_id"] == self.entry["id"])
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("mid-good-grief", "partial", ["origin"], "unknown"))
+        cells = [c for c in result["cells"] if "mid-good-grief" in c["date_supported_entry_ids"]]
+        self.assertEqual([(c["year"], c["category"]) for c in cells], [])
+
+    def test_rights_remain_attributed_and_link_only(self):
+        ledger = ROOT / "references" / "rights.json"
+        rights = {r["source_id"]: r for r in json.loads(ledger.read_text(encoding="utf-8"))["sources"]}
+        for sid in self.refs:
+            with self.subTest(source_id=sid):
+                self.assertFalse(rights[sid]["relicensed_by_project"])
+                self.assertFalse(rights[sid]["bundled_full_work"])
+
+class HeartPiercedEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(e for e in cls.entries if e["id"] == "mid-heart-pierced")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_scope_and_provenance_of_each_source(self):
+        rows = (
+            ("mid-src-heart-sina-game-2017", "https://games.sina.com.cn/wlyx/qqxwy/gl/2017-02-17/doc-ifyarrcc7585571.shtml", "full",
+             "标2017年2月17日的新浪游戏解释“扎心了老铁”为被话语戳中痛处，文中把来路归到抽象TV相关贴吧。",
+             "只采用同期解释和媒体归因；正文没有链接可以核对的贴吧初帖或直播时间。",
+             ["meaning","date"], "当年直接写出完整词形；媒体的贴吧说法与其他报道对直播间的说法分别处理。"),
+            ("mid-src-heart-bili-march-meta", "https://www.bilibili.com/video/BV1ux411C7dt/", "metadata",
+             "站方稿件索引标2017-03-07，现行简介在一则搬运说明之后用“扎心了老铁”表达评论。",
+             "只采公开索引所见简介和稿件日期；转载对象的原始说法、简介写入时刻和任何弹幕均不据此推定。",
+             ["platform_usage"], "索引词例归简介撰写者，不归视频里的发言者。"),
+            ("mid-src-heart-gzyouth-2017", "https://www.gzyouthnews.com/view/2991", "full",
+             "《广州青年报》2017年7月6日A07版，用“扎心了，老铁！”作小标题，把倒序“老铁，扎心了”联系到斗鱼抽象TV，并举自我调侃的用法。",
+             "报纸是当年的转述，不提供原弹幕可定位的记录，不凭报道先后排定正序或倒序最早。",
+             ["meaning","date"], "倒序是正文写法，论坛与直播渠道不得合并为单一起源。"),
+            ("mid-src-heart-bili-food-2017", "https://www.bilibili.com/opus/67409507417072039", "full",
+             "B站美食文章页面标2017年12月29日，作者写朋友以“扎心了老铁”作为一款心形蛋糕的戏称。",
+             "仅用现文记载的玩笑昵称，不把朋友的说法当门店正式商品名、原弹幕或首次称呼。",
+             ["meaning","platform_usage"], "作者正文直接书写该词，说明可脱离直播吐槽作语言游戏。"),
+        )
+        shared = (
+            ("mid-src-2017-publisher", ["meaning","date"], "商务印书馆页面标2017-12-19、正文说12月18日公布；正序形式为年度收录，文字说明称呼和诉苦语气。"),
+        )
+        self.assertEqual(set(self.refs), {r[0] for r in rows} | {r[0] for r in shared})
+        for sid, url, access, supports, limits, claims, note in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, access))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+        for sid, claims, note in shared:
+            with self.subTest(source_id=sid):
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+
+    def test_summary_and_index_do_not_promote_dates_or_transmission(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"], "2017年2月17日新浪游戏正文已解释“扎心了老铁”，把它归于抽象TV相关贴吧；同年7月6日《广州青年报》另把倒序“老铁，扎心了”联系到斗鱼同名直播间。两篇均为当年转述。商务印书馆2017年12月19日刊出的专稿列有完整词形，稿中记载国家语言资源监测与研究中心于12月18日发布名单。标2017年12月29日的B站美食文章现文也记录了短语被拿来给一款蛋糕起昵称。")
+        self.assertEqual(self.entry["meaning"], "用“老铁”作熟人式的称呼，以“扎心”说对方的话或眼前的事触到痛处，常用于诉苦或自嘲。两部分可以互换顺序，在玩笑里也可借作称呼或配字。")
+        self.assertEqual(self.entry["notes"], "同期报道所用的倒序形式、正式名单中的正序和B站专栏所记的蛋糕昵称是不同用例。两条社群说法均未定位原帖、原弹幕或发送时间。")
+        self.assertEqual(self.entry["aliases"], ["扎心了老铁","老铁，扎心了"])
+        result = matrix()
+        queue = next(item for item in result["research_queue"] if item["entry_id"] == self.entry["id"])
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("mid-heart-pierced", "partial", ["origin"], "unknown"))
+        cells = [c for c in result["cells"] if "mid-heart-pierced" in c["date_supported_entry_ids"]]
+        self.assertEqual([(c["year"], c["category"]) for c in cells], [])
+
+    def test_rights_remain_attributed_and_link_only(self):
+        ledger = ROOT / "references" / "rights.json"
+        rights = {r["source_id"]: r for r in json.loads(ledger.read_text(encoding="utf-8"))["sources"]}
+        for sid in self.refs:
+            with self.subTest(source_id=sid):
+                self.assertFalse(rights[sid]["relicensed_by_project"])
+                self.assertFalse(rights[sid]["bundled_full_work"])
