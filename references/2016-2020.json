@@ -97,12 +97,12 @@
     ],
     "category": "community",
     "era": "2016-2020",
-    "meaning": "表达被可爱、惊喜或喜爱的事物强烈打动，常有夸张的幸福感。",
+    "meaning": "“啊我死了”的拼音首字母缩写，通常夸张地表达对可爱、惊喜或喜爱事物的强烈反应。“阿伟死了”是套用同组首字母的改写。",
     "origin": {
-      "summary": "拼音首字母缩写；2019年获B站年度弹幕，阿伟等是后续字面重解。",
+      "summary": "2019年2月1日的Bangumi讨论已用“awsl”作为拼音首字母缩写的例子；标11月22日的B站汉服推荐把它写进标题和作者正文。12月4日B站年度弹幕公布，央广网记“AWSL”获年度弹幕、发送3,296,443次。同期ACGx文章回顾了虚拟主播圈的汉字用例与缩写扩散，早期圈层传播是作者转述。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -121,16 +121,45 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "mid-src-annual19",
+        "source_id": "mid-src-awsl-bangumi-2019",
         "claims": [
           "meaning",
-          "platform_usage",
           "date"
         ],
-        "note": "正文解释缩写和多种衍生写法。"
+        "note": "2019年2月的缩写与2020年明说两种写法的回复分开，不把后者倒推到2019年2月。"
+      },
+      {
+        "source_id": "mid-src-awsl-bili-hanfu-2019",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "直接见作者在非虚拟主播的汉服推荐语境用这个词。"
+      },
+      {
+        "source_id": "mid-src-awsl-cnr-2019",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "12月4日是年度结果的公开节点，统计与词义溯源是不同命题。"
+      },
+      {
+        "source_id": "mid-src-awsl-acgx-2019",
+        "claims": [
+          "meaning"
+        ],
+        "note": "只采对不同写法和使用圈层的归属叙述，不把Vtuber或某部动画确定为首创。"
+      },
+      {
+        "source_id": "mid-src-annual19",
+        "claims": [
+          "meaning"
+        ],
+        "note": "共用的同期榜单报道支持释义和多个改写；直接站内文字和两类数量分别另有来源。"
       }
     ],
-    "notes": "全文确认释义和当年B站使用；缺更早起源链，故不将年榜记录等同于已核起源。",
+    "notes": "2019年的公开文字用例和年度结果支持当时已经使用并走红；“阿伟死了”是同一缩写的改写。媒体回顾所说的2018年弹幕尚无可定位的原条或发送时间，跨圈传播的具体路径也有待核对。",
     "tags": [
       "阿伟乱葬岗"
     ]
@@ -321,12 +350,12 @@
     "aliases": [],
     "category": "community",
     "era": "2016-2020",
-    "meaning": "对巧妙、出人意料却又合理的安排表示赞叹，也可被用于敷衍或反讽，需结合上下文判断。",
+    "meaning": "感叹设计或处理办法巧妙，例如伏笔呼应、故事结构或说话机智；在特定情境下，也可用来简短应和，礼貌地表示赞许而不作深入评价。",
     "origin": {
-      "summary": "2019年度B站弹幕名单收录；首创与更早演变未核。",
+      "summary": "识典古籍所载《红楼梦》第二十八回已以“妙啊”写众人对席间酒令提议的赞许。标2018年5月和12月的B站专栏分别用它点评一句话和一部动画的叙事安排。2019年12月4日的同期报道把它列为B站年度十大弹幕之一；12月5日Lens文章另解释了这个表达可带简单敷衍的语气。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -343,23 +372,44 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "mid-src-annual19",
+        "source_id": "mid-src-excellent-hlm-ch28",
         "claims": [
-          "platform_usage",
-          "date"
+          "meaning"
         ],
-        "note": "正文列出词名；具体语义为本库按通行语境编写，榜单不直接详释。"
+        "note": "早于网络的日常赞叹举例；古籍词形与2019年弹幕统计是不同材料。"
       },
       {
-        "source_id": "mid-src-2019-danmu-lens",
+        "source_id": "mid-src-excellent-bili-editor-2018",
         "claims": [
           "meaning",
           "platform_usage"
         ],
-        "note": "正文解释赞叹巧思及可能的敷衍语气。"
+        "note": "在平台作者专栏的编辑点评中直接使用，不把所点评的原条或截图复作证据。"
+      },
+      {
+        "source_id": "mid-src-excellent-bili-liz-2018",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "真实站内作者正文的赞叹语境。"
+      },
+      {
+        "source_id": "mid-src-annual19",
+        "claims": [
+          "date"
+        ],
+        "note": "IT之家2019年12月4日同期报道将“妙啊”列入年度十大热词；获年度弹幕及3,296,443次的是AWSL，不是本词。"
+      },
+      {
+        "source_id": "mid-src-2019-danmu-lens",
+        "claims": [
+          "meaning"
+        ],
+        "note": "标2019年12月5日的Lens文章解释赞叹出人意料而合理的设计，也可带礼貌应和和简单敷衍；不是可定位的弹幕原条。"
       }
     ],
-    "notes": "2019年弹幕释义有正文支持；具体作者的使用不能证明其创造了这一表达，首次用例仍未确定。"
+    "notes": "古典对白与网络使用分别记录。两篇2018年专栏的页面时间不是原评论或弹幕的时间，年度入选也不是短语的创用节点。"
   },
   {
     "id": "mid-welcome-home",
@@ -949,16 +999,17 @@
     "id": "mid-forgive",
     "term": "当然是选择原谅他",
     "aliases": [
-      "选择原谅他"
+      "选择原谅他",
+      "当然是选择原谅她"
     ],
     "category": "community",
     "era": "2016-2020",
-    "meaning": "在感情话题中借劝人原谅的口吻表达无奈、自嘲或讽刺；原谅色是相关颜色隐语，不是这句话的完全同义词。",
+    "meaning": "借劝人原谅的口吻表示无奈、自嘲或调侃，常见于感情和虚构剧情，也可借用于别的分歧。“原谅色”或“原谅绿”是相关的颜色用语，与完整句式不是同义词。",
     "origin": {
-      "summary": "2017 B站年度弹幕记录其流行；首创链路未核。",
+      "summary": "2017年4月24日虎嗅已在科技报道标题借用“当然是选择原谅他”；同年5月8日新浪电竞标题与正文分别用“她”“他”式，5月12日AcFun翻唱和6月7日B站动画盘点的现题使用“他”式。12月20日成都高新转载的年度消息列它入选B站年度弹幕热词；2018年界面新闻另记相关绿色商品命名。此后B站作者亦将短句借作民俗故事的说法。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -978,23 +1029,66 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "mid-src-annual17",
+        "source_id": "mid-src-forgive-huxiu-2017",
         "claims": [
-          "platform_usage",
+          "meaning",
           "date"
         ],
-        "note": "列为2017年度热词。"
+        "note": "精确日期属于已读文章；这是感情题材之外的早期书面借用。"
+      },
+      {
+        "source_id": "mid-src-forgive-sina-esports-2017",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "标题的‘她’式与正文的‘他’式来自同一篇文章，不能合并成两个首见事件。"
+      },
+      {
+        "source_id": "mid-src-forgive-acfun-cover-2017",
+        "claims": [
+          "meaning"
+        ],
+        "note": "这是具原唱、翻唱两栏的作品登记，提供跨站传播与精确人称。"
+      },
+      {
+        "source_id": "mid-src-forgive-bili-animation-2017",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "用户题名中的动画用法与片中对白、观众原条分别处理。"
+      },
+      {
+        "source_id": "mid-src-annual17",
+        "claims": [
+          "date"
+        ],
+        "note": "2017年12月20日政务转载说本句与另一项紧随年度弹幕“囍”；218,062次属于“囍”，并非本句。"
       },
       {
         "source_id": "mid-src-2017-danmu-yys",
         "claims": [
+          "meaning"
+        ],
+        "note": "2018年1月2日新浪页所载游研社回顾中的感情语境为转述，直接站内文字另列。"
+      },
+      {
+        "source_id": "mid-src-forgive-jiemian-2018",
+        "claims": [
+          "meaning"
+        ],
+        "note": "同一报道把完整口语句与相关的商品命名分开。"
+      },
+      {
+        "source_id": "mid-src-forgive-bili-folklore-2025",
+        "claims": [
           "meaning",
           "platform_usage"
         ],
-        "note": "正文说明该句在B站感情话题中的自嘲用法。"
+        "note": "直接站内作者用法，只索引现代概括短句，不把民俗故事当模因首出。"
       }
     ],
-    "notes": "2017年站内感情话题与二创用法有正文支持；最早原帖及不同变体的形成先后仍未核定。",
+    "notes": "2017年的同期报道记录两种人称，稿件发布日期、现题和翻唱署名分别记录。年度榜单和后来商品命名反映的用法不同，首用及各变体形成先后仍待定位。",
     "tags": [
       "原谅色"
     ]
@@ -1616,12 +1710,12 @@
     "aliases": [],
     "category": "community",
     "era": "2016-2020",
-    "meaning": "带自信色彩的自我夸赞句式；2019梗盘点记录过相关表情包用法。",
+    "meaning": "用“不愧是我”夸赞自己，有时也借自夸的语气调侃失误或改动。2019年还出现了以这句话配字的王一博表情包；表情包和普通句式是两种材料。",
     "origin": {
-      "summary": "2019梗盘点记录其流行；普通句式与具体明星视频之间不能直接划等号。",
+      "summary": "晋江一部同人小说第六章页面标2017年10月12日更新，现文把“不愧是我”作为独立的自夸句。站方索引收有标2019年7月20日投稿的王一博同人稿件；闽南网2019年8月2日转载的文章已讨论其表情包，并把配字归为粉丝对英文自指的处理。其后有关2019年度流行梗的报道记录其入围，2020和2022年的B站作者正文也有别的作品语境。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -1639,16 +1733,59 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "mid-src-memes19",
+        "source_id": "mid-src-expected-me-jjwxc-2017",
+        "claims": [
+          "meaning"
+        ],
+        "note": "把文学现文中的自夸独立句与具体同人表情包分开。"
+      },
+      {
+        "source_id": "mid-src-expected-me-bili-fan-2019",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "索引中的题名、稿件时间与作者说明用来辨别二次整理，不算早期片段原件。"
+      },
+      {
+        "source_id": "mid-src-expected-me-mnw-2019",
         "claims": [
           "meaning",
-          "platform_usage",
           "date"
         ],
-        "note": "记录2019入围，单一人物起源说未经交叉证实。"
+        "note": "报道归因与原片不是同一证据；仅以2019年支撑所记表情包已在流传。"
+      },
+      {
+        "source_id": "mid-src-expected-me-mgtv-interview",
+        "claims": [
+          "meaning"
+        ],
+        "note": "原方采访标题是媒体文案用法，不与表情包的据传素材合为一条。"
+      },
+      {
+        "source_id": "mid-src-memes19",
+        "claims": [
+          "meaning"
+        ],
+        "note": "2020年1月11日所见转载页称1月9日发布的2019年度流行梗有此项；与同文所列2019年度弹幕AWSL分开。"
+      },
+      {
+        "source_id": "mid-src-expected-me-bili-captions-2020",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "站内现文可直接看到独立配字，不沿用原表情包人物归因。"
+      },
+      {
+        "source_id": "mid-src-expected-me-bili-author-2022",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "借自夸语气调侃自己的创作选择。"
       }
     ],
-    "notes": "首创未知；不采用该盘点的唯一人物来源断言。",
+    "notes": "2019年报道记录表情包流传，2017年是晋江章节所标更新年，自夸句见于章节现文。剧组花絮的原始字幕及最早配图未定位，芒果TV片目是季向空采访的频道题名。",
     "tags": [
       "不愧是你"
     ]
@@ -1984,15 +2121,17 @@
   {
     "id": "mid-good-grief",
     "term": "好家伙",
-    "aliases": [],
+    "aliases": [
+      "我直接好家伙"
+    ],
     "category": "community",
     "era": "2016-2020",
-    "meaning": "表示惊讶、感叹的口头表达，网络中也可用于吐槽或调侃出人意料的事情，褒贬取决于语境。",
+    "meaning": "“好家伙”在这里是表达惊讶、感叹或吐槽的感叹语，褒贬由上下文决定。“我直接好家伙”是加重惊讶语气的用法，也可连同句首再次说出“好家伙”。",
     "origin": {
-      "summary": "既有感叹语在网络语境中被广泛用于表达惊讶和吐槽，2020年年度用语说明记录了这一用法。",
+      "summary": "1961年绪方一男的论文已把“好家伙”与“我的天”并举为感叹语。标2018年7月30日的B站同人专栏现文用它写人物暗自惊叹。2020年12月4日公布的十大网络用语收录此词，商务印书馆说明相声是常见口头场景；同月豆瓣乐评以“我直接好家伙”表达对评分的反应。2021年B站羽毛辨识文章现文出现“我直接当场好家伙”。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -2010,23 +2149,52 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "mid-src-cross20",
+        "source_id": "mid-src-good-grief-jstage-1961",
         "claims": [
-          "platform_usage",
-          "date"
+          "meaning"
         ],
-        "note": "2020名单及出处不明表述。"
+        "note": "原文以该词说明语气，不从所引用的旧小说倒推这一词形见于原作。"
+      },
+      {
+        "source_id": "mid-src-good-grief-moe-dict",
+        "claims": [
+          "meaning"
+        ],
+        "note": "当前条目讨论感叹式的网络使用，不把指人义混入。"
+      },
+      {
+        "source_id": "mid-src-good-grief-bili-dialogue-2018",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "2018页面承载站内作者写人物暗自惊叹的虚构描写。"
       },
       {
         "source_id": "mid-src-2020-language-cp",
         "claims": [
           "meaning",
-          "origin"
+          "date"
         ],
-        "note": "发布方说明语义及进入网络前的口头使用背景，不指定唯一创造者。"
+        "note": "页头与正文均标2020年12月4日，发布说明列入十大网络用语并列相声的口头语境；未给出相声原始使用记录。"
+      },
+      {
+        "source_id": "mid-src-good-grief-douban-review-2020",
+        "claims": [
+          "meaning"
+        ],
+        "note": "直接明写加强式，能与早期普通感叹区分。"
+      },
+      {
+        "source_id": "mid-src-good-grief-bili-feather-2021",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "增加‘当场’的站内实证与乐评的无插入式并存。"
       }
     ],
-    "notes": "年度用语说明支持感叹语义及相声等口头表达背景；普通口语的历史不以2020年榜单为起点，B站首次用例未核。"
+    "notes": "1961是论文刊期，2018是B站页面所标日期，2020是年度网络用语公布年，分别记录释义、站内用字和传播。相声用法与普通感叹词的首见并非一回事。"
   },
   {
     "id": "mid-dragon-king",
@@ -2744,16 +2912,17 @@
     "id": "mid-aba",
     "term": "阿巴阿巴",
     "aliases": [
-      "阿巴"
+      "阿巴",
+      "阿巴阿巴阿巴"
     ],
     "category": "community",
     "era": "2016-2020",
-    "meaning": "拟声地表现词穷、装傻或暂时不知如何回应；不同圈层来历不一。",
+    "meaning": "用重复的拟声词表现一时说不出话、不知如何回应，也可用来自嘲或装糊涂。双叠式“阿巴阿巴”和三叠式“阿巴阿巴阿巴”都有文字用例。",
     "origin": {
-      "summary": "2020游戏直播报道已有这种拟声写法；其具体站内使用和最早来源仍待核。",
+      "summary": "2020年8月3日《中国青年报》刊载的访问记录了朋友间三叠式的交流、自嘲和无话可答。V2EX第27楼的2020年11月5日回复用双叠式开头，接着评论楼主写的段子。标2022年10月24日的B站同人推荐专栏在正文用双叠式调侃自己。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -2773,15 +2942,31 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "mid-src-game20",
+        "source_id": "mid-src-aba-cyol-2020",
         "claims": [
           "meaning",
           "date"
         ],
-        "note": "只取其自嘲词穷用法，不采未成年人健康推测。"
+        "note": "纸版的三叠式和所描述的自嘲、无话可答有别于双叠式原帖。"
+      },
+      {
+        "source_id": "mid-src-aba-v2ex-2020",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "直接核对双叠式回复；2020年11月5日是该楼时间，不用主楼日期替代。"
+      },
+      {
+        "source_id": "mid-src-aba-bili-2022",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "双叠式见于站内作者正文，不是其所推荐作品的引文。"
       }
     ],
-    "notes": "无唯一首创证据；原文中未证实的健康判断已排除。"
+    "notes": "《中国青年报》的刊日、V2EX第27楼的时间和B站专栏的页面日期分别属于各自材料。三叠式见于报道所记的交谈，双叠式见于论坛和后续专栏现文；写法首用和传入路径仍待定位。"
   },
   {
     "id": "mid-cloud-sad",
@@ -4048,16 +4233,17 @@
     "id": "mid-heart-pierced",
     "term": "扎心了，老铁",
     "aliases": [
-      "扎心了老铁"
+      "扎心了老铁",
+      "老铁，扎心了"
     ],
     "category": "community",
     "era": "2016-2020",
-    "meaning": "以老铁称呼朋友或熟人，表示对方的话或眼前事情触及难处、让自己心里难受，常带自嘲或诉苦语气。",
+    "meaning": "用“老铁”作熟人式的称呼，以“扎心”说对方的话或眼前的事触到痛处，常用于诉苦或自嘲。两部分可以互换顺序，在玩笑里也可借作称呼或配字。",
     "origin": {
-      "summary": "2017年官方网络用语名单收录；更早直播社群来源未核。",
+      "summary": "2017年2月17日新浪游戏正文已解释“扎心了老铁”，把它归于抽象TV相关贴吧；同年7月6日《广州青年报》另把倒序“老铁，扎心了”联系到斗鱼同名直播间。两篇均为当年转述。商务印书馆2017年12月19日刊出的专稿列有完整词形，稿中记载国家语言资源监测与研究中心于12月18日发布名单。标2017年12月29日的B站美食文章现文也记录了短语被拿来给一款蛋糕起昵称。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -4074,22 +4260,46 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "mid-src-2017-official",
+        "source_id": "mid-src-heart-sina-game-2017",
         "claims": [
+          "meaning",
           "date"
         ],
-        "note": "2017名单列名。"
+        "note": "当年直接写出完整词形；媒体的贴吧说法与其他报道对直播间的说法分别处理。"
+      },
+      {
+        "source_id": "mid-src-heart-bili-march-meta",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "索引词例归简介撰写者，不归视频里的发言者。"
+      },
+      {
+        "source_id": "mid-src-heart-gzyouth-2017",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "倒序是正文写法，论坛与直播渠道不得合并为单一起源。"
       },
       {
         "source_id": "mid-src-2017-publisher",
         "claims": [
           "meaning",
-          "origin"
+          "date"
         ],
-        "note": "发布方解释方言称呼、心理感受与诉苦语气；不指定最早直播者。"
+        "note": "商务印书馆页面标2017-12-19、正文说12月18日公布；正序形式为年度收录，文字说明称呼和诉苦语气。"
+      },
+      {
+        "source_id": "mid-src-heart-bili-food-2017",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "作者正文直接书写该词，说明可脱离直播吐槽作语言游戏。"
       }
     ],
-    "notes": "2017年发布方正文解释老铁与扎心的组合含义；更早直播原件和B站代表性早期用例仍未核定。"
+    "notes": "同期报道所用的倒序形式、正式名单中的正序和B站专栏所记的蛋糕昵称是不同用例。两条社群说法均未定位原帖、原弹幕或发送时间。"
   },
   {
     "id": "mid-such-operation",
@@ -4512,12 +4722,12 @@
     "aliases": [],
     "category": "community",
     "era": "2016-2020",
-    "meaning": "原本分属不同领域、作品或创作者的元素意外相遇，产生熟悉感和惊喜。",
+    "meaning": "把原本分属不同作品、圈子或领域的元素放在一起，由此产生惊喜。可指正式的跨界合作，也可形容粉丝创作的虚构联动，或两件事意外相似。",
     "origin": {
-      "summary": "2020报道记录B站音乐创作者与英雄联盟联动时观众的使用；短语的最早来源未核。",
+      "summary": "标2019年12月14日投稿的B站绘画稿件索引题名已可见“梦幻联动”，作者简介用玩笑介绍假想跨游戏角色。2020年8月29日的体育报道转录了动漫角色与战队正式合作时的评论，11月2日品玩文章另转录一位用户对墨韵古筝版电竞主题曲的留言。2021年B站数学读书笔记把它用于不同书目间的联系；2022年政务稿用它描述游戏与现实景区的正式合作。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -4537,16 +4747,52 @@
     "evidence_status": "partial",
     "evidence": [
       {
+        "source_id": "mid-src-dream-bili-arknights-2019",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "只记录索引里用户的同人创作用词，不以假想干员证明游戏实际发行。"
+      },
+      {
+        "source_id": "mid-src-dream-ifeng-esports-2020",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "实际合作与网友措辞各有明确归属，不当作B站创造该短语。"
+      },
+      {
+        "source_id": "mid-src-dream-jjwxc-2020",
+        "claims": [
+          "meaning"
+        ],
+        "note": "真实作者用语指跨作品想象，而非联动项目官方新闻。"
+      },
+      {
         "source_id": "mid-src-lol20",
         "claims": [
           "meaning",
-          "platform_usage",
           "date"
         ],
-        "note": "墨韵演奏电竞主题曲，正文引述观众以梦幻联动回应。"
+        "note": "品玩11月2日的报道转录一位B站用户对古筝演奏电竞主题曲的留言；没有给出留言原条或发送时刻。"
+      },
+      {
+        "source_id": "mid-src-dream-bili-math-2021",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "实际站内作者用语不局限于游戏或娱乐。"
+      },
+      {
+        "source_id": "mid-src-dream-thepaper-culture-2022",
+        "claims": [
+          "meaning"
+        ],
+        "note": "地方公开文旅报道使用该词描述实际的跨行业联动。"
       }
     ],
-    "notes": "已核站内用例；缺短语起源材料。"
+    "notes": "2019年稿件索引的投稿时间和现存题名、简介分别记录。品玩所引的是一位用户的留言，未定位到原评论或发送时刻。粉丝想象、事物间巧合和正式合作是不同用法，短语首用仍待定位。"
   },
   {
     "id": "mid-seventeen-cards",
