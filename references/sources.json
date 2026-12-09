@@ -1089,17 +1089,6 @@
     "limitations": "只核摘要；不将犯罪经历当生活方式推荐。"
   },
   {
-    "id": "mid-src-olgab",
-    "title": "不要停下来啊",
-    "url": "https://bkso.baidu.com/item/%E4%B8%8D%E8%A6%81%E5%81%9C%E4%B8%8B%E6%9D%A5%E5%95%8A/24254829?fromModule=lemma_inlink",
-    "publisher": "百度百科",
-    "source_type": "community",
-    "access_level": "snippet",
-    "checked_at": "2026-10-23",
-    "supports": "铁血的奥尔芬斯第48集奥尔加台词，2018 B站流传。",
-    "limitations": "只核摘要；最早二创时间未核。"
-  },
-  {
     "id": "mid-src-dame",
     "title": "Dame Da Ne / Baka Mitai",
     "url": "https://knowyourmeme.com/memes/dame-da-ne-baka-mitai",
@@ -4737,8 +4726,8 @@
     "source_type": "secondary",
     "access_level": "full",
     "checked_at": "2026-12-04",
-    "supports": "2018年12月27日的报道记录哔哩哔哩联合中国社会科学院发布年度弹幕榜；“前方高能”按2018年弹幕发送次数排名第二。",
-    "limitations": "年度名次对应2018年站内发送量；47.7065万次是榜首“真实”的发送次数，不是“前方高能”的次数。"
+    "supports": "2018年12月27日的报道记录哔哩哔哩联合中国社会科学院发布年度弹幕榜；“前方高能”按2018年弹幕发送次数排名第二。同一发送量榜单的第三名为“颜表立”。",
+    "limitations": "年度名次对应2018年站内发送量；47.7065万次是榜首“真实”的发送次数，不是“前方高能”的次数。47.7065万次也不是“颜表立”的发送次数；排名用于说明当年的传播。"
   },
   {
     "id": "early-src-kneel-nya-2011",
@@ -7082,5 +7071,368 @@
     "checked_at": "2026-12-04",
     "supports": "B站页面标2025年11月25日，专栏现标题及舞蹈BGM标目并列“白金ディスコ”“白金Disco”“白金迪斯科”，并明确指《伪物语》片头。",
     "limitations": "取作者的舞蹈配乐标目及作品对应；不引歌词、不采用时间轴或附件，也不以此追溯2012年用语写入日。"
+  },
+  {
+    "id": "mid-src-dihua-jjwxc",
+    "title": "妖妃死于一百天后",
+    "url": "https://wap.jjwxc.net/book2/4704489",
+    "publisher": "晋江文学城／辞仲子",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "晋江小说《妖妃死于一百天后》现简介以“全员迪化”说明作品叙事，并把“迪化”释为角色对他人行为脑补、自我说服。",
+    "limitations": "只采原站作品简介中的用词与解释，不用小说开载、更新或章节日期替代简介写入时刻。"
+  },
+  {
+    "id": "mid-src-dihua-thepaper",
+    "title": "2020年最想推荐的10本网文",
+    "url": "https://www.thepaper.cn/newsDetail_forward_10706365",
+    "publisher": "澎湃新闻·有戏／赤戟",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "2021年1月9日澎湃刊发的2020年网文书单，以“全员迪化”描述《我真不是邪神走狗》，并将“迪化流”解释为借人物脑补制造叙事反差的写法。",
+    "limitations": "2020是所回顾年度，2021年1月9日是本文标示日期；书单对流派热度的判断不等于首创或首传证据。"
+  },
+  {
+    "id": "mid-src-dihua-chinawriter",
+    "title": "崛起的网络文学“后浪”",
+    "url": "https://www.chinawriter.com.cn/n1/2021/0412/c404027-32075717.html",
+    "publisher": "中国作家网",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "中国作家网2021年4月12日刊载报道，以起点读书2020年度TOP热词为例，列有“思想迪化”。",
+    "limitations": "只支持该平台榜单所列相关词形与流行语境，不将“思想迪化”当作完整“全员迪化”同一次入榜，也不推定首用。"
+  },
+  {
+    "id": "mid-src-dihua-bili-pku-literature",
+    "title": "双年选 | 评《亏成首富从游戏开始》：反套路的套路",
+    "url": "https://www.bilibili.com/opus/694993620519878674",
+    "publisher": "北大网络文学论坛／哔哩哔哩专栏",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "北大网络文学论坛在B站的页面标2022年8月16日，谭天在正文用“迪化”解释《亏成首富从游戏开始》中员工把主角的亏钱决定理解成商业远见。",
+    "limitations": "这是站内署名文章的简称用例，并非原作连载时即使用该简称、视频弹幕记录或流行度统计。"
+  },
+  {
+    "id": "mid-src-dont-stop-official-ep48",
+    "title": "第48話 約束",
+    "url": "https://www.g-tekketsu.com/2nd/story/48.php",
+    "publisher": "《机动战士高达 铁血的奥尔芬斯》官方网站",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "动画官网《约束》条目列为全剧第48话，标2017年3月19日播出。",
+    "limitations": "此页给出集数、标题和播出日，不是逐字台本、中文翻译版本或任何平台发稿日期。"
+  },
+  {
+    "id": "mid-src-dont-stop-mbs",
+    "title": "＃48：約束",
+    "url": "https://www.mbs.jp/g-tekketsu/sp/select/list2/13307.shtml",
+    "publisher": "每日放送（MBS）",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "日本播出方MBS的名场面回顾在“背中”和“鉄華団団長”条目描述奥尔加继续前行。",
+    "limitations": "此为播出方的剧情概述，不是逐字台本，也不定位中文译句或站内用字。"
+  },
+  {
+    "id": "mid-src-dont-stop-getnews-2017",
+    "title": "『けもフレ』を抑えたのは……『ガジェット通信　アニメ流行語大賞2017』決定！",
+    "url": "https://getnews.jp/archives/1985197",
+    "publisher": "ガジェット通信",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "主办方2017年12月1日公布自家动画流行语大赏，以日文短句“止まるんじゃねぇぞ…”列铜奖，正文归为奥尔加的台词。",
+    "limitations": "此为ガジェット通信的2017一般投票，不是ニコニコ×pixiv的2018榜或词形首次使用。"
+  },
+  {
+    "id": "mid-src-dont-stop-gcores-2018",
+    "title": "新世纪高达笑话：停不下来的铁华团团长——奥尔加·伊兹卡",
+    "url": "https://www.gcores.com/articles/98241",
+    "publisher": "机核用户投稿",
+    "source_type": "community",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "机核2018年5月8日的中文署名评论列“不要停下来啊”与日语短句对应，归于奥尔加临终，并讨论观众据场景作二创。",
+    "limitations": "用同期评论中的译法与所述改编，不采用其个人评价、投票因果、初次传播结论或伤情细节。"
+  },
+  {
+    "id": "mid-src-dont-stop-bili-slime",
+    "title": "停不下来的奥尔加·史莱姆团长",
+    "url": "https://www.bilibili.com/video/BV1bW41117qL/",
+    "publisher": "哔哩哔哩公开索引",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-04",
+    "supports": "哔哩哔哩索引列BV1bW41117qL题为《停不下来的奥尔加·史莱姆团长》，稿件日期2018年10月10日。",
+    "limitations": "索引支持稿件题名、日期和角色移用线索，不据此核视频剧情、题名初次写入、站内首传或当年弹幕数。"
+  },
+  {
+    "id": "mid-src-dont-stop-bili-parody",
+    "title": "英雄联盟删减英雄-奥尔加",
+    "url": "https://www.bilibili.com/opus/373631810810589177",
+    "publisher": "哔哩哔哩专栏",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "B站页面标2020年4月2日，作者在奥尔加的拟制游戏技能说明中写“不要停下来啊”，把台词移用到虚构角色设定。",
+    "limitations": "站内作者现正文是戏仿用例，不是游戏生产或官方删减资料，不证明首个中文二创。"
+  },
+  {
+    "id": "mid-src-dont-stop-uru-press",
+    "title": "圧倒的な映像美！Uru 2月15日リリースのサードシングル「フリージア」プロジェクションを使用した幻想的な光の世界に佇むUruと神秘的なオブジェが美しいMV公開。",
+    "url": "https://prtimes.jp/main/html/rd/p/000000550.000013546.html",
+    "publisher": "Sony Music Labels／PR TIMES",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "Sony Music Labels在2017年1月15日的公告注明，Uru《フリージア》作为动画新片尾曲当日开始播出，并预告2月15日发行歌曲单曲。",
+    "limitations": "歌名、片尾采用与单曲发行是分开的事实；不据此校对第48话混音、复制歌词或把其当作台词的等义词。"
+  },
+  {
+    "id": "mid-src-face-position-17173-2015",
+    "title": "《拳皇97OL》激斗测试将至 次回登场人物猜想",
+    "url": "https://news.17173.com/content/05062015/161003355.shtml",
+    "publisher": "17173",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "17173标2015年5月6日的游戏文章已把“颜表立”解释为用弹幕颜色表达支持，举拳皇直播中海蓝色弹幕与莉安娜的对应为例。",
+    "limitations": "日期属于文章，举例不是单条弹幕原件；不把游戏活动、角色或文章当作该词命名来源。"
+  },
+  {
+    "id": "mid-src-face-position-rwby-2015",
+    "title": "〖RWBY〗RWBY日本剧场版首映体验",
+    "url": "https://yunlu18.net/?p=3416",
+    "publisher": "Yunlu18.net",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "2015年11月15日首映观后文现正文把B站“颜表立”使用与《RWBY》播映相联系。",
+    "limitations": "只采作者同期观察；首映、原作播出与撰文日期各属不同事件，文章不定位首条弹幕或首创者。"
+  },
+  {
+    "id": "mid-src-face-position-bili-rwby-meta",
+    "title": "RWBY Volume1 C88 Japanese dub Trailer （日本語吹替版）",
+    "url": "https://www.bilibili.com/video/av2734906/",
+    "publisher": "哔哩哔哩用户投稿",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-04",
+    "supports": "B站av2734906稿件页显示2015年8月14日，现行《RWBY》日配预告页面有“颜表立”标签。",
+    "limitations": "只读页面元数据；标签不是弹幕，也不随稿件日期自动获得2015年写入时间。"
+  },
+  {
+    "id": "mid-src-face-position-bili-re-2020",
+    "title": "Re：地狱难度的异世界生活",
+    "url": "https://www.bilibili.com/opus/417006419244027287",
+    "publisher": "哔哩哔哩专栏",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "B站页面标2020年7月28日，作者在《Re:从零开始的异世界生活》人物讨论中以“颜表立”称观众对雷姆的支持。",
+    "limitations": "只记录专栏现正文的直接词例及作者对弹幕的叙述，不据此定位弹幕、发送日期或统计人数。"
+  },
+  {
+    "id": "mid-src-interesting-woman-kadokawa-v3",
+    "title": "女子高生の無駄づかい（３）",
+    "url": "https://www.kadokawa.co.jp/product/321701000426/",
+    "publisher": "KADOKAWA",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-04",
+    "supports": "KADOKAWA书目列ビーノ《女子高生の無駄づかい》第3卷，标纸版及电子版2017年5月10日发行。",
+    "limitations": "这是单行本书目日期，不能替代漫画章节连载日、画格原话或中文首次写法。"
+  },
+  {
+    "id": "mid-src-interesting-woman-anime-official",
+    "title": "TVアニメ「女子高生の無駄づかい」公式サイト：NEWS",
+    "url": "https://jyoshimuda.com/news.html?id=n004",
+    "publisher": "《女子高生の無駄づかい》动画官方网站",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "动画官网新闻标第1话《すごい》，公布2019年7月5日起电视播出；另公布同年6月30日先行上映活动。",
+    "limitations": "官网排播与活动预告不是逐字台本，不能把7月5日当作早于试映、漫画或所有平台的初次出现。"
+  },
+  {
+    "id": "mid-src-interesting-woman-akazaki",
+    "title": "「女子高生の無駄づかい」アニメ化記念・赤﨑千夏さんインタビュー。からあげと背油の演じ分けとは!?",
+    "url": "https://webnewtype.com/report/cast/196824.html",
+    "publisher": "WebNewtype",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-09",
+    "supports": "WebNewtype于2019年7月10日刊出的访谈中，田中望声优赤﨑千夏说动画第1话后半反复出现“おもしれー女”；编注指原漫画第3卷的“かれし”一章。",
+    "limitations": "动画段落与用字来自声优描述，卷内章名来自编辑注；不以访谈校对漫画画格、章节初刊或中文首用。"
+  },
+  {
+    "id": "mid-src-interesting-woman-acgx",
+    "title": "为什么动画有梗，就容易成为当季热门？",
+    "url": "https://www.jiemian.com/article/3437477.html",
+    "publisher": "ACGx／界面新闻",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "2019年8月23日ACGx评论写“真是个有趣的女人”，说明田中望想象不同男子因她的非常规举动心动，并记录以《恋与制作人》和《明日方舟》角色替换的二创例子。",
+    "limitations": "用作者写下的中文词形、叙事解释和所举作品，不把文中弹幕刷屏说法当单条记录或翻译首发，不以不同转载页构成多重证据。"
+  },
+  {
+    "id": "mid-src-interesting-woman-bili-arknights",
+    "title": "〖明日方舟〗有趣的女人",
+    "url": "https://www.bilibili.com/video/BV14t411F7aq/",
+    "publisher": "哔哩哔哩公开索引",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-04",
+    "supports": "B站公开索引列2019年8月2日的稿件《〖明日方舟〗有趣的女人》，现简介把《明日方舟》和《女高中生的虚度日常》分别列作游戏和动漫素材。",
+    "limitations": "只采题名、稿件日期和索引简介；不确认视频画面、简介写入时间或该类型的首次站内投稿。"
+  },
+  {
+    "id": "mid-src-interesting-woman-bili-essay",
+    "title": "什么是芳文社？什么是きらら〔kirara〕？ ver.2020.3 4/4",
+    "url": "https://www.bilibili.com/opus/371977007155469761",
+    "publisher": "哔哩哔哩专栏",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-04",
+    "supports": "B站专栏现正文列《女高中生的虚度日常》时直接用“有趣的女人水陆两栖”，页头标编辑于2020年7月29日。",
+    "limitations": "取署名文章的完整短语用例；编辑标记不等于发布日期、初次写入日期或原动画字幕。"
+  },
+  {
+    "id": "mid-src-orange-yuri-happinet",
+    "title": "citrus 1",
+    "url": "https://happinet-p.com/jp3/releases/BIBA-3251",
+    "publisher": "Happinet Pictures",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "发行目录记《citrus》改编自サブロウタ在一迅社《コミック百合姫》的连载，并列2018年1月6日从AT-X开始播出。",
+    "limitations": "原作和日本动画排播只说明作品背景，不证明中文词形、弹幕或原作中的逐字说法。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "mid-src-orange-yuri-sina-2018",
+    "title": "一月新番的弹幕中，你见过“橘”字的几种用法？",
+    "url": "https://k.sina.cn/article_6420820866_17eb5f3820010052yd.html",
+    "publisher": "新浪新闻刊载账号文章",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "新浪页面标2018年2月23日，文章以“橘里橘气”指《citrus》及其他动画中被读作百合的氛围，并将“橘势稳定”等谐音列为扩展用法。",
+    "limitations": "2月23日是现页标示日，不是动画播放、创词或弹幕发送日期；文中构词来源说是作者解释，不是可核首帖。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "mid-src-orange-yuri-acgx-2018",
+    "title": "如何把女性用的香水卖给宅男？",
+    "url": "https://www.jiemian.com/article/1987443.html",
+    "publisher": "ACGx／界面新闻",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2018年3月13日的ACGx文章同时记载《Citrus》观众以同一短语称作品或其他同类配对，并由作者把它用于对联名香水的自我调侃。",
+    "limitations": "保留文中直接用字和可区分的语境；不把作者对所有弹幕、受众或国产译词的概括当成普遍规律。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "mid-src-orange-yuri-bili-cantonese",
+    "title": "〖RCVO粤配〗citrus～柑橘味香气～ 柚子发现芽衣的秘密",
+    "url": "https://www.bilibili.com/video/BV1pW411s7YG/",
+    "publisher": "哔哩哔哩用户投稿",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "B站BV1pW411s7YG页面标2018年3月11日21:18:02；作者在现简介里称《citrus》为“橘里橘气的百合番”，并自述为粤语配音。",
+    "limitations": "只记可见题名、稿件日期、简介和改编自述，不播放也不从投稿日推定现简介写入时刻或改编授权。",
+    "checked_at": "2026-12-09"
+  },
+  {
+    "id": "mid-src-orange-yuri-bangumi-2019",
+    "title": "百合众们对“橘里橘气”现象怎么看",
+    "url": "https://bgm.tv/group/topic/351635",
+    "publisher": "Bangumi番组计划",
+    "source_type": "community",
+    "access_level": "full",
+    "supports": "2019年7月18日的社区原帖以完整词形讨论不同节目中的刷词现象，有发帖者表示反复使用会打断观看体验。",
+    "limitations": "仅采该贴的公开用字与发帖者感受，不概括全部观众，也不当作2018年的平台发送或热度统计。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "mid-src-orange-yuri-bili-essay",
+    "title": "橘气动漫百合动漫百合番推荐（近百部，不信你都看过）",
+    "url": "https://www.bilibili.com/opus/563271972893714928",
+    "publisher": "哔哩哔哩专栏",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "B站专栏现题名直接使用短式“橘气”；正文又以全式“橘里橘气”讨论女性角色之间的感情与观众用语。",
+    "limitations": "取作者撰文所用词形；作者回忆的屏幕弹幕不是可定位原记录，短式题名也不提供初次写入日。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "mid-src-thanks-yicai-2018",
+    "title": "B站最火纪录片《人生一串》，500多个烧烤摊的中国味道",
+    "url": "https://www.yicai.com/news/100003281.html",
+    "publisher": "第一财经",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "第一财经APP页面标2018年7月28日，引述B站副董事长称“多谢款待”是当时《人生一串》弹幕中出现频次最高的一条，并记第一季末集旁白回应片尾弹幕。",
+    "limitations": "日期属于报道载体；文中弹幕总量不是该短语的独立计数，节目内流行不等于这句餐后致谢的创词或首次发送。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "mid-src-thanks-bili-player-demo",
+    "title": "《高能进度条》视频交互体验优化",
+    "url": "https://static.ucloud.cn/9e53521b2b86413180ce786add891e29.pdf#page=16",
+    "publisher": "哔哩哔哩／唐君行（演示署名）",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "封面署名哔哩哔哩唐君行的演示文档第16页，画面直接展示多条“多谢款待”；同页列《人生一串》第六集、ep234533及进度条提示“36:19 - 弹幕密集”。",
+    "limitations": "图上的36:19是进度条内容位置，不是弹幕的发送或截图时间；保留文字定位与短语，不收录截图、画面或用户数据。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "mid-src-thanks-xinhua-season2",
+    "title": "纪录片进入“网生”探索更大表意空间",
+    "url": "https://www.cac.gov.cn/2019-08/21/c_1124898818.htm",
+    "publisher": "新华社／中国网信网",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "中国网信网2019年8月21日刊载新华社8月20日电，报道《人生一串2》片尾复用“多谢款待”，并引述导演陈英杰对这种观众回应的感受。",
+    "limitations": "新闻网刊载日、电头日期、片尾位置和弹幕发送是不同信息；第二季案例不替代第一季出现的证据。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "mid-src-thanks-bili-dance-2022",
+    "title": "多谢款待〖舞区稿件盘点 Week.24-2〗",
+    "url": "https://www.bilibili.com/opus/674908588222709792",
+    "publisher": "哔哩哔哩专栏",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "B站页面标2022年6月23日，舞蹈稿件盘点直接以“多谢款待”为题首；所列统计区间为6月15日至16日。",
+    "limitations": "仅证明短语进入非美食的站内文章标题；不把统计区间当作文章发布时间，也不据标题推断观众的弹幕原条。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "mid-src-dihua-overlord-characters",
+    "title": "《OVERLORD》动画官网：角色介绍",
+    "url": "https://overlord-anime.com/_season2/character/",
+    "publisher": "《OVERLORD》动画官方网站",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-09",
+    "supports": "动画官网角色介绍列安兹为公会领袖，并称迪米乌哥斯是纳萨力克第七层的守护者，对莫莫伽忠诚。",
+    "limitations": "角色身份与从属关系用来定位背景；人物介绍不定位误读桥段的集数或台词，也不记载中文称呼的形成。"
+  },
+  {
+    "id": "mid-src-interesting-woman-webnewtype-screening",
+    "title": "TVアニメ「女子高生の無駄づかい」先行上映会レポート",
+    "url": "https://webnewtype.com/report/anime/196827.html",
+    "publisher": "WebNewtype",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-09",
+    "supports": "先行上映会报道记2019年6月30日放映了第1话和第2话，电视动画于7月5日开播。",
+    "limitations": "报道确认活动发生与实际放映集数；不转录现场版本台词，也不把它当作漫画初刊或中文用法的日期。"
   }
 ]

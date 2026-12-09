@@ -657,12 +657,12 @@
     ],
     "category": "acg",
     "era": "2016-2020",
-    "meaning": "通过选择角色对应的弹幕颜色表达支持，颜色常取自角色发色或服装；不是仅凭外观判断立场。",
+    "meaning": "“颜色表明立场”的缩写。观众选择与所支持角色相应的弹幕颜色，例如角色的发色、服饰色或约定的应援色，在同一画面上表示支持。",
     "origin": {
-      "summary": "2018年度B站弹幕名单收录；不是该年首创的证明。",
+      "summary": "2015年5月6日的17173游戏文章已使用并解释“颜表立”，用拳皇赛事的海蓝色弹幕举例。同年11月的首映观后文将B站用法与《RWBY》联系起来；2015年8月的《RWBY》站内稿件现页也有该标签。2018-12-27公布的B站年度弹幕数量榜把“颜表立”列第三。标2020年7月的B站文章现正文又用该词讨论对雷姆的支持。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -679,23 +679,57 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "mid-src-annual18",
+        "source_id": "mid-src-face-position-17173-2015",
         "claims": [
-          "platform_usage",
+          "meaning"
+        ],
+        "note": "17173标2015年5月6日的文章已写下完整词形，语境包括拳皇直播；文章日期不代表创词时间。"
+      },
+      {
+        "source_id": "mid-src-face-position-rwby-2015",
+        "claims": [
+          "meaning"
+        ],
+        "note": "《RWBY》是2015年评论已明确提及的站内用例语境，不据此认定起源。"
+      },
+      {
+        "source_id": "mid-src-face-position-bili-rwby-meta",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "现标签直接显示该词与作品相联，日期只属于稿件。"
+      },
+      {
+        "source_id": "early-src-high-energy-annual18-rank",
+        "claims": [
           "date"
         ],
-        "note": "正文列名，语义未逐词展开。"
+        "note": "新浪科技报道标2018年12月27日，按当年弹幕发送量列“颜表立”第三；47.7065万次属于另一词条“真实”。"
+      },
+      {
+        "source_id": "mid-src-annual18",
+        "claims": [
+          "date"
+        ],
+        "note": "IT之家同日报道列“颜表立”，支持入榜日期；共享报道的“真实”数据不移植给本词。"
       },
       {
         "source_id": "mid-src-2018-danmu-ifanr",
         "claims": [
+          "meaning"
+        ],
+        "note": "爱范儿以动画角色的发色、服饰和弹幕应援解释词义；文中的《RWBY》起源说不是可定位原件。"
+      },
+      {
+        "source_id": "mid-src-face-position-bili-re-2020",
+        "claims": [
           "meaning",
           "platform_usage"
         ],
-        "note": "正文解释弹幕颜色与角色应援的对应。"
+        "note": "B站正文直接使用完整词，其所说弹幕仍是转述。"
       }
     ],
-    "notes": "2018年站内用法与颜色应援含义有正文支持；最早造词、标签和跨站传播顺序仍缺原始记录。"
+    "notes": "2018-12-27记录年度榜发布；2015年文章先已有明确用字。《RWBY》与拳皇是早期文字所述场景，现行稿件标签不等于早期弹幕或标注日，词形首见和首次发送仍未定位。"
   },
   {
     "id": "mid-take-photo",
@@ -843,12 +877,12 @@
     "aliases": [],
     "category": "acg",
     "era": "2016-2020",
-    "meaning": "在美食等视频结束时表达观看后的满足与感谢，借用饭后致谢的说法回应创作者。",
+    "meaning": "借餐后的致谢语，表达看完视频的满足和对创作者的感谢。《人生一串》等美食纪录片的片尾是可定位的用例，后来也可作为其他内容的回应或标题。",
     "origin": {
-      "summary": "2018年度B站弹幕名单收录；不是该年首创的证明。",
+      "summary": "页面标2018年7月28日的第一财经报道引述B站人员，称“多谢款待”是当时《人生一串》中出现频次最高的弹幕；报道另记第一季片尾的旁白回应。署名B站的演示文档展示《人生一串》第6集画面中的完整词形，36:19是播放位置。2018年12月年度弹幕榜也收录完整词形。新华社2019年报道《人生一串2》片尾延续这个用法；一篇B站页面标于2022年6月的舞区稿件盘点把它放在标题开头。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -866,23 +900,50 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "mid-src-annual18",
+        "source_id": "mid-src-thanks-yicai-2018",
         "claims": [
-          "platform_usage",
+          "meaning",
           "date"
         ],
-        "note": "正文列名，语义未逐词展开。"
+        "note": "2018年7月28日的报道直接记录节目所用的完整词形，并另述旁白回应，不是弹幕发送记录。"
+      },
+      {
+        "source_id": "mid-src-thanks-bili-player-demo",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "课件图中可见具体站点、节目链接和屏幕用字，区别于单句转述；发送时间未显示。"
+      },
+      {
+        "source_id": "mid-src-annual18",
+        "claims": [
+          "date"
+        ],
+        "note": "当年榜单入选为后续传播旁证；同一报道中的总量与“真实”次数均不属于本词。"
       },
       {
         "source_id": "mid-src-2018-danmu-huxiu",
         "claims": [
-          "meaning",
+          "meaning"
+        ],
+        "note": "采用共用来源关于美食纪录片片尾借用致谢语的释义，不认作首创或弹幕原件。"
+      },
+      {
+        "source_id": "mid-src-thanks-xinhua-season2",
+        "claims": [
+          "meaning"
+        ],
+        "note": "第二季的延续由导演所在采访报道另行证实，不从第一季推定所有季。"
+      },
+      {
+        "source_id": "mid-src-thanks-bili-dance-2022",
+        "claims": [
           "platform_usage"
         ],
-        "note": "正文记载《人生一串》片尾弹幕向制作团队致谢。"
+        "note": "真实非美食标题用例，证明用法不限于某一纪录片。"
       }
     ],
-    "notes": "《人生一串》等美食视频的片尾致谢语境有正文支持；更早网络转用和其他作品语境未逐一核定。"
+    "notes": "2018年7月28日是报道页面日期；《人生一串》和《人生一串2》是先后两个节目用例。演示中的36:19是播放位置，不能确定单条弹幕的发送时间或画面采集日期。旁白回应是另一个表达，年度入榜与节目中的出现频次各有范围。致谢语首用与最早站内用例仍待定位。"
   },
   {
     "id": "mid-forgive",
@@ -3072,15 +3133,17 @@
   {
     "id": "mid-dont-stop",
     "term": "不要停下来啊",
-    "aliases": [],
+    "aliases": [
+      "止まるんじゃねぇぞ"
+    ],
     "category": "acg",
     "era": "2016-2020",
-    "meaning": "奥尔加临终台词及姿势被移用为坚持、奔跑、突然倒下等反差二创。",
+    "meaning": "《机动战士高达 铁血的奥尔芬斯》中奥尔加临终话语的中文流传说法，对应日语“止まるんじゃねぇぞ”。二创可把他持续前行的反差挪到其他作品、游戏或配音中。",
     "origin": {
-      "summary": "《机动战士高达 铁血的奥尔芬斯》2017年剧情片段，随后在B站等传播。",
-      "date": "2017",
-      "precision": "year",
-      "bilibili_role": "imported"
+      "summary": "动画官网将全剧第48话《约束》的播出日列为2017年3月19日；MBS的名场面回顾描述奥尔加继续向前的场景。2017年12月，ガジェット通信在自办大赏中把奥尔加的日文短句列为铜奖。2018年5月机核署名评论并列了中日短句；B站有2018年10月稿件的仿题索引，页面标2020年4月的一篇站内文章把完整中文短句写进虚构游戏的角色技能。",
+      "date": "2017-03-19",
+      "precision": "exact",
+      "bilibili_role": "adaptation"
     },
     "usage": {
       "contexts": [
@@ -3101,17 +3164,59 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "mid-src-olgab",
+        "source_id": "mid-src-dont-stop-official-ep48",
         "claims": [
-          "meaning",
           "origin",
-          "platform_usage",
           "date"
         ],
-        "note": "百科摘要列原作集数和2018站内传播。"
+        "note": "2017-03-19只属于原动画第48话的播出。"
+      },
+      {
+        "source_id": "mid-src-dont-stop-mbs",
+        "claims": [
+          "origin"
+        ],
+        "note": "播出方回顾支撑场景，不把其概述拼成逐字台本。"
+      },
+      {
+        "source_id": "mid-src-dont-stop-getnews-2017",
+        "claims": [
+          "meaning"
+        ],
+        "note": "日本2017年同期词形、角色归属及这一评选的独立传播记录。"
+      },
+      {
+        "source_id": "mid-src-dont-stop-gcores-2018",
+        "claims": [
+          "meaning",
+          "origin"
+        ],
+        "note": "有日期的中文短句和日本原句对应，不等于片方唯一标准翻译。"
+      },
+      {
+        "source_id": "mid-src-dont-stop-bili-slime",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "标题把原角色换到另一作品式语境，播放内容不由标题替代。"
+      },
+      {
+        "source_id": "mid-src-dont-stop-bili-parody",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "中文原式出现于站内原创文字，而非根据2018视频日期倒推。"
+      },
+      {
+        "source_id": "mid-src-dont-stop-uru-press",
+        "claims": [
+          "meaning"
+        ],
+        "note": "歌曲资料用于区分片尾曲联想与奥尔加台词。"
       }
     ],
-    "notes": "原片未看，首个中文二创未核；希望之花是相关音乐联想，未列作同义别名。",
+    "notes": "2017年3月19日是原动画第48话的播出日；场景、日语短句的媒体归属和中文用例分别有来源。中文译句首见及站内首次使用未定位。与场景相联的“希望之花”是音乐联想，官方音乐资料登记片尾曲为Uru《フリージア》，不列作台词别名。",
     "tags": [
       "团长你在干什么啊"
     ]
@@ -3124,12 +3229,12 @@
     ],
     "category": "acg",
     "era": "2016-2020",
-    "meaning": "以柑橘意象暗示女性角色之间的亲密或百合关系。",
+    "meaning": "ACG观众对女性角色间被读作亲密、暧昧或恋爱的氛围所作的调侃；“橘气”是相近短式。它表达观众的解读，不等于作品已确认角色关系。",
     "origin": {
-      "summary": "2018动画《citrus～柑橘味香气～》相关讨论常被关联为传播背景。",
-      "date": "2018",
-      "precision": "year",
-      "bilibili_role": "imported"
+      "summary": "发行方资料列《citrus》从2018年1月6日开始在日本播出。页面标2月23日的中文文章用“橘里橘气”描述该作及其他动画的百合氛围，3月ACGx又记录观众称呼和香水报道中的双关。一条页面标3月11日的B站粤配稿件，其现简介直接用完整词形；后来的站内专栏以“橘气”和“橘里橘气”讨论多部作品。2019年Bangumi原帖记录了观众对刷词的不同感受。",
+      "date": null,
+      "precision": "unknown",
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -3148,17 +3253,52 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "mid-src-index20",
+        "source_id": "mid-src-orange-yuri-happinet",
+        "claims": [
+          "origin"
+        ],
+        "note": "把作品和播出信息与中文词据分开。"
+      },
+      {
+        "source_id": "mid-src-orange-yuri-sina-2018",
         "claims": [
           "meaning",
-          "origin",
-          "platform_usage",
-          "date"
+          "date",
+          "origin"
         ],
-        "note": "正文将2018动画《citrus》作为关联背景；2018仅定位动画节点，不证明造词年、首条评论或B站首用。"
+        "note": "这篇页面标于2018年2月23日的中文文章直接写出词形；文章日期是用例节点。"
+      },
+      {
+        "source_id": "mid-src-orange-yuri-acgx-2018",
+        "claims": [
+          "meaning"
+        ],
+        "note": "香水处是文本双关，不将基本梗义改成柑橘气味。"
+      },
+      {
+        "source_id": "mid-src-orange-yuri-bili-cantonese",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "直接站点元数据仍不同于2018年实际写入或弹幕的凭据。"
+      },
+      {
+        "source_id": "mid-src-orange-yuri-bangumi-2019",
+        "claims": [
+          "meaning"
+        ],
+        "note": "明确是用户对过度使用的看法，不推断作品角色或现实人物的关系。"
+      },
+      {
+        "source_id": "mid-src-orange-yuri-bili-essay",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "已读站内作者正文，同时识别短式及完整词形，不转收媒体。"
       }
     ],
-    "notes": "资料为社区二手解释，不采最早评论者的未经证实归因。"
+    "notes": "2018-02-23是所列中文文章的现页日期；日本电视排播、B站稿件日期及其现简介分开。《citrus》属于同期文章明确联系的流行语境，最早中文原帖或弹幕、发送时刻和字幕版本仍未定位。"
   },
   {
     "id": "mid-azhen-aqiang",
@@ -3205,15 +3345,18 @@
   {
     "id": "mid-interesting-woman",
     "term": "有趣的女人",
-    "aliases": [],
+    "aliases": [
+      "おもしれー女",
+      "真是个有趣的女人"
+    ],
     "category": "acg",
     "era": "2016-2020",
-    "meaning": "模仿自恋的恋爱叙事口吻，夸张假想对方因某个举动而对自己着迷。",
+    "meaning": "戏仿恋爱故事里因对方的意外举动而突然着迷的口吻。《女高中生的虚度日常》里，田中望想象不同男子对她动心时都用相近的评语，形成重复和反差；后来也被借作角色调侃。",
     "origin": {
-      "summary": "2019动画《女高中生的虚度日常》的相关笑话是B站传播节点之一。",
-      "date": "2019",
-      "precision": "year",
-      "bilibili_role": "amplifier"
+      "summary": "KADOKAWA书目标《女子高生的虚度日常》第3卷于2017年5月10日发行；WebNewtype访谈的编注把日语桥段关联到该卷“かれし”一章。田中望声优赤﨑千夏在访谈中说，动画第1话后半反复出现“おもしれー女”。第1话和第2话于2019年6月30日先行上映，动画于7月5日开始电视播出。同年8月有B站游戏二创的索引题名；ACGx写出“真是个有趣的女人”并记录角色替换的用法。B站一篇标于2020年7月编辑的专栏现文使用完整中文短式。",
+      "date": null,
+      "precision": "unknown",
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -3231,17 +3374,59 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "mid-src-acg19",
+        "source_id": "mid-src-interesting-woman-kadokawa-v3",
         "claims": [
-          "meaning",
-          "origin",
-          "platform_usage",
+          "origin"
+        ],
+        "note": "书目给纸书及电子书卷次日期；动画桥段所对照的章名来自访谈编注。"
+      },
+      {
+        "source_id": "mid-src-interesting-woman-anime-official",
+        "claims": [
+          "date",
+          "origin"
+        ],
+        "note": "电视开播和上映活动预告均为官网发布信息，实际上映另由活动报道记录。"
+      },
+      {
+        "source_id": "mid-src-interesting-woman-webnewtype-screening",
+        "claims": [
           "date"
         ],
-        "note": "专栏专节解释动画用法。"
+        "note": "先行上映是实际放映活动，与官网预告、电视开播、报道刊期各自分开。"
+      },
+      {
+        "source_id": "mid-src-interesting-woman-akazaki",
+        "claims": [
+          "meaning",
+          "origin"
+        ],
+        "note": "日语短形与动画第1话由声优确认，原漫画第3卷章名是编注明示。"
+      },
+      {
+        "source_id": "mid-src-interesting-woman-acgx",
+        "claims": [
+          "meaning"
+        ],
+        "note": "同期中文说明可用来解释幻想和反差，不以该评论判定唯一首创场面。"
+      },
+      {
+        "source_id": "mid-src-interesting-woman-bili-arknights",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "原稿索引明确把短语移用于另一作品，不以投稿日倒填标题。"
+      },
+      {
+        "source_id": "mid-src-interesting-woman-bili-essay",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "编辑标记与作者正文中复用表达的记录分开。"
       }
     ],
-    "notes": "这一句式早于该动画存在，动画只是本条已核传播节点。"
+    "notes": "漫画单行本、动画先行上映、电视开播与中文二创分别计时。该作是可定位的固定桥段；日语说法或中文梗义的首见，以及B站最早发送记录均未定位。"
   },
   {
     "id": "mid-rain-melon",
@@ -4744,12 +4929,12 @@
     ],
     "category": "acg",
     "era": "2016-2020",
-    "meaning": "角色把他人普通甚至偶然的行为脑补成高深谋略，观众用它调侃过度解读。",
+    "meaning": "把别人无意或普通的举动脑补成高明布局。“全员迪化”强调多个人都这样过度解读；网文评论也借“迪化流”指用这种误读推动反转的写法。",
     "origin": {
-      "summary": "借《OVERLORD》中迪米乌哥斯对安兹的过度揣测形成命名，2020已有B站弹幕分析。",
+      "summary": "奶牛关标2020年5月6日的文章使用“全员迪化”，将名称与《OVERLORD》中迪米乌哥斯对安兹言行的过度解读相联系。动画官网的人物介绍交代两人的身份与从属关系。澎湃2021年刊出的2020年网文书单把该词用于小说并解释“迪化流”；中国作家网报道的起点2020年度热词列的是“思想迪化”。晋江的作品简介现文使用完整词形。B站页面标2022年8月16日的北大网络文学论坛文章则用简称“迪化”分析一部网文的反转。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -4773,13 +4958,48 @@
         "claims": [
           "meaning",
           "origin",
-          "platform_usage",
           "date"
         ],
-        "note": "全员迪化段落及开头B站使用说明。"
+        "note": "奶牛关页面标发布于2020年5月6日；题名编号是20200502。正文直接写“全员迪化”，把命名解释为《OVERLORD》中迪米乌哥斯对安兹的脑补；有关B站弹幕是作者描述，不是弹幕原条。"
+      },
+      {
+        "source_id": "mid-src-dihua-overlord-characters",
+        "claims": [
+          "origin"
+        ],
+        "note": "只用于核对两名动画角色的身份与关系；中文命名关联另据奶牛关文章。"
+      },
+      {
+        "source_id": "mid-src-dihua-jjwxc",
+        "claims": [
+          "meaning"
+        ],
+        "note": "这是网文作者用完整词形标明叙事特点的实例，简介无独立写入日期。"
+      },
+      {
+        "source_id": "mid-src-dihua-thepaper",
+        "claims": [
+          "meaning"
+        ],
+        "note": "书单明确区分梗的动画形象与网文流派的使用，不证明某一网文首创词形。"
+      },
+      {
+        "source_id": "mid-src-dihua-chinawriter",
+        "claims": [
+          "date"
+        ],
+        "note": "2020榜单列的是“思想迪化”，与正条完整词形分开。"
+      },
+      {
+        "source_id": "mid-src-dihua-bili-pku-literature",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "直接B站文字用例是2022年评论的简称，不是2020年弹幕的核验。"
       }
     ],
-    "notes": "社区文章支持释义；原作片段与更早命名链没有来源支持。"
+    "notes": "2020年5月6日是奶牛关所标文章发布时间，题名中的20200502是题名编号。《OVERLORD》关联来自评论者对情节的解释；动画官网只提供角色背景。奶牛关转述早期B站弹幕；现有直接的站内文字用例为后续专栏中的简称。"
   },
   {
     "id": "extra-inmu-digits",

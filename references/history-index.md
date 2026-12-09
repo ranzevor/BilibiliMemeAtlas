@@ -20,9 +20,9 @@
 | 2014 | 1 | 张全蛋（early-zhang-quandan） |
 | 2015 | 3 | Duang（early-duang）；Are you OK（early-are-you-ok）；普通DISCO（early-ordinary-disco）；反向Q（extra-reverse-q） |
 | 2016 | 4 | 感觉身体被掏空（mid-body-empty）；葛优躺（mid-geyou-recline）；先定一个小目标（mid-small-goal）；洪荒之力（mid-flood-power） |
-| 2017 | 3 | 皮皮虾，我们走（mid-prawn）；正方形打野（extra-square-jungle）；你有freestyle吗（mid-freestyle）；大碗宽面（mid-big-bowl） |
-| 2018 | 3 | 橘里橘气（mid-orange-yuri）；skr（mid-skr）；这只竹鼠中暑了（mid-heatstroke） |
-| 2019 | 4 | 律师函警告（mid-lawyer-letter）；有趣的女人（mid-interesting-woman）；猛男版新宝岛（mid-new-treasure-island）；影流之主（mid-shadow-lord） |
+| 2017 | 4 | 不要停下来啊（mid-dont-stop）；皮皮虾，我们走（mid-prawn）；正方形打野（extra-square-jungle）；你有freestyle吗（mid-freestyle） |
+| 2018 | 2 | skr（mid-skr）；这只竹鼠中暑了（mid-heatstroke） |
+| 2019 | 3 | 律师函警告（mid-lawyer-letter）；猛男版新宝岛（mid-new-treasure-island）；影流之主（mid-shadow-lord） |
 | 2020 | 5 | 后浪（mid-next-wave）；歪嘴龙王（mid-dragon-king）；年轻人不讲武德（mid-martial-etiquette）；耗子尾汁（mid-haozhi） |
 | 2021 | 2 | 既见未来，为何不Buy（recent-why-not-buy）；为什么不ban猛犸（recent-ban-magnus） |
 | 2022 | 0 | 本索引条件未命中；需继续研究，不表示不存在材料 |
@@ -111,12 +111,12 @@
 | 70 | 千年食谱颂 | `early-millennium-food-song` | 2009-2015 / music | 部分核实 | 无 | 2012年6月29日仅作所登记的试听稿件日期；7月13日是另一份原曲加PV稿件，7月17日是区分二者的同期报道。可核节点不能确定歌曲第一次公开、原稿完整内容、旧说明的写入时间或全部创作授权。 |
 | 71 | 普通DISCO | `early-ordinary-disco` | 2009-2015 / music | 部分核实 | 无 | 2015-03-21指B站原投稿日期；Apple Music人声单曲的标示日期、花僮版报道日及李宇春跨年演出日各属不同版本或载体。两套声库与人声版本分列，保存来源所见文字和目录信息。 |
 | 72 | 白金迪斯科 | `early-platinum-disco` | 2009-2015 / music | 部分核实 | 无 | 2012年对应动画片头曲和早期改编的不同记录。3月3日的铃声配信、3月9日的宅舞投稿及7月25日第四卷特典各有自己的载体；宅舞稿件的现题名、自述及后作链接不等于原始编辑时间或整套编舞首创。 |
-| 73 | 全员迪化 | `mid-dihua` | 2016-2020 / acg | 部分核实 | 无 | 社区文章支持释义；原作片段与更早命名链没有来源支持。 |
-| 74 | 不要停下来啊 | `mid-dont-stop` | 2016-2020 / acg | 部分核实 | meaning、origin、platform_usage | 原片未看，首个中文二创未核；希望之花是相关音乐联想，未列作同义别名。 |
-| 75 | 颜表立 | `mid-face-position` | 2016-2020 / acg | 部分核实 | origin | 2018年站内用法与颜色应援含义有正文支持；最早造词、标签和跨站传播顺序仍缺原始记录。 |
-| 76 | 有趣的女人 | `mid-interesting-woman` | 2016-2020 / acg | 部分核实 | 无 | 这一句式早于该动画存在，动画只是本条已核传播节点。 |
-| 77 | 橘里橘气 | `mid-orange-yuri` | 2016-2020 / acg | 部分核实 | 无 | 资料为社区二手解释，不采最早评论者的未经证实归因。 |
-| 78 | 多谢款待 | `mid-thanks-treat` | 2016-2020 / acg | 部分核实 | origin | 《人生一串》等美食视频的片尾致谢语境有正文支持；更早网络转用和其他作品语境未逐一核定。 |
+| 73 | 全员迪化 | `mid-dihua` | 2016-2020 / acg | 部分核实 | 无 | 2020年5月6日是奶牛关所标文章发布时间，题名中的20200502是题名编号。《OVERLORD》关联来自评论者对情节的解释；动画官网只提供角色背景。奶牛关转述早期B站弹幕；现有直接的站内文字用例为后续专栏中的简称。 |
+| 74 | 不要停下来啊 | `mid-dont-stop` | 2016-2020 / acg | 部分核实 | 无 | 2017年3月19日是原动画第48话的播出日；场景、日语短句的媒体归属和中文用例分别有来源。中文译句首见及站内首次使用未定位。与场景相联的“希望之花”是音乐联想，官方音乐资料登记片尾曲为Uru《フリージア》，不列作台词别名。 |
+| 75 | 颜表立 | `mid-face-position` | 2016-2020 / acg | 部分核实 | origin | 2018-12-27记录年度榜发布；2015年文章先已有明确用字。《RWBY》与拳皇是早期文字所述场景，现行稿件标签不等于早期弹幕或标注日，词形首见和首次发送仍未定位。 |
+| 76 | 有趣的女人 | `mid-interesting-woman` | 2016-2020 / acg | 部分核实 | 无 | 漫画单行本、动画先行上映、电视开播与中文二创分别计时。该作是可定位的固定桥段；日语说法或中文梗义的首见，以及B站最早发送记录均未定位。 |
+| 77 | 橘里橘气 | `mid-orange-yuri` | 2016-2020 / acg | 部分核实 | 无 | 2018-02-23是所列中文文章的现页日期；日本电视排播、B站稿件日期及其现简介分开。《citrus》属于同期文章明确联系的流行语境，最早中文原帖或弹幕、发送时刻和字幕版本仍未定位。 |
+| 78 | 多谢款待 | `mid-thanks-treat` | 2016-2020 / acg | 部分核实 | origin | 2018年7月28日是报道页面日期；《人生一串》和《人生一串2》是先后两个节目用例。演示中的36:19是播放位置，不能确定单条弹幕的发送时间或画面采集日期。旁白回应是另一个表达，年度入榜与节目中的出现频次各有范围。致谢语首用与最早站内用例仍待定位。 |
 | 79 | 阿巴阿巴 | `mid-aba` | 2016-2020 / community | 部分核实 | origin、platform_usage | 无唯一首创证据；原文中未证实的健康判断已排除。 |
 | 80 | 不愧是我 | `mid-as-expected-me` | 2016-2020 / community | 部分核实 | origin | 首创未知；不采用该盘点的唯一人物来源断言。 |
 | 81 | AWSL | `mid-awsl` | 2016-2020 / community | 部分核实 | origin | 全文确认释义和当年B站使用；缺更早起源链，故不将年榜记录等同于已核起源。 |
