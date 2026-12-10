@@ -8,12 +8,12 @@
     ],
     "category": "community",
     "era": "2016-2020",
-    "meaning": "表示观众认可一对角色的配对、关系进展或同框。",
+    "meaning": "两个“喜”并写的婚庆吉祥字；在弹幕里可借它庆祝角色重逢或观众喜爱的配对同框，也可调侃意外出现的配对。",
     "origin": {
-      "summary": "传统喜字被用于CP弹幕；2017年度B站弹幕评选记录了这一用法。",
+      "summary": "《国语辞典简编本》把“囍”释为婚庆用字；故宫博物院所藏清同治红釉开光金囍字碗也有相应纹饰。2017年12月20日的成都高新报道记载“囍”当选B站当年年度弹幕，转述站方统计称该字出现218,062次，并说明从故事团圆到观众认可的配对同框的用法。次日界面刊载的ACGx原文说明评选还考虑视频分布和文化意义；2021年《齐鲁晚报》另把这个字用于调侃意外配对的情境列入回顾。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -33,16 +33,58 @@
     "evidence_status": "partial",
     "evidence": [
       {
+        "source_id": "mid-src-xi-moe-dictionary",
+        "claims": [
+          "meaning"
+        ],
+        "note": "传统用字与网络配对用法是两个层次。"
+      },
+      {
+        "source_id": "mid-src-xi-palace-bowl",
+        "claims": [
+          "meaning"
+        ],
+        "note": "清代婚庆实物的文本登记，与弹幕起点无关。"
+      },
+      {
+        "source_id": "mid-src-xi-nmh-exhibit",
+        "claims": [
+          "meaning"
+        ],
+        "note": "展览区分传说与物证，并非对最早字形的定年。"
+      },
+      {
         "source_id": "mid-src-annual17",
         "claims": [
-          "meaning",
-          "platform_usage",
-          "date"
+          "date",
+          "meaning"
         ],
-        "note": "正文明确解释由大团圆延伸至观众认可的CP同框。"
+        "note": "2017年12月20日报道据B站称“囍”出现218,062次，并把用法从团圆场景联系到配对同框；不是其他入选词的计数或逐条弹幕。"
+      },
+      {
+        "source_id": "mid-src-xi-acgx-2017",
+        "claims": [
+          "date",
+          "meaning"
+        ],
+        "note": "媒体文章区分选择指标和配对用法，未提供可单独复核的弹幕发送记录。"
+      },
+      {
+        "source_id": "mid-src-xi-netease-catalog",
+        "claims": [
+          "meaning"
+        ],
+        "note": "这是同名歌曲，不是2017年年度弹幕的来源。"
+      },
+      {
+        "source_id": "mid-src-xi-qlwb-2021",
+        "claims": [
+          "meaning"
+        ],
+        "note": "报刊回顾说明“囍”也可用来调侃意外组合，并非每次都在认真认可配对。"
       }
     ],
-    "notes": "全文确认释义和当年B站使用；缺更早起源链，故不将年榜记录等同于已核起源。"
+    "notes": "器物年代属于婚俗实物；年度评选、转述统计和配对用法是不同资料。可定位的站内原文或弹幕条目及网络用法的起点仍待补证。馆方把王安石故事列为传说，音乐目录另有同名歌曲。"
   },
   {
     "id": "mid-real",
@@ -202,12 +244,12 @@
     ],
     "category": "community",
     "era": "2016-2020",
-    "meaning": "熟悉的旧作品、人物或旋律回归时，表达怀旧与重逢的高兴。",
+    "meaning": "“爷的青春（又）回来了”的缩略。熟悉的作品、人物、旋律或经历重新出现时，用它表达怀旧和重逢的欣喜；与为告别或变化感慨的“爷青结”相对。",
     "origin": {
-      "summary": "2020 B站年度弹幕；当年评选不是该表达的首创记录。",
+      "summary": "标2020年4月30日投稿的B站烘焙稿索引，所见标题用“爷青回”配合复做《梦色蛋糕师》里的点心。7月23日标日的TapTap游戏公告现题和正文分别用缩略语与完整句迎接《冒险与挖矿》回归；9月24日一条TapTap玩家帖现文则用缩略语感叹看到熟悉动画的新作预告。12月1日B站年度弹幕发布的同期报道列“爷青回”为第一，IT之家报道记5,420,359次；12月2日百度沸点报道、12月16日《语言文字周报》报道另收录该词。2022年10月25日标日的B站动画专栏现题仍用它引入回顾童年作品的专栏正文。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -227,16 +269,62 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "mid-src-annual20",
+        "source_id": "mid-src-youth-return-bili-cake-index-2020",
+        "claims": [
+          "meaning"
+        ],
+        "note": "索引保存与童年动画再现相关的稿件标题。"
+      },
+      {
+        "source_id": "mid-src-youth-return-taptap-mining-2020",
         "claims": [
           "meaning",
-          "platform_usage",
           "date"
         ],
-        "note": "正文给出定义与多类站内例子。"
+        "note": "宣传题名与正文成对使用缩略语和完整句。"
+      },
+      {
+        "source_id": "mid-src-youth-return-taptap-inuyasha-2020",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "可见作者自己为童年动画的延续感到惊喜。"
+      },
+      {
+        "source_id": "mid-src-annual20",
+        "claims": [
+          "date",
+          "meaning"
+        ],
+        "note": "2020年12月1日IT之家报道将“爷青回”列年度弹幕第一并记出现5,420,359次；此处引用的是报道次数口径，不作去重人数或其他词项计数。"
+      },
+      {
+        "source_id": "mid-src-youth-return-baidu-annual-2020",
+        "claims": [
+          "date"
+        ],
+        "note": "这是一份独立的传播节点，不提供用语首发信息。"
+      },
+      {
+        "source_id": "mid-src-words20",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "2020年12月16日报道将“爷青回”作为《语言文字周报》入选项，解释它对应“爷的青春又回来了”；附释的“爷青结”不是单列入选项。"
+      },
+      {
+        "source_id": "mid-src-youth-return-bili-animation-2022",
+        "claims": [
+          "platform_usage",
+          "meaning",
+          "date"
+        ],
+        "note": "可核B站作者本人用这三个字给怀旧动画回顾命名。"
       }
     ],
-    "notes": "全文确认释义和当年B站使用；缺更早起源链，故不将年榜记录等同于已核起源。"
+    "notes": "站内年度榜、百度搜索热度和报刊评选是三种不同的记录；媒体转述的次数不作为去重用户数、按变体分计的数据或“爷青结”的统计。索引所示投稿日不等于标题写入时间。"
   },
   {
     "id": "mid-youth-end",
@@ -246,12 +334,12 @@
     ],
     "category": "community",
     "era": "2016-2020",
-    "meaning": "对熟悉的人事告别、改变或反差表示青春阶段结束的感慨，也可夸张自嘲。",
+    "meaning": "“爷的青春结束了”的缩略。熟悉的人或事物告别、完结或变了样时，可用来感叹怀念的一段时间过去了；也可夸张调侃出乎意料的变化。",
     "origin": {
-      "summary": "与爷青回形成相对表达；2020年报道已有明确释义，首创未核。",
+      "summary": "2018年5月22日《体坛报》以“我的青春结束了”转述一段归于Uzi的赛后微博文字，所录不是“爷青结”原句。标2020年4月25日的B站混剪索引现题用完整句，索引简介则使用缩略式。同年6月3日虎扑一条实见回帖用完整句向退役选手告别，与主帖转录的选手发言分列。B站标7月15日的稿件现题用“爷青结”，现简介转述网友的反应。10月4日标日的B站动画专栏现正文用“爷青结”与“爷青回”对照讨论续作，12月12日《新民晚报》报道了同一续作中的两种观众反应。12月16日《语言文字周报》榜单报道在“爷青回”条下解释“爷青结”，没有将它另列为十项之一。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -271,15 +359,61 @@
     "evidence_status": "partial",
     "evidence": [
       {
+        "source_id": "mid-src-youth-end-ttb-2018",
+        "claims": [
+          "meaning"
+        ],
+        "note": "可读纸媒回顾提供相关电竞语境，原文只给近义句。"
+      },
+      {
+        "source_id": "mid-src-youth-end-bili-fairytale-2020",
+        "claims": [
+          "meaning"
+        ],
+        "note": "同一稿件的索引标题和简介截取到完整句与缩写，不能给写入日定年。"
+      },
+      {
+        "source_id": "mid-src-youth-end-hupu-2020",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "论坛用户在告别场景直接写完整形式，非缩略式，也非选手原话。"
+      },
+      {
+        "source_id": "mid-src-youth-end-bili-show-2020",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "现题直接呈现缩略式，简介所述网友反应由作者转述。"
+      },
+      {
+        "source_id": "mid-src-youth-end-bili-animation-2020",
+        "claims": [
+          "platform_usage",
+          "meaning",
+          "date"
+        ],
+        "note": "站内专栏作者用两个方向相反的短式讨论续作。"
+      },
+      {
+        "source_id": "mid-src-youth-end-xinmin-2020",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "同一续作可以得到相反的两种怀旧反馈，报道没有把两者合成一个词项。"
+      },
+      {
         "source_id": "mid-src-words20",
         "claims": [
           "meaning",
           "date"
         ],
-        "note": "正文明确为喜爱的事物消失或结束而感慨。"
+        "note": "2020年12月16日的《语言文字周报》报道在入选项“爷青回”下另释“爷青结”；本词不是该榜单独的入选项。"
       }
     ],
-    "notes": "站内单独传播路径和首创未核。"
+    "notes": "报刊转述的近义句、论坛回帖里的完整句、稿件现题或现简介中的缩略语及B站专栏现文分别记载。B站2020年年度弹幕与《语言文字周报》单列的是“爷青回”，该入选及次数不用于“爷青结”。"
   },
   {
     "id": "mid-famous-scene",
@@ -484,12 +618,12 @@
     "aliases": [],
     "category": "community",
     "era": "2016-2020",
-    "meaning": "以回家的比喻欢迎熟悉的人物、节目或创作者归来，表达重逢、亲近和归属感。",
+    "meaning": "本是迎接归来的人；在弹幕里借回家的说法欢迎熟悉的节目、创作者或角色再出现，也能借来欢迎重返团队的人。",
     "origin": {
-      "summary": "2019年度B站弹幕名单收录；首创与更早演变未核。",
+      "summary": "新浪2006年6月3日转载的《环球时报》编译文章，已用“欢迎回家”形容迎接归乡者的善意。凤凰科技2017年12月2日页面（正文电头12月1日）转述粉丝以“欢迎回家”回应11月29日往期《暴走大事件》重新上线，另记11月30日更新了新一期。快科技2019年2月2日报道的是另一轮更新：2月1日晚第六季第五集在B站上线，报道转述了同一句观众弹幕；12月4日年度弹幕结果也列出此项。创业邦2020年7月12日所转载的剁椒娱投文章，又记载观众用它回应敖厂长7月5日发的回归视频。2022年2月3日标日的B站电竞专栏现正文，还把“欢迎回家”引作俱乐部欢迎Bang回来的措辞。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -506,24 +640,54 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "mid-src-annual19",
+        "source_id": "mid-src-welcome-home-sina-greetings-2006",
         "claims": [
-          "platform_usage",
+          "meaning"
+        ],
+        "note": "中文编译文章有现实归乡用法，与后来弹幕里的比喻分开。"
+      },
+      {
+        "source_id": "mid-src-welcome-home-ifeng-2017",
+        "claims": [
+          "meaning",
           "date"
         ],
-        "note": "正文列出词名；具体语义为本库按通行语境编写，榜单不直接详释。"
+        "note": "词形见记者对11月29日往期恢复的转述；次日更新一期是另一事件。"
       },
       {
         "source_id": "mid-src-welcome-home-return",
         "claims": [
           "meaning",
-          "platform_usage",
           "date"
         ],
-        "note": "同期报道记录2019年2月节目回归与欢迎回家弹幕；不是短语起源日。"
+        "note": "2019年2月2日快科技报道写第六季第五集2月1日晚在B站上线；其中的欢迎弹幕属于报道文字。"
+      },
+      {
+        "source_id": "mid-src-annual19",
+        "claims": [
+          "date"
+        ],
+        "note": "2019年12月4日年度报道列出本词；未公布本词独立发送量或可定位弹幕。"
+      },
+      {
+        "source_id": "mid-src-welcome-home-aocaptain-2020",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "2020年媒体正文记录短语用于欢迎创作者回归的具体用例，不以单一报道建立演变路线。"
+      },
+      {
+        "source_id": "mid-src-welcome-home-bili-bang-2022",
+        "claims": [
+          "platform_usage",
+          "meaning",
+          "date"
+        ],
+        "note": "站内现文直接写出短语，作为向归队者致意的例子；出处标为作者转述。"
       }
     ],
-    "notes": "2019年节目回归时的站内弹幕有同期报道；普通问候语及其他影视引用不能归为同一个确定起源。"
+    "notes": "2017年报道区分往期恢复和最新一期更新，2019年报道另记第六季恢复更新；二者均为报道转述。普通问候、创作者回归、B站年度榜与专栏现文各有语境，原弹幕发送时间和网络用法首见仍待核。"
   },
   {
     "id": "mid-i-can",
@@ -4174,12 +4338,12 @@
     ],
     "category": "community",
     "era": "2016-2020",
-    "meaning": "用狼比狠多一点的字形游戏，夸张称某人举动大胆、狠或出人意料。",
+    "meaning": "把“狠”换成多一点的“狼”，用字形玩笑夸张地赞叹或调侃某人特别厉害、敢做或做得出人意料；也可自嘲，与狼人身份无关。",
     "origin": {
-      "summary": "2020初B站热梗专栏记录其字形双关用法。",
+      "summary": "2018年9月18日搜狐所载悠游侠文章已写出整句，解释为比狠人再狠一点；文中把一个微博段子归到8月24日，这一日期属于文章转述。同年10月6日《Vista看天下》解释“狼”比“狠”多一点的字形玩笑，并列出逐级加强的“狼火”“狼灭”。2019年2月22日标日的TapTap攻略现正文用“是个狼人”自嘲写攻略很费劲。商务印书馆当年12月20日的“汉语盘点”报道载明，12月2日发布的十大网络用语收录整句。2020年1月10日标日的B站专栏现文另设“是个狼人”一节，解释可用于调侃别人意外地厉害。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -4197,15 +4361,47 @@
     "evidence_status": "partial",
     "evidence": [
       {
+        "source_id": "mid-src-werewolf-youyouxia-2018",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "可读页面的刊日是9月18日；8月24日属于对另一篇帖子的转述。"
+      },
+      {
+        "source_id": "mid-src-werewolf-vista-2018",
+        "claims": [
+          "date",
+          "meaning"
+        ],
+        "note": "同期文章分别解释本词和加码写法；这些不是狼人杀角色。"
+      },
+      {
+        "source_id": "mid-src-werewolf-taptap-guide-2019",
+        "claims": [
+          "date",
+          "meaning"
+        ],
+        "note": "词语也可用在带自嘲的自评，不仅调侃别人。"
+      },
+      {
+        "source_id": "mid-src-hanyp-annual2019-cp",
+        "claims": [
+          "date"
+        ],
+        "note": "主办方原文核对年度十大网络用语入选范围。"
+      },
+      {
         "source_id": "mid-src-acg19",
         "claims": [
           "meaning",
-          "platform_usage"
+          "platform_usage",
+          "date"
         ],
-        "note": "是个狼人专节。"
+        "note": "2020年1月10日标日的B站作者现正文设“是个狼人”一节，说明增一点的字形和意外地厉害的用法；非平台榜或弹幕记录。"
       }
     ],
-    "notes": "最早来源未核。"
+    "notes": "转述中的微博日期、可直接阅读的文章日期和年度榜发布时间分别记载；站内作者的词义解说不确定平台上的首次发布或传播起点。"
   },
   {
     "id": "mid-dame-dane",
