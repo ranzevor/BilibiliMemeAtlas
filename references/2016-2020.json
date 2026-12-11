@@ -3233,15 +3233,16 @@
     "term": "我大意了，没有闪",
     "aliases": [
       "大意了没有闪",
-      "我大E了"
+      "我大E了",
+      "我大意了啊没有闪"
     ],
     "category": "guichu",
     "era": "2016-2020",
-    "meaning": "原句是在自述中解释自己未及时躲开来拳；接梗时可用于自嘲疏忽。",
+    "meaning": "马保国在自述里解释自己没及时躲开的一句。后来可借它调侃自己疏忽、来不及反应；游戏语境中也有人把“大意”写成“大E”，借《英雄联盟》的E技能作双关。",
     "origin": {
-      "summary": "羊城晚报2020年11月27日报道逐句引述马保国自述中的此句，并记录相关片段在当年B站鬼畜与游戏直播中的传播。报道回溯的1月5日不是本库独立核实的原视频首发日。",
-      "date": "2020",
-      "precision": "year",
+      "summary": "2020年11月10日，游侠手游解释带“啊”的写法和“大E”的游戏双关。新浪新闻11月16日转载的《成都商报》报道转引带“啊”的句式，并记载它在B站二创中的传播。B站一则视频的现简介借“我大意了没有闪”调侃自动打轴出错。11月27日，《羊城晚报》转引不带“啊”的说法，并回顾相关素材在B站鬼畜和游戏直播中的传播。B站《战魂铭人》春节预告页面标2021年1月9日，作者在道具介绍的现正文使用“我大意了，没有闪”。",
+      "date": null,
+      "precision": "unknown",
       "bilibili_role": "amplifier"
     },
     "usage": {
@@ -3260,17 +3261,48 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "mid-src-baoguoma",
+        "source_id": "mid-src-no-dodge-ali213-2020",
         "claims": [
           "meaning",
-          "origin",
-          "platform_usage",
           "date"
         ],
-        "note": "已读报道正文中原句引述及后续B站、游戏直播传播段落；没有观看原视频。"
+        "note": "释梗文章用同页文字记录语气字变体和“大E”游戏双关；11月10日是页面标注。"
+      },
+      {
+        "source_id": "mid-src-no-dodge-cdsb-2020",
+        "claims": [
+          "origin",
+          "date"
+        ],
+        "note": "新浪转载的报道转引带“啊”的写法，并记录B站二创传播；不使用同文另叙的赛事日期或播放统计。"
+      },
+      {
+        "source_id": "mid-src-no-dodge-bili-subtitles-2020",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "现简介中的短句用于打轴失误的自嘲；这是作者文字用例，写入时间另待定位。"
+      },
+      {
+        "source_id": "mid-src-baoguoma",
+        "claims": [
+          "origin",
+          "meaning",
+          "date"
+        ],
+        "note": "该报道转引不带“啊”的形式，并记述B站鬼畜与游戏直播中的传播。1月5日是报道回溯所述节点。"
+      },
+      {
+        "source_id": "mid-src-no-dodge-bili-otherworld-2021",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "站内预告作者在道具介绍中写出含逗号的完整词形，属于宣传文案。"
       }
     ],
-    "notes": "报道正文包含原句及传播说明；未取得原视频首发页、完整原片或独立字幕，站内早期二创和后续改写的边界不明。"
+    "notes": "2020年的引述和文字改写记录的是流传。报道中的“啊”、逗号及“大E”谐写分别有据，最初的自述视频发布日期仍待定位。游戏道具文案和视频现简介是后来的转用。"
   },
   {
     "id": "mid-heatstroke",
