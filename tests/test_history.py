@@ -8622,3 +8622,61 @@ class SuchOperationEvidenceTests(unittest.TestCase):
             with self.subTest(source_id=sid):
                 self.assertFalse(rights[sid]["relicensed_by_project"])
                 self.assertFalse(rights[sid]["bundled_full_work"])
+
+
+class SleepTeaEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(e for e in cls.entries if e["id"] == "extra-sleep-tea")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_scope_and_provenance_of_each_source(self):
+        rows = (
+            ("extra-src-sleep-tea-taptap-2019", "https://www.taptap.cn/moment/15217125698309987", "full",
+             "《忍者必须死3》玩家攻略页标修改于2019年7月14日；现正文在列举虚构游戏道具时使用“昏睡红茶”作戏称。",
+             "仅采用作者写出的短称和游戏语境，不把编辑日作写入或首称日期，不把玩家戏称当官方道具名、现实物品或操作做法。",
+             ["meaning", "date"], "站外早期现文已有词形，直接指游戏语境中的道具。"),
+            ("extra-src-sleep-tea-bili-comic-2019", "https://www.bilibili.com/opus/295545422720807455", "full",
+             "B站页面标2019年9月5日；个人专栏现正文用“昏睡红茶”作比喻，写漫画《开局一条鲲》的角色突然昏倒。",
+             "只采专栏作者现文里的比较；它不是漫画原对白，也不表明角色确曾饮用，不能据此确定词句写入时刻或原始弹幕。",
+             ["meaning", "platform_usage", "date"], "直接站内作者短语应用，文字所指是虚构剧情的反应，不是具体操作。"),
+        )
+        shared = (
+            ("extra-src-bili-inmu-guide", ["meaning"], "既有社区解说只用作虚构道具的文化背景，不用作原作内容、中文称谓首用或传播路线证据。"),
+        )
+        self.assertEqual(set(self.refs), {r[0] for r in rows} | {r[0] for r in shared})
+        for sid, url, access, supports, limits, claims, note in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, access))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+        for sid, claims, note in shared:
+            with self.subTest(source_id=sid):
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+
+    def test_summary_and_index_do_not_promote_dates_or_transmission(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"], "既有B站社区解说将这个叫法与成人虚构剧情的饮品道具相联系。TapTap《忍者必须死3》玩家笔记标修改于2019年7月14日，现正文用该词戏称游戏道具。标2019年9月5日的B站专栏现文借这个词比喻漫画《开局一条鲲》的角色突然昏倒。")
+        self.assertEqual(self.entry["meaning"], "在二创里借虚构作品的饮品道具指代角色昏倒，也可戏称游戏道具。此说法带有非自愿侵害的虚构背景，与现实饮品的作用无关。")
+        self.assertEqual(self.entry["notes"], "两条2019年材料分别是玩家道具戏称和专栏作者比喻。TapTap的日期是页面修改标记；两页都不能确定中文称呼首用、词句写入时刻或传播路线。")
+        self.assertEqual(self.entry["aliases"], ["昏睡の紅茶","昏睡紅茶"])
+        result = matrix()
+        queue = next(q for q in result["research_queue"] if q["entry_id"] == self.entry["id"])
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("extra-sleep-tea", "partial", ["origin"], "unknown"))
+        cells = [c for c in result["cells"] if "extra-sleep-tea" in c["date_supported_entry_ids"]]
+        self.assertEqual([(c["year"], c["category"]) for c in cells], [])
+
+    def test_rights_remain_attributed_and_link_only(self):
+        ledger = ROOT / "references" / "rights.json"
+        rights = {r["source_id"]: r for r in json.loads(ledger.read_text(encoding="utf-8"))["sources"]}
+        for sid in self.refs:
+            with self.subTest(source_id=sid):
+                self.assertFalse(rights[sid]["relicensed_by_project"])
+                self.assertFalse(rights[sid]["bundled_full_work"])
