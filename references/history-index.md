@@ -20,7 +20,7 @@
 | 2014 | 1 | 张全蛋（early-zhang-quandan） |
 | 2015 | 3 | Duang（early-duang）；Are you OK（early-are-you-ok）；普通DISCO（early-ordinary-disco）；反向Q（extra-reverse-q） |
 | 2016 | 3 | 感觉身体被掏空（mid-body-empty）；先定一个小目标（mid-small-goal）；洪荒之力（mid-flood-power）；蓝瘦香菇（mid-blue-mushroom） |
-| 2017 | 3 | 不要停下来啊（mid-dont-stop）；皮皮虾，我们走（mid-prawn）；正方形打野（extra-square-jungle）；你有freestyle吗（mid-freestyle） |
+| 2017 | 3 | 不要停下来啊（mid-dont-stop）；皮皮虾，我们走（mid-prawn）；你有freestyle吗（mid-freestyle）；大碗宽面（mid-big-bowl） |
 | 2018 | 2 | skr（mid-skr）；这只竹鼠中暑了（mid-heatstroke） |
 | 2019 | 3 | 律师函警告（mid-lawyer-letter）；猛男版新宝岛（mid-new-treasure-island）；影流之主（mid-shadow-lord） |
 | 2020 | 5 | 后浪（mid-next-wave）；歪嘴龙王（mid-dragon-king）；年轻人不讲武德（mid-martial-etiquette）；耗子尾汁（mid-haozhi） |
@@ -155,11 +155,11 @@
 | 114 | 雨女无瓜 | `mid-rain-melon` | 2016-2020 / film | 部分核实 | origin | 剧集开播、不同人物的剪辑、稿件元数据与年度入选分别记录。站内专栏的小标题是现文用例，普通话形式“与你无关”据《中国青年报》；原音、台词时码和第一条写法仍待核。 |
 | 115 | 有钱真的可以为所欲为 | `mid-rich-power` | 2016-2020 / film | 部分核实 | 无 | 2010年是该剧目录年份。香港01分别记录第17集粤语引句、普通话截图配文和演员对走红的回忆；TVB现文印证粤语短式与剧集的联系。普通话配文、最初改图及B站首传各有独立的时间问题。 |
 | 116 | 你在教我做事？ | `mid-teaching-me` | 2016-2020 / film | 部分核实 | origin | 发行目录说明作品、角色和音讯，剪辑题名只反映用语转引。教材保存评论区示例，专栏是作者戏仿，年度盘点是文字转述；相应版本的原片逐字句、主播原直播与B站初传日期仍待核。 |
-| 117 | 边缘OB | `extra-edge-ob` | 2016-2020 / game | 部分核实 | meaning、platform_usage | OB的通用观战含义早于该口头禅；不声称大司马发明所有观察打法。B站首传待核。 |
-| 118 | 正方形打野 | `extra-square-jungle` | 2016-2020 / game | 部分核实 | platform_usage | 缺原始直播和B站最初传播页面，不确认具体首创日。 |
-| 119 | 我柜子动了，我不玩了 | `mid-cabinet` | 2016-2020 / game | 部分核实 | platform_usage | 缺原直播录像和B站具体首发。 |
-| 120 | 我裂开了 | `mid-cracked` | 2016-2020 / game | 部分核实 | origin | 不采单一盘点对CSGO或某主播最早首创的绝对归因。 |
-| 121 | 歪比巴卜 | `mid-encrypted-dave` | 2016-2020 / game | 部分核实 | platform_usage | 斗鱼材料支持拟声与主播关联；18183只提供B站梗词表列名，不是站内实际使用实例，因此平台使用缺少直接来源。 |
+| 117 | 边缘OB | `extra-edge-ob` | 2016-2020 / game | 部分核实 | origin | 团战观察、校园题名、漫展自述和综艺候场是不同用法。B站分段现题、简介和作者正文各只登记所见文字；稿件投稿日和专栏编辑标记均不是词句写入、直播首用或弹幕发送日期。 |
+| 118 | 正方形打野 | `extra-square-jungle` | 2016-2020 / game | 部分核实 | origin、platform_usage | 同期攻略给出称呼和地图比喻，问答整理与综艺预告各有自己的文字语境。B站现标签和分段现题只证稿件当前用语；原直播、文字写入及站内传播起点仍缺直接材料。 |
+| 119 | 我柜子动了，我不玩了 | `mid-cabinet` | 2016-2020 / game | 部分核实 | origin、platform_usage | 同期文字转述留有两种语序，B站动画现题另提供一次转用。标题和投稿日期分别登记；原直播发言的顺序、动画音轨与站内最早用例仍需直接材料。 |
+| 120 | 我裂开了 | `mid-cracked` | 2016-2020 / game | 部分核实 | origin | 节目单标题是作者的惊讶用法，站内活动专栏是对观众反应的文字转述。斗鱼报道所称超过2.16亿次仅指“666”；微信表情名是短式，而非完整句。 |
+| 121 | 歪比巴卜 | `mid-encrypted-dave` | 2016-2020 / game | 部分核实 | origin | 差评的直播和二创叙述、斗鱼榜单以及B站个人作者的关键词各自独立。2020年是回顾对象和斗鱼榜统计年度；2022年12月22日是专栏页面编辑标记。中文拟声不是可逐字校勘的游戏台词或正式译文。 |
 | 122 | 犹豫就会败北 | `mid-hesitation` | 2016-2020 / game | 部分核实 | meaning、origin、platform_usage | 日期指游戏推出阶段；尚未读原始游戏字幕，原句来源为两份交叉摘要。 原登记2019年仅为游戏推出阶段线索，当前引文没有明确日期命题，日期字段暂留未知。 |
 | 123 | 痛苦面具 | `mid-pain-mask` | 2016-2020 / game | 部分核实 | platform_usage | 尚缺 B站单独传播锚点；不认定所有表情来自同一人。 |
 | 124 | 皮皮虾，我们走 | `mid-prawn` | 2016-2020 / game | 部分核实 | platform_usage | 首个表情、玩家与B站首发仍缺。 |
