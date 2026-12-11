@@ -10074,5 +10074,82 @@
     "supports": "页面标2021年6月3日，现正文第1节以‘年轻人不讲武德’作小标题，并把它用于自己写的课堂算术问答示例。",
     "limitations": "只采用作者的题项、释义范围和作者示例，不把虚构对白当真实课堂争执、原视频发言或弹幕。",
     "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-mianjin-cri-2019",
+    "title": "从送水工到抖音音乐人，网红面筋哥的逆袭人生：“向前跑，迎着冷眼和嘲笑”",
+    "url": "https://city.cri.cn/20191217/b0364f11-f067-9685-5f34-d8b2764cbeeb.html",
+    "publisher": "国际在线／北国网",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "国际在线2019年12月17日刊载的北国网文章回顾，面筋哥2013年参加《中国梦之声》海选，并在一段采访影像中演唱《烤面筋》。",
+    "limitations": "采用报道对单人选秀和采访素材的记述；未将第一轮演唱、采访视频发布和站内组合稿件定为同一天。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-mianjin-bjnews-award-2019",
+    "title": "B站年度UP主颁奖，洗脑神曲斩获最佳投稿",
+    "url": "https://finance.sina.com.cn/roll/2019-01-27/doc-ihqfskcp0889121.shtml",
+    "publisher": "新京报／新浪财经",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "新浪财经2019年1月27日转载的《新京报》报道写明，1月26日举行的2018年度UP主颁奖中，《我的烤面筋，融化你的心》获年度最佳投稿奖。投稿者“还有一天就放假了”以两位选秀表演者的素材重新剪辑编曲。",
+    "limitations": "“2018”为评选年度，1月26日为颁奖日，1月27日为转载页日期；获奖作品使用两人素材，不是原节目中的合演。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-mianjin-bili-retro-2022",
+    "title": "浅谈卡卡国二创发展路线和鬼畜文化（附带Apex主播二创音频链接）",
+    "url": "https://www.bilibili.com/opus/632696348333834259",
+    "publisher": "哔哩哔哩／泳池鱼-POOLFISH",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "B站个人专栏页面标2022年3月1日；现正文‘音乐类鬼畜’段用自己的话解释，面筋哥和波澜哥两人的音源被重新用于同一改编。",
+    "limitations": "只采用专栏作者正文举例及其页面标日，不访问所附音频，不把所引播放数、底曲辨识或调音手法作为经过原稿校验的事实。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-nianshi-cctv-transcript-2007",
+    "title": "1999年春晚《昨天 今天 明天》经典台词",
+    "url": "https://www.cctv.com/spring/special/C17717/20070211/102232_1.shtml",
+    "publisher": "央视网",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "央视网2007年2月11日发布的文字页将‘改革春风吹满地’列在1999年春晚小品《昨天 今天 明天》的赵本山台词下。",
+    "limitations": "只采用小品名、春晚年份和这一处短句归属；不据该页倒推其他小品片段、2018年二创稿件内容或现代配乐。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-nianshi-bili-cover-2019",
+    "title": "〖鬼畜改编翻唱〗改革春风吹满地〖抒情rap版〗",
+    "url": "https://www.bilibili.com/video/av39828841/",
+    "publisher": "哔哩哔哩／PoKeR牌叔",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "站方稿件页显示2019年1月3日，现题署抒情rap改编翻唱，现简介以小可儿《念诗之王》为原曲并列自身改编与演唱署名。",
+    "limitations": "只采现题、标日和创作者现简介；‘原曲’在这个翻唱页上指其所改编的小可儿作品，不等于更早配乐作者，也不据此取得音轨或权利。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-nianshi-yicai-2019",
+    "title": "搞笑、鬼畜、技术党 在B站做视频的up主是群怎样的人",
+    "url": "https://tech.sina.com.cn/i/2019-07-01/doc-ihytcerm0498172.shtml",
+    "publisher": "新浪科技／第一财经 YiMagazine",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "新浪科技页面标2019年7月1日、报道引述小可儿；正文区分2018年2月发布和约九个月后被另一个作者用作演唱会混剪配乐而走红。",
+    "limitations": "刊载页标日不是采访发生日；走红回忆是报道的阶段描述，不锁定混剪首发、创作完成或全网传播的具体时点。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-nianshi-chinawriter-2023",
+    "title": "是“东北”，还是一种曾经黯淡的“阶层趣味”",
+    "url": "https://www.chinawriter.com.cn/n1/2023/0616/c404033-40014987.html",
+    "publisher": "中国作家网／《当代作家评论》",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "中国作家网页面标2023年6月16日，载刘诗宇文章，正文回顾小可儿2018年2月11日上传标题含‘念诗之王’和‘改革春风吹满地’的作品，并说明其混剪多份春晚小品片段。",
+    "limitations": "回顾所记投稿日与可定位的B站代表稿相符；文章刊期、文中播放数和选录的台词不用于认定原作年代、首用或当前数据。",
+    "checked_at": "2026-12-11"
   }
 ]

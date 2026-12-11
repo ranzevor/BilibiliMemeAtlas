@@ -21,7 +21,7 @@
 | 2015 | 3 | Duang（early-duang）；Are you OK（early-are-you-ok）；普通DISCO（early-ordinary-disco）；反向Q（extra-reverse-q） |
 | 2016 | 3 | 感觉身体被掏空（mid-body-empty）；先定一个小目标（mid-small-goal）；洪荒之力（mid-flood-power）；蓝瘦香菇（mid-blue-mushroom） |
 | 2017 | 2 | 不要停下来啊（mid-dont-stop）；你有freestyle吗（mid-freestyle）；大碗宽面（mid-big-bowl） |
-| 2018 | 2 | skr（mid-skr）；这只竹鼠中暑了（mid-heatstroke） |
+| 2018 | 3 | 念诗之王（mid-nianshi-king）；skr（mid-skr）；这只竹鼠中暑了（mid-heatstroke） |
 | 2019 | 3 | 律师函警告（mid-lawyer-letter）；猛男版新宝岛（mid-new-treasure-island）；影流之主（mid-shadow-lord） |
 | 2020 | 4 | 后浪（mid-next-wave）；歪嘴龙王（mid-dragon-king）；我大意了，没有闪（mid-no-dodge）；芜湖起飞（mid-wuhu） |
 | 2021 | 2 | 既见未来，为何不Buy（recent-why-not-buy）；为什么不ban猛犸（recent-ban-magnus） |
@@ -169,8 +169,8 @@
 | 128 | 耗子尾汁 | `mid-haozhi` | 2016-2020 / guichu | 部分核实 | 无 | 2020年有多处文字和抽样传播记录。报道引述、个人专栏和年度海选各有范围；最早一次中文谐音写法和原始视频首发仍待定位。 |
 | 129 | 小鸟伏特加 | `mid-little-bird-vodka` | 2016-2020 / guichu | 部分核实 | platform_usage | 两篇5月报道记录短视频语境；《新二神曲》的站内线索限稿件索引所见元数据。“官方合作”是现题中的自述，原始表演首发、音轨及正文层面的站内用例仍是不同证据。 |
 | 130 | 年轻人不讲武德 | `mid-martial-etiquette` | 2016-2020 / guichu | 部分核实 | 无 | 2020年的报道转引和样本记录说明传播，原始自述视频的初次公开与具体词形首用仍待定位。站内样本标签、评论转载、作者例句和年度海选分别给出不同证据。 |
-| 131 | 面筋哥与波澜哥 | `mid-mianjin-family` | 2016-2020 / guichu | 部分核实 | 无 | 组合身份及B站二创有正文支持；2018年3月23日来自代表投稿元数据，原选秀期次和完整台词未逐一核对，不能把二创组合当真人共同经历。 |
-| 132 | 念诗之王 | `mid-nianshi-king` | 2016-2020 / guichu | 部分核实 | 无 | 作品、素材和创作分工有正文支持；2018年2月11日来自投稿元数据，原小品逐句出处与完整音轨尚未核对。 |
+| 131 | 面筋哥与波澜哥 | `mid-mianjin-family` | 2016-2020 / guichu | 部分核实 | 无 | 2018年3月23日是代表稿件的既有索引日期，不是这一组合称呼或作品族的首次出现。获奖的是B站二创作品；两个表演素材、二创中的虚构搭档和作品奖项分别登记。 |
+| 132 | 念诗之王 | `mid-nianshi-king` | 2016-2020 / guichu | 部分核实 | 无 | 2018年2月11日记录的是这件具体B站作品的投稿日。央视台词页和春晚演出各有日期，小可儿的二创、疯猴PME的配乐、后续翻唱和混剪传播属于不同节点。 |
 | 133 | 我大意了，没有闪 | `mid-no-dodge` | 2016-2020 / guichu | 部分核实 | 无 | 报道正文包含原句及传播说明；未取得原视频首发页、完整原片或独立字幕，站内早期二创和后续改写的边界不明。 |
 | 134 | 注入灵魂 | `mid-soul-injection` | 2016-2020 / guichu | 部分核实 | origin | 2019年弹幕正文解释关键细节改变观看效果的用法；最早命名与不同视频中的具体关键元素仍需分别核对。 |
 | 135 | 蓝瘦香菇 | `mid-blue-mushroom` | 2016-2020 / life | 部分核实 | platform_usage | 原视频日期及B站首传未核。 |
