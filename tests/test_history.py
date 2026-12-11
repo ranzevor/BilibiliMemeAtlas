@@ -7311,3 +7311,293 @@ class YouthReturnEvidenceTests(unittest.TestCase):
             with self.subTest(source_id=sid):
                 self.assertFalse(rights[sid]["relicensed_by_project"])
                 self.assertFalse(rights[sid]["bundled_full_work"])
+
+
+class Esports4396EvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(e for e in cls.entries if e["id"] == "extra-4396")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_scope_and_provenance_of_each_source(self):
+        rows = (
+            ("extra-src-4396-riot-worlds-2016", "https://na.leagueoflegends.com/en/featured/relive-worlds-2016", "full",
+             "赛事方回顾在Quarterfinals下列ROX对EDG，显示ROX以3比1胜出。",
+             "只据赛事实况回顾中的轮次、对阵与系列比分；不以系列比分代替第4局选手统计，不从回顾推定数字何时成为梗。",
+             ["origin"], "确认是四分之一决赛，而非四强半决赛。"),
+            ("extra-src-4396-gol-game4-2016", "https://gol.gg/game/stats/4688/page-fullstats/", "full",
+             "独立赛事数据页标2016年10月16日和QF；第4局表中Clearlove使用盲僧打野，其Total damage to Champion为4396。",
+             "数据页所示日期未标时区；4396是该选手在此局的对英雄伤害，不是每分钟伤害、其他目标伤害、整轮或全职业统计。",
+             ["origin","date"], "直接按英雄、选手、位置和数据行交叉定位该数字。"),
+            ("extra-src-4396-inven-preview-2016", "https://www.invenglobal.com/datalab/articles/82/worlds-2016-quarterfinals-day-3-rox-tigers-vs-edward-gaming", "full",
+             "页面标2016年10月15日，预告ROX对EDG为第三组四分之一决赛，对阵的预定观赛时间按PDT标10月15日、按CEST和KST标10月16日。",
+             "此为系列赛的赛前预告；两种日历日期按报道所列时区呈现，不以预告时刻断言第4局开始时间或首次使用该数字。",
+             ["date"], "第三组四分之一决赛是对阵顺序，并非第3局。"),
+            ("extra-src-4396-sina-2016", "https://games.sina.com.cn/yxbk/wy/lol/2016-10-17/doc-ifxwvpaq1491553.shtml", "full",
+             "2016年10月17日的报道把上一次EDG对ROX比赛的盲僧输出数字与网民调侃联系起来。",
+             "采用该日刊文里对数字含义和早期传播的表述；不复述对选手的评价，不将所指直播或网上评论指认为B站原弹幕。",
+             ["meaning","date"], "当天刊文已解释作为调侃的数字用法；它不是首帖。"),
+            ("extra-src-4396-bili-2018", "https://www.bilibili.com/opus/192791701708882034", "full",
+             "B站专栏页面标2018年12月2日，现正文第3节标题为“4396”，作者同时解释所指比赛和用于形容其他低迷表现的扩展用法。",
+             "只使用第3节的作者现文作为明确的站内文本；不采用其全网流行程度判断、邻段材料或配图，不把专栏当成2016年站内弹幕。",
+             ["platform_usage","meaning"], "这是站内作者的回顾和用法说明，不是早期弹幕的转录。"),
+        )
+        shared = (
+            ("extra-src-sina-lpl", ["meaning"], "2017年的赛事文化回顾再次把数字与具体对阵联系起来；不采用文章评价。"),
+        )
+        self.assertEqual(set(self.refs), {r[0] for r in rows} | {r[0] for r in shared})
+        for sid, url, access, supports, limits, claims, note in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, access))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+        for sid, claims, note in shared:
+            with self.subTest(source_id=sid):
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+
+    def test_summary_and_index_do_not_promote_dates_or_transmission(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         ("2016", "year", "uncertain"))
+        self.assertEqual(origin["summary"], "Riot的赛事回顾把ROX对EDG列入2016年全球总决赛四分之一决赛，比分为3比1。Games of Legends第4局数据表在Clearlove的盲僧栏记录4396点对英雄伤害，页面标10月16日；同期Inven赛前预告把同轮对阵排在太平洋夏令时间10月15日、中欧和韩国当地时间10月16日。10月17日新浪游戏报道已解释观众怎样借这个数字调侃赛场表现；2018年12月2日标日的B站专栏第3节以该数字为标题，并说明已有人把它借来评价其他比赛表现。")
+        self.assertEqual(self.entry["meaning"], "《英雄联盟》赛事语境里，指EDG选手Clearlove（厂长）使用盲僧在一局比赛打出的4396点对英雄伤害；后来也被借来调侃这一局或其他选手在一整局里输出偏低。")
+        self.assertEqual(self.entry["notes"], "4396是第4局对英雄伤害总计，不是每分钟伤害、整轮累计或职业生涯表现。比赛的数据与日期、早期报道和B站作者的回顾各指不同记录；现有材料给出数字出处，不定位最初的玩梗帖或站内弹幕。")
+        self.assertEqual(self.entry["aliases"], ["厂长4396"])
+        result = matrix()
+        queue = next(q for q in result["research_queue"] if q["entry_id"] == self.entry["id"])
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("extra-4396", "partial", [], "year"))
+        cells = [c for c in result["cells"] if "extra-4396" in c["date_supported_entry_ids"]]
+        self.assertEqual([(c["year"], c["category"]) for c in cells], [(2016, "esports")] )
+
+    def test_rights_remain_attributed_and_link_only(self):
+        ledger = ROOT / "references" / "rights.json"
+        rights = {r["source_id"]: r for r in json.loads(ledger.read_text(encoding="utf-8"))["sources"]}
+        for sid in self.refs:
+            with self.subTest(source_id=sid):
+                self.assertFalse(rights[sid]["relicensed_by_project"])
+                self.assertFalse(rights[sid]["bundled_full_work"])
+
+
+class Esports7777EvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(e for e in cls.entries if e["id"] == "extra-7777")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_scope_and_provenance_of_each_source(self):
+        rows = (
+            ("extra-src-seven-bili-title-2018", "https://www.bilibili.com/video/av21840245/", "metadata",
+             "B站稿件标2018年4月8日投稿，现题用三个7描述厂长复出时的弹幕，现简介也写到厂长上场。",
+             "采用公开稿件现题、现简介和页面所示投稿日；标题是作者对弹幕的描述，不是原弹幕，投稿日不等于题名写入日。",
+             ["meaning"], "这里是站内稿件现题的三个7，与报道中四个或六个7的形式分开。"),
+            ("extra-src-seven-riot-roster-2017", "https://na.leagueoflegends.com/en/featured/worlds-2017-meet-the-teams/", "full",
+             "赛事方2017全球总决赛阵容在Edward Gaming节列Clearlove7为JUNGLE。",
+             "赛事方当届阵容确认ID及职业位置，不提供第一次改用ID的具体日子、理由或数字梗首帖。",
+             ["date"], "2017年是赛事方阵容所见ID的年份。"),
+            ("extra-src-seven-sgamer-2018", "https://www.sgamer.com/news/201807/25299.html", "full",
+             "2018年7月27日报道正文写赛事间歇播放厂长广告时有人刷“7777”，并把数字与Clearlove7相联系。",
+             "采用正文记下的四个7和应援语境；同篇绝地求生段落另写“7”和“77”，不能把该段改称原始四字形弹幕或定位到B站。",
+             ["meaning","date"], "现可核的早期见证是带日期的报道文字，不是广告对白或弹幕原件。"),
+            ("extra-src-seven-jstv-2019", "https://news.jstv.com/a/20190222/1550841749634.shtml", "full",
+             "荔枝网页面标2019年2月22日，转载腾讯体育报道，以六个7记录同日EDG对苏宁前后直播间观众欢迎Clearlove回归的用法。",
+             "采用六个7的文字报道及该语境；不采用报道估算的刷屏比例，不指定其中任一平台为原帖或首用。",
+             ["meaning","date"], "与Inven Global报告同一对阵的不同书写长度，不合并为同一条弹幕。"),
+            ("extra-src-seven-bili-2021", "https://www.bilibili.com/opus/590736411856475234", "full",
+             "B站专栏页面标2021年11月8日；现正文讨论“7的意志”时明确连上Clearlove7，并将“7777公里”用作庆祝EDG夺冠的玩笑。",
+             "采用这一节的作者现文，只作数字7的派生用法；不是严肃的地理距离、原始应援或弹幕原件。",
+             ["meaning","platform_usage"], "此处见证站内作者自己使用四个7做延展，不当成直播评论。"),
+        )
+        shared = (
+            ("extra-src-sina-lpl", ["meaning","date"], "2017年6月27日回顾将Clearlove7与昵称“7酱”“赛文哥”联系起来；此段不记录四个7的首例。"),
+            ("extra-src-seven-inven", ["meaning","date"], "2019年2月25日周报的Suning vs EDG节用四个7记录应援；日期是刊日，不是该场比赛或弹幕的发送日期。"),
+        )
+        self.assertEqual(set(self.refs), {r[0] for r in rows} | {r[0] for r in shared})
+        for sid, url, access, supports, limits, claims, note in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, access))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+        for sid, claims, note in shared:
+            with self.subTest(source_id=sid):
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+
+    def test_summary_and_index_do_not_promote_dates_or_transmission(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"], "Riot的2017全球总决赛阵容把EDG打野列为Clearlove7，同年6月27日新浪游戏在回顾中把这个ID与“7酱”“赛文哥”联系起来。标2018年4月8日投稿的B站稿件现题以三个7写厂长复出；2018年7月27日SGamer报道用四个7记录厂长广告在比赛间歇播出时的弹幕应援。2019年2月22日荔枝网转载的腾讯体育报道用六个7写厂长归队时的直播反应，2月25日Inven Global周报用四个7报道观众在EDG对苏宁时欢迎他归队。页面标注2021年11月8日的B站专栏则把“7777公里”写成数字7与EDG相关的庆祝玩笑。")
+        self.assertEqual(self.entry["meaning"], "《英雄联盟》LPL语境中，把多个7连写，用来指代厂长Clearlove，也能表达欢迎、应援或调侃。数字取自他在2017年使用过的ID Clearlove7，连写几个7随用例而异；不是比赛伤害计数。")
+        self.assertEqual(self.entry["notes"], "2017年对应选手ID，2018年的B站日期是稿件投稿日，2018年和2019年的媒体日期是刊日。B站专栏的里程是作者的玩笑。首次应援弹幕和改名动机仍待考。")
+        self.assertEqual(self.entry["aliases"], ["7777777","777777"])
+        result = matrix()
+        queue = next(q for q in result["research_queue"] if q["entry_id"] == self.entry["id"])
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("extra-7777", "partial", ["origin"], "unknown"))
+        cells = [c for c in result["cells"] if "extra-7777" in c["date_supported_entry_ids"]]
+        self.assertEqual([(c["year"], c["category"]) for c in cells], [])
+
+    def test_rights_remain_attributed_and_link_only(self):
+        ledger = ROOT / "references" / "rights.json"
+        rights = {r["source_id"]: r for r in json.loads(ledger.read_text(encoding="utf-8"))["sources"]}
+        for sid in self.refs:
+            with self.subTest(source_id=sid):
+                self.assertFalse(rights[sid]["relicensed_by_project"])
+                self.assertFalse(rights[sid]["bundled_full_work"])
+
+
+class EsportsIgNbEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(e for e in cls.entries if e["id"] == "extra-ig-nb")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_scope_and_provenance_of_each_source(self):
+        rows = (
+            ("extra-src-ig-thepaper-2018", "https://m.thepaper.cn/newsDetail_forward_2591187?hotComm=true", "full",
+             "2018年11月3日同日赛事新闻正文报道中国iG在韩国仁川举办的S8决赛以3比0战胜FNC并夺冠。",
+             "只采比赛日期、地点、对阵与成绩；报道所说刷屏不当成逐条口号或最早起源。",
+             ["date"], "为冠军事件定日，不为完整口号或站内语料定日。"),
+            ("extra-src-ig-tsinghua-2018", "https://qxcm.tsjc.tsinghua.edu.cn/pc/folder120/folder129/2018-11-23/1024.html", "full",
+             "《清新时报》页面标2018年11月；正文开头记述2018年11月3日傍晚宿舍欢呼，并写出完整的“IG牛逼”。",
+             "页面刊期只标年月；11月3日是正文叙述的场景日期，不是文章刊日。本文记载所述场景和口号，不定位具体喊话者、首次用语或B站素材。",
+             ["date","meaning"], "校园报道记述了11月3日宿舍庆祝场景及其中的完整口号。"),
+            ("extra-src-ig-bili", "https://www.bilibili.com/video/BV1nb411w7GH/", "metadata",
+             "既有登记和公开索引显示稿件投稿日期为2018年11月3日，索引所见简介用小写的“ig牛逼”。",
+             "仅采索引所见稿件元数据；不据投稿日判定简介写入时间，不借标题核对地点，不采音画或弹幕。",
+             ["meaning"], "索引简介的词形不是可定位的原话或弹幕。"),
+            ("extra-src-ig-bili-column-2018", "https://www.bilibili.com/opus/182997432520259714", "full",
+             "B站专栏页面标2018年11月6日，作者现正文在总结夺冠时写出“iG牛逼”，用于直接祝贺。",
+             "只采用现正文中的作者用词与页面日期；不采用文中图片、视频、截图或他人互动，不用刊日证明首发或词语写入时间。",
+             ["platform_usage","meaning"], "站内文字作者的庆贺，不是配图中文字或弹幕原记录。"),
+            ("extra-src-ig-v2ex-2018", "https://hk.v2ex.com/t/505775?p=2", "full",
+             "页面标2018年11月8日的推广帖，开头在模拟对话中将“IG 牛逼”与“埃及牛逼”并写，笑话建立在误听上。",
+             "所见内容是作者在推广帖子中演绎的误听，不当成真实当事人的逐字记录、领事机构的原帖或第一例。",
+             ["meaning"], "与国名的谐音已有明确、带页面日期的公开文字用例。"),
+            ("extra-src-ig-17173", "https://news.17173.com/content/12102018/060032884_all.shtml", "full",
+             "2018年12月10日盘点在“xxx牛逼”项下依次举RNG、LPL的2018年5月庆祝语和后来S8夺冠庆祝的“IG牛逼”，并写句式此前已有。",
+             "采用编辑盘点对句式、不同赛事和庆祝例的分列；“IG牛逼”不是独立评出的一项，报道不能确定一般句式起点或某条弹幕。",
+             ["meaning"], "游戏编辑盘点收录一般句式，援引的口号是盘点中的例子，不是官方奖项。"),
+        )
+        shared = (
+
+        )
+        self.assertEqual(set(self.refs), {r[0] for r in rows} | {r[0] for r in shared})
+        for sid, url, access, supports, limits, claims, note in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, access))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+        for sid, claims, note in shared:
+            with self.subTest(source_id=sid):
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+
+    def test_summary_and_index_do_not_promote_dates_or_transmission(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"], "2018年11月3日澎湃新闻同日报道iG在韩国仁川以3比0战胜Fnatic获S8冠军；《清新时报》一篇页标2018年11月的文章在11月3日傍晚宿舍欢呼的叙述中写出完整口号。标11月3日投稿的B站宿舍稿索引显示该词在简介中，11月6日标日的B站专栏作者则在现正文结尾用“iG牛逼”祝贺夺冠。11月8日标日的V2EX推广帖用“埃及牛逼”模拟听错；12月10日17173盘点还并列了更早的RNG、LPL同句式庆祝语。")
+        self.assertEqual(self.entry["meaning"], "给《英雄联盟》iG战队喝彩的直白说法，常联系2018年世界赛夺冠；“IGNB”“IG牛批”是避写，“埃及牛逼”把队名听成国名来开玩笑。")
+        self.assertEqual(self.entry["notes"], "2018年11月3日是夺冠日和校园报道所述庆祝日；完整口号的起点仍待考。B站索引所见词形属于稿件现简介。有关现场录音、观众弹幕和领事机构原帖的说法需要各自的原始记录。")
+        self.assertEqual(self.entry["aliases"], ["IGNB","iG牛逼","IG牛批","埃及牛逼"])
+        result = matrix()
+        queue = next(q for q in result["research_queue"] if q["entry_id"] == self.entry["id"])
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("extra-ig-nb", "partial", ["origin"], "unknown"))
+        cells = [c for c in result["cells"] if "extra-ig-nb" in c["date_supported_entry_ids"]]
+        self.assertEqual([(c["year"], c["category"]) for c in cells], [])
+
+    def test_rights_remain_attributed_and_link_only(self):
+        ledger = ROOT / "references" / "rights.json"
+        rights = {r["source_id"]: r for r in json.loads(ledger.read_text(encoding="utf-8"))["sources"]}
+        for sid in self.refs:
+            with self.subTest(source_id=sid):
+                self.assertFalse(rights[sid]["relicensed_by_project"])
+                self.assertFalse(rights[sid]["bundled_full_work"])
+
+
+class EternalGodEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(e for e in cls.entries if e["id"] == "mid-eternal-god")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_scope_and_provenance_of_each_source(self):
+        rows = (
+            ("mid-src-eternal-god-bili-s1mple-title-2020", "https://www.bilibili.com/video/av88121920/", "metadata",
+             "B站稿件标2020年2月11日投稿，现题用“永远滴神”称赞S1mple，并把2019年作为集锦所述年份。",
+             "只采用现题和页面所示投稿日。2019年指题名所述内容年份；投稿日不证明题名写入时刻。此稿不涉及乌兹原直播的时间。",
+             ["meaning"], "站内稿件现题的称赞对象是S1mple，和乌兹的LPL用法分别记载。"),
+            ("mid-src-eternal-god-bili-pgr-2020", "https://www.bilibili.com/read/cv4962696/", "full",
+             "B站专栏页面标2020年3月5日，文末为同日落款；作者在现正文结尾用“永远滴神”称赞游戏角色。",
+             "采用作者现文、页面标注及正文落款；词形来自作者自己的评语，不是Uzi原话、游戏对白或弹幕。",
+             ["meaning","platform_usage","date"], "提供把完整用语套到其他游戏角色的早期站内文字，区别于乌兹原故事。"),
+            ("mid-src-eternal-god-reddit-2020", "https://www.reddit.com/r/leagueoflegends/comments/fix5qc/", "full",
+             "2020年3月的玩家帖在RNG. UZI段把这一称呼翻译为the eternal god，并并列用于Uzi与Betty等的例子。",
+             "文中选手段用英语释义；只据作者的用法说明，不把其说法当作原始直播、站内弹幕或另一份中文出处。",
+             ["meaning","date"], "保留翻译传播的原帖；B站观看指南与举例不能合并为一条B站原弹幕。"),
+            ("mid-src-eternal-god-wanplus-2020", "https://wanplus.cn/article/285248.html", "full",
+             "2020年3月16日报道译述Reddit帖子，RNG.Uzi段使用“乌兹，永远滴神”，也展示句子可套到其他选手。",
+             "此页是同一Reddit内容的中文报道与译述，不作为独立发生的直播事件，不使用评论区内容。",
+             ["meaning","date"], "确切中文词形见这一译述的正文，不回填到英文原帖。"),
+            ("mid-src-eternal-god-dumou-2020", "https://m.thepaper.cn/newsDetail_forward_7698872", "full",
+             "2020年6月4日刊文开头用“乌兹，永远滴神”表述在当年春季LPL圈的调侃。",
+             "只采正文开头的词形与使用语境；不据文章判断最早时间、具体开播比赛或站内弹幕，也不使用其他人物材料。",
+             ["meaning","date"], "刊文正文早已写出完整句，并解释其调侃语境。"),
+            ("mid-src-hanyp-annual2021-net-cp", "https://www.cp.com.cn/Content/2021/12-08/1508424782.html", "full",
+             "商务印书馆2021年12月8日页面记12月6日发布年度十大网络用语，其中正式列YYDS，并释为“永远的神”的拼音缩写。",
+             "此项为全国网络用语榜的缩写词形记录，不表示长句单列、B站年度榜入选或首次创作发生于2021年。",
+             ["meaning","date"], "同题关联条目YYDS用来区分后来的缩写泛用阶段，不把榜单日期移作原话出处。"),
+        )
+        shared = (
+            ("mid-src-yyds-bili", ["meaning"], "2020年5月25日是页面所列投稿日；现标题用“乌兹！永远滴神”，不把重播的标签写成原直播信息。"),
+            ("mid-src-yyds-retrospective", ["meaning"], "2021年10月21日文章把完整句回顾性归于山泥若解说2019年RNG对CG；这只是后来报道的具体场次归因。"),
+        )
+        self.assertEqual(set(self.refs), {r[0] for r in rows} | {r[0] for r in shared})
+        for sid, url, access, supports, limits, claims, note in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, access))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+        for sid, claims, note in shared:
+            with self.subTest(source_id=sid):
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+
+    def test_summary_and_index_do_not_promote_dates_or_transmission(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"], "标2020年2月11日投稿的B站稿件现题用“永远滴神”称赞S1mple，题中的2019年指集锦所述年份。B站《战双帕弥什》专栏页面标2020年3月5日，文末同日落款，作者在现正文用完整词形称赞游戏角色。3月的Reddit玩家帖用英语解释乌兹称呼及套用句式，3月16日玩加电竞以中文转述同一帖子，正文写出完整句。5月25日标作投稿日期的B站重播稿所见标题也写出完整句；6月4日《毒眸》刊文则用它解释2020年春季电竞社区的用法。2021年10月21日回顾将乌兹一例归到山泥若解说2019年RNG对CG，12月6日“汉语盘点2021”发布的年度十大网络用语收录的是缩写YYDS。")
+        self.assertEqual(self.entry["meaning"], "用来夸人或作品特别出色，有时也夸张到带反讽。电竞社区的完整句常用来夸Uzi（乌兹）；同一句式也会换成其他选手、角色或作品。后来常写成“永远的神”或缩写YYDS。")
+        self.assertEqual(self.entry["notes"], "游戏集锦现题、站内专栏、双语传播、重播稿现题和年度缩写榜单分别记录不同材料；重播稿日期不等于原直播日期。2019年场次是后来的报道归因，现有材料不定位完整原直播或首次发言。")
+        self.assertEqual(self.entry["aliases"], ["乌兹永远滴神","永远的神","yyds"])
+        result = matrix()
+        queue = next(q for q in result["research_queue"] if q["entry_id"] == self.entry["id"])
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("mid-eternal-god", "partial", ["origin"], "unknown"))
+        cells = [c for c in result["cells"] if "mid-eternal-god" in c["date_supported_entry_ids"]]
+        self.assertEqual([(c["year"], c["category"]) for c in cells], [])
+
+    def test_rights_remain_attributed_and_link_only(self):
+        ledger = ROOT / "references" / "rights.json"
+        rights = {r["source_id"]: r for r in json.loads(ledger.read_text(encoding="utf-8"))["sources"]}
+        for sid in self.refs:
+            with self.subTest(source_id=sid):
+                self.assertFalse(rights[sid]["relicensed_by_project"])
+                self.assertFalse(rights[sid]["bundled_full_work"])

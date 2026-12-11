@@ -20,7 +20,7 @@
 | 2014 | 1 | 张全蛋（early-zhang-quandan） |
 | 2015 | 3 | Duang（early-duang）；Are you OK（early-are-you-ok）；普通DISCO（early-ordinary-disco）；反向Q（extra-reverse-q） |
 | 2016 | 4 | 感觉身体被掏空（mid-body-empty）；葛优躺（mid-geyou-recline）；先定一个小目标（mid-small-goal）；洪荒之力（mid-flood-power） |
-| 2017 | 4 | 不要停下来啊（mid-dont-stop）；皮皮虾，我们走（mid-prawn）；正方形打野（extra-square-jungle）；你有freestyle吗（mid-freestyle） |
+| 2017 | 3 | 不要停下来啊（mid-dont-stop）；皮皮虾，我们走（mid-prawn）；正方形打野（extra-square-jungle）；你有freestyle吗（mid-freestyle） |
 | 2018 | 2 | skr（mid-skr）；这只竹鼠中暑了（mid-heatstroke） |
 | 2019 | 3 | 律师函警告（mid-lawyer-letter）；猛男版新宝岛（mid-new-treasure-island）；影流之主（mid-shadow-lord） |
 | 2020 | 5 | 后浪（mid-next-wave）；歪嘴龙王（mid-dragon-king）；年轻人不讲武德（mid-martial-etiquette）；耗子尾汁（mid-haozhi） |
@@ -146,10 +146,10 @@
 | 105 | 囍 | `mid-xi` | 2016-2020 / community | 部分核实 | origin、platform_usage | 器物年代属于婚俗实物；年度评选、转述统计和配对用法是不同资料。可定位的站内原文或弹幕条目及网络用法的起点仍待补证。馆方把王安石故事列为传说，音乐目录另有同名歌曲。 |
 | 106 | 爷青结 | `mid-youth-end` | 2016-2020 / community | 部分核实 | origin | 报刊转述的近义句、论坛回帖里的完整句、稿件现题或现简介中的缩略语及B站专栏现文分别记载。B站2020年年度弹幕与《语言文字周报》单列的是“爷青回”，该入选及次数不用于“爷青结”。 |
 | 107 | 爷青回 | `mid-youth-return` | 2016-2020 / community | 部分核实 | origin | 站内年度榜、百度搜索热度和报刊评选是三种不同的记录；媒体转述的次数不作为去重用户数、按变体分计的数据或“爷青结”的统计。索引所示投稿日不等于标题写入时间。 |
-| 108 | 4396 | `extra-4396` | 2016-2020 / esports | 部分核实 | platform_usage | 未核官方逐帧录像和B站同期具体投稿；不采用错误将四分之一决赛称四强赛的网页说法。 |
-| 109 | 7777 | `extra-7777` | 2016-2020 / esports | 部分核实 | platform_usage | 改名动机有不同报道，不写唯一心理原因；B站特定同期弹幕仍待补证。 |
-| 110 | IG牛逼 | `extra-ig-nb` | 2016-2020 / esports | 部分核实 | meaning、origin、platform_usage | 埃及是语音玩笑变体；现有材料未核实领事馆响应原帖，未写进起源事实。 |
-| 111 | 永远滴神 | `mid-eternal-god` | 2016-2020 / esports | 部分核实 | platform_usage | 报道多指2019，部分百科称2018；缺原始录播裁决，date留空。缩写后续大流行还需与2021条目衔接。 |
+| 108 | 4396 | `extra-4396` | 2016-2020 / esports | 部分核实 | 无 | 4396是第4局对英雄伤害总计，不是每分钟伤害、整轮累计或职业生涯表现。比赛的数据与日期、早期报道和B站作者的回顾各指不同记录；现有材料给出数字出处，不定位最初的玩梗帖或站内弹幕。 |
+| 109 | 7777 | `extra-7777` | 2016-2020 / esports | 部分核实 | origin | 2017年对应选手ID，2018年的B站日期是稿件投稿日，2018年和2019年的媒体日期是刊日。B站专栏的里程是作者的玩笑。首次应援弹幕和改名动机仍待考。 |
+| 110 | IG牛逼 | `extra-ig-nb` | 2016-2020 / esports | 部分核实 | origin | 2018年11月3日是夺冠日和校园报道所述庆祝日；完整口号的起点仍待考。B站索引所见词形属于稿件现简介。有关现场录音、观众弹幕和领事机构原帖的说法需要各自的原始记录。 |
+| 111 | 永远滴神 | `mid-eternal-god` | 2016-2020 / esports | 部分核实 | origin | 游戏集锦现题、站内专栏、双语传播、重播稿现题和年度缩写榜单分别记录不同材料；重播稿日期不等于原直播日期。2019年场次是后来的报道归因，现有材料不定位完整原直播或首次发言。 |
 | 112 | 名场面 | `mid-famous-scene` | 2016-2020 / film | 部分核实 | origin | 2019年正文解释了经典、可辨认片段的用法；最早中文转用与特定名场面的原作出处需分别核对。 |
 | 113 | 葛优躺 | `mid-geyou-recline` | 2016-2020 / film | 部分核实 | platform_usage | 年份为表情流行阶段，不是电视剧拍摄年份。 |
 | 114 | 雨女无瓜 | `mid-rain-melon` | 2016-2020 / film | 部分核实 | 无 | 未核最早原剧集与首次剪辑。 |
