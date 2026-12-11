@@ -426,7 +426,8 @@ class MidEraEvidenceTests(unittest.TestCase):
         self.assertEqual(self.sources['mid-src-nianshi']['access_level'], 'metadata')
 
     def test_representative_publication_and_event_dates_are_not_coining_dates(self):
-        self.assertEqual(self.by_id['mid-mianjin-family']['origin']['date'], '2018-03-23')
+        self.assertIsNone(self.by_id['mid-mianjin-family']['origin']['date'])
+        self.assertIn('2018年3月23日投稿', self.by_id['mid-mianjin-family']['origin']['summary'])
         self.assertIn('不是原选秀', self.by_id['mid-mianjin-family']['origin']['summary'])
         self.assertEqual(self.by_id['mid-lawyer-letter']['origin']['date'], '2019-04-12')
         self.assertIn('不是短语', self.by_id['mid-lawyer-letter']['notes'])
