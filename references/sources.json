@@ -957,28 +957,6 @@
     "limitations": "正文不可访问，只核检索摘要。"
   },
   {
-    "id": "mid-src-sekiro",
-    "title": "犹豫就会败北下一句是什么",
-    "url": "https://www.mnw.cn/keji/internet/2149377.html",
-    "publisher": "闽南网",
-    "source_type": "secondary",
-    "access_level": "snippet",
-    "checked_at": "2026-10-23",
-    "supports": "只狼苇名一心台词与果断就会白给的网络搭配。",
-    "limitations": "正文 502；以其他游戏社区文本交叉区分原句和续句。"
-  },
-  {
-    "id": "mid-src-sekiro-community",
-    "title": "盘点只狼：影逝二度游戏中那些有趣的梗",
-    "url": "https://club.gamersky.com/activity/623060",
-    "publisher": "游民百相社区",
-    "source_type": "community",
-    "access_level": "snippet",
-    "checked_at": "2026-10-23",
-    "supports": "将犹豫就会败北认作原台词，将果断白给列作衍生句式。",
-    "limitations": "只核摘要；未取得游戏原始字幕文件。"
-  },
-  {
     "id": "mid-src-lawyer",
     "title": "蔡徐坤工作室向B站发律师函，称存在涉嫌故意诽谤等内容",
     "url": "https://news.sina.com.cn/c/2019-04-12/doc-ihvhiewr5319022.shtml",
@@ -9722,5 +9700,258 @@
     "supports": "页面标编辑于2022年12月22日；作者回顾2020年鬼畜作品，现正文第12项在大司马条目的关键词中写“歪比巴卜”，内嵌稿件另有自己的标题。",
     "limitations": "这里的第12项为作者的作品排行，标题、关键词、稿件日期和样本统计日期分开；不当作B站官方词语榜、剪辑里实际台词或弹幕发送时间。",
     "checked_at": "2026-12-04"
+  },
+  {
+    "id": "mid-src-hesitation-fromsoftware-release",
+    "title": "SEKIRO: SHADOWS DIE TWICE — 10M Units Sold Worldwide",
+    "url": "https://www.fromsoftware.jp/ww/pressrelease/20230926_sekiro_salesdata.html",
+    "publisher": "FromSoftware",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "FromSoftware 2023年9月26日公告的产品栏登记《SEKIRO: SHADOWS DIE TWICE》最初于2019年3月22日发售。",
+    "limitations": "只取发行记录，不用发售日回推中文原字幕、日文原音、玩家续句或其他平台的首次记录。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-hesitation-gamersky-pair-2019",
+    "title": "犹豫就会败北 果断就会白给：《只狼》搞笑图合集第二期",
+    "url": "https://www.gamersky.com/wenku/201904/1176305.shtml",
+    "publisher": "游民星空",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "2019年4月23日标日的同站玩家创作合集用“犹豫就会败北 果断就会白给”作题名，正文介绍玩家新创作。",
+    "limitations": "证明文章题名已并列两半，未采图集、图片出处或素材音频；题名不能单独确定游戏里的完整台词或续句作者。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-hesitation-bili-interactive-2019",
+    "title": "这些互动视频你都通关了吗？",
+    "url": "https://www.bilibili.com/opus/277051753106172828",
+    "publisher": "哔哩哔哩创作中心",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "页面标2019年7月17日，创作中心作者在介绍‘亮剑守护者’的试玩点评中写“犹豫就会败北，果断就会白给”。",
+    "limitations": "这是对其他互动作品的站内编辑正文，非《只狼》的原台词、该互动视频画面、字幕或弹幕记录。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-hesitation-17173-annual-2019",
+    "title": "游戏这一年：2019年游戏界十大流行语，PDD带火一个梗，祖安人火出游戏圈",
+    "url": "https://news.17173.com/content/12062019/102647204_5.shtml",
+    "publisher": "17173 正惊游戏",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2019年12月6日17173盘点把第一句归给角色苇名一心，把第二句解释为玩家续接，用两种尝试都会失败来调侃高难度情境。",
+    "limitations": "所记前半台词归属和续接关系是当年游戏文章的叙述；不是游戏原始字幕或最早一份玩家创作的确认。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-hesitation-activision-quote",
+    "title": "Sekiro™: Shadows Die Twice – The Game of the Year Free Update is Here!",
+    "url": "https://blog.activision.com/sekiro/2020-10/The-Game-of-the-Year-Free-Update-is-Here",
+    "publisher": "Activision",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "Activision 2020年10月28日免费更新公告把英文“Hesitation is defeat.”署为“Isshin, The Sword Saint”。",
+    "limitations": "同作第一方公告支持英文引句的角色归属和公告刊日；不据此确认发行日、简中或日文原字幕，以及玩家补句。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-hesitation-bili-paired-2023",
+    "title": "犹豫，就会败北",
+    "url": "https://www.bilibili.com/opus/783963881168961536",
+    "publisher": "萌娘百科／哔哩哔哩",
+    "source_type": "community",
+    "access_level": "full",
+    "supports": "B站专栏页面标编辑于2023年4月14日；现正文把中文“犹豫，就会败北”列为上联，把玩家反讽的“果断，就会白给”列为下联。",
+    "limitations": "仅登记作者现文中的中文对句和页面编辑标记；该时间不是词句写入或游戏发行日，也不以作者转述校定原游戏字幕或玩家续句首用。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-pain-mask-17173-item2016",
+    "title": "7.22装备整改大解析 反甲落伍面具时代降临",
+    "url": "https://news.17173.com/z/pvp/content/07272016/115845273.shtml",
+    "publisher": "17173 王者荣耀专区",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2016年7月27日17173署名文章介绍7月22日体验服装备调整，正文第二项用“痛苦面具”作装备名称并讨论消耗效果。",
+    "limitations": "只采署名原文，不以现页自动摘要代替正文；体验服及报道日期均不是装备最初上线、外号或表情梗起始日期。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-pain-mask-gamersky-2018",
+    "title": "王者荣耀五五开黑节嘉宾揭秘 他们陪你来狂欢",
+    "url": "https://shouyou.gamersky.com/news/201805/1042991.shtml",
+    "publisher": "游民星空手游频道",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "标2018年5月2日且注明来源‘官网’的活动嘉宾介绍，在拖米段直接把“痛苦面具”写作他的外号。",
+    "limitations": "只确认该转载介绍的署源、刊载日期与外号，不据此定位最初命名、原公告日期、个人外貌或活动实际到场。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "mid-src-pain-mask-s10-sohu-2020",
+    "title": "S10玩梗指南：痛苦面具，小杨生煎，不知道这些梗你就OUT了！",
+    "url": "https://www.sohu.com/a/426472250_120698805",
+    "publisher": "搜狐号／追狐狸的人呐",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2020年10月22日的S10文章用“痛苦面具”描述《英雄联盟》赛场上选手失利时的表情，并以该游戏装备“兰德里的折磨”作类比。",
+    "limitations": "当年报道可证明赛事中如何使用，不按该文的单一首发归因排除较早用法，不把《英雄联盟》的装备正式名写成‘痛苦面具’。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-pain-mask-douyu-interview-2021",
+    "title": "拖米：我不是“交际花”，是“情商高”",
+    "url": "https://www.sohu.com/a/462566309_515611",
+    "publisher": "斗鱼直播平台／搜狐号",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "2021年4月23日标日的斗鱼平台文章交代采访及口述整理；拖米在第一人称段落中称观众曾以“痛苦面具”调侃他。",
+    "limitations": "只采被访者对外号用法的自述，文章日期不指代命名日期；不随文整理个人资料或其他外号。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-pain-mask-bili-replay-notes-2023",
+    "title": "〖是王小白呀半车播〗2023/03/30 B站直播录像（PC带弹幕）",
+    "url": "https://www.bilibili.com/opus/779216984491425801",
+    "publisher": "哔哩哔哩",
+    "source_type": "community",
+    "access_level": "full",
+    "supports": "B站专栏页标2023年3月31日；标题指向3月30日的一场直播，作者现文在76:29的品尝和77:17的即兴表情附近用“痛苦面具”标记表情反应。",
+    "limitations": "分钟标记是作者为录像标的播放位置，不是弹幕发送、评论发表或词句写入时间；只采文字，不据此断定所链接的音画或游戏装备。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-prawn-qilu-youth-2017",
+    "title": "“皮皮虾我们走”表情包刷屏 可日常画风却是这样",
+    "url": "https://news.youth.cn/jsxw/201702/t20170207_9089821.htm",
+    "publisher": "齐鲁晚报／中国青年网",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "中国青年网2017年2月7日标发稿的齐鲁晚报文章描述“皮皮虾我们走”表情包刷屏，并以‘有一种说法’交代游戏玩家使用“源龙星，我们走”。",
+    "limitations": "是当时传播报道和转述；不把转述当原直播、原帖、通行句式的唯一来源或具体首创。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-prawn-bili-cover-2017",
+    "title": "〖油管惊艳翻唱/原唱〗Stay High - Tove Lo - Against The Current Cover",
+    "url": "https://www.bilibili.com/video/av9157308/",
+    "publisher": "哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "B站翻唱推荐稿件页标2017年3月14日投稿；上传者现简介借“皮皮虾，我们走”招呼读者，并另请读者留言提建议。",
+    "limitations": "只采公开稿件的现简介和独立投稿日期。文字是上传者的推荐用语，不是歌曲歌词、音轨、简介写入日、弹幕或早期表情图。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-hanyp-annual2017-ceremony-cp",
+    "title": "快讯︱秉承“初心”，关切人类共同命运",
+    "url": "https://www.cp.com.cn/Content/2017/12-21/1522311263.html",
+    "publisher": "商务印书馆",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "商务印书馆12月21日刊发的“汉语盘点2017”仪式回顾称年度十大网络用语于12月19日发布，并列“皮皮虾，我们走”及未带问号的“还有这种操作”。",
+    "limitations": "12月21日是仪式及回顾的日期；该稿记12月19日发布，同一主办方12月19日专稿记12月18日。两篇各自登记，名单与发布日期均不作词语起源证据。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-such-operation-taptap-2017",
+    "title": "实际上，遇到了一个很瓜皮的bug（可能是bug吧？）",
+    "url": "https://www.taptap.cn/moment/15223411127093550?group_id=4911",
+    "publisher": "TapTap／神迹时代论坛",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "TapTap页面标2017年5月15日；《神迹时代》玩家在主帖报告对局疑似卡住、好像没扣分，并用“还有这种操作？”表达惊讶。",
+    "limitations": "仅取玩家主帖的反问、页面日期和作者所述情境；原帖没有确认故障机制，此例不是回击他人的用语或首创证据。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-such-operation-youth-2017",
+    "title": "盘点：2017上半年最火的网络流行语",
+    "url": "https://qnzs.youth.cn/tsxq/201706/t20170629_10189016.htm",
+    "publisher": "中国青年网",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2017年6月29日中国青年网把“还有这种操作？！”列入上半年用语，解释游戏中既可赞扬也可吐槽出乎意料的操作，亦适合表达一般的惊讶或疑惑。",
+    "limitations": "这里只采用当时释义和文字形式，报道概述不是最早游戏对话、具体直播或声量统计。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-such-operation-v2ex-2017",
+    "title": "知乎还有这种操作？有点意思！",
+    "url": "https://www.v2ex.com/t/378534",
+    "publisher": "V2EX",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "V2EX公开主题的作者日期为2017年7月28日，标题里用完整反问评论在一个网站上的使用体验。",
+    "limitations": "用真实非游戏题名和发帖日期，不把讨论里的推测当成产品机制事实，也不采账号信息。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-such-operation-bili-comics-2018",
+    "title": "永远的少年漫画-那些年我喜欢的那些王",
+    "url": "https://www.bilibili.com/opus/75289234806485428",
+    "publisher": "哔哩哔哩个人专栏",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "B站页面标2018年1月19日，个人专栏作者在回顾《游戏王》漫画的情节时用“还有这种操作？”引导读者表示意外。",
+    "limitations": "只证当前站内作者自己写的反问；不是漫画原作台词、不用插图、也不据页面日期确认该表达首次写入或某条弹幕发送。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-such-operation-bili-game-tv-2019",
+    "title": "〖90后电视节目回忆〗之《游戏东西》——遗憾夭折的早期国内游戏文化类电视节目",
+    "url": "https://www.bilibili.com/opus/249264697681468079",
+    "publisher": "哔哩哔哩",
+    "source_type": "community",
+    "access_level": "full",
+    "supports": "页面标2019年5月3日；B站个人专栏作者回忆自己观看《游戏东西》附属赛事栏目时的感觉，在现正文用“还有这种操作”写自己的惊讶。",
+    "limitations": "采用作者自己的第一人称回忆与页面日期；这不是节目原话、其他观众当时所说的话或该词的首次使用记录。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-hesitation-gamersky-intro-2019",
+    "title": "《只狼》剑圣苇名一心招式解析及应对技巧 剑圣苇名一心怎么打",
+    "url": "https://www.gamersky.com/handbook/201904/1170131.shtml",
+    "publisher": "游民星空",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "游民星空页面标2019年4月4日；开篇导语用“犹豫就会败北”介绍《只狼》剑圣关卡，另说明下文是B站作者分享的攻略。",
+    "limitations": "只采用网页导语的书面用词与页面日期；导语不归给分享攻略的UP主，也不据此核定游戏字幕、未读原稿或后半句首用。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-hesitation-bili-anime-2019",
+    "title": "灭鬼之刃：犹豫就会败北？在这里犹豫就会白给！",
+    "url": "https://www.bilibili.com/opus/263368489809420569",
+    "publisher": "哔哩哔哩",
+    "source_type": "community",
+    "access_level": "full",
+    "supports": "B站专栏页面标2019年6月10日；作者现正文将《只狼》的“犹豫就会败北”转用于文章所称《灭鬼之刃》的情节，并改写成“犹豫就会白给”。",
+    "limitations": "按作者的作品称谓和当前标题、正文登记跨作品用法；改写不是动画台词、游戏字幕，也不是“果断就会白给”的首次使用记录。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-pain-mask-whu-cp-2024",
+    "title": "互动仪式链理论视角下短视频弹幕互动研究——以Bilibili情侣类视频为例",
+    "url": "https://xwcbpl.whu.edu.cn/d/file/p/2024/01-15/b1c32d23997153feca3684bc012775ae.pdf#page=9",
+    "publisher": "《新闻与传播评论》／武汉大学",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "2024年1月《新闻与传播评论》原论文的PDF第9页（印刷第64页），将“痛苦面具”列作B站情侣视频受众话语中的网络段子／梗。",
+    "limitations": "登记研究者对特定圈层用语的归类；该例并未对应可定位的逐条弹幕、个词词频、发送时刻或平台首用。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-such-operation-bili-model-aircraft-2017",
+    "title": "〖航模〗GAUI X3直升机 花式表演，还有这种操作！！！",
+    "url": "https://www.bilibili.com/video/av14144941/",
+    "publisher": "哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "B站航模稿件页面标2017年9月3日投稿；上传者在现题借“还有这种操作”的感叹式表达对花式表演的惊叹。",
+    "limitations": "只采稿件现题和页面标明的投稿日期，不据此确定标题写入、原视频发布、音画或弹幕发送日期。",
+    "checked_at": "2026-12-11"
   }
 ]

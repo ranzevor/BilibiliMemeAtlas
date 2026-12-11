@@ -2565,12 +2565,12 @@
     ],
     "category": "game",
     "era": "2016-2020",
-    "meaning": "前半句鼓励行动果断，网友续句则自嘲即使果断也会失败。",
+    "meaning": "“犹豫就会败北”强调迟疑会错失机会；玩家另加“果断就会白给”，把果断也可能失败说成一组反差笑话。",
     "origin": {
-      "summary": "《只狼：影逝二度》苇名一心说出前半句；果断白给是玩家衍生。",
+      "summary": "FromSoftware的公告把《只狼：影逝二度》发售日登记为2019年3月22日。游民星空4月4日刊载页的导语已使用中文前半句，4月23日的玩家创作合集题名并用两句。6月10日标日的B站专栏现文把《只狼》的说法改写到文章所称《灭鬼之刃》的情节；7月17日哔哩哔哩创作中心又在另一部互动作品的试玩点评用这副对句。12月6日17173盘点把前半句归给苇名一心，把后半句归为玩家续接。Activision 2020年10月28日免费更新公告将英文“Hesitation is defeat.”署为剑圣一心。页面标编辑于2023年4月14日的B站专栏现文分别将两句写作上联与反讽下联。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -2588,22 +2588,73 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "mid-src-sekiro",
+        "source_id": "mid-src-hesitation-fromsoftware-release",
+        "claims": [
+          "date"
+        ],
+        "note": "产品栏给发售的日级时间，不用该时间填词条起源。"
+      },
+      {
+        "source_id": "mid-src-hesitation-gamersky-intro-2019",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "4月4日中文单句用例见于刊载页导语，攻略署名和文字归属分开。"
+      },
+      {
+        "source_id": "mid-src-hesitation-gamersky-pair-2019",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "4月23日的书面题名并用两句，区别于2019年4月4日刊载页导语只写前半句。"
+      },
+      {
+        "source_id": "mid-src-hesitation-bili-anime-2019",
+        "claims": [
+          "meaning",
+          "platform_usage",
+          "date"
+        ],
+        "note": "当作现文的跨作品改写，保留“犹豫就会白给”与常见下联的区别。"
+      },
+      {
+        "source_id": "mid-src-hesitation-bili-interactive-2019",
+        "claims": [
+          "meaning",
+          "platform_usage",
+          "date"
+        ],
+        "note": "创作中心的具体直读文本证明这副对句已被用于另一个作品的试玩点评。"
+      },
+      {
+        "source_id": "mid-src-hesitation-17173-annual-2019",
+        "claims": [
+          "origin",
+          "meaning",
+          "date"
+        ],
+        "note": "同期说明清楚区分角色用语与玩家补句，并给出成对使用时的反差意思。"
+      },
+      {
+        "source_id": "mid-src-hesitation-activision-quote",
         "claims": [
           "origin",
           "meaning"
         ],
-        "note": "摘要区分角色原句与常见下句。"
+        "note": "官方英文公告支持前半句的角色归属；公告日期不用于确认游戏发售、中文用法或续句时间。"
       },
       {
-        "source_id": "mid-src-sekiro-community",
+        "source_id": "mid-src-hesitation-bili-paired-2023",
         "claims": [
-          "origin"
+          "meaning",
+          "platform_usage"
         ],
-        "note": "社区盘点明确把后半句称作衍生。"
+        "note": "中文专栏现文把角色句与玩家反讽下联分开；编辑标记不是词句写入日期。"
       }
     ],
-    "notes": "日期指游戏推出阶段；尚未读原始游戏字幕，原句来源为两份交叉摘要。 原登记2019年仅为游戏推出阶段线索，当前引文没有明确日期命题，日期字段暂留未知。"
+    "notes": "游戏发售、英文引句公告、中文用例和题名并列各有材料；其中中文后半是玩家的反讽续句。游戏中文、日文的版本原字幕与网络首用日期仍缺直接证据。"
   },
   {
     "id": "mid-workers",
@@ -3408,12 +3459,12 @@
     ],
     "category": "game",
     "era": "2016-2020",
-    "meaning": "形容强烈吃瘪、难受或无奈表情，借游戏装备名构成视觉化表达。",
+    "meaning": "本是《王者荣耀》的一件法术装备，也被借作给人起的外号。用“戴上痛苦面具”调侃时，说的是吃瘪、无奈或受不了而露出的夸张表情。",
     "origin": {
-      "summary": "2020直播榜单记载其由游戏装备意象扩展到表情语境。",
-      "date": "2020",
-      "precision": "year",
-      "bilibili_role": "imported"
+      "summary": "2016年7月27日17173的《王者荣耀》装备分析已列“痛苦面具”。2018年游民星空刊载的开黑节介绍把它写作嘉宾拖米的外号，2021年斗鱼访问另有拖米自述。2020年10月22日的S10指南用它形容选手失利的表情，并类比《英雄联盟》的装备“兰德里的折磨”。斗鱼刊载页面标2021年1月7日，正文把它列为2020年十大弹幕第5项。标2023年3月31日的B站作者专栏在录像文字导览中用它形容品尝时的表情；2024年《新闻与传播评论》的研究另将其列为情侣视频受众使用的网络梗。",
+      "date": null,
+      "precision": "unknown",
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -3431,16 +3482,59 @@
     "evidence_status": "partial",
     "evidence": [
       {
+        "source_id": "mid-src-pain-mask-17173-item2016",
+        "claims": [
+          "meaning"
+        ],
+        "note": "2016年的装备专名证据；和较晚的玩家用语分开。"
+      },
+      {
+        "source_id": "mid-src-pain-mask-gamersky-2018",
+        "claims": [
+          "meaning"
+        ],
+        "note": "早于2020年年度榜的专人昵称用法，不等于所有表情用法由此发端。"
+      },
+      {
+        "source_id": "mid-src-pain-mask-s10-sohu-2020",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "存比赛语境和比喻对象；保留《王者荣耀》装备与《英雄联盟》类比的区分。"
+      },
+      {
         "source_id": "mid-src-douyu20",
         "claims": [
           "meaning",
-          "origin",
           "date"
         ],
-        "note": "痛苦面具段落。"
+        "note": "斗鱼2021年1月7日刊载的2020年十大弹幕名单第5项用《王者荣耀》装备比喻表情；文首当年全站总数不属于单个用语。"
+      },
+      {
+        "source_id": "mid-src-pain-mask-douyu-interview-2021",
+        "claims": [
+          "meaning"
+        ],
+        "note": "与2018年嘉宾介绍中所记别称交叉，未给专人昵称的首次公开时间。"
+      },
+      {
+        "source_id": "mid-src-pain-mask-bili-replay-notes-2023",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "站内作者录像导览里的表情义，以独立页面日期和录像播放位置分别登记。"
+      },
+      {
+        "source_id": "mid-src-pain-mask-whu-cp-2024",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "补充研究所记的非游戏受众语境，不把研究分类当成原始弹幕样本。"
       }
     ],
-    "notes": "尚缺 B站单独传播锚点；不认定所有表情来自同一人。"
+    "notes": "《王者荣耀》装备名、嘉宾拖米的外号和形容表情的说法分开。《英雄联盟》类比的是另一件装备；B站导览所记分钟是录像播放位置，不是弹幕或评论的发送时间。研究论文的圈层用语归类不对应单条弹幕或词频。"
   },
   {
     "id": "mid-meat-egg",
@@ -5220,12 +5314,12 @@
     ],
     "category": "game",
     "era": "2016-2020",
-    "meaning": "用荒诞坐骑和出发句式表现一起走、转场或无厘头行动。",
+    "meaning": "把皮皮虾当作荒诞的坐骑，像招呼伙伴一样说“我们走”。常借这句轻松转场；换成“回来”或“倒走”时，则用相同的呼唤口吻接着玩笑。",
     "origin": {
-      "summary": "2017网络热词材料记录由游戏玩家出发句式改造，后形成表情变体。",
-      "date": "2017",
-      "precision": "year",
-      "bilibili_role": "imported"
+      "summary": "中国青年网2017年2月7日刊载的齐鲁晚报文章记录表情包传播，并把“源龙星，我们走”列作有关游戏句式的一种说法。标3月14日投稿的B站翻唱推荐稿件现简介用该句招呼读者。商务印书馆12月19日专稿与12月21日仪式回顾均把本词列入2017年度十大网络用语，两稿分别记载12月18日和12月19日发布。",
+      "date": null,
+      "precision": "unknown",
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -5243,16 +5337,37 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "mid-src-2017-publisher",
+        "source_id": "mid-src-prawn-qilu-youth-2017",
         "claims": [
           "meaning",
-          "origin",
           "date"
         ],
-        "note": "发布方正文说明相关表达的变体演变；最早游戏原帖仍未核。"
+        "note": "可证明2月初同期报道已经使用目标无逗号形，游戏玩家段保留原文归属语气。"
+      },
+      {
+        "source_id": "mid-src-2017-publisher",
+        "claims": [
+          "date"
+        ],
+        "note": "商务印书馆12月19日专稿以完整词形收录为年度十大网络用语，正文把中心发布记在12月18日。这里仅据此登记年度入选。"
+      },
+      {
+        "source_id": "mid-src-prawn-bili-cover-2017",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "只登记音乐推荐场景里的作者现简介与稿件日期，不推定早期原弹幕。"
+      },
+      {
+        "source_id": "mid-src-hanyp-annual2017-ceremony-cp",
+        "claims": [
+          "date"
+        ],
+        "note": "主办方12月21日仪式回顾的年度名单再次收录本词，正文另记12月19日发布，非首用。"
       }
     ],
-    "notes": "首个表情、玩家与B站首发仍缺。"
+    "notes": "报道与榜单都显示2017年已在传播；游戏句式的来历是报道转述。B站翻唱推荐只登记作者现简介与页面所标投稿日，最早表情、原始游戏帖和早期站内正文仍缺直接材料。"
   },
   {
     "id": "mid-call",
@@ -5377,15 +5492,18 @@
   {
     "id": "mid-such-operation",
     "term": "还有这种操作？",
-    "aliases": [],
+    "aliases": [
+      "还有这种操作",
+      "还有这种操作！"
+    ],
     "category": "game",
     "era": "2016-2020",
-    "meaning": "对出乎意料的技巧、解法或做法表示惊讶；可赞叹高明，也可调侃离谱操作。",
+    "meaning": "看到出乎意料的操作或处理方式时的反问。既能赞叹别人想到了妙招，也能吐槽怪招，后来也用来评论游戏之外的意外做法。",
     "origin": {
-      "summary": "2017官方网络用语名单有记录，网络使用不限于游戏。",
+      "summary": "2017年5月15日TapTap《神迹时代》论坛主帖已用完整反问写玩家的意外反应。6月29日中国青年网解释游戏中用它赞叹或吐槽；7月28日V2EX主题拿它评论网站使用体验；标9月3日投稿的B站航模稿现题用感叹式赞叹花式表演。商务印书馆12月19日专稿将带问号的全句列入年度十大网络用语，记中心于12月18日发布；12月21日仪式回顾也列该词，但记作12月19日发布。2018年B站个人专栏现文用完整反问评论漫画情节，标2019年5月3日的另一专栏作者在第一人称回忆中用它写自己观看游戏赛事节目时的惊讶。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -5402,22 +5520,69 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "mid-src-2017-official",
+        "source_id": "mid-src-such-operation-taptap-2017",
         "claims": [
+          "meaning",
           "date"
         ],
-        "note": "2017名单列名。"
+        "note": "确有同一形式的早期游戏原帖；首创、传播路线要另有资料。"
+      },
+      {
+        "source_id": "mid-src-such-operation-youth-2017",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "年中已有文字解释，和12月正式榜单是不同来源与不同时间。"
+      },
+      {
+        "source_id": "mid-src-such-operation-v2ex-2017",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "站外用户直接用于网站使用体验，是当年的扩展用例。"
+      },
+      {
+        "source_id": "mid-src-such-operation-bili-model-aircraft-2017",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "早期站内非游戏的现题转用，证据层级为稿件公开元数据。"
       },
       {
         "source_id": "mid-src-2017-publisher",
         "claims": [
-          "meaning",
-          "origin"
+          "date"
         ],
-        "note": "发布方说明从游戏操作到其他意外做法的语义扩展。"
+        "note": "商务印书馆12月19日专稿第7条以带问号全句收录为年度十大网络用语，正文把中心发布记在12月18日。这里仅据此登记年度入选。"
+      },
+      {
+        "source_id": "mid-src-such-operation-bili-comics-2018",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "漫画评论的作者现文直接使用完整反问；与B站索引仅有标题的材料分开。"
+      },
+      {
+        "source_id": "mid-src-hanyp-annual2017-ceremony-cp",
+        "claims": [
+          "date"
+        ],
+        "note": "主办方12月21日仪式回顾同榜列不带问号的写法，正文另记12月19日发布。"
+      },
+      {
+        "source_id": "mid-src-such-operation-bili-game-tv-2019",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "B站作者现文用这句话写自己的观赛惊讶，而不是节目中说出的台词。"
       }
     ],
-    "notes": "2017年发布方正文解释了游戏中的赞叹与吐槽及其跨圈用法；最早原帖和B站早期使用样本仍待补。"
+    "notes": "TapTap玩家主帖和B站作者回忆都是可见文字用例；回忆中的节目场面早于文章，不由文中的说法确认节目原话或该词初出。"
   },
   {
     "id": "mid-freestyle",

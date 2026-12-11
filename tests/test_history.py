@@ -8327,3 +8327,298 @@ class EncryptedDaveEvidenceTests(unittest.TestCase):
             with self.subTest(source_id=sid):
                 self.assertFalse(rights[sid]["relicensed_by_project"])
                 self.assertFalse(rights[sid]["bundled_full_work"])
+
+
+class HesitationEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(e for e in cls.entries if e["id"] == "mid-hesitation")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_scope_and_provenance_of_each_source(self):
+        rows = (
+            ("mid-src-hesitation-fromsoftware-release", "https://www.fromsoftware.jp/ww/pressrelease/20230926_sekiro_salesdata.html", "full",
+             "FromSoftware 2023年9月26日公告的产品栏登记《SEKIRO: SHADOWS DIE TWICE》最初于2019年3月22日发售。",
+             "只取发行记录，不用发售日回推中文原字幕、日文原音、玩家续句或其他平台的首次记录。",
+             ["date"], "产品栏给发售的日级时间，不用该时间填词条起源。"),
+            ("mid-src-hesitation-gamersky-intro-2019", "https://www.gamersky.com/handbook/201904/1170131.shtml", "full",
+             "游民星空页面标2019年4月4日；开篇导语用“犹豫就会败北”介绍《只狼》剑圣关卡，另说明下文是B站作者分享的攻略。",
+             "只采用网页导语的书面用词与页面日期；导语不归给分享攻略的UP主，也不据此核定游戏字幕、未读原稿或后半句首用。",
+             ["meaning", "date"], "4月4日中文单句用例见于刊载页导语，攻略署名和文字归属分开。"),
+            ("mid-src-hesitation-gamersky-pair-2019", "https://www.gamersky.com/wenku/201904/1176305.shtml", "full",
+             "2019年4月23日标日的同站玩家创作合集用“犹豫就会败北 果断就会白给”作题名，正文介绍玩家新创作。",
+             "证明文章题名已并列两半，未采图集、图片出处或素材音频；题名不能单独确定游戏里的完整台词或续句作者。",
+             ["meaning", "date"], "4月23日的书面题名并用两句，区别于2019年4月4日刊载页导语只写前半句。"),
+            ("mid-src-hesitation-bili-anime-2019", "https://www.bilibili.com/opus/263368489809420569", "full",
+             "B站专栏页面标2019年6月10日；作者现正文将《只狼》的“犹豫就会败北”转用于文章所称《灭鬼之刃》的情节，并改写成“犹豫就会白给”。",
+             "按作者的作品称谓和当前标题、正文登记跨作品用法；改写不是动画台词、游戏字幕，也不是“果断就会白给”的首次使用记录。",
+             ["meaning", "platform_usage", "date"], "当作现文的跨作品改写，保留“犹豫就会白给”与常见下联的区别。"),
+            ("mid-src-hesitation-bili-interactive-2019", "https://www.bilibili.com/opus/277051753106172828", "full",
+             "页面标2019年7月17日，创作中心作者在介绍‘亮剑守护者’的试玩点评中写“犹豫就会败北，果断就会白给”。",
+             "这是对其他互动作品的站内编辑正文，非《只狼》的原台词、该互动视频画面、字幕或弹幕记录。",
+             ["meaning", "platform_usage", "date"], "创作中心的具体直读文本证明这副对句已被用于另一个作品的试玩点评。"),
+            ("mid-src-hesitation-17173-annual-2019", "https://news.17173.com/content/12062019/102647204_5.shtml", "full",
+             "2019年12月6日17173盘点把第一句归给角色苇名一心，把第二句解释为玩家续接，用两种尝试都会失败来调侃高难度情境。",
+             "所记前半台词归属和续接关系是当年游戏文章的叙述；不是游戏原始字幕或最早一份玩家创作的确认。",
+             ["origin", "meaning", "date"], "同期说明清楚区分角色用语与玩家补句，并给出成对使用时的反差意思。"),
+            ("mid-src-hesitation-activision-quote", "https://blog.activision.com/sekiro/2020-10/The-Game-of-the-Year-Free-Update-is-Here", "full",
+             "Activision 2020年10月28日免费更新公告把英文“Hesitation is defeat.”署为“Isshin, The Sword Saint”。",
+             "同作第一方公告支持英文引句的角色归属和公告刊日；不据此确认发行日、简中或日文原字幕，以及玩家补句。",
+             ["origin", "meaning"], "官方英文公告支持前半句的角色归属；公告日期不用于确认游戏发售、中文用法或续句时间。"),
+            ("mid-src-hesitation-bili-paired-2023", "https://www.bilibili.com/opus/783963881168961536", "full",
+             "B站专栏页面标编辑于2023年4月14日；现正文把中文“犹豫，就会败北”列为上联，把玩家反讽的“果断，就会白给”列为下联。",
+             "仅登记作者现文中的中文对句和页面编辑标记；该时间不是词句写入或游戏发行日，也不以作者转述校定原游戏字幕或玩家续句首用。",
+             ["meaning", "platform_usage"], "中文专栏现文把角色句与玩家反讽下联分开；编辑标记不是词句写入日期。"),
+        )
+        shared = (
+        )
+        self.assertEqual(set(self.refs), {r[0] for r in rows} | {r[0] for r in shared})
+        for sid, url, access, supports, limits, claims, note in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, access))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+        for sid, claims, note in shared:
+            with self.subTest(source_id=sid):
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+
+    def test_summary_and_index_do_not_promote_dates_or_transmission(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"], "FromSoftware的公告把《只狼：影逝二度》发售日登记为2019年3月22日。游民星空4月4日刊载页的导语已使用中文前半句，4月23日的玩家创作合集题名并用两句。6月10日标日的B站专栏现文把《只狼》的说法改写到文章所称《灭鬼之刃》的情节；7月17日哔哩哔哩创作中心又在另一部互动作品的试玩点评用这副对句。12月6日17173盘点把前半句归给苇名一心，把后半句归为玩家续接。Activision 2020年10月28日免费更新公告将英文“Hesitation is defeat.”署为剑圣一心。页面标编辑于2023年4月14日的B站专栏现文分别将两句写作上联与反讽下联。")
+        self.assertEqual(self.entry["meaning"], "“犹豫就会败北”强调迟疑会错失机会；玩家另加“果断就会白给”，把果断也可能失败说成一组反差笑话。")
+        self.assertEqual(self.entry["notes"], "游戏发售、英文引句公告、中文用例和题名并列各有材料；其中中文后半是玩家的反讽续句。游戏中文、日文的版本原字幕与网络首用日期仍缺直接证据。")
+        self.assertEqual(self.entry["aliases"], ["果断就会白给","犹豫就会败北，果断就会白给"])
+        result = matrix()
+        queue = next(q for q in result["research_queue"] if q["entry_id"] == self.entry["id"])
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("mid-hesitation", "partial", [], "unknown"))
+        cells = [c for c in result["cells"] if "mid-hesitation" in c["date_supported_entry_ids"]]
+        self.assertEqual([(c["year"], c["category"]) for c in cells], [])
+
+    def test_rights_remain_attributed_and_link_only(self):
+        ledger = ROOT / "references" / "rights.json"
+        rights = {r["source_id"]: r for r in json.loads(ledger.read_text(encoding="utf-8"))["sources"]}
+        for sid in self.refs:
+            with self.subTest(source_id=sid):
+                self.assertFalse(rights[sid]["relicensed_by_project"])
+                self.assertFalse(rights[sid]["bundled_full_work"])
+
+
+class PainMaskEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(e for e in cls.entries if e["id"] == "mid-pain-mask")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_scope_and_provenance_of_each_source(self):
+        rows = (
+            ("mid-src-pain-mask-17173-item2016", "https://news.17173.com/z/pvp/content/07272016/115845273.shtml", "full",
+             "2016年7月27日17173署名文章介绍7月22日体验服装备调整，正文第二项用“痛苦面具”作装备名称并讨论消耗效果。",
+             "只采署名原文，不以现页自动摘要代替正文；体验服及报道日期均不是装备最初上线、外号或表情梗起始日期。",
+             ["meaning"], "2016年的装备专名证据；和较晚的玩家用语分开。"),
+            ("mid-src-pain-mask-gamersky-2018", "https://shouyou.gamersky.com/news/201805/1042991.shtml", "full",
+             "标2018年5月2日且注明来源‘官网’的活动嘉宾介绍，在拖米段直接把“痛苦面具”写作他的外号。",
+             "只确认该转载介绍的署源、刊载日期与外号，不据此定位最初命名、原公告日期、个人外貌或活动实际到场。",
+             ["meaning"], "早于2020年年度榜的专人昵称用法，不等于所有表情用法由此发端。"),
+            ("mid-src-pain-mask-s10-sohu-2020", "https://www.sohu.com/a/426472250_120698805", "full",
+             "2020年10月22日的S10文章用“痛苦面具”描述《英雄联盟》赛场上选手失利时的表情，并以该游戏装备“兰德里的折磨”作类比。",
+             "当年报道可证明赛事中如何使用，不按该文的单一首发归因排除较早用法，不把《英雄联盟》的装备正式名写成‘痛苦面具’。",
+             ["meaning", "date"], "存比赛语境和比喻对象；保留《王者荣耀》装备与《英雄联盟》类比的区分。"),
+            ("mid-src-pain-mask-douyu-interview-2021", "https://www.sohu.com/a/462566309_515611", "full",
+             "2021年4月23日标日的斗鱼平台文章交代采访及口述整理；拖米在第一人称段落中称观众曾以“痛苦面具”调侃他。",
+             "只采被访者对外号用法的自述，文章日期不指代命名日期；不随文整理个人资料或其他外号。",
+             ["meaning"], "与2018年嘉宾介绍中所记别称交叉，未给专人昵称的首次公开时间。"),
+            ("mid-src-pain-mask-bili-replay-notes-2023", "https://www.bilibili.com/opus/779216984491425801", "full",
+             "B站专栏页标2023年3月31日；标题指向3月30日的一场直播，作者现文在76:29的品尝和77:17的即兴表情附近用“痛苦面具”标记表情反应。",
+             "分钟标记是作者为录像标的播放位置，不是弹幕发送、评论发表或词句写入时间；只采文字，不据此断定所链接的音画或游戏装备。",
+             ["meaning", "platform_usage"], "站内作者录像导览里的表情义，以独立页面日期和录像播放位置分别登记。"),
+            ("mid-src-pain-mask-whu-cp-2024", "https://xwcbpl.whu.edu.cn/d/file/p/2024/01-15/b1c32d23997153feca3684bc012775ae.pdf#page=9", "full",
+             "2024年1月《新闻与传播评论》原论文的PDF第9页（印刷第64页），将“痛苦面具”列作B站情侣视频受众话语中的网络段子／梗。",
+             "登记研究者对特定圈层用语的归类；该例并未对应可定位的逐条弹幕、个词词频、发送时刻或平台首用。",
+             ["platform_usage"], "补充研究所记的非游戏受众语境，不把研究分类当成原始弹幕样本。"),
+        )
+        shared = (
+            ("mid-src-douyu20", ["meaning", "date"], "斗鱼2021年1月7日刊载的2020年十大弹幕名单第5项用《王者荣耀》装备比喻表情；文首当年全站总数不属于单个用语。"),
+        )
+        self.assertEqual(set(self.refs), {r[0] for r in rows} | {r[0] for r in shared})
+        for sid, url, access, supports, limits, claims, note in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, access))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+        for sid, claims, note in shared:
+            with self.subTest(source_id=sid):
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+
+    def test_summary_and_index_do_not_promote_dates_or_transmission(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"], "2016年7月27日17173的《王者荣耀》装备分析已列“痛苦面具”。2018年游民星空刊载的开黑节介绍把它写作嘉宾拖米的外号，2021年斗鱼访问另有拖米自述。2020年10月22日的S10指南用它形容选手失利的表情，并类比《英雄联盟》的装备“兰德里的折磨”。斗鱼刊载页面标2021年1月7日，正文把它列为2020年十大弹幕第5项。标2023年3月31日的B站作者专栏在录像文字导览中用它形容品尝时的表情；2024年《新闻与传播评论》的研究另将其列为情侣视频受众使用的网络梗。")
+        self.assertEqual(self.entry["meaning"], "本是《王者荣耀》的一件法术装备，也被借作给人起的外号。用“戴上痛苦面具”调侃时，说的是吃瘪、无奈或受不了而露出的夸张表情。")
+        self.assertEqual(self.entry["notes"], "《王者荣耀》装备名、嘉宾拖米的外号和形容表情的说法分开。《英雄联盟》类比的是另一件装备；B站导览所记分钟是录像播放位置，不是弹幕或评论的发送时间。研究论文的圈层用语归类不对应单条弹幕或词频。")
+        self.assertEqual(self.entry["aliases"], ["戴上痛苦面具"])
+        result = matrix()
+        queue = next(q for q in result["research_queue"] if q["entry_id"] == self.entry["id"])
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("mid-pain-mask", "partial", ["origin"], "unknown"))
+        cells = [c for c in result["cells"] if "mid-pain-mask" in c["date_supported_entry_ids"]]
+        self.assertEqual([(c["year"], c["category"]) for c in cells], [])
+
+    def test_rights_remain_attributed_and_link_only(self):
+        ledger = ROOT / "references" / "rights.json"
+        rights = {r["source_id"]: r for r in json.loads(ledger.read_text(encoding="utf-8"))["sources"]}
+        for sid in self.refs:
+            with self.subTest(source_id=sid):
+                self.assertFalse(rights[sid]["relicensed_by_project"])
+                self.assertFalse(rights[sid]["bundled_full_work"])
+
+
+class PrawnEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(e for e in cls.entries if e["id"] == "mid-prawn")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_scope_and_provenance_of_each_source(self):
+        rows = (
+            ("mid-src-prawn-qilu-youth-2017", "https://news.youth.cn/jsxw/201702/t20170207_9089821.htm", "full",
+             "中国青年网2017年2月7日标发稿的齐鲁晚报文章描述“皮皮虾我们走”表情包刷屏，并以‘有一种说法’交代游戏玩家使用“源龙星，我们走”。",
+             "是当时传播报道和转述；不把转述当原直播、原帖、通行句式的唯一来源或具体首创。",
+             ["meaning", "date"], "可证明2月初同期报道已经使用目标无逗号形，游戏玩家段保留原文归属语气。"),
+            ("mid-src-prawn-bili-cover-2017", "https://www.bilibili.com/video/av9157308/", "metadata",
+             "B站翻唱推荐稿件页标2017年3月14日投稿；上传者现简介借“皮皮虾，我们走”招呼读者，并另请读者留言提建议。",
+             "只采公开稿件的现简介和独立投稿日期。文字是上传者的推荐用语，不是歌曲歌词、音轨、简介写入日、弹幕或早期表情图。",
+             ["meaning", "platform_usage"], "只登记音乐推荐场景里的作者现简介与稿件日期，不推定早期原弹幕。"),
+            ("mid-src-hanyp-annual2017-ceremony-cp", "https://www.cp.com.cn/Content/2017/12-21/1522311263.html", "full",
+             "商务印书馆12月21日刊发的“汉语盘点2017”仪式回顾称年度十大网络用语于12月19日发布，并列“皮皮虾，我们走”及未带问号的“还有这种操作”。",
+             "12月21日是仪式及回顾的日期；该稿记12月19日发布，同一主办方12月19日专稿记12月18日。两篇各自登记，名单与发布日期均不作词语起源证据。",
+             ["date"], "主办方12月21日仪式回顾的年度名单再次收录本词，正文另记12月19日发布，非首用。"),
+        )
+        shared = (
+            ("mid-src-2017-publisher", ["date"], "商务印书馆12月19日专稿以完整词形收录为年度十大网络用语，正文把中心发布记在12月18日。这里仅据此登记年度入选。"),
+        )
+        self.assertEqual(set(self.refs), {r[0] for r in rows} | {r[0] for r in shared})
+        for sid, url, access, supports, limits, claims, note in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, access))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+        for sid, claims, note in shared:
+            with self.subTest(source_id=sid):
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+
+    def test_summary_and_index_do_not_promote_dates_or_transmission(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"], "中国青年网2017年2月7日刊载的齐鲁晚报文章记录表情包传播，并把“源龙星，我们走”列作有关游戏句式的一种说法。标3月14日投稿的B站翻唱推荐稿件现简介用该句招呼读者。商务印书馆12月19日专稿与12月21日仪式回顾均把本词列入2017年度十大网络用语，两稿分别记载12月18日和12月19日发布。")
+        self.assertEqual(self.entry["meaning"], "把皮皮虾当作荒诞的坐骑，像招呼伙伴一样说“我们走”。常借这句轻松转场；换成“回来”或“倒走”时，则用相同的呼唤口吻接着玩笑。")
+        self.assertEqual(self.entry["notes"], "报道与榜单都显示2017年已在传播；游戏句式的来历是报道转述。B站翻唱推荐只登记作者现简介与页面所标投稿日，最早表情、原始游戏帖和早期站内正文仍缺直接材料。")
+        self.assertEqual(self.entry["aliases"], ["皮皮虾我们走"])
+        result = matrix()
+        queue = next(q for q in result["research_queue"] if q["entry_id"] == self.entry["id"])
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("mid-prawn", "partial", ["origin", "platform_usage"], "unknown"))
+        cells = [c for c in result["cells"] if "mid-prawn" in c["date_supported_entry_ids"]]
+        self.assertEqual([(c["year"], c["category"]) for c in cells], [])
+
+    def test_rights_remain_attributed_and_link_only(self):
+        ledger = ROOT / "references" / "rights.json"
+        rights = {r["source_id"]: r for r in json.loads(ledger.read_text(encoding="utf-8"))["sources"]}
+        for sid in self.refs:
+            with self.subTest(source_id=sid):
+                self.assertFalse(rights[sid]["relicensed_by_project"])
+                self.assertFalse(rights[sid]["bundled_full_work"])
+
+
+class SuchOperationEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(e for e in cls.entries if e["id"] == "mid-such-operation")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_scope_and_provenance_of_each_source(self):
+        rows = (
+            ("mid-src-such-operation-taptap-2017", "https://www.taptap.cn/moment/15223411127093550?group_id=4911", "full",
+             "TapTap页面标2017年5月15日；《神迹时代》玩家在主帖报告对局疑似卡住、好像没扣分，并用“还有这种操作？”表达惊讶。",
+             "仅取玩家主帖的反问、页面日期和作者所述情境；原帖没有确认故障机制，此例不是回击他人的用语或首创证据。",
+             ["meaning", "date"], "确有同一形式的早期游戏原帖；首创、传播路线要另有资料。"),
+            ("mid-src-such-operation-youth-2017", "https://qnzs.youth.cn/tsxq/201706/t20170629_10189016.htm", "full",
+             "2017年6月29日中国青年网把“还有这种操作？！”列入上半年用语，解释游戏中既可赞扬也可吐槽出乎意料的操作，亦适合表达一般的惊讶或疑惑。",
+             "这里只采用当时释义和文字形式，报道概述不是最早游戏对话、具体直播或声量统计。",
+             ["meaning", "date"], "年中已有文字解释，和12月正式榜单是不同来源与不同时间。"),
+            ("mid-src-such-operation-v2ex-2017", "https://www.v2ex.com/t/378534", "full",
+             "V2EX公开主题的作者日期为2017年7月28日，标题里用完整反问评论在一个网站上的使用体验。",
+             "用真实非游戏题名和发帖日期，不把讨论里的推测当成产品机制事实，也不采账号信息。",
+             ["meaning", "date"], "站外用户直接用于网站使用体验，是当年的扩展用例。"),
+            ("mid-src-such-operation-bili-model-aircraft-2017", "https://www.bilibili.com/video/av14144941/", "metadata",
+             "B站航模稿件页面标2017年9月3日投稿；上传者在现题借“还有这种操作”的感叹式表达对花式表演的惊叹。",
+             "只采稿件现题和页面标明的投稿日期，不据此确定标题写入、原视频发布、音画或弹幕发送日期。",
+             ["meaning", "platform_usage"], "早期站内非游戏的现题转用，证据层级为稿件公开元数据。"),
+            ("mid-src-such-operation-bili-comics-2018", "https://www.bilibili.com/opus/75289234806485428", "full",
+             "B站页面标2018年1月19日，个人专栏作者在回顾《游戏王》漫画的情节时用“还有这种操作？”引导读者表示意外。",
+             "只证当前站内作者自己写的反问；不是漫画原作台词、不用插图、也不据页面日期确认该表达首次写入或某条弹幕发送。",
+             ["meaning", "platform_usage"], "漫画评论的作者现文直接使用完整反问；与B站索引仅有标题的材料分开。"),
+            ("mid-src-hanyp-annual2017-ceremony-cp", "https://www.cp.com.cn/Content/2017/12-21/1522311263.html", "full",
+             "商务印书馆12月21日刊发的“汉语盘点2017”仪式回顾称年度十大网络用语于12月19日发布，并列“皮皮虾，我们走”及未带问号的“还有这种操作”。",
+             "12月21日是仪式及回顾的日期；该稿记12月19日发布，同一主办方12月19日专稿记12月18日。两篇各自登记，名单与发布日期均不作词语起源证据。",
+             ["date"], "主办方12月21日仪式回顾同榜列不带问号的写法，正文另记12月19日发布。"),
+            ("mid-src-such-operation-bili-game-tv-2019", "https://www.bilibili.com/opus/249264697681468079", "full",
+             "页面标2019年5月3日；B站个人专栏作者回忆自己观看《游戏东西》附属赛事栏目时的感觉，在现正文用“还有这种操作”写自己的惊讶。",
+             "采用作者自己的第一人称回忆与页面日期；这不是节目原话、其他观众当时所说的话或该词的首次使用记录。",
+             ["meaning", "platform_usage"], "B站作者现文用这句话写自己的观赛惊讶，而不是节目中说出的台词。"),
+        )
+        shared = (
+            ("mid-src-2017-publisher", ["date"], "商务印书馆12月19日专稿第7条以带问号全句收录为年度十大网络用语，正文把中心发布记在12月18日。这里仅据此登记年度入选。"),
+        )
+        self.assertEqual(set(self.refs), {r[0] for r in rows} | {r[0] for r in shared})
+        for sid, url, access, supports, limits, claims, note in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, access))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+        for sid, claims, note in shared:
+            with self.subTest(source_id=sid):
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+
+    def test_summary_and_index_do_not_promote_dates_or_transmission(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"], "2017年5月15日TapTap《神迹时代》论坛主帖已用完整反问写玩家的意外反应。6月29日中国青年网解释游戏中用它赞叹或吐槽；7月28日V2EX主题拿它评论网站使用体验；标9月3日投稿的B站航模稿现题用感叹式赞叹花式表演。商务印书馆12月19日专稿将带问号的全句列入年度十大网络用语，记中心于12月18日发布；12月21日仪式回顾也列该词，但记作12月19日发布。2018年B站个人专栏现文用完整反问评论漫画情节，标2019年5月3日的另一专栏作者在第一人称回忆中用它写自己观看游戏赛事节目时的惊讶。")
+        self.assertEqual(self.entry["meaning"], "看到出乎意料的操作或处理方式时的反问。既能赞叹别人想到了妙招，也能吐槽怪招，后来也用来评论游戏之外的意外做法。")
+        self.assertEqual(self.entry["notes"], "TapTap玩家主帖和B站作者回忆都是可见文字用例；回忆中的节目场面早于文章，不由文中的说法确认节目原话或该词初出。")
+        self.assertEqual(self.entry["aliases"], ["还有这种操作","还有这种操作！"])
+        result = matrix()
+        queue = next(q for q in result["research_queue"] if q["entry_id"] == self.entry["id"])
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("mid-such-operation", "partial", ["origin"], "unknown"))
+        cells = [c for c in result["cells"] if "mid-such-operation" in c["date_supported_entry_ids"]]
+        self.assertEqual([(c["year"], c["category"]) for c in cells], [])
+
+    def test_rights_remain_attributed_and_link_only(self):
+        ledger = ROOT / "references" / "rights.json"
+        rights = {r["source_id"]: r for r in json.loads(ledger.read_text(encoding="utf-8"))["sources"]}
+        for sid in self.refs:
+            with self.subTest(source_id=sid):
+                self.assertFalse(rights[sid]["relicensed_by_project"])
+                self.assertFalse(rights[sid]["bundled_full_work"])

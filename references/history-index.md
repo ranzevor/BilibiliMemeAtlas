@@ -20,10 +20,10 @@
 | 2014 | 1 | 张全蛋（early-zhang-quandan） |
 | 2015 | 3 | Duang（early-duang）；Are you OK（early-are-you-ok）；普通DISCO（early-ordinary-disco）；反向Q（extra-reverse-q） |
 | 2016 | 3 | 感觉身体被掏空（mid-body-empty）；先定一个小目标（mid-small-goal）；洪荒之力（mid-flood-power）；蓝瘦香菇（mid-blue-mushroom） |
-| 2017 | 3 | 不要停下来啊（mid-dont-stop）；皮皮虾，我们走（mid-prawn）；你有freestyle吗（mid-freestyle）；大碗宽面（mid-big-bowl） |
+| 2017 | 2 | 不要停下来啊（mid-dont-stop）；你有freestyle吗（mid-freestyle）；大碗宽面（mid-big-bowl） |
 | 2018 | 2 | skr（mid-skr）；这只竹鼠中暑了（mid-heatstroke） |
 | 2019 | 3 | 律师函警告（mid-lawyer-letter）；猛男版新宝岛（mid-new-treasure-island）；影流之主（mid-shadow-lord） |
-| 2020 | 5 | 后浪（mid-next-wave）；歪嘴龙王（mid-dragon-king）；年轻人不讲武德（mid-martial-etiquette）；耗子尾汁（mid-haozhi） |
+| 2020 | 4 | 后浪（mid-next-wave）；歪嘴龙王（mid-dragon-king）；年轻人不讲武德（mid-martial-etiquette）；耗子尾汁（mid-haozhi） |
 | 2021 | 2 | 既见未来，为何不Buy（recent-why-not-buy）；为什么不ban猛犸（recent-ban-magnus） |
 | 2022 | 0 | 本索引条件未命中；需继续研究，不表示不存在材料 |
 | 2023 | 0 | 本索引条件未命中；需继续研究，不表示不存在材料 |
@@ -160,10 +160,10 @@
 | 119 | 我柜子动了，我不玩了 | `mid-cabinet` | 2016-2020 / game | 部分核实 | origin、platform_usage | 同期文字转述留有两种语序，B站动画现题另提供一次转用。标题和投稿日期分别登记；原直播发言的顺序、动画音轨与站内最早用例仍需直接材料。 |
 | 120 | 我裂开了 | `mid-cracked` | 2016-2020 / game | 部分核实 | origin | 节目单标题是作者的惊讶用法，站内活动专栏是对观众反应的文字转述。斗鱼报道所称超过2.16亿次仅指“666”；微信表情名是短式，而非完整句。 |
 | 121 | 歪比巴卜 | `mid-encrypted-dave` | 2016-2020 / game | 部分核实 | origin | 差评的直播和二创叙述、斗鱼榜单以及B站个人作者的关键词各自独立。2020年是回顾对象和斗鱼榜统计年度；2022年12月22日是专栏页面编辑标记。中文拟声不是可逐字校勘的游戏台词或正式译文。 |
-| 122 | 犹豫就会败北 | `mid-hesitation` | 2016-2020 / game | 部分核实 | meaning、origin、platform_usage | 日期指游戏推出阶段；尚未读原始游戏字幕，原句来源为两份交叉摘要。 原登记2019年仅为游戏推出阶段线索，当前引文没有明确日期命题，日期字段暂留未知。 |
-| 123 | 痛苦面具 | `mid-pain-mask` | 2016-2020 / game | 部分核实 | platform_usage | 尚缺 B站单独传播锚点；不认定所有表情来自同一人。 |
-| 124 | 皮皮虾，我们走 | `mid-prawn` | 2016-2020 / game | 部分核实 | platform_usage | 首个表情、玩家与B站首发仍缺。 |
-| 125 | 还有这种操作？ | `mid-such-operation` | 2016-2020 / game | 部分核实 | platform_usage | 2017年发布方正文解释了游戏中的赞叹与吐槽及其跨圈用法；最早原帖和B站早期使用样本仍待补。 |
+| 122 | 犹豫就会败北 | `mid-hesitation` | 2016-2020 / game | 部分核实 | 无 | 游戏发售、英文引句公告、中文用例和题名并列各有材料；其中中文后半是玩家的反讽续句。游戏中文、日文的版本原字幕与网络首用日期仍缺直接证据。 |
+| 123 | 痛苦面具 | `mid-pain-mask` | 2016-2020 / game | 部分核实 | origin | 《王者荣耀》装备名、嘉宾拖米的外号和形容表情的说法分开。《英雄联盟》类比的是另一件装备；B站导览所记分钟是录像播放位置，不是弹幕或评论的发送时间。研究论文的圈层用语归类不对应单条弹幕或词频。 |
+| 124 | 皮皮虾，我们走 | `mid-prawn` | 2016-2020 / game | 部分核实 | origin、platform_usage | 报道与榜单都显示2017年已在传播；游戏句式的来历是报道转述。B站翻唱推荐只登记作者现简介与页面所标投稿日，最早表情、原始游戏帖和早期站内正文仍缺直接材料。 |
+| 125 | 还有这种操作？ | `mid-such-operation` | 2016-2020 / game | 部分核实 | origin | TapTap玩家主帖和B站作者回忆都是可见文字用例；回忆中的节目场面早于文章，不由文中的说法确认节目原话或该词初出。 |
 | 126 | 昏睡红茶 | `extra-sleep-tea` | 2016-2020 / guichu | 部分核实 | meaning | 未核中文称谓首现日期；仅解释文化含义，没有药物、剂量或操作信息。 |
 | 127 | 鸡你太美 | `mid-chicken-beauty` | 2016-2020 / guichu | 部分核实 | 无 | 起源日期未核验；2019年律师函报道记录的是权利主张。 |
 | 128 | 耗子尾汁 | `mid-haozhi` | 2016-2020 / guichu | 部分核实 | 无 | 口音改写与2020年传播有全文报道；未直接核看原视频，也未完成最早转写记录的比对。 |
