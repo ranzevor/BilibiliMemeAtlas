@@ -2409,17 +2409,6 @@
     "limitations": "登记读取范围只到投稿元数据和检索时的简介。投稿时间不是简介词句的编辑时间；不作视频台词、音轨或弹幕证据。"
   },
   {
-    "id": "extra-src-inmu-2020",
-    "title": "科普淫梦，以及coat社和acceed社",
-    "url": "https://www.bilibili.com/opus/410774576315351064",
-    "publisher": "B站用户专栏",
-    "source_type": "community",
-    "access_level": "snippet",
-    "checked_at": "2026-10-23",
-    "supports": "2020年前后站内专栏解释昏睡红茶与野兽先辈素材的关联。",
-    "limitations": "仅检索摘要；不采其排名统计或演员身份推测，不提供成人原片入口。"
-  },
-  {
     "id": "extra-src-amot-wiki",
     "title": "必須アモト酸",
     "url": "https://w.atwiki.jp/onseimad/pages/303.html",
@@ -9952,6 +9941,28 @@
     "access_level": "metadata",
     "supports": "B站航模稿件页面标2017年9月3日投稿；上传者在现题借“还有这种操作”的感叹式表达对花式表演的惊叹。",
     "limitations": "只采稿件现题和页面标明的投稿日期，不据此确定标题写入、原视频发布、音画或弹幕发送日期。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "extra-src-sleep-tea-taptap-2019",
+    "title": "海岛小笔记",
+    "url": "https://www.taptap.cn/moment/15217125698309987",
+    "publisher": "TapTap／忍者必须死3玩家论坛",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "《忍者必须死3》玩家攻略页标修改于2019年7月14日；现正文在列举虚构游戏道具时使用“昏睡红茶”作戏称。",
+    "limitations": "仅采用作者写出的短称和游戏语境，不把编辑日作写入或首称日期，不把玩家戏称当官方道具名、现实物品或操作做法。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "extra-src-sleep-tea-bili-comic-2019",
+    "title": "国漫开局一条鲲，玩游戏看到鲲就转生，这是什么神奇操作？",
+    "url": "https://www.bilibili.com/opus/295545422720807455",
+    "publisher": "拾部设计室／哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "B站页面标2019年9月5日；个人专栏现正文用“昏睡红茶”作比喻，写漫画《开局一条鲲》的角色突然昏倒。",
+    "limitations": "只采专栏作者现文里的比较；它不是漫画原对白，也不表明角色确曾饮用，不能据此确定词句写入时刻或原始弹幕。",
     "checked_at": "2026-12-11"
   }
 ]

@@ -6638,12 +6638,12 @@
     ],
     "category": "guichu",
     "era": "2016-2020",
-    "meaning": "由成人剧情中的可疑饮品转成圈内道具梗，常影射饮用后失去意识；不指真实红茶具有这种效果。",
+    "meaning": "在二创里借虚构作品的饮品道具指代角色昏倒，也可戏称游戏道具。此说法带有非自愿侵害的虚构背景，与现实饮品的作用无关。",
     "origin": {
-      "summary": "关联野兽先辈原作的非自愿侵害剧情，经二创淡化为道具暗号；2020年前后B站专栏已直接解释。",
+      "summary": "既有B站社区解说将这个叫法与成人虚构剧情的饮品道具相联系。TapTap《忍者必须死3》玩家笔记标修改于2019年7月14日，现正文用该词戏称游戏道具。标2019年9月5日的B站专栏现文借这个词比喻漫画《开局一条鲲》的角色突然昏倒。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -6668,24 +6668,31 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "extra-src-inmu-2020",
+        "source_id": "extra-src-sleep-tea-taptap-2019",
         "claims": [
           "meaning",
-          "origin",
-          "platform_usage"
+          "date"
         ],
-        "note": "同期站内解释。"
+        "note": "站外早期现文已有词形，直接指游戏语境中的道具。"
+      },
+      {
+        "source_id": "extra-src-sleep-tea-bili-comic-2019",
+        "claims": [
+          "meaning",
+          "platform_usage",
+          "date"
+        ],
+        "note": "直接站内作者短语应用，文字所指是虚构剧情的反应，不是具体操作。"
       },
       {
         "source_id": "extra-src-bili-inmu-guide",
         "claims": [
-          "origin",
-          "platform_usage"
+          "meaning"
         ],
-        "note": "后续专栏同样交代道具背景。"
+        "note": "既有社区解说只用作虚构道具的文化背景，不用作原作内容、中文称谓首用或传播路线证据。"
       }
     ],
-    "notes": "未核中文称谓首现日期；仅解释文化含义，没有药物、剂量或操作信息。"
+    "notes": "两条2019年材料分别是玩家道具戏称和专栏作者比喻。TapTap的日期是页面修改标记；两页都不能确定中文称呼首用、词句写入时刻或传播路线。"
   },
   {
     "id": "extra-4396",
