@@ -6964,3 +6964,350 @@ class TrueFragranceEvidenceTests(unittest.TestCase):
             with self.subTest(source_id=sid):
                 self.assertFalse(rights[sid]["relicensed_by_project"])
                 self.assertFalse(rights[sid]["bundled_full_work"])
+
+class WelcomeHomeEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(e for e in cls.entries if e["id"] == "mid-welcome-home")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_scope_and_provenance_of_each_source(self):
+        rows = (
+            ("mid-src-welcome-home-ifeng-2017", "https://tech.ifeng.com/c/7eXCQhdNgg4", "full",
+             "凤凰科技页面标2017年12月2日，正文电头为12月1日；报道转述11月29日往期节目恢复上线时粉丝以“欢迎回家”回应，另记11月30日更新最新一期。",
+             "页面日期、电头和两次上线各有时间；报道没有提供可定位的原弹幕或发送时刻，也不对应2019年第六季恢复更新。",
+             ["meaning", "date"], "词形见记者对11月29日往期恢复的转述；次日更新一期是另一事件。"),
+            ("mid-src-welcome-home-sina-greetings-2006", "https://news.sina.com.cn/o/2006-06-03/02329104557s.shtml", "full",
+             "新浪转载页标2006年6月3日、来源为《环球时报》；编译文章以“欢迎回家”概括迎接归乡者的善意。",
+             "采用编译正文的普通写法和新浪转载日期；作者写的是无言的欢迎，不是可按故事年代回填的逐字讲话。",
+             ["meaning"], "中文编译文章有现实归乡用法，与后来弹幕里的比喻分开。"),
+            ("mid-src-welcome-home-aocaptain-2020", "https://www.cyzone.cn/article/593398.html", "full",
+             "2020年7月12日创业邦授权转载的剁椒娱投正文，记载敖厂长7月5日发布《一个重要决定和一些真心话》宣布回归，报道列“欢迎回家”为观众回应。",
+             "7月12日是转载日、7月5日是报道记载的投稿日；只采用报道转述的词形和情境，不把‘最多’作可复算统计或当作逐条发送记录。",
+             ["meaning","date"], "2020年媒体正文记录短语用于欢迎创作者回归的具体用例，不以单一报道建立演变路线。"),
+            ("mid-src-welcome-home-bili-bang-2022", "https://www.bilibili.com/opus/622867517457469974", "full",
+             "B站作者专栏页面标2022年2月3日，现正文在写Bang以主播身份回到T1时，引“欢迎回家”作为对俱乐部欢迎措辞的转述。",
+             "只采用B站专栏作者现有文字及页面日期；未据此确认俱乐部原帖、图像用字、队员引用或弹幕原件。",
+             ["platform_usage","meaning","date"], "站内现文直接写出短语，作为向归队者致意的例子；出处标为作者转述。"),
+        )
+        shared = (
+            ("mid-src-welcome-home-return", ["meaning","date"], "2019年2月2日快科技报道写第六季第五集2月1日晚在B站上线；其中的欢迎弹幕属于报道文字。"),
+            ("mid-src-annual19", ["date"], "2019年12月4日年度报道列出本词；未公布本词独立发送量或可定位弹幕。"),
+        )
+        self.assertEqual(set(self.refs), {r[0] for r in rows} | {r[0] for r in shared})
+        for sid, url, access, supports, limits, claims, note in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, access))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+        for sid, claims, note in shared:
+            with self.subTest(source_id=sid):
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+
+    def test_summary_and_index_do_not_promote_dates_or_transmission(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"], "新浪2006年6月3日转载的《环球时报》编译文章，已用“欢迎回家”形容迎接归乡者的善意。凤凰科技2017年12月2日页面（正文电头12月1日）转述粉丝以“欢迎回家”回应11月29日往期《暴走大事件》重新上线，另记11月30日更新了新一期。快科技2019年2月2日报道的是另一轮更新：2月1日晚第六季第五集在B站上线，报道转述了同一句观众弹幕；12月4日年度弹幕结果也列出此项。创业邦2020年7月12日所转载的剁椒娱投文章，又记载观众用它回应敖厂长7月5日发的回归视频。2022年2月3日标日的B站电竞专栏现正文，还把“欢迎回家”引作俱乐部欢迎Bang回来的措辞。")
+        self.assertEqual(self.entry["meaning"], "本是迎接归来的人；在弹幕里借回家的说法欢迎熟悉的节目、创作者或角色再出现，也能借来欢迎重返团队的人。")
+        self.assertEqual(self.entry["notes"], "2017年报道区分往期恢复和最新一期更新，2019年报道另记第六季恢复更新；二者均为报道转述。普通问候、创作者回归、B站年度榜与专栏现文各有语境，原弹幕发送时间和网络用法首见仍待核。")
+        self.assertEqual(self.entry["aliases"], [])
+        result = matrix()
+        queue = next(item for item in result["research_queue"] if item["entry_id"] == self.entry["id"])
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("mid-welcome-home", "partial", ["origin"], "unknown"))
+        cells = [c for c in result["cells"] if "mid-welcome-home" in c["date_supported_entry_ids"]]
+        self.assertEqual([(c["year"], c["category"]) for c in cells], [])
+
+    def test_rights_remain_attributed_and_link_only(self):
+        ledger = ROOT / "references" / "rights.json"
+        rights = {r["source_id"]: r for r in json.loads(ledger.read_text(encoding="utf-8"))["sources"]}
+        for sid in self.refs:
+            with self.subTest(source_id=sid):
+                self.assertFalse(rights[sid]["relicensed_by_project"])
+                self.assertFalse(rights[sid]["bundled_full_work"])
+
+class WerewolfEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(e for e in cls.entries if e["id"] == "mid-werewolf")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_scope_and_provenance_of_each_source(self):
+        rows = (
+            ("mid-src-werewolf-youyouxia-2018", "https://www.sohu.com/a/254592360_100204787", "full",
+             "2018年9月18日页面刊载的解说以“比狠人再狠一点”解释整句，并把一个微博段子追溯至2018年8月24日。",
+             "只采当时解说原文；8月24日是作者对段子的归因，未据文字确定原微博、转发数或首创。",
+             ["meaning","date"], "可读页面的刊日是9月18日；8月24日属于对另一篇帖子的转述。"),
+            ("mid-src-werewolf-vista-2018", "https://www.sohu.com/a/257941774_220034", "full",
+             "2018年10月6日正文直接写“是个狼人”，解释“狼”比“狠”多一点，并把“狼火”“狼灭”分为加码说法。",
+             "指向文章自己的字形解释，不把配图当首发证据，也不把列出的变体全部当作同义词。",
+             ["date","meaning"], "同期文章分别解释本词和加码写法；这些不是狼人杀角色。"),
+            ("mid-src-werewolf-taptap-guide-2019", "https://www.taptap.cn/moment/15202443700732397", "full",
+             "《闪烁之光》攻略页标2019年2月22日；作者现正文‘编后絮语’用“是个狼人”形容自己完成费工的攻略。",
+             "记录的是帖主现有文字和页面日期，不是游戏对白、角色名字、评论或单句的写入时间。",
+             ["date","meaning"], "词语也可用在带自嘲的自评，不仅调侃别人。"),
+            ("mid-src-hanyp-annual2019-cp", "https://www.cp.com.cn/Content/2019/12-20/1605321564.html", "full",
+             "商务印书馆2019年12月20日的揭晓报道将“是个狼人”列在12月2日发布的年度十大网络用语，并与另行发布的年度十大流行语、十大新词语分列。",
+             "12月20日是揭晓报道的日期；12月2日是相应名单的发布日期，不是词语首用日、B站年度榜或站内发送量。",
+             ["date"], "主办方原文核对年度十大网络用语入选范围。"),
+        )
+        shared = (
+            ("mid-src-acg19", ["meaning","platform_usage","date"], "2020年1月10日标日的B站作者现正文设“是个狼人”一节，说明增一点的字形和意外地厉害的用法；非平台榜或弹幕记录。"),
+        )
+        self.assertEqual(set(self.refs), {r[0] for r in rows} | {r[0] for r in shared})
+        for sid, url, access, supports, limits, claims, note in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, access))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+        for sid, claims, note in shared:
+            with self.subTest(source_id=sid):
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+
+    def test_summary_and_index_do_not_promote_dates_or_transmission(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"], "2018年9月18日搜狐所载悠游侠文章已写出整句，解释为比狠人再狠一点；文中把一个微博段子归到8月24日，这一日期属于文章转述。同年10月6日《Vista看天下》解释“狼”比“狠”多一点的字形玩笑，并列出逐级加强的“狼火”“狼灭”。2019年2月22日标日的TapTap攻略现正文用“是个狼人”自嘲写攻略很费劲。商务印书馆当年12月20日的“汉语盘点”报道载明，12月2日发布的十大网络用语收录整句。2020年1月10日标日的B站专栏现文另设“是个狼人”一节，解释可用于调侃别人意外地厉害。")
+        self.assertEqual(self.entry["meaning"], "把“狠”换成多一点的“狼”，用字形玩笑夸张地赞叹或调侃某人特别厉害、敢做或做得出人意料；也可自嘲，与狼人身份无关。")
+        self.assertEqual(self.entry["notes"], "转述中的微博日期、可直接阅读的文章日期和年度榜发布时间分别记载；站内作者的词义解说不确定平台上的首次发布或传播起点。")
+        self.assertEqual(self.entry["aliases"], ["比狠人多一点"])
+        result = matrix()
+        queue = next(item for item in result["research_queue"] if item["entry_id"] == self.entry["id"])
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("mid-werewolf", "partial", ["origin"], "unknown"))
+        cells = [c for c in result["cells"] if "mid-werewolf" in c["date_supported_entry_ids"]]
+        self.assertEqual([(c["year"], c["category"]) for c in cells], [])
+
+    def test_rights_remain_attributed_and_link_only(self):
+        ledger = ROOT / "references" / "rights.json"
+        rights = {r["source_id"]: r for r in json.loads(ledger.read_text(encoding="utf-8"))["sources"]}
+        for sid in self.refs:
+            with self.subTest(source_id=sid):
+                self.assertFalse(rights[sid]["relicensed_by_project"])
+                self.assertFalse(rights[sid]["bundled_full_work"])
+
+class XiEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(e for e in cls.entries if e["id"] == "mid-xi")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_scope_and_provenance_of_each_source(self):
+        rows = (
+            ("mid-src-xi-moe-dictionary", "https://dict.concised.moe.edu.tw/dictView.jsp?ID=26448&la=0&powerMode=0", "full",
+             "“囍”条注音为xǐ，释为两个“喜”并写的结婚用字，俗称“双喜”。",
+             "只采用字形、读音和普通婚庆义；不据辞条推断弹幕语义或起源日期。",
+             ["meaning"], "传统用字与网络配对用法是两个层次。"),
+            ("mid-src-xi-palace-bowl", "https://www.dpm.org.cn/collection/ceramic/227022.html", "full",
+             "故宫博物院藏品说明将红釉开光金囍字碗定为清同治，并注明碗内描金“囍”及同治皇帝大婚用途。",
+             "藏品登记证明具体器物和婚庆纹饰，不把同治年间当作此字始造或弹幕出现的年代。",
+             ["meaning"], "清代婚庆实物的文本登记，与弹幕起点无关。"),
+            ("mid-src-xi-nmh-exhibit", "https://journal.nmh.gov.tw/marriage/page1.html", "full",
+             "馆藏展览现文把王安石造“囍”的故事列为传说，另以建筑、器物、织品中的图样说明日常和婚嫁喜庆用法。",
+             "只采用馆方展览文字的民俗说明，不以传说补写首创人物、时代或确定日期。",
+             ["meaning"], "展览区分传说与物证，并非对最早字形的定年。"),
+            ("mid-src-xi-acgx-2017", "https://www.jiemian.com/article/1831629.html", "full",
+             "2017年12月21日界面刊载的ACGx文章称年度评选综合使用次数、视频分布、文化意义，正文还写到观众对认可或冷门配对同框的反应。",
+             "只采用报道的评选说明和弹幕语境；年度结果不等同于按纯频次排序，不把文章的传说或角色组合当作可核的第一条弹幕。",
+             ["date","meaning"], "媒体文章区分选择指标和配对用法，未提供可单独复核的弹幕发送记录。"),
+            ("mid-src-xi-netease-catalog", "https://music.amazon.com/albums/B0D7TTLM9V", "metadata",
+             "Amazon Music音乐目录另列葛东琪的同名《囍》，页面日期为2020年1月21日，版权行列网易云音乐。",
+             "取目录题名、歌手、所列日期与版权行作同名区分；不据目录作首次发行考证，不采用录音、歌词或封面。",
+             ["meaning"], "这是同名歌曲，不是2017年年度弹幕的来源。"),
+            ("mid-src-xi-qlwb-2021", "https://epaper.qlwb.com.cn/mobile/qlwb/PDF/20211202/A11.pdf#page=1", "full",
+             "2021年12月2日《齐鲁晚报》A11版回顾2017年“囍”弹幕，正文区分对喜欢配对的欢喜与对出人意料配对的调侃。",
+             "年份分别指评选年度和报刊刊日；回顾不提供早期可核单条弹幕、各用法的频次或配对关系事实。",
+             ["meaning"], "报刊回顾说明“囍”也可用来调侃意外组合，并非每次都在认真认可配对。"),
+        )
+        shared = (
+            ("mid-src-annual17", ["date","meaning"], "2017年12月20日报道据B站称“囍”出现218,062次，并把用法从团圆场景联系到配对同框；不是其他入选词的计数或逐条弹幕。"),
+        )
+        self.assertEqual(set(self.refs), {r[0] for r in rows} | {r[0] for r in shared})
+        for sid, url, access, supports, limits, claims, note in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, access))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+        for sid, claims, note in shared:
+            with self.subTest(source_id=sid):
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+
+    def test_summary_and_index_do_not_promote_dates_or_transmission(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"], "《国语辞典简编本》把“囍”释为婚庆用字；故宫博物院所藏清同治红釉开光金囍字碗也有相应纹饰。2017年12月20日的成都高新报道记载“囍”当选B站当年年度弹幕，转述站方统计称该字出现218,062次，并说明从故事团圆到观众认可的配对同框的用法。次日界面刊载的ACGx原文说明评选还考虑视频分布和文化意义；2021年《齐鲁晚报》另把这个字用于调侃意外配对的情境列入回顾。")
+        self.assertEqual(self.entry["meaning"], "两个“喜”并写的婚庆吉祥字；在弹幕里可借它庆祝角色重逢或观众喜爱的配对同框，也可调侃意外出现的配对。")
+        self.assertEqual(self.entry["notes"], "器物年代属于婚俗实物；年度评选、转述统计和配对用法是不同资料。可定位的站内原文或弹幕条目及网络用法的起点仍待补证。馆方把王安石故事列为传说，音乐目录另有同名歌曲。")
+        self.assertEqual(self.entry["aliases"], ["双喜","成双为喜"])
+        result = matrix()
+        queue = next(item for item in result["research_queue"] if item["entry_id"] == self.entry["id"])
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("mid-xi", "partial", ["origin","platform_usage"], "unknown"))
+        cells = [c for c in result["cells"] if "mid-xi" in c["date_supported_entry_ids"]]
+        self.assertEqual([(c["year"], c["category"]) for c in cells], [])
+
+    def test_rights_remain_attributed_and_link_only(self):
+        ledger = ROOT / "references" / "rights.json"
+        rights = {r["source_id"]: r for r in json.loads(ledger.read_text(encoding="utf-8"))["sources"]}
+        for sid in self.refs:
+            with self.subTest(source_id=sid):
+                self.assertFalse(rights[sid]["relicensed_by_project"])
+                self.assertFalse(rights[sid]["bundled_full_work"])
+
+class YouthEndEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(e for e in cls.entries if e["id"] == "mid-youth-end")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_scope_and_provenance_of_each_source(self):
+        rows = (
+            ("mid-src-youth-end-bili-show-2020", "https://www.bilibili.com/video/av968826586/", "metadata",
+             "B站稿件页标2020年7月15日；现题含“爷青结”，现简介把它写作网友对公开消息的反应。",
+             "只采用页面投稿日期、现题及作者现简介；简介转述不定位网友原评论、发送时间、标题写入时刻或视频对白。",
+             ["platform_usage"], "现题直接呈现缩略式，简介所述网友反应由作者转述。"),
+            ("mid-src-youth-end-ttb-2018", "https://www.ttb0571.com/content/2018-05/22/018777.html", "full",
+             "2018年5月22日《体坛报》A8版回顾上一年S7半决赛，转述一段归于Uzi的微博用语“我的青春结束了”。",
+             "采用2018年报纸可见转述，不把近义的“我”字句当作“爷的青春结束了”或“爷青结”，不由回顾确认微博原件、退役时间或缩写起点。",
+             ["meaning"], "可读纸媒回顾提供相关电竞语境，原文只给近义句。"),
+            ("mid-src-youth-end-bili-fairytale-2020", "https://www.bilibili.com/video/BV1Si4y1t7fY/", "metadata",
+             "公开稿件索引标2020年4月25日投稿，索引所见标题写“爷的青春结束了”，简介末段写“妖尾完，爷青结”。",
+             "只采用索引所见投稿日期、现题与简介；不把投稿日期当成描述写入、动画完结、片中对白或弹幕发送的时间。",
+             ["meaning"], "同一稿件的索引标题和简介截取到完整句与缩写，不能给写入日定年。"),
+            ("mid-src-youth-end-hupu-2020", "https://m.hupu.com/bbs/35773828.html", "full",
+             "2020年6月3日退役话题页面‘这些回复亮了’所见一条同日回帖，原文为“爷的青春结束了”。",
+             "只取该条回复及其所在话题；回复者不是主帖转录发言的选手，不复制个人资料或主帖的无关内容。",
+             ["meaning","date"], "论坛用户在告别场景直接写完整形式，非缩略式，也非选手原话。"),
+            ("mid-src-youth-end-bili-animation-2020", "https://www.bilibili.com/opus/442273290942730937", "full",
+             "B站动画专栏页面标2020年10月4日；现正文‘旋律重启’一节结尾用“爷青回”与“爷青结”共同提问读者如何看续作。",
+             "只采用撰文者现有文字和页面日期，不把提问当成任何观众的逐字弹幕、作品对白或续作首播证据。",
+             ["platform_usage","meaning","date"], "站内专栏作者用两个方向相反的短式讨论续作。"),
+            ("mid-src-youth-end-xinmin-2020", "https://newsxmwb.xinmin.cn/wentihui/wtht/2020/12/12/31862768.html", "full",
+             "2020年12月12日《新民晚报》原文释“爷青结”为“爷的青春结束了”，报道《我为歌狂2》有些观众用本词回应变化，并把当年B站年度弹幕另列为“爷青回”。",
+             "只采报道正文的释义和使用情境；不是逐条弹幕或该词获评年度结果的证据。",
+             ["meaning","date"], "同一续作可以得到相反的两种怀旧反馈，报道没有把两者合成一个词项。"),
+        )
+        shared = (
+            ("mid-src-words20", ["meaning","date"], "2020年12月16日的《语言文字周报》报道在入选项“爷青回”下另释“爷青结”；本词不是该榜单独的入选项。"),
+        )
+        self.assertEqual(set(self.refs), {r[0] for r in rows} | {r[0] for r in shared})
+        for sid, url, access, supports, limits, claims, note in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, access))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+        for sid, claims, note in shared:
+            with self.subTest(source_id=sid):
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+
+    def test_summary_and_index_do_not_promote_dates_or_transmission(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"], "2018年5月22日《体坛报》以“我的青春结束了”转述一段归于Uzi的赛后微博文字，所录不是“爷青结”原句。标2020年4月25日的B站混剪索引现题用完整句，索引简介则使用缩略式。同年6月3日虎扑一条实见回帖用完整句向退役选手告别，与主帖转录的选手发言分列。B站标7月15日的稿件现题用“爷青结”，现简介转述网友的反应。10月4日标日的B站动画专栏现正文用“爷青结”与“爷青回”对照讨论续作，12月12日《新民晚报》报道了同一续作中的两种观众反应。12月16日《语言文字周报》榜单报道在“爷青回”条下解释“爷青结”，没有将它另列为十项之一。")
+        self.assertEqual(self.entry["meaning"], "“爷的青春结束了”的缩略。熟悉的人或事物告别、完结或变了样时，可用来感叹怀念的一段时间过去了；也可夸张调侃出乎意料的变化。")
+        self.assertEqual(self.entry["notes"], "报刊转述的近义句、论坛回帖里的完整句、稿件现题或现简介中的缩略语及B站专栏现文分别记载。B站2020年年度弹幕与《语言文字周报》单列的是“爷青回”，该入选及次数不用于“爷青结”。")
+        self.assertEqual(self.entry["aliases"], ["爷的青春结束了"])
+        result = matrix()
+        queue = next(item for item in result["research_queue"] if item["entry_id"] == self.entry["id"])
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("mid-youth-end", "partial", ["origin"], "unknown"))
+        cells = [c for c in result["cells"] if "mid-youth-end" in c["date_supported_entry_ids"]]
+        self.assertEqual([(c["year"], c["category"]) for c in cells], [])
+
+    def test_rights_remain_attributed_and_link_only(self):
+        ledger = ROOT / "references" / "rights.json"
+        rights = {r["source_id"]: r for r in json.loads(ledger.read_text(encoding="utf-8"))["sources"]}
+        for sid in self.refs:
+            with self.subTest(source_id=sid):
+                self.assertFalse(rights[sid]["relicensed_by_project"])
+                self.assertFalse(rights[sid]["bundled_full_work"])
+
+class YouthReturnEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(e for e in cls.entries if e["id"] == "mid-youth-return")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_scope_and_provenance_of_each_source(self):
+        rows = (
+            ("mid-src-youth-return-bili-cake-index-2020", "https://www.bilibili.com/video/BV1zp4y1X7Nd/", "metadata",
+             "公开索引所见稿件标2020年4月30日投稿，现题同时写出复做动画中点心和“爷青回”。",
+             "只采用索引所见标题和稿件日期，不据之确认标题写入时间、动画对白、原片内容或弹幕发送。",
+             ["meaning"], "索引保存与童年动画再现相关的稿件标题。"),
+            ("mid-src-youth-return-taptap-mining-2020", "https://www.taptap.cn/moment/35290281033074535", "full",
+             "TapTap《冒险与挖矿》公告页面标2020年7月23日，现题写“爷青回”；现正文用“爷的青春回来了”欢迎老玩家重聚。",
+             "7月23日是公告页日期，7月30日是当时公告所计划的公测日期；不据此确定实际开服时刻、首创或站内弹幕。",
+             ["meaning","date"], "宣传题名与正文成对使用缩略语和完整句。"),
+            ("mid-src-youth-return-taptap-inuyasha-2020", "https://www.taptap.cn/moment/58261566130225188?group_id=191166", "full",
+             "TapTap页面标2020年9月24日，现正文在回顾看见犬夜叉相关动画新作预告、想起以前追番时直接写“爷青回”。",
+             "采用TapTap贴主现文与页面日期；观看预告和B站有关的叙述不是可定位的一条B站弹幕、预告原话或原片日期。",
+             ["meaning","date"], "可见作者自己为童年动画的延续感到惊喜。"),
+            ("mid-src-youth-return-baidu-annual-2020", "https://www.ithome.com/0/522/570.htm", "full",
+             "2020年12月2日报道列“爷青回”为百度沸点年度流行语之一，并说明盘点基于搜索和资讯浏览资料。",
+             "只采百度沸点公布的榜单类别及入选；此榜的搜索热度与B站弹幕或纸媒语词榜不同。",
+             ["date"], "这是一份独立的传播节点，不提供用语首发信息。"),
+            ("mid-src-youth-return-bili-animation-2022", "https://www.bilibili.com/opus/720987587413540921", "full",
+             "B站专栏页面标2022年10月25日，作者现题用“爷青回”，题下现文回顾陪伴童年的动画并列出作品。",
+             "词形位于现专栏标题，不是任一动画台词、正文所列作品的出版记录、画面或逐条弹幕。",
+             ["platform_usage","meaning","date"], "可核B站作者本人用这三个字给怀旧动画回顾命名。"),
+        )
+        shared = (
+            ("mid-src-annual20", ["date","meaning"], "2020年12月1日IT之家报道将“爷青回”列年度弹幕第一并记出现5,420,359次；此处引用的是报道次数口径，不作去重人数或其他词项计数。"),
+            ("mid-src-words20", ["meaning","date"], "2020年12月16日报道将“爷青回”作为《语言文字周报》入选项，解释它对应“爷的青春又回来了”；附释的“爷青结”不是单列入选项。"),
+        )
+        self.assertEqual(set(self.refs), {r[0] for r in rows} | {r[0] for r in shared})
+        for sid, url, access, supports, limits, claims, note in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, access))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+        for sid, claims, note in shared:
+            with self.subTest(source_id=sid):
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+
+    def test_summary_and_index_do_not_promote_dates_or_transmission(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"], "标2020年4月30日投稿的B站烘焙稿索引，所见标题用“爷青回”配合复做《梦色蛋糕师》里的点心。7月23日标日的TapTap游戏公告现题和正文分别用缩略语与完整句迎接《冒险与挖矿》回归；9月24日一条TapTap玩家帖现文则用缩略语感叹看到熟悉动画的新作预告。12月1日B站年度弹幕发布的同期报道列“爷青回”为第一，IT之家报道记5,420,359次；12月2日百度沸点报道、12月16日《语言文字周报》报道另收录该词。2022年10月25日标日的B站动画专栏现题仍用它引入回顾童年作品的专栏正文。")
+        self.assertEqual(self.entry["meaning"], "“爷的青春（又）回来了”的缩略。熟悉的作品、人物、旋律或经历重新出现时，用它表达怀旧和重逢的欣喜；与为告别或变化感慨的“爷青结”相对。")
+        self.assertEqual(self.entry["notes"], "站内年度榜、百度搜索热度和报刊评选是三种不同的记录；媒体转述的次数不作为去重用户数、按变体分计的数据或“爷青结”的统计。索引所示投稿日不等于标题写入时间。")
+        self.assertEqual(self.entry["aliases"], ["爷的青春回来了","爷的青春又回来了"])
+        result = matrix()
+        queue = next(item for item in result["research_queue"] if item["entry_id"] == self.entry["id"])
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("mid-youth-return", "partial", ["origin"], "unknown"))
+        cells = [c for c in result["cells"] if "mid-youth-return" in c["date_supported_entry_ids"]]
+        self.assertEqual([(c["year"], c["category"]) for c in cells], [])
+
+    def test_rights_remain_attributed_and_link_only(self):
+        ledger = ROOT / "references" / "rights.json"
+        rights = {r["source_id"]: r for r in json.loads(ledger.read_text(encoding="utf-8"))["sources"]}
+        for sid in self.refs:
+            with self.subTest(source_id=sid):
+                self.assertFalse(rights[sid]["relicensed_by_project"])
+                self.assertFalse(rights[sid]["bundled_full_work"])
