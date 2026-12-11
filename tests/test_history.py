@@ -3940,7 +3940,10 @@ class RecitationEvidenceTests(unittest.TestCase):
             with self.subTest(source_id=sid):
                 source = self.sources[sid]
                 self.assertEqual((source["url"], source["access_level"]), (url, level))
-                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                actual_supports = source["supports"]
+                if sid == "early-src-liangyifeng-bili-game-2019":
+                    actual_supports = actual_supports.split("。", 1)[0] + "。"
+                self.assertEqual((actual_supports, source["limitations"]), (supports, limits))
                 self.assertEqual(self.refs[sid]["claims"], claims)
 
     def test_history_indexes_written_reporting_not_earliest_use_or_original_broadcast(self):
@@ -7067,7 +7070,10 @@ class WerewolfEvidenceTests(unittest.TestCase):
             with self.subTest(source_id=sid):
                 source = self.sources[sid]
                 self.assertEqual((source["url"], source["access_level"]), (url, access))
-                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                actual_supports = source["supports"]
+                if sid == "mid-src-hanyp-annual2019-cp":
+                    actual_supports = actual_supports.split("。", 1)[0] + "。"
+                self.assertEqual((actual_supports, source["limitations"]), (supports, limits))
                 self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
         for sid, claims, note in shared:
             with self.subTest(source_id=sid):
@@ -7592,6 +7598,389 @@ class EternalGodEvidenceTests(unittest.TestCase):
         self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
                          ("mid-eternal-god", "partial", ["origin"], "unknown"))
         cells = [c for c in result["cells"] if "mid-eternal-god" in c["date_supported_entry_ids"]]
+        self.assertEqual([(c["year"], c["category"]) for c in cells], [])
+
+    def test_rights_remain_attributed_and_link_only(self):
+        ledger = ROOT / "references" / "rights.json"
+        rights = {r["source_id"]: r for r in json.loads(ledger.read_text(encoding="utf-8"))["sources"]}
+        for sid in self.refs:
+            with self.subTest(source_id=sid):
+                self.assertFalse(rights[sid]["relicensed_by_project"])
+                self.assertFalse(rights[sid]["bundled_full_work"])
+
+
+class FamousSceneEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(e for e in cls.entries if e["id"] == "mid-famous-scene")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_scope_and_provenance_of_each_source(self):
+        rows = (
+            ("mid-src-famous-scene-itmedia-2001", "https://www.itmedia.co.jp/mobile/news/0111/01/janime.html", "full",
+             "标2001年11月1日更新的日文报道介绍动画服务内容，用“名場面”指可观看的《世界名作劇場》选段。",
+             "这是日文报道中用语的记录，网页的更新日不代表服务首次对外使用该词、中文借用日或任何具体动画原播日。",
+             ["meaning", "date"], "作为中文材料之外的早期日文实词用例，不填写中文起源。"),
+            ("mid-src-famous-scene-4gamer-2012", "https://www.4gamer.net/games/175/G017557/20120814009/", "full",
+             "2012年8月14日的日文稿在战斗画面文字说明中，用“名場面”标记游戏还原的一段动画，图注同时提到喜美及“高嶺舞”。",
+             "只取相应的图注文字，本文同节段落也用“名シーン”；题内2013年日期为所报的计划发售日，与该稿文字刊日不同。",
+             ["meaning", "date"], "可和巴哈姆特明确链接的授权中文稿比对同一图注。"),
+            ("mid-src-famous-scene-gnn-2012", "https://gnn.gamer.com.tw/detail.php?sn=69520", "full",
+             "中文页面标2012年8月15日，经4Gamer授权转载，和原稿对应的喜美图注同样用“名場面”指动画片段的还原。",
+             "这是能定位到原稿的同一报道文字链；只采中文图注和刊日，不把两版算成两个独立传播事件，不据它定中文第一例。",
+             ["meaning", "date"], "繁体中文译文已采用同形，不推断更早中文译用或平台传入路径。"),
+            ("early-src-liangyifeng-bili-game-2019", "https://www.bilibili.com/opus/281618467274514923", "full",
+             "标注2019年7月29日的B站专栏现正文第12条用“我有特别的朗诵技巧”介绍其在游戏剧情中的借用，并把它联系到朗诵表演后的说明。同篇另一段用“名场面”称电影《美人鱼》的一段情节。",
+             "只确认作者现有正文和所作归因；不把专栏当成游戏官方台词校对、朗诵原声转录或B站首用。",
+             ["meaning", "platform_usage"], "页面标2019年7月29日，专栏作者现文用“名场面”称电影片段。"),
+            ("mid-src-famous-scene-bili-meta-2018", "https://www.bilibili.com/video/av33978432/", "metadata",
+             "B站稿件页标2018年10月16日投稿，现题和现简介都用“名场面”指动画选段。",
+             "采用稿件现题、现简介和页面所示投稿日；投稿日不用于判定标题或简介何时写入，不采用视频、截图或弹幕。",
+             ["meaning"], "作者现题和现简介的用语与投稿日期分别记载。"),
+        )
+        shared = (
+            ("mid-src-annual19", ["date"], "2019年12月4日报道确认该词进入B站年度十大弹幕热词；榜首及登载的单词发送次数属于AWSL。"),
+            ("mid-src-2019-danmu-lens", ["meaning"], "2019年12月5日文章“名场面”小节以印象深刻的片段和经典画面释义；不作为某条站内弹幕。"),
+        )
+        self.assertEqual(set(self.refs), {r[0] for r in rows} | {r[0] for r in shared})
+        for sid, url, access, supports, limits, claims, note in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, access))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+        for sid, claims, note in shared:
+            with self.subTest(source_id=sid):
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+
+    def test_summary_and_index_do_not_promote_dates_or_transmission(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"], "ITmedia在2001年11月1日更新的日文报道用“名場面”指动画选段。2012年8月14日4Gamer日文稿及8月15日巴哈姆特授权刊载的中文稿，都在同一动画还原图注中使用“名場面”。标2018年10月16日投稿的B站动画合集现题和简介都用“名场面”；页面标2019年7月29日的站内游戏剧情专栏现文另用它称电影《美人鱼》的一段情节。2019年12月4日IT之家确认它入选B站年度十大弹幕热词，12月5日Lens解释它可指让人记忆深刻的经典画面。")
+        self.assertEqual(self.entry["meaning"], "观众一看就记得、会拿出来回味或反复引用的经典片段。可用来赞叹某个表演或画面，也可把好笑、出人意料的桥段戏称为“名场面”。")
+        self.assertEqual(self.entry["notes"], "中日两版是同一报道可对照的文字，中文早期转用仍需更多材料。站内稿件保留现题、现简介与独立发布日期，专栏是作者现文。2019年榜单记录入选，“AWSL”的榜首和发送次数不属于“名场面”。")
+        self.assertEqual(self.entry["aliases"], ["名場面"])
+        result = matrix()
+        queue = next(q for q in result["research_queue"] if q["entry_id"] == self.entry["id"])
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("mid-famous-scene", "partial", ["origin"], "unknown"))
+        cells = [c for c in result["cells"] if "mid-famous-scene" in c["date_supported_entry_ids"]]
+        self.assertEqual([(c["year"], c["category"]) for c in cells], [])
+
+    def test_rights_remain_attributed_and_link_only(self):
+        ledger = ROOT / "references" / "rights.json"
+        rights = {r["source_id"]: r for r in json.loads(ledger.read_text(encoding="utf-8"))["sources"]}
+        for sid in self.refs:
+            with self.subTest(source_id=sid):
+                self.assertFalse(rights[sid]["relicensed_by_project"])
+                self.assertFalse(rights[sid]["bundled_full_work"])
+
+
+class GeyouReclineEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(e for e in cls.entries if e["id"] == "mid-geyou-recline")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_scope_and_provenance_of_each_source(self):
+        rows = (
+            ("mid-src-geyou-sohu-anniversary", "https://tv.sohu.com/s2013/wawj20/", "full",
+             "剧集回顾专题的客串表把葛优列于《我爱我家》第17、18集《不速之客》。",
+             "此专题用于核对节目、演员与集名；不给这两集的首播日、镜头位置或表情包的创作日期。",
+             ["origin"], "作为剧集客串的文字定位，不使用该专题视频与照片。"),
+            ("mid-src-geyou-cq-ifeng-2016", "https://news.ifeng.com/c/7fcQ1mrRnfY", "full",
+             "凤凰网页面标2016年7月6日，转载华龙网同日发稿；正文将《我爱我家》葛优饰演的纪春生与正在流传的沙发表情包联系，并说明聊天中用以表达疲累等。",
+             "这条报道已确切书写词语；不据此定为第一个帖子，不引用配图、剧中故事高潮或健康推断。",
+             ["origin", "meaning", "date"], "带有明确题名和日期的早期报刊文字，早于12月回顾所列7月25日。"),
+            ("mid-src-geyou-newrank-2016", "https://www.newrank.cn/article/detail/2067", "full",
+             "2016年7月6日新榜文章同时写“葛优躺”“葛优瘫”，并报告其微信监测样本中最近一周有196篇文章提到“葛优躺”，统计截点为7月6日中午。",
+             "数字按该文的微信样本及文章计数口径采用，不是人数、全网频次或B站弹幕；标题里的‘千万个’不是统计结果。",
+             ["meaning", "date"], "两种词形及其早期传播在同篇现文直接可核。"),
+            ("mid-src-geyou-yaowen-2016", "https://m.thepaper.cn/newsDetail_forward_1580156", "full",
+             "2016年12月14日同期报道列“葛优躺”入选《咬文嚼字》年度十大流行语；释例把沙发放松姿势与《我爱我家》相联，并称7月25日有一组表情包出现。",
+             "保留入选和释义；7月25日不能当词语首次记录，早于这天的同期报道已经使用完整称呼。",
+             ["meaning", "date"], "这是杂志评选，不是商务印书馆“汉语盘点”的名单。"),
+            ("mid-src-hanyp-annual2016-net-cp", "https://www.cp.com.cn/Content/2016/12-20/1635083233.html", "full",
+             "商务印书馆2016年12月20日发布的揭晓报道把“葛优躺”列在当年十大网络用语中。",
+             "只用所属榜类、词形及揭晓日期；与年度十大流行语、新词语、杂志评选不同，不确立出处。",
+             ["date"], "另一个独立的公布节点，明确收录的是“葛优躺”。"),
+            ("mid-src-geyou-cnr-2018", "https://news.cnr.cn/native/gd/20180224/t20180224_524142157.shtml", "full",
+             "央广网2018年2月24日转载报道记2016年7月25日一则艺龙商业微博使用“葛优躺”文字和相关剧照，并载个案裁判结果。",
+             "这里只取报道记载的具体帖日期和对象，不当成首张表情包，也不把这篇个案报道写成对其他使用的授权或法律定性。",
+             ["date"], "商业帖有具体语境，与夏初表情包开始流行分开。"),
+            ("mid-src-geyou-bili-2021", "https://www.bilibili.com/opus/540833225495881291", "full",
+             "B站专栏页面标2021年6月27日，现正文用“葛优躺”比喻另一位演出者在节目中表现出的放松姿势。",
+             "只记用语与它在作者叙述中的对比；不引用人物其他资料、配图、节目台词或站内弹幕。",
+             ["meaning", "platform_usage"], "站内作者把完整词形用作姿态类比，不推断B站首发或首轮传播。"),
+            ("mid-src-geyou-wenhui-cnr-2016", "https://ent.cnr.cn/ylzt/wypl/gd/20160722/t20160722_522757906.shtml", "full",
+             "央广网2016年7月22日刊载《文汇报》文章，正文把“葛优躺”指向《我爱我家》第18集《不速之客（下）》中葛优饰演纪春生的剧照姿势。",
+             "采用同期文字对角色和集数的定位；刊日属于网络用法报道，原剧首播与首张表情包各需独立资料。",
+             ["origin", "meaning", "date"], "第17、18集是客串范围；这篇报道具体把剧照姿势定位到第18集。"),
+            ("mid-src-geyou-bili-description-2016", "https://www.bilibili.com/video/av5145971/", "metadata",
+             "标2016年6月30日投稿的《御剑红尘》游戏印象曲，现简介用“葛优躺沙发.jpg”自嘲。",
+             "采用题名、现简介和页面标示的投稿日；投稿日不确定简介写入时刻，不采用音视频、配图和弹幕。",
+             ["meaning"], "歌曲稿件现简介的文字用法，与电视剧镜头和对应投稿日分别记载。"),
+            ("mid-src-geyou-sina-gala-2019", "https://ent.sina.com.cn/tv/zy/2019-02-05/doc-ihqfskcp3139115.shtml", "full",
+             "新浪娱乐2019年2月5日报道，葛优在央视春晚小品《“儿子”来了》中配合剧情重现“葛优躺”。",
+             "采用报道正文所述舞台重演及刊日，与情景喜剧原集、网络表情创作和舞台具体时码分开，不采后台照片或演出音像。",
+             ["meaning", "date"], "春晚小品中的同一姿势是重演。"),
+        )
+        shared = (
+            ("mid-src-2016", ["meaning", "date"], "12月30日新华网转载的《北京日报》年末回顾以“葛优瘫”为节名，解释它与夏季社交表情的联系；不据这段判定唯一传播源。"),
+        )
+        self.assertEqual(set(self.refs), {r[0] for r in rows} | {r[0] for r in shared})
+        for sid, url, access, supports, limits, claims, note in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, access))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+        for sid, claims, note in shared:
+            with self.subTest(source_id=sid):
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+
+    def test_summary_and_index_do_not_promote_dates_or_transmission(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"], "搜狐视频二十周年专题将葛优客串列在《我爱我家》第17、18集《不速之客》。2016年7月22日央广网刊载的《文汇报》正文具体指第18集《不速之客（下）》中纪春生的剧照姿势。标同年6月30日投稿的B站游戏印象曲现简介用“葛优躺沙发.jpg”自嘲。7月6日凤凰网所载华龙网报道和新榜文章分别记下聊天表情用法及微信样本。12月14日《咬文嚼字》十大流行语和12月20日“汉语盘点”十大网络用语均收录“葛优躺”。2019年2月5日新浪娱乐记葛优在春晚小品《“儿子”来了》中重演该姿势。页面标注2021年6月27日的B站专栏现文把另一种放松姿势比作葛优躺。")
+        self.assertEqual(self.entry["meaning"], "借葛优在《我爱我家》中演出的沙发瘫坐姿态，调侃放松、疲惫或懒得动的状态。既可形容类似坐姿，也可作表情包标签自嘲。")
+        self.assertEqual(self.entry["notes"], "客串集数、报道指认的剧照姿势与春晚重演是三件事。2016年只记录表情传播和用例；7月6日同期报道已有完整词形，法院报道所记7月25日只对应一则商业微博。")
+        self.assertEqual(self.entry["aliases"], ["葛优瘫"])
+        result = matrix()
+        queue = next(q for q in result["research_queue"] if q["entry_id"] == self.entry["id"])
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("mid-geyou-recline", "partial", [], "unknown"))
+        cells = [c for c in result["cells"] if "mid-geyou-recline" in c["date_supported_entry_ids"]]
+        self.assertEqual([(c["year"], c["category"]) for c in cells], [] )
+
+    def test_rights_remain_attributed_and_link_only(self):
+        ledger = ROOT / "references" / "rights.json"
+        rights = {r["source_id"]: r for r in json.loads(ledger.read_text(encoding="utf-8"))["sources"]}
+        for sid in self.refs:
+            with self.subTest(source_id=sid):
+                self.assertFalse(rights[sid]["relicensed_by_project"])
+                self.assertFalse(rights[sid]["bundled_full_work"])
+
+
+class RainMelonEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(e for e in cls.entries if e["id"] == "mid-rain-melon")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_scope_and_provenance_of_each_source(self):
+        rows = (
+            ("mid-src-rain-melon-bili-series", "https://www.bilibili.com/bangumi/media/md22701724/", "metadata",
+             "B站剧集资料列《巴啦啦小魔仙》于2008年4月12日开播、全52集。",
+             "只采资料页对剧集名称和开播的记载，不将节目开播等同于此站上架，页面并未给出所指台词及其时码。",
+             ["date"], "提供作品目录背景，不作为谐写出现年份。"),
+            ("mid-src-rain-melon-bili-edit-2019", "https://www.bilibili.com/video/BV1J4411E7C9/", "metadata",
+             "B站稿件页面标2019年5月19日投稿，所见题名用游乐标记该口音系列，所见简介提到剪辑及可能的既有相似素材。",
+             "题名和简介是稿件页元数据，不见完整词形，不能据作准确台词或发言时间、首次创作或单条弹幕。",
+             ["date"], "以题名定位采访报道所谈剪辑；不以浏览量或显示昵称确认历史作者标识。"),
+            ("mid-src-rain-melon-ciwei-2019", "https://www.36kr.com/p/1723829452801", "full",
+             "36氪授权刊载的2019年6月11日报道采访剪辑者吴木木-，记其5月4日上传自己的首个该剧口音剪辑，后有其他创作者制作相似内容。",
+             "5月4日是报道记述的个人首支系列剪辑，不确立该词在其中出现或首创；标题给人的第一人印象不作词源裁决。",
+             ["meaning", "date"], "被采访者的剪辑经历和报道所记传播，不等同于另一位作者的游乐剪辑。"),
+            ("mid-src-rain-melon-cyol-2019", "https://zqb.cyol.com/html/2019-06/18/nw.D110000zgqnb_20190618_1-08.htm", "full",
+             "2019年6月18日第08版正文并写“雨女无瓜”和“与你无关”，采访游乐口音剪辑者，并写到同题剪辑在微博被转发。",
+             "只采与词义、系列题名和跨平台传播有关的报道；不据被转述的文字确认微博原帖、最早上传、台词逐字原音或具体原集。",
+             ["meaning", "date"], "同期采访补足剪辑传播和俏皮拒答用法，不把不同剪辑者合并。"),
+            ("mid-src-hanyp-annual2019-cp", "https://www.cp.com.cn/Content/2019/12-20/1605321564.html", "full",
+             "商务印书馆2019年12月20日的揭晓报道将“是个狼人”列在12月2日发布的年度十大网络用语，并与另行发布的年度十大流行语、十大新词语分列。同一份名单也收录“雨女无瓜”。",
+             "12月20日是揭晓报道的日期；12月2日是相应名单的发布日期，不是词语首用日、B站年度榜或站内发送量。",
+             ["date"], "主办方揭晓页在12月2日公布的全国年度十大网络用语中列出完整词形。"),
+            ("mid-src-rain-melon-ifanr-recap", "https://www.ifanr.com/1313813", "full",
+             "爱范儿回顾将2019年5月4日的个人首支口音剪辑定位为占星魔仙与魔仙女王，游乐王子在之后的系列剪辑中出现。",
+             "采用回顾文章所述的剪辑对象和归属日期；不据这篇报道核对稿件音轨、第一条写法或站内首传。",
+             ["date"], "报道所述的5月4日只对应另一支剪辑，不是“雨女无瓜”的可核投稿日。"),
+        )
+        shared = (
+            ("mid-src-acg19", ["platform_usage"], "标2020年1月10日的专栏现文有“雨女无瓜”小标题及相关谐写；该节将普通话原式写作“无你无关”，以《中国青年报》等现文佐定义，不采其误写为原台词。"),
+        )
+        self.assertEqual(set(self.refs), {r[0] for r in rows} | {r[0] for r in shared})
+        for sid, url, access, supports, limits, claims, note in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, access))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+        for sid, claims, note in shared:
+            with self.subTest(source_id=sid):
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+
+    def test_summary_and_index_do_not_promote_dates_or_transmission(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"], "B站剧集资料标《巴啦啦小魔仙》2008年4月12日开播。2019年6月11日刺猬公社采访一位剪辑者，报道他5月4日上传自己的首个口音剪辑；爱范儿回顾写明该稿涉及占星魔仙和魔仙女王，游乐王子是后续剪辑对象。B站另一个以游乐为题的口音合集页面标5月19日投稿，6月18日《中国青年报》采访该题名的剪辑者并报道微博转载，说明笑写对应“与你无关”。商务印书馆2019年12月20日的揭晓报道记载，该词列入12月2日发布的全国年度十大网络用语。标2020年1月10日的B站专栏现文另用这四字作为一节标题。")
+        self.assertEqual(self.entry["meaning"], "把“与你无关”按《巴啦啦小魔仙》游乐王子的发音写成“雨女无瓜”。常用来俏皮地表示和对方没关系，也能单独用来接梗。")
+        self.assertEqual(self.entry["notes"], "剧集开播、不同人物的剪辑、稿件元数据与年度入选分别记录。站内专栏的小标题是现文用例，普通话形式“与你无关”据《中国青年报》；原音、台词时码和第一条写法仍待核。")
+        self.assertEqual(self.entry["aliases"], ["与你无关"])
+        result = matrix()
+        queue = next(q for q in result["research_queue"] if q["entry_id"] == self.entry["id"])
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("mid-rain-melon", "partial", ["origin"], "unknown"))
+        cells = [c for c in result["cells"] if "mid-rain-melon" in c["date_supported_entry_ids"]]
+        self.assertEqual([(c["year"], c["category"]) for c in cells], [])
+
+    def test_rights_remain_attributed_and_link_only(self):
+        ledger = ROOT / "references" / "rights.json"
+        rights = {r["source_id"]: r for r in json.loads(ledger.read_text(encoding="utf-8"))["sources"]}
+        for sid in self.refs:
+            with self.subTest(source_id=sid):
+                self.assertFalse(rights[sid]["relicensed_by_project"])
+                self.assertFalse(rights[sid]["bundled_full_work"])
+
+
+class RichPowerEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(e for e in cls.entries if e["id"] == "mid-rich-power")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_scope_and_provenance_of_each_source(self):
+        rows = (
+            ("mid-src-rich-power-tvb-program", "https://tvbanywherena.com/series/1573-Every-Move-You-Make", "metadata",
+             "TVB北美官方节目资料把《讀心神探》标2010年、共20集；可定位第17集。",
+             "仅采目录剧名、年份和集数；没有用节目列表核对原播日期、普通话字幕、原片台词或站内传播时间。",
+             ["date"], "官方目录只提供影视材料的基本时间与集次。"),
+            ("mid-src-rich-power-mnw-2017", "https://www.mnw.cn/keji/internet/1833576.html", "full",
+             "闽南网转载页标2017年9月8日，标题和正文使用完整词形；正文将表情包联系到《读心神探》第17集并举自嘲用法。",
+             "只取刊日和相关释义，不用未定位的微博截图证明首帖，不采用旁例与附图，也不把报道整理写法当原片逐字字幕。",
+             ["meaning", "date"], "能确证2017年媒体正文已有“可以”词形，早于2018年广传的报道。"),
+            ("mid-src-rich-power-handtalk-2018", "https://www.sohu.com/a/225733905_398212", "full",
+             "2018年3月16日刊文标题用“是真的可以”的写法；正文把改图与《读心神探》关联，并介绍可替换文字的在线表情工具。",
+             "这是在同期写的改图和工具介绍，不是开发者原发布、实际首创或2010年字幕记录；不采用文中动图。",
+             ["meaning", "date"], "为表情模板再传播及当时另一种普通话写法提供例证。"),
+            ("mid-src-rich-power-hk01-2018", "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/212854/%E6%9C%89%E9%8C%A2%E7%9C%9F%E4%BF%82%E7%82%BA%E6%89%80%E6%AC%B2%E7%82%BA-%E9%84%AD%E5%AD%90%E8%AA%A08%E5%B9%B4%E5%89%8D%E8%88%8A%E4%BD%9C%E7%AA%81%E7%88%86%E7%B4%85-%E5%9C%8B%E5%85%A7%E6%89%8B%E9%81%8A%E9%82%80%E6%8B%8D%E5%BB%A3%E5%91%8A", "full",
+             "页面标2018年7月21日刊出、2025年2月12日更新；现正文把粤语“有錢真係大晒”归于第17集，另把“有錢是真的能為所欲為的”写作截图配文，并登演员对网络流传的回忆。",
+             "粤语归属和普通话图中文字为记者现文的区分；未核剧本、首发字幕或截图日期。受访者的回忆不当成原片转写。",
+             ["meaning", "origin"], "采访与报道文字提供两种语体的区分，不把图片捆入登记。"),
+            ("mid-src-rich-power-bili-2021", "https://www.bilibili.com/opus/516377089004494354", "full",
+             "B站专栏页面标2021年4月22日，现文题名和正文用完整词形给有钱类表情包作标记。",
+             "只使用站内作者写的题名和紧随的正文标签；不将所附图片当作文字原件，不收录图片，不作原剧片段、首传、字幕或弹幕记录。",
+             ["meaning", "platform_usage"], "站内明确用完整词形标记表情包的作者文字。"),
+            ("mid-src-rich-power-tvb-recall-2025", "https://www.tvb.com/artiste-news-c/%E9%84%AD%E5%AD%90%E8%AA%A0%E8%A2%AB%E5%81%B6%E9%81%87%E7%A7%81%E4%B8%8B%E4%BA%BA%E5%93%81%E6%9B%9D%E5%85%89-%E9%9C%B8%E6%B0%A3%E6%8B%8B%E9%87%91%E5%8F%A5-%E6%9C%89%E9%8C%A2%E7%9C%9F%E4%BF%82%E5%A4%A7%E6%99%92-%E7%B6%B2%E6%B0%91%E9%8C%AF%E9%87%8D%E9%BB%9E%E5%91%A2%E6%A8%A3%E5%98%A2-1009784", "full",
+             "TVB页面标2025年11月4日发布、12月11日更新；现节目相关报道把“有錢真係大晒”联系至《讀心神探》的表情包卡牌。",
+             "所见为剧方站点的现代回顾，不当成2010年原片、台词时刻、原字幕出处或普通话改图首发。",
+             ["origin"], "补充粤语短式与剧集关联，不采用文章中其余个人信息。"),
+        )
+        shared = (
+            ("mid-src-xiang", ["date"], "旧摘要把这套表情模板与真香、不打工并列，支持2018年传播背景，不作为站内用法或原片来源。"),
+        )
+        self.assertEqual(set(self.refs), {r[0] for r in rows} | {r[0] for r in shared})
+        for sid, url, access, supports, limits, claims, note in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, access))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+        for sid, claims, note in shared:
+            with self.subTest(source_id=sid):
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+
+    def test_summary_and_index_do_not_promote_dates_or_transmission(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"], "TVB北美节目目录把《读心神探》列作2010年剧集，并列第17集。2017年9月8日闽南网所载文章已用完整普通话词形作题，并把表情包联系到该剧第17集。2018年3月16日手谈姬刊文以另一普通话写法介绍改图工具；香港01页面标2018年7月21日刊出，现文分列第17集的粤语短句和普通话截图配文，并刊出演员访谈。标2021年4月22日的B站专栏现正文仍用完整词形标示表情包；TVB标2025年11月4日发布的现文再将“有錢真係大晒”联系到该剧。")
+        self.assertEqual(self.entry["meaning"], "借港剧画面和改图里的夸张口吻，调侃有钱带来的行动空间，或反过来拿自己的预算有限开玩笑。常见说法有“可以”和“是真的能”等版本。")
+        self.assertEqual(self.entry["notes"], "2010年是该剧目录年份。香港01分别记录第17集粤语引句、普通话截图配文和演员对走红的回忆；TVB现文印证粤语短式与剧集的联系。普通话配文、最初改图及B站首传各有独立的时间问题。")
+        self.assertEqual(self.entry["aliases"], ["有钱可以为所欲为","有钱是真的能为所欲为的"])
+        result = matrix()
+        queue = next(q for q in result["research_queue"] if q["entry_id"] == self.entry["id"])
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("mid-rich-power", "partial", [], "unknown"))
+        cells = [c for c in result["cells"] if "mid-rich-power" in c["date_supported_entry_ids"]]
+        self.assertEqual([(c["year"], c["category"]) for c in cells], [])
+
+    def test_rights_remain_attributed_and_link_only(self):
+        ledger = ROOT / "references" / "rights.json"
+        rights = {r["source_id"]: r for r in json.loads(ledger.read_text(encoding="utf-8"))["sources"]}
+        for sid in self.refs:
+            with self.subTest(source_id=sid):
+                self.assertFalse(rights[sid]["relicensed_by_project"])
+                self.assertFalse(rights[sid]["bundled_full_work"])
+
+
+class TeachingMeEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(e for e in cls.entries if e["id"] == "mid-teaching-me")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_scope_and_provenance_of_each_source(self):
+        rows = (
+            ("mid-src-teaching-me-litv-film", "https://www.litv.tv/movie/watch/VOD00396990", "metadata",
+             "LiTV粤语电影页列《逃學威龍2(粵)》的影片年份为1992，并在剧情简介把曹达华与演员吴孟达对应。",
+             "只登记粤语版本的电影资料与剧情摘要，不把电影年份当作流行语年份，也未据目录核定电影原声、各国字幕或台词时码。",
+             ["date"], "用于确认作品版本及角色演员，不用于转录。"),
+            ("mid-src-teaching-me-bili-cut-2020", "https://www.bilibili.com/video/BV13J411n7Cb/", "metadata",
+             "公开索引所见B站稿件标2020年1月12日投稿，题名同时出现带‘啊’的反问和曹达华，简介也用角色名。",
+             "只采索引稿件元数据，不以投稿时间替代标题写入时间，也不作为电影对白或站内弹幕原件。",
+             ["meaning", "date"], "索引所见词形附角色名，作为早期题名线索。"),
+            ("mid-src-teaching-me-acfun-2020", "https://m.acfun.cn/v/?ac=16472036", "metadata",
+             "AcFun稿件页标2020年6月27日，所见题名把“你在教我做事啊?”与电影简称和曹达华联系起来。",
+             "此为稿件页标题、日期与角色关联，不能证明影片原声的具体写法或标题起草、词语首用日期。",
+             ["meaning", "date"], "提供另一平台的同期稿件元数据，不是B站弹幕。"),
+            ("mid-src-teaching-me-bili-creator-class", "https://activity.hdslb.com/blackboard/static/20220506/c74857cd3d199e15a1fbada58d8a9a44/zRr8btE8r9.pdf#page=13", "full",
+             "B站《UP主成长课堂》教材PDF第13页评论区示例截图中，显示标2020年8月3日的一条回复写有“你在教我做事”。",
+             "日期是图中那条回复的显示日期，不是文件出版日、B站视频弹幕或数据库原始时间戳；仅登记目标短语、日期与页面定位。",
+             ["platform_usage", "meaning", "date"], "教材留存评论区例子，不据截图确认原帖地址或评论者身份。"),
+            ("mid-src-teaching-me-apple-film-versions", "https://tv.apple.com/hk/movie/%E9%80%83%E5%AD%B8%E5%A8%81%E9%BE%8D-2/umc.cmc.5pdr670o455r4j2c4j0o14xg4", "metadata",
+             "发行目录将影片标为1992年，演员表列吴孟达饰曹达华，音讯栏列可选的广东话（AAC）和国语（AAC）。",
+             "采用发行目录所列的年份、角色和音讯语言；各版本逐字对白、台词时码和首次文字转用日期不由目录确定。",
+             ["date"], "发行目录列广东话（AAC）和国语（AAC）两项可选音讯；电影年份与反问首次使用分开。"),
+            ("mid-src-teaching-me-bili-esports-parody-2020", "https://www.bilibili.com/opus/422238943541614591", "full",
+             "B站专栏页面标2020年8月11日，作者在自写的游戏人物戏仿段落里用“你在教我做事？”写角色反问。",
+             "采用作者写出的戏仿用语与页面标示日期；虚构段落并非实际主播话语、比赛或人事记录，也非影视逐字台词或原始弹幕。",
+             ["platform_usage", "meaning"], "站内电竞戏仿的作者现文，和现实主播话语及电影角色区分。"),
+        )
+        shared = (
+            ("mid-src-game20", ["meaning", "date"], "2020年12月9日游戏盘点第一项将它与曹达华及《逃学威龙2》联系，并转述王者荣耀主播夫赖的常用说法；不把同节的粉丝玩笑当经历或实录。"),
+        )
+        self.assertEqual(set(self.refs), {r[0] for r in rows} | {r[0] for r in shared})
+        for sid, url, access, supports, limits, claims, note in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, access))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+        for sid, claims, note in shared:
+            with self.subTest(source_id=sid):
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+
+    def test_summary_and_index_do_not_promote_dates_or_transmission(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"], "LiTV粤语页和Apple TV香港发行目录将《逃学威龙2》列为1992年电影，吴孟达饰曹达华；后者的音讯选项为广东话（AAC）和国语（AAC）。标2020年1月12日投稿的B站索引标题和6月27日标日的AcFun稿件现题都把完整反问和该角色放在一起。B站《UP主成长课堂》公开教材第13页保留一条截图中标2020年8月3日的评论区用例。页面标注2020年8月11日的B站作者专栏在虚构电竞段落中用同一句反问。12月9日17173游戏盘点将反问联系到《逃学威龙2》，并另转述《王者荣耀》主播的用法。")
+        self.assertEqual(self.entry["meaning"], "用反问摆出不接受指教的姿态。既能认真表示不满，也可模仿影视角色的气势来开玩笑，特别是反讽自己明明理亏却嘴硬。")
+        self.assertEqual(self.entry["notes"], "发行目录说明作品、角色和音讯，剪辑题名只反映用语转引。教材保存评论区示例，专栏是作者戏仿，年度盘点是文字转述；相应版本的原片逐字句、主播原直播与B站初传日期仍待核。")
+        self.assertEqual(self.entry["aliases"], ["你在教我做事","你在教我做事啊","你在教我做事啊？"])
+        result = matrix()
+        queue = next(q for q in result["research_queue"] if q["entry_id"] == self.entry["id"])
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("mid-teaching-me", "partial", ["origin"], "unknown"))
+        cells = [c for c in result["cells"] if "mid-teaching-me" in c["date_supported_entry_ids"]]
         self.assertEqual([(c["year"], c["category"]) for c in cells], [])
 
     def test_rights_remain_attributed_and_link_only(self):

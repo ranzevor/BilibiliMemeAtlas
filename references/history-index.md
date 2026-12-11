@@ -19,7 +19,7 @@
 | 2013 | 0 | 本索引条件未命中；需继续研究，不表示不存在材料 |
 | 2014 | 1 | 张全蛋（early-zhang-quandan） |
 | 2015 | 3 | Duang（early-duang）；Are you OK（early-are-you-ok）；普通DISCO（early-ordinary-disco）；反向Q（extra-reverse-q） |
-| 2016 | 4 | 感觉身体被掏空（mid-body-empty）；葛优躺（mid-geyou-recline）；先定一个小目标（mid-small-goal）；洪荒之力（mid-flood-power） |
+| 2016 | 3 | 感觉身体被掏空（mid-body-empty）；先定一个小目标（mid-small-goal）；洪荒之力（mid-flood-power）；蓝瘦香菇（mid-blue-mushroom） |
 | 2017 | 3 | 不要停下来啊（mid-dont-stop）；皮皮虾，我们走（mid-prawn）；正方形打野（extra-square-jungle）；你有freestyle吗（mid-freestyle） |
 | 2018 | 2 | skr（mid-skr）；这只竹鼠中暑了（mid-heatstroke） |
 | 2019 | 3 | 律师函警告（mid-lawyer-letter）；猛男版新宝岛（mid-new-treasure-island）；影流之主（mid-shadow-lord） |
@@ -150,11 +150,11 @@
 | 109 | 7777 | `extra-7777` | 2016-2020 / esports | 部分核实 | origin | 2017年对应选手ID，2018年的B站日期是稿件投稿日，2018年和2019年的媒体日期是刊日。B站专栏的里程是作者的玩笑。首次应援弹幕和改名动机仍待考。 |
 | 110 | IG牛逼 | `extra-ig-nb` | 2016-2020 / esports | 部分核实 | origin | 2018年11月3日是夺冠日和校园报道所述庆祝日；完整口号的起点仍待考。B站索引所见词形属于稿件现简介。有关现场录音、观众弹幕和领事机构原帖的说法需要各自的原始记录。 |
 | 111 | 永远滴神 | `mid-eternal-god` | 2016-2020 / esports | 部分核实 | origin | 游戏集锦现题、站内专栏、双语传播、重播稿现题和年度缩写榜单分别记录不同材料；重播稿日期不等于原直播日期。2019年场次是后来的报道归因，现有材料不定位完整原直播或首次发言。 |
-| 112 | 名场面 | `mid-famous-scene` | 2016-2020 / film | 部分核实 | origin | 2019年正文解释了经典、可辨认片段的用法；最早中文转用与特定名场面的原作出处需分别核对。 |
-| 113 | 葛优躺 | `mid-geyou-recline` | 2016-2020 / film | 部分核实 | platform_usage | 年份为表情流行阶段，不是电视剧拍摄年份。 |
-| 114 | 雨女无瓜 | `mid-rain-melon` | 2016-2020 / film | 部分核实 | 无 | 未核最早原剧集与首次剪辑。 |
-| 115 | 有钱真的可以为所欲为 | `mid-rich-power` | 2016-2020 / film | 部分核实 | meaning、origin、platform_usage | 释义与《读心神探》的关联目前来自可读摘要；原剧逐字台词、最早表情包和B站首传仍未核定。 |
-| 116 | 你在教我做事？ | `mid-teaching-me` | 2016-2020 / film | 部分核实 | platform_usage | 原电影片段与B站初传尚缺。 |
+| 112 | 名场面 | `mid-famous-scene` | 2016-2020 / film | 部分核实 | origin | 中日两版是同一报道可对照的文字，中文早期转用仍需更多材料。站内稿件保留现题、现简介与独立发布日期，专栏是作者现文。2019年榜单记录入选，“AWSL”的榜首和发送次数不属于“名场面”。 |
+| 113 | 葛优躺 | `mid-geyou-recline` | 2016-2020 / film | 部分核实 | 无 | 客串集数、报道指认的剧照姿势与春晚重演是三件事。2016年只记录表情传播和用例；7月6日同期报道已有完整词形，法院报道所记7月25日只对应一则商业微博。 |
+| 114 | 雨女无瓜 | `mid-rain-melon` | 2016-2020 / film | 部分核实 | origin | 剧集开播、不同人物的剪辑、稿件元数据与年度入选分别记录。站内专栏的小标题是现文用例，普通话形式“与你无关”据《中国青年报》；原音、台词时码和第一条写法仍待核。 |
+| 115 | 有钱真的可以为所欲为 | `mid-rich-power` | 2016-2020 / film | 部分核实 | 无 | 2010年是该剧目录年份。香港01分别记录第17集粤语引句、普通话截图配文和演员对走红的回忆；TVB现文印证粤语短式与剧集的联系。普通话配文、最初改图及B站首传各有独立的时间问题。 |
+| 116 | 你在教我做事？ | `mid-teaching-me` | 2016-2020 / film | 部分核实 | origin | 发行目录说明作品、角色和音讯，剪辑题名只反映用语转引。教材保存评论区示例，专栏是作者戏仿，年度盘点是文字转述；相应版本的原片逐字句、主播原直播与B站初传日期仍待核。 |
 | 117 | 边缘OB | `extra-edge-ob` | 2016-2020 / game | 部分核实 | meaning、platform_usage | OB的通用观战含义早于该口头禅；不声称大司马发明所有观察打法。B站首传待核。 |
 | 118 | 正方形打野 | `extra-square-jungle` | 2016-2020 / game | 部分核实 | platform_usage | 缺原始直播和B站最初传播页面，不确认具体首创日。 |
 | 119 | 我柜子动了，我不玩了 | `mid-cabinet` | 2016-2020 / game | 部分核实 | platform_usage | 缺原直播录像和B站具体首发。 |
