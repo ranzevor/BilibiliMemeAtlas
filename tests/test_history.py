@@ -8680,3 +8680,263 @@ class SleepTeaEvidenceTests(unittest.TestCase):
             with self.subTest(source_id=sid):
                 self.assertFalse(rights[sid]["relicensed_by_project"])
                 self.assertFalse(rights[sid]["bundled_full_work"])
+
+
+class ChickenBeautyEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(e for e in cls.entries if e["id"] == "mid-chicken-beauty")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_scope_and_provenance_of_each_source(self):
+        rows = (
+            ("mid-src-chicken-beauty-sina-song2016", "https://ent.sina.cn/music/yneidi/2016-12-02/detail-ifxyiayq2031396.d.html", "full",
+             "2016年12月2日新浪娱乐把《只因你太美》登记为SWIN-S首张迷你专辑《New World》的第三支单曲，并报道已上线。",
+             "只取同期报道中的歌曲、艺人与单曲定位；报道日期不解决不同音乐渠道首次上线日，不把歌名当空耳，也不收录歌词、音视频或封面。",
+             ["meaning"], "明确原曲名称与团体署名，区别于网络空耳。"),
+            ("mid-src-chicken-beauty-youth-show2018", "https://news.youth.cn/jsxw/201801/t20180119_11310161.htm", "full",
+             "中国青年网2018年1月19日刊载的中国网报道写明，《偶像练习生》首期安排当天在爱奇艺上线。",
+             "报道给出节目首期的排期；个人片段录制、单独上传和空耳词形各有不同的证据。",
+             ["meaning"], "同期节目排期独立于个人素材和空耳流传。"),
+            ("mid-src-chicken-beauty-ithome2019wrap", "https://www.ithome.com/0/468/320.htm", "full",
+             "IT之家2020年1月13日报道B站2019年鬼畜区年终盘点：蔡徐坤获“最具人气素材”，“鸡你太美”与AWSL、奥利给同列站内年度弹幕梗前三。",
+             "前三是报道所列的三项，未给本词的单项名次或发送量；“最具人气素材”评的是人物素材。",
+             ["date"], "人物素材奖与三个年度弹幕梗是不同项目。"),
+            ("mid-src-chicken-beauty-bili-essay2022", "https://www.bilibili.com/opus/710113889854947352", "full",
+             "页面标2022年9月26日，个人专栏作者在现题、关键词与正文以“鸡你太美”讨论同一素材的二次创作，并在正文玩“基尼太美”的谐音。",
+             "这是作者当下可读的历史回顾与谐音写法，不能把作者提出的2019年某稿件当作首发，也不采正文人物评价、流行程度或原稿内容。",
+             ["meaning","platform_usage"], "完整词形是站内个人作者实写；后续谐音作为现文用法而非未经证实的词源。"),
+        )
+        shared = (
+            ("mid-src-lawyer-letter-bili2019", ["origin","meaning","date"], "同一报道连接原歌曲、个人片段和站内二创；刊期是当时已见传播的节点。"),
+        )
+        self.assertEqual(set(self.refs), {r[0] for r in rows} | {r[0] for r in shared})
+        for sid, url, access, supports, limits, claims, note in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, access))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+        for sid, claims, note in shared:
+            with self.subTest(source_id=sid):
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+        self.assertIn(
+            "另取报道对歌曲、节目自我介绍片段及B站改编的记述；原始音轨、首发稿件和词形首用须有各自证据。",
+            self.sources["mid-src-lawyer-letter-bili2019"]["limitations"],
+        )
+
+    def test_summary_and_index_do_not_promote_dates_or_transmission(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "amplifier"))
+        self.assertEqual(origin["summary"], "2016年12月2日，新浪娱乐报道SWIN-S单曲《只因你太美》上线。中国青年网2018年1月19日刊载的报道给出《偶像练习生》首期当天的上线安排。刺猬公社2019年4月17日的署名报道将“鸡你太美”空耳联系到蔡徐坤节目自我介绍片段所用歌曲，并记录它在B站二创中的传播。IT之家2020年1月13日的报道把蔡徐坤获“最具人气素材”与该词列入年度弹幕梗前三分开记载。页面标2022年9月26日的B站个人专栏在现题和正文继续用这个词，还写出“基尼太美”的谐音。")
+        self.assertEqual(self.entry["meaning"], "歌曲《只因你太美》中的同名短句被听写成“鸡你太美”。这一空耳后来用于指认围绕蔡徐坤节目自我介绍片段的二次创作；它不是SWIN-S原歌曲名。")
+        self.assertEqual(self.entry["notes"], "2019年是已有同期报道的传播年份。歌曲上线、节目排期、盘点刊期与专栏页标属于各自材料；空耳首见及个人片段的初次发布仍是研究缺口。")
+        self.assertEqual(self.entry["aliases"], ["只因你太美空耳"])
+        result = matrix()
+        queue = next(item for item in result["research_queue"] if item["entry_id"] == self.entry["id"])
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("mid-chicken-beauty", "partial", [], "unknown"))
+        cells = [c for c in result["cells"] if "mid-chicken-beauty" in c["date_supported_entry_ids"]]
+        self.assertEqual([(c["year"], c["category"]) for c in cells], [])
+
+    def test_rights_remain_attributed_and_link_only(self):
+        ledger = ROOT / "references" / "rights.json"
+        rights = {r["source_id"]: r for r in json.loads(ledger.read_text(encoding="utf-8"))["sources"]}
+        for sid in self.refs:
+            with self.subTest(source_id=sid):
+                self.assertFalse(rights[sid]["relicensed_by_project"])
+                self.assertFalse(rights[sid]["bundled_full_work"])
+
+
+class HaozhiEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(e for e in cls.entries if e["id"] == "mid-haozhi")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_scope_and_provenance_of_each_source(self):
+        rows = (
+            ("mid-src-haozhi-bili-column2020", "https://www.bilibili.com/opus/456588824964631451", "full",
+             "页面标2020年11月12日，作者现正文用“好自为之”与“耗子尾汁”作对照，解释鬼畜中的谐音写法。",
+             "只采站内作者明写的对照，不采涉及人物生平的评价、截图、视频原音或最早投稿年的归属。",
+             ["meaning","platform_usage","date"], "当年可读的平台作者用例之一；不把其写法或转述当视频原始字幕证据。"),
+            ("mid-src-haozhi-netease-sample2020", "https://m.thepaper.cn/newsDetail_forward_10069980", "full",
+             "网易数读2020年11月21日发表采样分析：弹幕样本中“耗子尾汁（好自为之）”和“越来越离谱”在11月初增长；在所采相关视频的标签中，“年轻人不讲武德”出现最频繁。",
+             "弹幕趋势与视频标签是两种样本结论；10月28日的样本节点指另一短句，不代表本词首发。文中样本不能代替平台全量或某条弹幕的发送记录。",
+             ["meaning","date"], "样本中“耗子尾汁（好自为之）”在11月初增长，所述趋势限该文抽取的B站弹幕。"),
+            ("mid-src-haozhi-bili-card2020", "https://www.bilibili.com/opus/470429017768093734", "full",
+             "B站页面标2020年12月19日；《魔卡幻想》个人评测现正文用“我劝对面，耗子尾汁”来调侃卡牌对手。",
+             "采用个人评测里的用词；页面日期不是原弹幕发送时间，正文也不是游戏官方对白。",
+             ["meaning","platform_usage","date"], "个人卡牌评测的“十一月的雨”一节用这句话来调侃游戏对手。"),
+        )
+        shared = (
+            ("mid-src-baoguoma", ["origin","meaning","date"], "羊城晚报2020年11月27日转引自述视频时并记两种写法，并举游戏解说用“我劝你耗子尾汁”；1月5日是报道回溯。"),
+            ("mid-src-words20", ["date"], "澎湃2020年12月16日的报道记录一个合句在《语言文字周报》海选呼声较高、未进入该年度正式十大。"),
+        )
+        self.assertEqual(set(self.refs), {r[0] for r in rows} | {r[0] for r in shared})
+        for sid, url, access, supports, limits, claims, note in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, access))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+        for sid, claims, note in shared:
+            with self.subTest(source_id=sid):
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+
+    def test_summary_and_index_do_not_promote_dates_or_transmission(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "amplifier"))
+        self.assertEqual(origin["summary"], "页面标2020年11月12日的B站专栏现文对照“好自为之”和“耗子尾汁”。11月21日，网易数读报告其B站弹幕样本中这个写法在11月初升温。11月27日，《羊城晚报》在转引马保国自拍视频时并记两种写法，并举游戏解说借用的例子。12月16日，澎湃新闻报道，含该词的合句在《语言文字周报》年度海选获支持但未入选。页面标12月19日的B站个人卡牌评测现文又把它用于游戏玩笑。")
+        self.assertEqual(self.entry["meaning"], "“好自为之”的谐音写法，借原来的告诫口吻来开玩笑，可用于戏谑地劝别人或提醒自己。")
+        self.assertEqual(self.entry["notes"], "2020年有多处文字和抽样传播记录。报道引述、个人专栏和年度海选各有范围；最早一次中文谐音写法和原始视频首发仍待定位。")
+        self.assertEqual(self.entry["aliases"], ["好自为之空耳","我劝你耗子尾汁"])
+        result = matrix()
+        queue = next(item for item in result["research_queue"] if item["entry_id"] == self.entry["id"])
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("mid-haozhi", "partial", [], "unknown"))
+        cells = [c for c in result["cells"] if "mid-haozhi" in c["date_supported_entry_ids"]]
+        self.assertEqual([(c["year"], c["category"]) for c in cells], [])
+
+    def test_rights_remain_attributed_and_link_only(self):
+        ledger = ROOT / "references" / "rights.json"
+        rights = {r["source_id"]: r for r in json.loads(ledger.read_text(encoding="utf-8"))["sources"]}
+        for sid in self.refs:
+            with self.subTest(source_id=sid):
+                self.assertFalse(rights[sid]["relicensed_by_project"])
+                self.assertFalse(rights[sid]["bundled_full_work"])
+
+
+class LittleBirdVodkaEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(e for e in cls.entries if e["id"] == "mid-little-bird-vodka")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_scope_and_provenance_of_each_source(self):
+        rows = (
+            ("mid-src-little-bird-mnw-2020", "https://www.mnw.cn/keji/internet/2278355.html", "full",
+             "闽南网页面标2020年5月8日，来源为新趣头条。正文把“小鸟伏特加”解释为短视频作者“新二的快乐生活”在表演中临时起的名字。",
+             "只采当时的用语名称与表演归属，不据其后段断言所用饮料、真实酒类产品、消费方法或首发平台。",
+             ["origin","meaning","date"], "同期文章支持舞台化名称的报道归属，5月8日是转载页日期。"),
+            ("mid-src-bird", "https://www.bilibili.com/video/BV1je411W79k/", "metadata",
+             "站方索引所见题名含“小鸟伏特加”和‘官方合作曲’，标2020年5月14日投稿；索引所见简介注明歌名《新二神曲》。",
+             "只采索引所见的现题、投稿日和简介曲名；合作为稿件自述，不据此确认签约、音轨、词句写入时间或平台发售。",
+             ["platform_usage"], "索引有投稿日期、题名和简介曲名；投稿日期与题名写入、音轨使用和曲目发行分开。"),
+            ("mid-src-little-bird-jicidian2020", "https://m.thepaper.cn/baijiahao_7565358", "full",
+             "2020年5月26日澎湃号刊载的专访，记者在开篇用“小鸟伏特加”举例，称该例短视频中的道具饮料是水。",
+             "水的说法属于记者对该例表演的描述，区别于受访者原话，亦不概括同一创作者的其他稿件。",
+             ["meaning","date"], "水是记者在导语中对所举表演的描述，不是受访者对用语来源的证词。"),
+        )
+        shared = ()
+        self.assertEqual(set(self.refs), {r[0] for r in rows} | {r[0] for r in shared})
+        for sid, url, access, supports, limits, claims, note in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, access))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+        for sid, claims, note in shared:
+            with self.subTest(source_id=sid):
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+
+    def test_summary_and_index_do_not_promote_dates_or_transmission(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"], "2020年5月8日，闽南网转载的新趣头条文章把“小鸟伏特加”解释为短视频作者“新二的快乐生活”在表演里起的名字。B站索引中标5月14日投稿的拼音师稿件以这句话题名，现简介写曲名《新二神曲》。5月26日澎湃号所载专访的记者在开篇举这个词为例，并称该例视频使用的是水。")
+        self.assertEqual(self.entry["meaning"], "短视频作者“新二的快乐生活”在表演里给道具起的饮品名，后来也被用在音乐二创的题名里。")
+        self.assertEqual(self.entry["notes"], "两篇5月报道记录短视频语境；《新二神曲》的站内线索限稿件索引所见元数据。“官方合作”是现题中的自述，原始表演首发、音轨及正文层面的站内用例仍是不同证据。")
+        self.assertEqual(self.entry["aliases"], [])
+        result = matrix()
+        queue = next(item for item in result["research_queue"] if item["entry_id"] == self.entry["id"])
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("mid-little-bird-vodka", "partial", ["platform_usage"], "unknown"))
+        cells = [c for c in result["cells"] if "mid-little-bird-vodka" in c["date_supported_entry_ids"]]
+        self.assertEqual([(c["year"], c["category"]) for c in cells], [])
+
+    def test_rights_remain_attributed_and_link_only(self):
+        ledger = ROOT / "references" / "rights.json"
+        rights = {r["source_id"]: r for r in json.loads(ledger.read_text(encoding="utf-8"))["sources"]}
+        for sid in self.refs:
+            with self.subTest(source_id=sid):
+                self.assertFalse(rights[sid]["relicensed_by_project"])
+                self.assertFalse(rights[sid]["bundled_full_work"])
+
+
+class MartialEtiquetteEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(e for e in cls.entries if e["id"] == "mid-martial-etiquette")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_scope_and_provenance_of_each_source(self):
+        rows = (
+            ("mid-src-martial-sina-tech-2020", "https://k.sina.cn/article_2025306453_78b7b95502000qw0u.html", "full",
+             "新浪看点页面标2020年11月19日；T哥小站在文章中转引科技竞争二创示例，并自行借完整句评论动画票房。",
+             "科技竞争段是文章所引的二创例，动画票房段是作者用语；报道并不提供二创原件。",
+             ["meaning","date"], "作者自行用词的段落与文章转引的二创分开。"),
+            ("mid-src-haozhi-netease-sample2020", "https://m.thepaper.cn/newsDetail_forward_10069980", "full",
+             "网易数读2020年11月21日发表采样分析：弹幕样本中“耗子尾汁（好自为之）”和“越来越离谱”在11月初增长；在所采相关视频的标签中，“年轻人不讲武德”出现最频繁。",
+             "弹幕趋势与视频标签是两种样本结论；10月28日的样本节点指另一短句，不代表本词首发。文中样本不能代替平台全量或某条弹幕的发送记录。",
+             ["date","platform_usage"], "完整句是该文所采相关B站视频中最常见的标签，不是弹幕频次、全站标签统计或原标签写入时间。"),
+            ("mid-src-martial-bili-people-review-2020", "https://www.bilibili.com/opus/462615626146854054", "full",
+             "B站页面标2020年11月28日，发布账户为光明日报，文末署人民日报客户端秦川，现正文议论中使用“年轻人不讲武德”。",
+             "是站内转载的媒体评论文字；不把转载方和原作者混为一谈，也不把评论判断、涉及具体事实的指控或打斗内容当释义依据。",
+             ["meaning","platform_usage","date"], "确证公开B站专栏文字里的完整词形；所述评论不等于站方公告。"),
+            ("mid-src-martial-bili-idiom-2021", "https://www.bilibili.com/opus/532040757428234388", "full",
+             "页面标2021年6月3日，现正文第1节以‘年轻人不讲武德’作小标题，并把它用于自己写的课堂算术问答示例。",
+             "只采用作者的题项、释义范围和作者示例，不把虚构对白当真实课堂争执、原视频发言或弹幕。",
+             ["meaning","platform_usage"], "现文场景说明可用于非比武的轻松反话，区别新闻转述。"),
+        )
+        shared = (
+            ("mid-src-baoguoma", ["origin","meaning","date"], "2020年11月27日报道转引自述中的完整词形，并记述相关措辞的二创与转用；1月5日是报道回溯。"),
+            ("mid-src-words20", ["date"], "澎湃2020年12月16日的报道记录一个合句在《语言文字周报》海选呼声较高、未进入该年度正式十大。"),
+        )
+        self.assertEqual(set(self.refs), {r[0] for r in rows} | {r[0] for r in shared})
+        for sid, url, access, supports, limits, claims, note in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, access))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+        for sid, claims, note in shared:
+            with self.subTest(source_id=sid):
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+
+    def test_summary_and_index_do_not_promote_dates_or_transmission(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "amplifier"))
+        self.assertEqual(origin["summary"], "页面标2020年11月19日的新浪看点署名文转引科技竞争的二创例，作者自己又借这句话评论动画票房。11月21日，网易数读报告它是所采相关B站视频中出现最频繁的标签。11月27日，《羊城晚报》转引马保国自拍视频中的说法，并报道相关B站二创。页面标11月28日的B站光明日报账号转载人民日报客户端评论，现文使用整句。澎湃新闻12月16日报道含该词的合句在《语言文字周报》海选获支持但未入选；页面标2021年6月3日的B站专栏又将它用在虚构的课堂问答中。")
+        self.assertEqual(self.entry["meaning"], "从马保国自述中的责备句衍生，用一本正经的口吻开玩笑，说对方不按预期规矩做事。后来也可调侃令人意外的竞争局面，不是在评价整个年龄群。")
+        self.assertEqual(self.entry["notes"], "2020年的报道转引和样本记录说明传播，原始自述视频的初次公开与具体词形首用仍待定位。站内样本标签、评论转载、作者例句和年度海选分别给出不同证据。")
+        self.assertEqual(self.entry["aliases"], ["不讲武德"])
+        result = matrix()
+        queue = next(item for item in result["research_queue"] if item["entry_id"] == self.entry["id"])
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("mid-martial-etiquette", "partial", [], "unknown"))
+        cells = [c for c in result["cells"] if "mid-martial-etiquette" in c["date_supported_entry_ids"]]
+        self.assertEqual([(c["year"], c["category"]) for c in cells], [])
+
+    def test_rights_remain_attributed_and_link_only(self):
+        ledger = ROOT / "references" / "rights.json"
+        rights = {r["source_id"]: r for r in json.loads(ledger.read_text(encoding="utf-8"))["sources"]}
+        for sid in self.refs:
+            with self.subTest(source_id=sid):
+                self.assertFalse(rights[sid]["relicensed_by_project"])
+                self.assertFalse(rights[sid]["bundled_full_work"])

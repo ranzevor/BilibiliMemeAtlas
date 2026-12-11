@@ -996,8 +996,8 @@
     "publisher": "澎湃新闻",
     "source_type": "secondary",
     "access_level": "full",
-    "checked_at": "2026-10-23",
-    "supports": "2020 年词语解释：凡尔赛、内卷、你品你细品、爷青结。",
+    "checked_at": "2026-12-11",
+    "supports": "2020 年词语解释：凡尔赛、内卷、你品你细品、爷青结。2020年12月16日报道记载“年轻人不讲武德，耗子尾汁”作为一个候选在《语言文字周报》海选呼声较高，但未进入该年度十大网络流行语。",
     "limitations": "报道中的评价是评选方观点；不作为知识库收录禁令，亦不复制其未经必要核验的个案。"
   },
   {
@@ -1128,20 +1128,9 @@
     "publisher": "拼音师 / 哔哩哔哩",
     "source_type": "primary",
     "access_level": "metadata",
-    "checked_at": "2026-10-23",
-    "supports": "2020-05-14 合作曲存在及相关梗词。",
-    "limitations": "仅核检索标题与日期；标题自称官方合作未另核合同关系。"
-  },
-  {
-    "id": "mid-src-bird-explainer",
-    "title": "小鸟伏特加",
-    "url": "https://klqsh.com/news/view/100247",
-    "publisher": "快乐趣生活",
-    "source_type": "community",
-    "access_level": "snippet",
-    "checked_at": "2026-10-23",
-    "supports": "新二的快乐生活表演性饮酒段落及词组解释。",
-    "limitations": "后出社区解释，只作辅助，不证明首发或真实饮酒。"
+    "supports": "站方索引所见题名含“小鸟伏特加”和‘官方合作曲’，标2020年5月14日投稿；索引所见简介注明歌名《新二神曲》。",
+    "limitations": "只采索引所见的现题、投稿日和简介曲名；合作为稿件自述，不据此确认签约、音轨、词句写入时间或平台发售。",
+    "checked_at": "2026-12-04"
   },
   {
     "id": "mid-src-knowledge",
@@ -1172,20 +1161,9 @@
     "publisher": "羊城晚报",
     "source_type": "secondary",
     "access_level": "full",
-    "checked_at": "2026-10-23",
-    "supports": "2020年11月27日报道逐句引述“我大意了没有闪”，回溯相关自述视频，并记录当年10月底以来B站鬼畜与游戏直播传播。",
+    "checked_at": "2026-12-11",
+    "supports": "2020年11月27日报道逐句引述“我大意了没有闪”，回溯相关自述视频，并记录当年10月底以来B站鬼畜与游戏直播传播。同篇转引并记“耗子尾汁”与“好自为之”，举游戏解说的转用，并引述“年轻人不讲武德”。",
     "limitations": "已读新闻正文，不等于观看原片；1月5日节点来自该报道转述，未独立核实首发。"
-  },
-  {
-    "id": "mid-src-newrank-ma",
-    "title": "一条视频播放量2400万，鬼畜顶流马保国如何走红",
-    "url": "https://www.newrank.cn/article/detail/15965",
-    "publisher": "新榜",
-    "source_type": "secondary",
-    "access_level": "snippet",
-    "checked_at": "2026-10-23",
-    "supports": "检索摘要记录2020年1月5日B站上传的相关视频及小鸟伏特加、歪嘴龙王传播。",
-    "limitations": "直开只见网站导航外壳，未取到正文；保留为摘要证据。"
   },
   {
     "id": "mid-src-annual20-explained",
@@ -3240,9 +3218,9 @@
     "publisher": "刺猬公社／新浪创事记",
     "source_type": "secondary",
     "access_level": "full",
-    "checked_at": "2026-10-31",
-    "supports": "2019年4月17日报道记载4月12日工作室发出律师告知函，并明确描述随后B站弹幕出现律师函警告、顶风作案等表达。",
-    "limitations": "采用事件与弹幕用例；不采用人物能力评价、首例诉讼说法或以函件主张代替法院认定。"
+    "checked_at": "2026-12-11",
+    "supports": "2019年4月17日报道记载4月12日工作室发出律师告知函，并明确描述随后B站弹幕出现律师函警告、顶风作案等表达。同篇报道区分SWIN-S单曲、蔡徐坤的节目自我介绍片段和当时B站使用“鸡你太美”的二次创作。",
+    "limitations": "采用事件与弹幕用例；不采用人物能力评价、首例诉讼说法或以函件主张代替法院认定。另取报道对歌曲、节目自我介绍片段及B站改编的记述；原始音轨、首发稿件和词形首用须有各自证据。"
   },
   {
     "id": "early-src-kuroko-materials",
@@ -9963,6 +9941,138 @@
     "access_level": "full",
     "supports": "B站页面标2019年9月5日；个人专栏现正文用“昏睡红茶”作比喻，写漫画《开局一条鲲》的角色突然昏倒。",
     "limitations": "只采专栏作者现文里的比较；它不是漫画原对白，也不表明角色确曾饮用，不能据此确定词句写入时刻或原始弹幕。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-chicken-beauty-sina-song2016",
+    "title": "SWIN-S《只因你太美》首发 洋溢青春气息",
+    "url": "https://ent.sina.cn/music/yneidi/2016-12-02/detail-ifxyiayq2031396.d.html",
+    "publisher": "新浪娱乐",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2016年12月2日新浪娱乐把《只因你太美》登记为SWIN-S首张迷你专辑《New World》的第三支单曲，并报道已上线。",
+    "limitations": "只取同期报道中的歌曲、艺人与单曲定位；报道日期不解决不同音乐渠道首次上线日，不把歌名当空耳，也不收录歌词、音视频或封面。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-chicken-beauty-youth-show2018",
+    "title": "爱奇艺《偶像练习生》19日火热上线 “偶像养成模式”重塑榜样价值力量",
+    "url": "https://news.youth.cn/jsxw/201801/t20180119_11310161.htm",
+    "publisher": "中国网／中国青年网",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "中国青年网2018年1月19日刊载的中国网报道写明，《偶像练习生》首期安排当天在爱奇艺上线。",
+    "limitations": "报道给出节目首期的排期；个人片段录制、单独上传和空耳词形各有不同的证据。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-chicken-beauty-ithome2019wrap",
+    "title": "B站2019年鬼畜区年终盘点：蔡徐坤成最具人气素材",
+    "url": "https://www.ithome.com/0/468/320.htm",
+    "publisher": "IT之家",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "IT之家2020年1月13日报道B站2019年鬼畜区年终盘点：蔡徐坤获“最具人气素材”，“鸡你太美”与AWSL、奥利给同列站内年度弹幕梗前三。",
+    "limitations": "前三是报道所列的三项，未给本词的单项名次或发送量；“最具人气素材”评的是人物素材。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-chicken-beauty-bili-essay2022",
+    "title": "浅析鸡你太美的历史发展过程与前景展望 ——以B站几大IKUN的舞蹈特色为例",
+    "url": "https://www.bilibili.com/opus/710113889854947352",
+    "publisher": "哔哩哔哩个人专栏",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "页面标2022年9月26日，个人专栏作者在现题、关键词与正文以“鸡你太美”讨论同一素材的二次创作，并在正文玩“基尼太美”的谐音。",
+    "limitations": "这是作者当下可读的历史回顾与谐音写法，不能把作者提出的2019年某稿件当作首发，也不采正文人物评价、流行程度或原稿内容。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-haozhi-bili-column2020",
+    "title": "“一代宗师”马保国，怎样火出鬼畜宇宙？",
+    "url": "https://www.bilibili.com/opus/456588824964631451",
+    "publisher": "哔哩哔哩专栏",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "页面标2020年11月12日，作者现正文用“好自为之”与“耗子尾汁”作对照，解释鬼畜中的谐音写法。",
+    "limitations": "只采站内作者明写的对照，不采涉及人物生平的评价、截图、视频原音或最早投稿年的归属。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-haozhi-bili-card2020",
+    "title": "〖魔卡幻想〗不完全5星评测(16)(2020下半年月度卡篇)",
+    "url": "https://www.bilibili.com/opus/470429017768093734",
+    "publisher": "哔哩哔哩个人专栏",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "B站页面标2020年12月19日；《魔卡幻想》个人评测现正文用“我劝对面，耗子尾汁”来调侃卡牌对手。",
+    "limitations": "采用个人评测里的用词；页面日期不是原弹幕发送时间，正文也不是游戏官方对白。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-haozhi-netease-sample2020",
+    "title": "一秒说出B站最火的马姓顶流",
+    "url": "https://m.thepaper.cn/newsDetail_forward_10069980",
+    "publisher": "网易数读／澎湃号",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "网易数读2020年11月21日发表采样分析：弹幕样本中“耗子尾汁（好自为之）”和“越来越离谱”在11月初增长；在所采相关视频的标签中，“年轻人不讲武德”出现最频繁。",
+    "limitations": "弹幕趋势与视频标签是两种样本结论；10月28日的样本节点指另一短句，不代表本词首发。文中样本不能代替平台全量或某条弹幕的发送记录。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-little-bird-mnw-2020",
+    "title": "小鸟伏特加是什么意思和梗 小鸟伏特加ZBC无情哈拉少出处",
+    "url": "https://www.mnw.cn/keji/internet/2278355.html",
+    "publisher": "闽南网／新趣头条",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "闽南网页面标2020年5月8日，来源为新趣头条。正文把“小鸟伏特加”解释为短视频作者“新二的快乐生活”在表演中临时起的名字。",
+    "limitations": "只采当时的用语名称与表演归属，不据其后段断言所用饮料、真实酒类产品、消费方法或首发平台。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-little-bird-jicidian2020",
+    "title": "专访小鸡词典创始人：流行梗里的横财密码",
+    "url": "https://m.thepaper.cn/baijiahao_7565358",
+    "publisher": "青年横财发展会／澎湃号·湃客",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2020年5月26日澎湃号刊载的专访，记者在开篇用“小鸟伏特加”举例，称该例短视频中的道具饮料是水。",
+    "limitations": "水的说法属于记者对该例表演的描述，区别于受访者原话，亦不概括同一创作者的其他稿件。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-martial-sina-tech-2020",
+    "title": "“年轻人不讲武德”成B站又一热门梗，运用自如，谁都会套",
+    "url": "https://k.sina.cn/article_2025306453_78b7b95502000qw0u.html",
+    "publisher": "新浪看点／T哥小站",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "新浪看点页面标2020年11月19日；T哥小站在文章中转引科技竞争二创示例，并自行借完整句评论动画票房。",
+    "limitations": "科技竞争段是文章所引的二创例，动画票房段是作者用语；报道并不提供二创原件。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-martial-bili-people-review-2020",
+    "title": "人民锐评 | 马保国闹剧，该立刻收场了",
+    "url": "https://www.bilibili.com/opus/462615626146854054",
+    "publisher": "哔哩哔哩／光明日报账号（署人民日报客户端）",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "B站页面标2020年11月28日，发布账户为光明日报，文末署人民日报客户端秦川，现正文议论中使用“年轻人不讲武德”。",
+    "limitations": "是站内转载的媒体评论文字；不把转载方和原作者混为一谈，也不把评论判断、涉及具体事实的指控或打斗内容当释义依据。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-martial-bili-idiom-2021",
+    "title": "加班一多，就变成无趣的大人了？这些网络用语你听懂了吗？",
+    "url": "https://www.bilibili.com/opus/532040757428234388",
+    "publisher": "哔哩哔哩专栏",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "页面标2021年6月3日，现正文第1节以‘年轻人不讲武德’作小标题，并把它用于自己写的课堂算术问答示例。",
+    "limitations": "只采用作者的题项、释义范围和作者示例，不把虚构对白当真实课堂争执、原视频发言或弹幕。",
     "checked_at": "2026-12-11"
   }
 ]
