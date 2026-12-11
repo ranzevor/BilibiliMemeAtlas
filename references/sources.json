@@ -10151,5 +10151,49 @@
     "supports": "中国作家网页面标2023年6月16日，载刘诗宇文章，正文回顾小可儿2018年2月11日上传标题含‘念诗之王’和‘改革春风吹满地’的作品，并说明其混剪多份春晚小品片段。",
     "limitations": "回顾所记投稿日与可定位的B站代表稿相符；文章刊期、文中播放数和选录的台词不用于认定原作年代、首用或当前数据。",
     "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-no-dodge-ali213-2020",
+    "title": "我大意了啊没有闪什么梗 我大e了啊没有闪表情包",
+    "url": "https://m.ali213.net/news/gl2011/515891.html",
+    "publisher": "游侠手游",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "游侠手游页面标2020年11月10日，正文并记带“啊”的句式和“大E”写法，并将后者联系到《英雄联盟》的E技能。",
+    "limitations": "采用释梗文字所写的词形和双关；站内具体弹幕及原视频首发另有取证对象。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-no-dodge-cdsb-2020",
+    "title": "起底“大师”马保国：自称被英国武术界誉为“功夫王”",
+    "url": "https://news.sina.com.cn/s/2020-11-16/doc-iiznezxs2131376.shtml",
+    "publisher": "新浪新闻／成都商报",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "新浪新闻2020年11月16日转载的《成都商报》报道转引“我大意了啊，没有闪”，并写相关说法在B站二创中的传播。",
+    "limitations": "采用报道转引和传播描述；页面日期是转载日期，不能确定原视频的音轨、首次公开时间或累积播放量。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-no-dodge-bili-subtitles-2020",
+    "title": "〖克苏鲁怪物图鉴 第九期〗只因太强而荣获外神称号的最强猎手——庭达罗斯霸主姆西斯哈",
+    "url": "https://www.bilibili.com/video/BV1Na4y1x7rH/",
+    "publisher": "哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "B站稿件现简介用“我大意了没有闪”自嘲自动打轴出错。",
+    "limitations": "采用现简介里作者的创作玩笑；这段文字不是原始自述、实际录音或字幕轨，简介写入时间另待定位。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "mid-src-no-dodge-bili-otherworld-2021",
+    "title": "〖春节预告04〗神秘人梅尔入局，试炼开启，道具池大扩充！",
+    "url": "https://www.bilibili.com/opus/478143255781071427",
+    "publisher": "哔哩哔哩／战魂铭人账号",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "B站《战魂铭人》账号的春节预告页标2021年1月9日，作者在现正文道具介绍里使用“我大意了，没有闪”。",
+    "limitations": "该短句是预告作者的道具介绍文案，不是游戏角色对白、实际音轨或原视频自述。",
+    "checked_at": "2026-12-11"
   }
 ]
