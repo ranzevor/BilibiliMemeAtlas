@@ -2186,9 +2186,9 @@
     ],
     "category": "guichu",
     "era": "2016-2020",
-    "meaning": "蔡徐坤节目表演片段与歌曲空耳形成的一组二创识别词。",
+    "meaning": "歌曲《只因你太美》中的同名短句被听写成“鸡你太美”。这一空耳后来用于指认围绕蔡徐坤节目自我介绍片段的二次创作；它不是SWIN-S原歌曲名。",
     "origin": {
-      "summary": "《只因你太美》相关表演被剪辑传播；2019 B站流行梗报道记录该空耳。",
+      "summary": "2016年12月2日，新浪娱乐报道SWIN-S单曲《只因你太美》上线。中国青年网2018年1月19日刊载的报道给出《偶像练习生》首期当天的上线安排。刺猬公社2019年4月17日的署名报道将“鸡你太美”空耳联系到蔡徐坤节目自我介绍片段所用歌曲，并记录它在B站二创中的传播。IT之家2020年1月13日的报道把蔡徐坤获“最具人气素材”与该词列入年度弹幕梗前三分开记载。页面标2022年9月26日的B站个人专栏在现题和正文继续用这个词，还写出“基尼太美”的谐音。",
       "date": null,
       "precision": "unknown",
       "bilibili_role": "amplifier"
@@ -2215,24 +2215,45 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "mid-src-memes19",
+        "source_id": "mid-src-chicken-beauty-sina-song2016",
+        "claims": [
+          "meaning"
+        ],
+        "note": "明确原曲名称与团体署名，区别于网络空耳。"
+      },
+      {
+        "source_id": "mid-src-chicken-beauty-youth-show2018",
+        "claims": [
+          "meaning"
+        ],
+        "note": "同期节目排期独立于个人素材和空耳流传。"
+      },
+      {
+        "source_id": "mid-src-lawyer-letter-bili2019",
         "claims": [
           "origin",
           "meaning",
-          "platform_usage",
           "date"
         ],
-        "note": "空耳段落。"
+        "note": "同一报道连接原歌曲、个人片段和站内二创；刊期是当时已见传播的节点。"
       },
       {
-        "source_id": "mid-src-lawyer",
+        "source_id": "mid-src-chicken-beauty-ithome2019wrap",
         "claims": [
           "date"
         ],
-        "note": "2019律师函事件有新闻原文。"
+        "note": "人物素材奖与三个年度弹幕梗是不同项目。"
+      },
+      {
+        "source_id": "mid-src-chicken-beauty-bili-essay2022",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "完整词形是站内个人作者实写；后续谐音作为现文用法而非未经证实的词源。"
       }
     ],
-    "notes": "起源日期未核验；2019年律师函报道记录的是权利主张。",
+    "notes": "2019年是已有同期报道的传播年份。歌曲上线、节目排期、盘点刊期与专栏页标属于各自材料；空耳首见及个人片段的初次发布仍是研究缺口。",
     "tags": [
       "唱跳rap篮球"
     ]
@@ -3051,11 +3072,11 @@
     ],
     "category": "guichu",
     "era": "2016-2020",
-    "meaning": "戏谑对方出其不意、不给预想中的面子，也可反讽输不起的辩解。",
+    "meaning": "从马保国自述中的责备句衍生，用一本正经的口吻开玩笑，说对方不按预期规矩做事。后来也可调侃令人意外的竞争局面，不是在评价整个年龄群。",
     "origin": {
-      "summary": "马保国自拍视频中的说法，经2020年B站鬼畜传播。",
-      "date": "2020",
-      "precision": "year",
+      "summary": "页面标2020年11月19日的新浪看点署名文转引科技竞争的二创例，作者自己又借这句话评论动画票房。11月21日，网易数读报告它是所采相关B站视频中出现最频繁的标签。11月27日，《羊城晚报》转引马保国自拍视频中的说法，并报道相关B站二创。页面标11月28日的B站光明日报账号转载人民日报客户端评论，现文使用整句。澎湃新闻12月16日报道含该词的合句在《语言文字周报》海选获支持但未入选；页面标2021年6月3日的B站专栏又将它用在虚构的课堂问答中。",
+      "date": null,
+      "precision": "unknown",
       "bilibili_role": "amplifier"
     },
     "usage": {
@@ -3076,38 +3097,71 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "mid-src-cross20",
+        "source_id": "mid-src-martial-sina-tech-2020",
         "claims": [
           "meaning",
-          "origin",
-          "platform_usage",
           "date"
         ],
-        "note": "马保国语录段落。"
+        "note": "作者自行用词的段落与文章转引的二创分开。"
+      },
+      {
+        "source_id": "mid-src-haozhi-netease-sample2020",
+        "claims": [
+          "date",
+          "platform_usage"
+        ],
+        "note": "完整句是该文所采相关B站视频中最常见的标签，不是弹幕频次、全站标签统计或原标签写入时间。"
       },
       {
         "source_id": "mid-src-baoguoma",
         "claims": [
+          "origin",
+          "meaning",
+          "date"
+        ],
+        "note": "2020年11月27日报道转引自述中的完整词形，并记述相关措辞的二创与转用；1月5日是报道回溯。"
+      },
+      {
+        "source_id": "mid-src-martial-bili-people-review-2020",
+        "claims": [
+          "meaning",
+          "platform_usage",
+          "date"
+        ],
+        "note": "确证公开B站专栏文字里的完整词形；所述评论不等于站方公告。"
+      },
+      {
+        "source_id": "mid-src-words20",
+        "claims": [
+          "date"
+        ],
+        "note": "澎湃2020年12月16日的报道记录一个合句在《语言文字周报》海选呼声较高、未进入该年度正式十大。"
+      },
+      {
+        "source_id": "mid-src-martial-bili-idiom-2021",
+        "claims": [
+          "meaning",
           "platform_usage"
         ],
-        "note": "当年游戏解说传播摘要。"
+        "note": "现文场景说明可用于非比武的轻松反话，区别新闻转述。"
       }
     ],
-    "notes": "含义与2020年B站传播有全文报道；未直接核看自拍视频和最初投稿，不认定具体首发日。"
+    "notes": "2020年的报道转引和样本记录说明传播，原始自述视频的初次公开与具体词形首用仍待定位。站内样本标签、评论转载、作者例句和年度海选分别给出不同证据。"
   },
   {
     "id": "mid-haozhi",
     "term": "耗子尾汁",
     "aliases": [
-      "好自为之空耳"
+      "好自为之空耳",
+      "我劝你耗子尾汁"
     ],
     "category": "guichu",
     "era": "2016-2020",
-    "meaning": "“好自为之”的谐音写法，通常带戏谑劝告或佯装严肃的口吻。",
+    "meaning": "“好自为之”的谐音写法，借原来的告诫口吻来开玩笑，可用于戏谑地劝别人或提醒自己。",
     "origin": {
-      "summary": "与马保国2020年热视频的口音和二创传播相关。",
-      "date": "2020",
-      "precision": "year",
+      "summary": "页面标2020年11月12日的B站专栏现文对照“好自为之”和“耗子尾汁”。11月21日，网易数读报告其B站弹幕样本中这个写法在11月初升温。11月27日，《羊城晚报》在转引马保国自拍视频时并记两种写法，并举游戏解说借用的例子。12月16日，澎湃新闻报道，含该词的合句在《语言文字周报》年度海选获支持但未入选。页面标12月19日的B站个人卡牌评测现文又把它用于游戏玩笑。",
+      "date": null,
+      "precision": "unknown",
       "bilibili_role": "amplifier"
     },
     "usage": {
@@ -3130,17 +3184,49 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "mid-src-cross20",
+        "source_id": "mid-src-haozhi-bili-column2020",
         "claims": [
           "meaning",
-          "origin",
           "platform_usage",
           "date"
         ],
-        "note": "将耗子尾汁与好自为之对照。"
+        "note": "当年可读的平台作者用例之一；不把其写法或转述当视频原始字幕证据。"
+      },
+      {
+        "source_id": "mid-src-haozhi-netease-sample2020",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "样本中“耗子尾汁（好自为之）”在11月初增长，所述趋势限该文抽取的B站弹幕。"
+      },
+      {
+        "source_id": "mid-src-baoguoma",
+        "claims": [
+          "origin",
+          "meaning",
+          "date"
+        ],
+        "note": "羊城晚报2020年11月27日转引自述视频时并记两种写法，并举游戏解说用“我劝你耗子尾汁”；1月5日是报道回溯。"
+      },
+      {
+        "source_id": "mid-src-words20",
+        "claims": [
+          "date"
+        ],
+        "note": "澎湃2020年12月16日的报道记录一个合句在《语言文字周报》海选呼声较高、未进入该年度正式十大。"
+      },
+      {
+        "source_id": "mid-src-haozhi-bili-card2020",
+        "claims": [
+          "meaning",
+          "platform_usage",
+          "date"
+        ],
+        "note": "个人卡牌评测的“十一月的雨”一节用这句话来调侃游戏对手。"
       }
     ],
-    "notes": "口音改写与2020年传播有全文报道；未直接核看原视频，也未完成最早转写记录的比对。"
+    "notes": "2020年有多处文字和抽样传播记录。报道引述、个人专栏和年度海选各有范围；最早一次中文谐音写法和原始视频首发仍待定位。"
   },
   {
     "id": "mid-no-dodge",
@@ -4871,12 +4957,12 @@
     "aliases": [],
     "category": "guichu",
     "era": "2016-2020",
-    "meaning": "夸张模仿饮酒与俄语腔调的角色表演语录组，常用作鬼畜节奏素材。",
+    "meaning": "短视频作者“新二的快乐生活”在表演里给道具起的饮品名，后来也被用在音乐二创的题名里。",
     "origin": {
-      "summary": "新二的快乐生活相关视频在2020流行，B站同期出现合作曲。",
-      "date": "2020",
-      "precision": "year",
-      "bilibili_role": "adaptation"
+      "summary": "2020年5月8日，闽南网转载的新趣头条文章把“小鸟伏特加”解释为短视频作者“新二的快乐生活”在表演里起的名字。B站索引中标5月14日投稿的拼音师稿件以这句话题名，现简介写曲名《新二神曲》。5月26日澎湃号所载专访的记者在开篇举这个词为例，并称该例视频使用的是水。",
+      "date": null,
+      "precision": "unknown",
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -4897,31 +4983,31 @@
     "evidence_status": "partial",
     "evidence": [
       {
+        "source_id": "mid-src-little-bird-mnw-2020",
+        "claims": [
+          "origin",
+          "meaning",
+          "date"
+        ],
+        "note": "同期文章支持舞台化名称的报道归属，5月8日是转载页日期。"
+      },
+      {
         "source_id": "mid-src-bird",
         "claims": [
-          "platform_usage",
-          "date"
+          "platform_usage"
         ],
-        "note": "2020-05-14作品元数据。"
+        "note": "索引有投稿日期、题名和简介曲名；投稿日期与题名写入、音轨使用和曲目发行分开。"
       },
       {
-        "source_id": "mid-src-bird-explainer",
+        "source_id": "mid-src-little-bird-jicidian2020",
         "claims": [
           "meaning",
-          "origin"
-        ],
-        "note": "社区解释摘要。"
-      },
-      {
-        "source_id": "mid-src-newrank-ma",
-        "claims": [
-          "platform_usage",
           "date"
         ],
-        "note": "检索摘要记录2020年相关B站视频与传播；正文不可用，不支持完整释义或唯一首创。"
+        "note": "水是记者在导语中对所举表演的描述，不是受访者对用语来源的证词。"
       }
     ],
-    "notes": "原短视频未取得；合作关系仅标题自称。",
+    "notes": "两篇5月报道记录短视频语境；《新二神曲》的站内线索限稿件索引所见元数据。“官方合作”是现题中的自述，原始表演首发、音轨及正文层面的站内用例仍是不同证据。",
     "tags": [
       "雷霆嘎巴",
       "无情哈拉少",
