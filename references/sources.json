@@ -831,8 +831,8 @@
     "publisher": "斗鱼",
     "source_type": "primary",
     "access_level": "full",
-    "checked_at": "2026-10-23",
-    "supports": "2020 直播梗的含义：针不戳、芜湖起飞、痛苦面具、歪比巴卜、肉蛋葱鸡等。",
+    "checked_at": "2026-12-11",
+    "supports": "2020 直播梗的含义：针不戳、芜湖起飞、痛苦面具、歪比巴卜、肉蛋葱鸡等。 斗鱼页面标2021年1月7日；2020年十大弹幕的第7项合列“歪比歪比／歪比巴卜”，正文联系戴夫拟音和大司马模仿。",
     "limitations": "榜单属于斗鱼，不是 B站榜单；站内使用另行注明。"
   },
   {
@@ -886,8 +886,8 @@
     "publisher": "18183 / 网络转载",
     "source_type": "community",
     "access_level": "full",
-    "checked_at": "2026-10-23",
-    "supports": "2020-09-16 记录阿珍爱上阿强、橘里橘气等解释及下次一定、再来亿遍、一字一空格等词单。",
+    "checked_at": "2026-12-11",
+    "supports": "2020-09-16 记录阿珍爱上阿强、橘里橘气等解释及下次一定、再来亿遍、一字一空格等词单。 同页词单分别列“大司马加密通话”和连写式“歪比歪比歪比巴卜”。",
     "limitations": "转载词单且多项仅列名称；含来源错误，不能据此作首创判断。"
   },
   {
@@ -2550,17 +2550,6 @@
     "checked_at": "2026-10-23",
     "supports": "2017-04-10解释四片野区与正方形、利用对方抓人时侵占资源的游戏语境。",
     "limitations": "历史版本攻略，只解释梗，不视为当前版本的有效打法建议。"
-  },
-  {
-    "id": "extra-src-edge-mnw",
-    "title": "边缘ob法是什么意思？LOL大司马游戏视频讲解边缘ob是什么梗",
-    "url": "https://www.mnw.cn/keji/internet/1693819.html",
-    "publisher": "闽南网",
-    "source_type": "secondary",
-    "access_level": "snippet",
-    "checked_at": "2026-10-23",
-    "supports": "2017年解释团战外观察技能和状态、等待切入的边缘OB语义。",
-    "limitations": "登记读取结果为超时，仅核摘要；原文也将部分解释标为作者理解，不认定独家发明。"
   },
   {
     "id": "extra-src-no-loss-2018",
@@ -9502,5 +9491,236 @@
     "supports": "B站专栏页面标2020年8月11日，作者在自写的游戏人物戏仿段落里用“你在教我做事？”写角色反问。",
     "limitations": "采用作者写出的戏仿用语与页面标示日期；虚构段落并非实际主播话语、比赛或人事记录，也非影视逐字台词或原始弹幕。",
     "checked_at": "2026-12-10"
+  },
+  {
+    "id": "extra-src-edge-mnw-feb-2017",
+    "title": "边缘ob战术是什么意思 斗鱼tv芜湖大司马缘ob法是什么梗",
+    "url": "https://m.mnw.cn/keji/internet/1584530.html",
+    "publisher": "闽南网",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2017年2月13日闽南网综合稿把边缘ob与大司马教人玩螳螂、在团战中等机会相联，并另用‘看着就好’释这一说法。",
+    "limitations": "这是同期报道对游戏语境和后续用法的解释，不是大司马首播或独创所有观战玩法的证据。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "extra-src-edge-bili-replay-2017",
+    "title": "大司马2017.05.09（新版本讲解来啦！国服第一分析）",
+    "url": "https://www.bilibili.com/video/av10439281/",
+    "publisher": "哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "稿件页面标2017年5月9日投稿，现分P列表第3项在谈阵型和距离时用“边缘OB”。",
+    "limitations": "只采稿件页和分P现题文字，不把视频投稿时刻作为分P题名写入日期、主播原话、直播原片或弹幕时间。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "extra-src-edge-hdu-2017",
+    "title": "边缘OB法——外院学生会的隐秘？！",
+    "url": "https://www.sohu.com/a/161226411_467445",
+    "publisher": "杭州电子科技大学学生会／搜狐",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "2017年7月31日页面上，校学生会账号刊发的院系组织介绍用“边缘OB法”作题名提示，正文介绍工作与校园活动。",
+    "limitations": "采用当日校园文章题名和正文主题，正文未另下释义；不采成员姓名、照片或其他信息，不把标题当赛事术语解说。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "extra-src-edge-bili-vlog-2018",
+    "title": "漫展Vlog.011-10分钟带你逛完BW~bilibili world 2018(BW02)",
+    "url": "https://www.bilibili.com/video/BV1as411N7C2/",
+    "publisher": "哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "标2018年7月26日投稿的漫展稿，现简介由拍摄者用“边缘OB”描述抢不到机位、只能从旁看的处境。",
+    "limitations": "使用现简介及独立投稿日期，不定简介写入日，不确认现场音画、剪辑或任何发送弹幕。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "extra-src-edge-sohu-show-2019",
+    "title": "大司马再现边缘OB，小龙堡成最大赢家《超越吧英雄》大结局！",
+    "url": "https://m.sohu.com/a/296495174_120099906",
+    "publisher": "搜狐／杰斯利亚思",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2019年2月3日的综艺回顾称大司马没有首发，并称他把这一安排说成自己的“边缘OB”。",
+    "limitations": "这里只取报道所述的场外候场借用，未采用综艺影像、逐字原音或节目首播日期。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "extra-src-edge-bili-king-2023",
+    "title": "王者荣耀：s33赛季匹配机制更新，是否能解决“摆烂”的问题？",
+    "url": "https://www.bilibili.com/opus/837772081627136051",
+    "publisher": "哔哩哔哩",
+    "source_type": "community",
+    "access_level": "full",
+    "supports": "页面标编辑于2023年9月5日，站内专栏作者现正文用“边缘OB摆烂”批评在《王者荣耀》团战中从旁围观的行为。",
+    "limitations": "只采作者正文中的竞技游戏用语和页面编辑标记；标记不确定词句写入时间，正文不作实际对局记录或官方赛季机制说明。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "extra-src-square-ninegame-jan2017",
+    "title": "LOL正方形打野是什么意思 lol正方形打野螳螂路线选择推荐",
+    "url": "https://www.9game.cn/news/1495801.html",
+    "publisher": "九游／Hao76游戏",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "九游页面标2017年1月9日发布，来源为Hao76游戏；题名写“正方形打野”，正文并列“正方形刷野”和“马氏入侵”，并用双方四片野区解释其几何称呼。",
+    "limitations": "这是同期书面释义与用例；正文中的夸张胜率、研发耗时和未定位的弹幕泛称不作事实依据。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "extra-src-square-bili-tag-jan2017",
+    "title": "大司马2017.1.20直播间部分视频合集",
+    "url": "https://www.bilibili.com/video/av8122204/",
+    "publisher": "哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "B站稿件页标2017年1月20日投稿，现标签和视频选集第3项标题均有“正方形打野”。",
+    "limitations": "采用现标签、分段现题和独立投稿日期；日期不用于确定标签或分段题名的写入、直播原话、音画或弹幕时间。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "extra-src-square-17173-qa2017",
+    "title": "大司马媒体采访：我给自己的颜值打9分",
+    "url": "https://lol.17173.com/news/02242017/151545563.shtml",
+    "publisher": "17173／伐木累",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2017年2月24日刊载的文字整理自述取自前一日直播；第12问以“正方形打野”询问大司马对战术教学获媒体报道的感受。",
+    "limitations": "作者整理的是直播问答；不是17173记者的现场访问或直播逐字原稿，问题的措辞也不确定术语的创造者和首播日期。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "extra-src-square-wanplus-show2019",
+    "title": "《超越吧！英雄》张彬彬大司马正方形打野变“迷路兄弟”",
+    "url": "https://wanplus.cn/article/193906.html",
+    "publisher": "玩加电竞／官方赛事中心",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2019年1月17日玩加电竞页面转载标注‘官方赛事中心’的预告，称节目中的两人原计划在线下打野任务执行正方形打野。",
+    "limitations": "这是节目预告正文的迁用，不是节目实际播出、游戏原直播、预演实况或某段对话的记录。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "mid-src-cabinet-sohu-2019",
+    "title": "“wdnmd”“我柜子动了”——茄子的梗你知道多少？",
+    "url": "https://www.sohu.com/a/316722406_120099892",
+    "publisher": "搜狐号／把风筝握手里",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "搜狐号页面标2019年5月27日，恐怖游戏一节的标题写“我不玩了！我柜子动了！”，正文把该说法联系到主播茄子表示不再继续玩。",
+    "limitations": "以文章正文和段落题名见证当时已有这种语序及恐怖游戏语境；不是首播原件、真实室内情况或准确的原话顺序。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "mid-src-cabinet-tencent-2019",
+    "title": "CSGO：吃鸡大潮冲刷过后的耀眼金子",
+    "url": "https://cloud.tencent.com/developer/news/509253",
+    "publisher": "腾讯云开发者社区／掌游宝",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "腾讯云转载页面标2019年10月22日，署源为企鹅号掌游宝；介绍CS:GO圈用语时把“我柜子动了，我不玩了”列入“茄语”。",
+    "limitations": "只采文章列举及转载页标日；并未定位直播片段、游戏名、具体发言日或B站传播数据。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "mid-src-cabinet-bili-animation-2022",
+    "title": "BOSS：我柜子动了我不玩了《Jas的日常》番外6",
+    "url": "https://www.bilibili.com/list/ml1577322043?bvid=BV1ce4y1d7zm&oid=555958293",
+    "publisher": "哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "B站收藏夹所选动画稿件的公开元数据标2022年7月15日投稿，作者现题将先说柜子、再说不玩的连写式放在“BOSS：”之后。",
+    "limitations": "只采收藏夹所选稿件的现题与页面所标投稿日期；题名转用不是原直播、动画逐字音轨、题名写入时间或弹幕发送记录。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-cracked-962-2019",
+    "title": "我裂开来pdd表情包-我裂开了表情包下载",
+    "url": "https://www.962.net/patch/411182.html",
+    "publisher": "乐游网",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2019年9月17日标更新的介绍正文使用“我裂开了”，用心态崩了来解释，并把这一说法的走红与PDD联系。",
+    "limitations": "仅取当日标记和现有介绍文字，不采表情包及其下载文件，不把推广文字当作直播逐字稿、首用或表情包原图制作日。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "mid-src-cracked-bili-gala-2019",
+    "title": "惊了！B站竟然自己搞了个跨年晚会？看到节目单我裂开了！",
+    "url": "https://www.bilibili.com/video/av81134323/",
+    "publisher": "哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "稿件页面标2019年12月29日投稿；作者现题用“我裂开了”写看到跨年晚会节目单的反应。",
+    "limitations": "使用现题和独立的稿件投稿日期，不定位标题写入时刻、视频原声、弹幕或直播源头。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "mid-src-cracked-douyu-2019",
+    "title": "直播间最爱说什么？斗鱼2019十大年度弹幕出炉，最高出现2.16亿次",
+    "url": "https://m.sohu.com/a/367003351_120099888",
+    "publisher": "搜狐号／踏破仙阙",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2020年1月15日的报道把“我裂开了”和GKD列在斗鱼2019十大弹幕的‘拔高题’，并把这句的流传与冬瓜和PDD联系起来。",
+    "limitations": "这是斗鱼榜单的报道，用于确认年度传播和报道归属；正文所称超过2.16亿次仅指‘666’，无本词独立计数或直播首用证明。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "mid-src-cracked-bili-vup-2020",
+    "title": "〖在现场〗虚拟世界还能这么欢乐？Vup新人参上！〖登乐V计划 活动Pick01期〗",
+    "url": "https://www.bilibili.com/opus/411301590284304067",
+    "publisher": "哔哩哔哩／登乐V计划",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "B站现文页面标编辑于2020年7月13日；回顾7月9日晚菜菜子Nanako开播时，作者以“我裂开了”记述观众惊讶。",
+    "limitations": "这是B站作者已公开的正文对直播观众反应的记述，不是独立取得的发送弹幕、每条时间或精确数量。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "mid-src-cracked-wechat-2020",
+    "title": "微信新表情上线！网友：我裂开了",
+    "url": "https://www.sohu.com/a/432759081_132336",
+    "publisher": "搜狐／新快报",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "新快报11月18日的报道转述腾讯微信官方账号当天宣布新增6个表情，正文列表和输入示例写“裂开”。",
+    "limitations": "表情名是短式“裂开”，标题的完整句不等于产品正式名称；不以公告日期确定词语初出或用户全量更新。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "mid-src-encrypted-dave-chaping-2020",
+    "title": "《植物大战僵尸》再次爆火，我的青春好像又回来了",
+    "url": "https://www.thepaper.cn/newsDetail_forward_6031297",
+    "publisher": "差评／澎湃号·湃客",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2020年2月17日差评文章把“歪比歪比”“歪比巴卜”写作网友对戴夫说话声的拟音，记述主播大司马借它和戴夫对话，以及B站相关二创。",
+    "limitations": "同日转载不另外计样本；用正文对流行写法与二创的记述，不编录个人经历、界面图或音视频，也不把音译概述写成精确官方台词或首称日期。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "mid-src-encrypted-dave-tuoluo-2020",
+    "title": "命运摆弄下的浮沉：大司马的正方形游戏人生",
+    "url": "https://youxituoluo.com/524706.html",
+    "publisher": "游戏陀螺",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2020年4月8日发布的游戏陀螺文章在开篇并用“歪比歪比，歪比巴卜”，把它列为随大司马直播及网友再创作传播的表达之一。",
+    "limitations": "仅采文首列举；不是音频实录、首次创制论证或明确哪场直播最早出现该表述。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "mid-src-encrypted-dave-bili-recap",
+    "title": "用鬼畜回顾2020！33位2020鬼畜明星大合集",
+    "url": "https://www.bilibili.com/opus/472913458784046461",
+    "publisher": "哔哩哔哩专栏",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "页面标编辑于2022年12月22日；作者回顾2020年鬼畜作品，现正文第12项在大司马条目的关键词中写“歪比巴卜”，内嵌稿件另有自己的标题。",
+    "limitations": "这里的第12项为作者的作品排行，标题、关键词、稿件日期和样本统计日期分开；不当作B站官方词语榜、剪辑里实际台词或弹幕发送时间。",
+    "checked_at": "2026-12-04"
   }
 ]

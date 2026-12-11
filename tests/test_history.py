@@ -7990,3 +7990,340 @@ class TeachingMeEvidenceTests(unittest.TestCase):
             with self.subTest(source_id=sid):
                 self.assertFalse(rights[sid]["relicensed_by_project"])
                 self.assertFalse(rights[sid]["bundled_full_work"])
+
+
+class EdgeObEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(e for e in cls.entries if e["id"] == "extra-edge-ob")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_scope_and_provenance_of_each_source(self):
+        rows = (
+            ("extra-src-edge-mnw-feb-2017", "https://m.mnw.cn/keji/internet/1584530.html", "full",
+             "2017年2月13日闽南网综合稿把边缘ob与大司马教人玩螳螂、在团战中等机会相联，并另用‘看着就好’释这一说法。",
+             "这是同期报道对游戏语境和后续用法的解释，不是大司马首播或独创所有观战玩法的证据。",
+             ["meaning", "date"], "同期报道连接《英雄联盟》团战观察和日常“先看着”的含义，不据此断定直播首用。"),
+            ("extra-src-edge-bili-replay-2017", "https://www.bilibili.com/video/av10439281/", "metadata",
+             "稿件页面标2017年5月9日投稿，现分P列表第3项在谈阵型和距离时用“边缘OB”。",
+             "只采稿件页和分P现题文字，不把视频投稿时刻作为分P题名写入日期、主播原话、直播原片或弹幕时间。",
+             ["meaning", "platform_usage"], "站内早期稿件的对战语境只按元数据登记。"),
+            ("extra-src-edge-hdu-2017", "https://www.sohu.com/a/161226411_467445", "full",
+             "2017年7月31日页面上，校学生会账号刊发的院系组织介绍用“边缘OB法”作题名提示，正文介绍工作与校园活动。",
+             "采用当日校园文章题名和正文主题，正文未另下释义；不采成员姓名、照片或其他信息，不把标题当赛事术语解说。",
+             ["meaning", "date"], "提供早期游戏以外标题用法，正文属于校园组织介绍。"),
+            ("extra-src-edge-bili-vlog-2018", "https://www.bilibili.com/video/BV1as411N7C2/", "metadata",
+             "标2018年7月26日投稿的漫展稿，现简介由拍摄者用“边缘OB”描述抢不到机位、只能从旁看的处境。",
+             "使用现简介及独立投稿日期，不定简介写入日，不确认现场音画、剪辑或任何发送弹幕。",
+             ["meaning", "platform_usage"], "有实际非游戏的站内自述，但限当前稿件文字。"),
+            ("extra-src-edge-sohu-show-2019", "https://m.sohu.com/a/296495174_120099906", "full",
+             "2019年2月3日的综艺回顾称大司马没有首发，并称他把这一安排说成自己的“边缘OB”。",
+             "这里只取报道所述的场外候场借用，未采用综艺影像、逐字原音或节目首播日期。",
+             ["meaning", "date"], "是把团战说法用于节目候场的报道，不是游戏打法指引。"),
+            ("extra-src-edge-bili-king-2023", "https://www.bilibili.com/opus/837772081627136051", "full",
+             "页面标编辑于2023年9月5日，站内专栏作者现正文用“边缘OB摆烂”批评在《王者荣耀》团战中从旁围观的行为。",
+             "只采作者正文中的竞技游戏用语和页面编辑标记；标记不确定词句写入时间，正文不作实际对局记录或官方赛季机制说明。",
+             ["meaning", "platform_usage"], "站内专栏给出另一款竞技游戏团战中的作者现文用例。"),
+        )
+        shared = (
+            ("extra-src-dasima-ithome", ["meaning"], "2019年报道把该用语列为大司马的经典套路之一，未给具体释义或最早发言时间。"),
+            ("extra-src-dasima-industry", ["meaning"], "既有行业回顾摘要将‘边缘OB’与其他游戏说法并列，概述跨游戏圈传播；不用作某一场直播或评论的原始定位。"),
+        )
+        self.assertEqual(set(self.refs), {r[0] for r in rows} | {r[0] for r in shared})
+        for sid, url, access, supports, limits, claims, note in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, access))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+        for sid, claims, note in shared:
+            with self.subTest(source_id=sid):
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+
+    def test_summary_and_index_do_not_promote_dates_or_transmission(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"], "2017年2月13日闽南网综合稿把“边缘ob”联系到大司马的《英雄联盟》团战讲解，也用它表示先看着。标5月9日投稿的B站游戏稿现分段标题使用该词；7月31日杭州电子科技大学学生会把“边缘OB法”写入校园介绍的题名。标2018年7月26日投稿的站内漫展稿现简介用它自述从旁观察。2019年2月搜狐号综艺回顾又把说法借给未首发的候场情境；编辑标记为2023年9月5日的B站专栏现文用它批评《王者荣耀》团战时从旁围观。")
+        self.assertEqual(self.entry["meaning"], "游戏里指先在团战边缘观察双方状态、等合适时机再进场。挪到日常语境，也指先在旁边看看、不急着参与。")
+        self.assertEqual(self.entry["notes"], "团战观察、校园题名、漫展自述和综艺候场是不同用法。B站分段现题、简介和作者正文各只登记所见文字；稿件投稿日和专栏编辑标记均不是词句写入、直播首用或弹幕发送日期。")
+        self.assertEqual(self.entry["aliases"], ["边缘ob法","边缘OB大法"])
+        result = matrix()
+        queue = next(q for q in result["research_queue"] if q["entry_id"] == self.entry["id"])
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("extra-edge-ob", "partial", ["origin"], "unknown"))
+        cells = [c for c in result["cells"] if "extra-edge-ob" in c["date_supported_entry_ids"]]
+        self.assertEqual([(c["year"], c["category"]) for c in cells], [])
+
+    def test_rights_remain_attributed_and_link_only(self):
+        ledger = ROOT / "references" / "rights.json"
+        rights = {r["source_id"]: r for r in json.loads(ledger.read_text(encoding="utf-8"))["sources"]}
+        for sid in self.refs:
+            with self.subTest(source_id=sid):
+                self.assertFalse(rights[sid]["relicensed_by_project"])
+                self.assertFalse(rights[sid]["bundled_full_work"])
+
+
+class SquareJungleEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(e for e in cls.entries if e["id"] == "extra-square-jungle")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_scope_and_provenance_of_each_source(self):
+        rows = (
+            ("extra-src-square-ninegame-jan2017", "https://www.9game.cn/news/1495801.html", "full",
+             "九游页面标2017年1月9日发布，来源为Hao76游戏；题名写“正方形打野”，正文并列“正方形刷野”和“马氏入侵”，并用双方四片野区解释其几何称呼。",
+             "这是同期书面释义与用例；正文中的夸张胜率、研发耗时和未定位的弹幕泛称不作事实依据。",
+             ["meaning", "date"], "同篇同期游戏稿同时见到三种称呼，报页日期不是创制日期。"),
+            ("extra-src-square-bili-tag-jan2017", "https://www.bilibili.com/video/av8122204/", "metadata",
+             "B站稿件页标2017年1月20日投稿，现标签和视频选集第3项标题均有“正方形打野”。",
+             "采用现标签、分段现题和独立投稿日期；日期不用于确定标签或分段题名的写入、直播原话、音画或弹幕时间。",
+             ["platform_usage"], "站内现标签和分段题名可见完整词形，稿件主标题与直播原话不作同一层证据。"),
+            ("extra-src-square-17173-qa2017", "https://lol.17173.com/news/02242017/151545563.shtml", "full",
+             "2017年2月24日刊载的文字整理自述取自前一日直播；第12问以“正方形打野”询问大司马对战术教学获媒体报道的感受。",
+             "作者整理的是直播问答；不是17173记者的现场访问或直播逐字原稿，问题的措辞也不确定术语的创造者和首播日期。",
+             ["date"], "精确词形在提问文本里；答复未给名称起源或推广平台。"),
+            ("extra-src-square-wanplus-show2019", "https://wanplus.cn/article/193906.html", "full",
+             "2019年1月17日玩加电竞页面转载标注‘官方赛事中心’的预告，称节目中的两人原计划在线下打野任务执行正方形打野。",
+             "这是节目预告正文的迁用，不是节目实际播出、游戏原直播、预演实况或某段对话的记录。",
+             ["meaning", "date"], "文字预告把地图打法的称呼借给节目线下任务。"),
+        )
+        shared = (
+            ("extra-src-square-17173", ["meaning", "date"], "4月10日发布的转载稿分开说明地图比喻、具体打法及经济收益；仅按当时版本的解释登记。"),
+            ("extra-src-dasima-ithome", ["meaning"], "2019年回顾把它和回首掏、边缘OB并列为大司马经典说法；直播出处那一句说的是回首掏。"),
+        )
+        self.assertEqual(set(self.refs), {r[0] for r in rows} | {r[0] for r in shared})
+        for sid, url, access, supports, limits, claims, note in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, access))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+        for sid, claims, note in shared:
+            with self.subTest(source_id=sid):
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+
+    def test_summary_and_index_do_not_promote_dates_or_transmission(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"], "2017年1月9日九游刊载的Hao76游戏稿以“正方形打野”作题名，正文并列“正方形刷野”和“马氏入侵”。标1月20日投稿的B站录像合集现标签与第3段现题使用完整词形。2月24日17173刊载的直播问答整理用该词提问；4月10日转载的特玩LOL攻略说明双方四片野区与正方形的比喻。2019年1月玩加电竞刊载的赛事中心节目预告又把这叫法用在线下任务。")
+        self.assertEqual(self.entry["meaning"], "《英雄联盟》中大司马讲解的一种打野思路：把双方四片野区比作四角，视对方打野动向取用野区资源。正方形是理解资源路线的比喻，这个称呼也被借来写线下仿照游戏的任务。")
+        self.assertEqual(self.entry["notes"], "同期攻略给出称呼和地图比喻，问答整理与综艺预告各有自己的文字语境。B站现标签和分段现题只证稿件当前用语；原直播、文字写入及站内传播起点仍缺直接材料。")
+        self.assertEqual(self.entry["aliases"], ["正方形刷野","马氏入侵"])
+        result = matrix()
+        queue = next(q for q in result["research_queue"] if q["entry_id"] == self.entry["id"])
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("extra-square-jungle", "partial", ["origin", "platform_usage"], "unknown"))
+        cells = [c for c in result["cells"] if "extra-square-jungle" in c["date_supported_entry_ids"]]
+        self.assertEqual([(c["year"], c["category"]) for c in cells], [])
+
+    def test_rights_remain_attributed_and_link_only(self):
+        ledger = ROOT / "references" / "rights.json"
+        rights = {r["source_id"]: r for r in json.loads(ledger.read_text(encoding="utf-8"))["sources"]}
+        for sid in self.refs:
+            with self.subTest(source_id=sid):
+                self.assertFalse(rights[sid]["relicensed_by_project"])
+                self.assertFalse(rights[sid]["bundled_full_work"])
+
+
+class CabinetEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(e for e in cls.entries if e["id"] == "mid-cabinet")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_scope_and_provenance_of_each_source(self):
+        rows = (
+            ("mid-src-cabinet-sohu-2019", "https://www.sohu.com/a/316722406_120099892", "full",
+             "搜狐号页面标2019年5月27日，恐怖游戏一节的标题写“我不玩了！我柜子动了！”，正文把该说法联系到主播茄子表示不再继续玩。",
+             "以文章正文和段落题名见证当时已有这种语序及恐怖游戏语境；不是首播原件、真实室内情况或准确的原话顺序。",
+             ["meaning", "date"], "同期游戏文章段落题名保留先说不玩、再提柜子的语序。"),
+            ("mid-src-cabinet-tencent-2019", "https://cloud.tencent.com/developer/news/509253", "full",
+             "腾讯云转载页面标2019年10月22日，署源为企鹅号掌游宝；介绍CS:GO圈用语时把“我柜子动了，我不玩了”列入“茄语”。",
+             "只采文章列举及转载页标日；并未定位直播片段、游戏名、具体发言日或B站传播数据。",
+             ["meaning", "date"], "明确呈现先说柜子、再说不玩的写法；是同期书面记录。"),
+            ("mid-src-cabinet-bili-animation-2022", "https://www.bilibili.com/list/ml1577322043?bvid=BV1ce4y1d7zm&oid=555958293", "metadata",
+             "B站收藏夹所选动画稿件的公开元数据标2022年7月15日投稿，作者现题将先说柜子、再说不玩的连写式放在“BOSS：”之后。",
+             "只采收藏夹所选稿件的现题与页面所标投稿日期；题名转用不是原直播、动画逐字音轨、题名写入时间或弹幕发送记录。",
+             ["meaning", "platform_usage"], "收藏夹所选动画稿件的公开元数据给出作者现题的连写转用，稿件日期与直播原话分开。"),
+        )
+        shared = (
+            ("mid-src-game20", ["meaning", "date"], "2020年12月9日17173盘点把完整句与主播玩恐怖游戏相联系；这里只采表达与游戏情境，不采对个人状态的推测。"),
+        )
+        self.assertEqual(set(self.refs), {r[0] for r in rows} | {r[0] for r in shared})
+        for sid, url, access, supports, limits, claims, note in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, access))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+        for sid, claims, note in shared:
+            with self.subTest(source_id=sid):
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+
+    def test_summary_and_index_do_not_promote_dates_or_transmission(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"], "2019年5月27日标日的搜狐号文章在主播茄子的恐怖游戏段落写“我不玩了！我柜子动了！”。同年10月22日标日的腾讯云转载稿把相反语序列入“茄语”，2020年12月9日17173游戏盘点也用先说柜子、再说不玩的写法。B站收藏夹所选动画稿件标2022年7月15日投稿，其现题把同一语序的连写式写成BOSS的反应。")
+        self.assertEqual(self.entry["meaning"], "借恐怖游戏主播的反应说自己被吓到了，拿身边的柜子之类的东西作借口，夸张地表示不玩或不看了。两半的顺序可以换，也可只说“我柜子动了”。")
+        self.assertEqual(self.entry["notes"], "同期文字转述留有两种语序，B站动画现题另提供一次转用。标题和投稿日期分别登记；原直播发言的顺序、动画音轨与站内最早用例仍需直接材料。")
+        self.assertEqual(self.entry["aliases"], ["柜子动了","我柜子动了","我不玩了，我柜子动了"])
+        result = matrix()
+        queue = next(q for q in result["research_queue"] if q["entry_id"] == self.entry["id"])
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("mid-cabinet", "partial", ["origin", "platform_usage"], "unknown"))
+        cells = [c for c in result["cells"] if "mid-cabinet" in c["date_supported_entry_ids"]]
+        self.assertEqual([(c["year"], c["category"]) for c in cells], [])
+
+    def test_rights_remain_attributed_and_link_only(self):
+        ledger = ROOT / "references" / "rights.json"
+        rights = {r["source_id"]: r for r in json.loads(ledger.read_text(encoding="utf-8"))["sources"]}
+        for sid in self.refs:
+            with self.subTest(source_id=sid):
+                self.assertFalse(rights[sid]["relicensed_by_project"])
+                self.assertFalse(rights[sid]["bundled_full_work"])
+
+
+class CrackedEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(e for e in cls.entries if e["id"] == "mid-cracked")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_scope_and_provenance_of_each_source(self):
+        rows = (
+            ("mid-src-cracked-962-2019", "https://www.962.net/patch/411182.html", "full",
+             "2019年9月17日标更新的介绍正文使用“我裂开了”，用心态崩了来解释，并把这一说法的走红与PDD联系。",
+             "仅取当日标记和现有介绍文字，不采表情包及其下载文件，不把推广文字当作直播逐字稿、首用或表情包原图制作日。",
+             ["meaning", "date"], "用语已进入游戏圈表情包介绍，日期来自该页的更新标记。"),
+            ("mid-src-cracked-bili-gala-2019", "https://www.bilibili.com/video/av81134323/", "metadata",
+             "稿件页面标2019年12月29日投稿；作者现题用“我裂开了”写看到跨年晚会节目单的反应。",
+             "使用现题和独立的稿件投稿日期，不定位标题写入时刻、视频原声、弹幕或直播源头。",
+             ["meaning", "platform_usage"], "完整词形在当前稿件题名中，其语境是对节目单感到意外。"),
+            ("mid-src-cracked-douyu-2019", "https://m.sohu.com/a/367003351_120099888", "full",
+             "2020年1月15日的报道把“我裂开了”和GKD列在斗鱼2019十大弹幕的‘拔高题’，并把这句的流传与冬瓜和PDD联系起来。",
+             "这是斗鱼榜单的报道，用于确认年度传播和报道归属；正文所称超过2.16亿次仅指‘666’，无本词独立计数或直播首用证明。",
+             ["meaning", "date"], "斗鱼年度分类与B站活动是两套记录，不沿用排行数字。"),
+            ("mid-src-cracked-bili-vup-2020", "https://www.bilibili.com/opus/411301590284304067", "full",
+             "B站现文页面标编辑于2020年7月13日；回顾7月9日晚菜菜子Nanako开播时，作者以“我裂开了”记述观众惊讶。",
+             "这是B站作者已公开的正文对直播观众反应的记述，不是独立取得的发送弹幕、每条时间或精确数量。",
+             ["meaning", "platform_usage"], "实际站内文章写出全句，正文所指直播与页面编辑日期分开登记。"),
+            ("mid-src-cracked-wechat-2020", "https://www.sohu.com/a/432759081_132336", "full",
+             "新快报11月18日的报道转述腾讯微信官方账号当天宣布新增6个表情，正文列表和输入示例写“裂开”。",
+             "表情名是短式“裂开”，标题的完整句不等于产品正式名称；不以公告日期确定词语初出或用户全量更新。",
+             ["meaning", "date"], "写清社交工具采用的短式表情名与2020年公布日期；不收录图像。"),
+        )
+        shared = (
+            ("mid-src-memes19", ["meaning", "date"], "新浪看点页面标2020年1月11日，文内称B站2019流行梗大赏于1月9日发布，电竞类一节解释本词。它与正文另述的2019年度弹幕单项AWSL和各自计数分开。"),
+        )
+        self.assertEqual(set(self.refs), {r[0] for r in rows} | {r[0] for r in shared})
+        for sid, url, access, supports, limits, claims, note in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, access))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+        for sid, claims, note in shared:
+            with self.subTest(source_id=sid):
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+
+    def test_summary_and_index_do_not_promote_dates_or_transmission(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"], "2019年9月17日标更新的乐游网表情包介绍已写“我裂开了”，用心态崩了释义，并把流传与PDD联系起来。标12月29日投稿的B站稿现题用它写看到跨年晚会节目单的惊讶。2020年1月，新浪看点的B站流行梗盘点收录完整词形，搜狐号关于斗鱼2019年度弹幕的报道另将它列入“拔高题”。B站活动专栏页面标编辑于2020年7月13日，现文用全句转述7月9日开播时的观众反应；同年11月18日新快报所报道的微信新增表情名是短式“裂开”。")
+        self.assertEqual(self.entry["meaning"], "夸张地说自己一时承受不住，用来吐槽受挫，也可以笑着表示意外或惊讶。短式“裂开”还成为微信表情名。")
+        self.assertEqual(self.entry["notes"], "节目单标题是作者的惊讶用法，站内活动专栏是对观众反应的文字转述。斗鱼报道所称超过2.16亿次仅指“666”；微信表情名是短式，而非完整句。")
+        self.assertEqual(self.entry["aliases"], ["裂开"])
+        result = matrix()
+        queue = next(q for q in result["research_queue"] if q["entry_id"] == self.entry["id"])
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("mid-cracked", "partial", ["origin"], "unknown"))
+        cells = [c for c in result["cells"] if "mid-cracked" in c["date_supported_entry_ids"]]
+        self.assertEqual([(c["year"], c["category"]) for c in cells], [])
+
+    def test_rights_remain_attributed_and_link_only(self):
+        ledger = ROOT / "references" / "rights.json"
+        rights = {r["source_id"]: r for r in json.loads(ledger.read_text(encoding="utf-8"))["sources"]}
+        for sid in self.refs:
+            with self.subTest(source_id=sid):
+                self.assertFalse(rights[sid]["relicensed_by_project"])
+                self.assertFalse(rights[sid]["bundled_full_work"])
+
+
+class EncryptedDaveEvidenceTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        from atlas import load_catalogue
+
+        cls.entries, cls.sources, _ = load_catalogue(ROOT)
+        cls.entry = next(e for e in cls.entries if e["id"] == "mid-encrypted-dave")
+        cls.refs = {ref["source_id"]: ref for ref in cls.entry["evidence"]}
+
+    def test_scope_and_provenance_of_each_source(self):
+        rows = (
+            ("mid-src-encrypted-dave-chaping-2020", "https://www.thepaper.cn/newsDetail_forward_6031297", "full",
+             "2020年2月17日差评文章把“歪比歪比”“歪比巴卜”写作网友对戴夫说话声的拟音，记述主播大司马借它和戴夫对话，以及B站相关二创。",
+             "同日转载不另外计样本；用正文对流行写法与二创的记述，不编录个人经历、界面图或音视频，也不把音译概述写成精确官方台词或首称日期。",
+             ["meaning", "date"], "同期报道区分游戏角色说话、大司马的模仿和站内再创作；这里没有游戏录音原件。"),
+            ("mid-src-encrypted-dave-tuoluo-2020", "https://youxituoluo.com/524706.html", "full",
+             "2020年4月8日发布的游戏陀螺文章在开篇并用“歪比歪比，歪比巴卜”，把它列为随大司马直播及网友再创作传播的表达之一。",
+             "仅采文首列举；不是音频实录、首次创制论证或明确哪场直播最早出现该表述。",
+             ["meaning", "date"], "呈现带逗号的连续写法，报道时间不是直播首场日期。"),
+            ("mid-src-encrypted-dave-bili-recap", "https://www.bilibili.com/opus/472913458784046461", "full",
+             "页面标编辑于2022年12月22日；作者回顾2020年鬼畜作品，现正文第12项在大司马条目的关键词中写“歪比巴卜”，内嵌稿件另有自己的标题。",
+             "这里的第12项为作者的作品排行，标题、关键词、稿件日期和样本统计日期分开；不当作B站官方词语榜、剪辑里实际台词或弹幕发送时间。",
+             ["meaning", "platform_usage"], "完整词形实际位于B站个人专栏作者的关键词中；不给稿件题名、最早使用或人数作替代证明。"),
+        )
+        shared = (
+            ("mid-src-index20", ["date"], "2020年9月16日词单分列“大司马加密通话”和连写式“歪比歪比歪比巴卜”；属于站外词项登记，不是站内实例。"),
+            ("mid-src-douyu20", ["meaning", "date"], "斗鱼页面日期2021年1月7日，2020年度榜第7项合列“歪比歪比/歪比巴卜”；正文联系戴夫拟声与主播模仿，年全站总量不是该项次数。"),
+        )
+        self.assertEqual(set(self.refs), {r[0] for r in rows} | {r[0] for r in shared})
+        for sid, url, access, supports, limits, claims, note in rows:
+            with self.subTest(source_id=sid):
+                source = self.sources[sid]
+                self.assertEqual((source["url"], source["access_level"]), (url, access))
+                self.assertEqual((source["supports"], source["limitations"]), (supports, limits))
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+        for sid, claims, note in shared:
+            with self.subTest(source_id=sid):
+                self.assertEqual((self.refs[sid]["claims"], self.refs[sid]["note"]), (claims, note))
+
+    def test_summary_and_index_do_not_promote_dates_or_transmission(self):
+        origin = self.entry["origin"]
+        self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
+                         (None, "unknown", "uncertain"))
+        self.assertEqual(origin["summary"], "2020年2月17日差评在澎湃号发文，把两种写法解释为网友对戴夫说话声的拟音，并分别记述大司马在直播中模仿和B站相关二创。4月8日游戏陀螺文章并用两种短式；9月16日18183的站外词单列出连写式。2021年1月7日斗鱼发布的2020年十大弹幕将两种短式合列在第7项。B站《用鬼畜回顾2020》现文第12项的大司马条目写有“歪比巴卜”；页面标编辑于2022年12月22日。")
+        self.assertEqual(self.entry["meaning"], "用汉字模仿《植物大战僵尸》角色疯狂戴夫含糊的说话声。大司马也拿它装作在和戴夫对话；后来可借来调侃明明在说话、旁人却听不懂的场面。")
+        self.assertEqual(self.entry["notes"], "差评的直播和二创叙述、斗鱼榜单以及B站个人作者的关键词各自独立。2020年是回顾对象和斗鱼榜统计年度；2022年12月22日是专栏页面编辑标记。中文拟声不是可逐字校勘的游戏台词或正式译文。")
+        self.assertEqual(self.entry["aliases"], ["歪比歪比","大司马加密通话","歪比歪比歪比巴卜"])
+        result = matrix()
+        queue = next(q for q in result["research_queue"] if q["entry_id"] == self.entry["id"])
+        self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
+                         ("mid-encrypted-dave", "partial", ["origin"], "unknown"))
+        cells = [c for c in result["cells"] if "mid-encrypted-dave" in c["date_supported_entry_ids"]]
+        self.assertEqual([(c["year"], c["category"]) for c in cells], [])
+
+    def test_rights_remain_attributed_and_link_only(self):
+        ledger = ROOT / "references" / "rights.json"
+        rights = {r["source_id"]: r for r in json.loads(ledger.read_text(encoding="utf-8"))["sources"]}
+        for sid in self.refs:
+            with self.subTest(source_id=sid):
+                self.assertFalse(rights[sid]["relicensed_by_project"])
+                self.assertFalse(rights[sid]["bundled_full_work"])

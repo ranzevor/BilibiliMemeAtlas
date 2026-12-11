@@ -2348,12 +2348,12 @@
     ],
     "category": "game",
     "era": "2016-2020",
-    "meaning": "形容受挫、意外或压力下的崩溃感，多为夸张自嘲。",
+    "meaning": "夸张地说自己一时承受不住，用来吐槽受挫，也可以笑着表示意外或惊讶。短式“裂开”还成为微信表情名。",
     "origin": {
-      "summary": "2019流行梗盘点将其联系游戏与直播传播，具体首创未核。",
+      "summary": "2019年9月17日标更新的乐游网表情包介绍已写“我裂开了”，用心态崩了释义，并把流传与PDD联系起来。标12月29日投稿的B站稿现题用它写看到跨年晚会节目单的惊讶。2020年1月，新浪看点的B站流行梗盘点收录完整词形，搜狐号关于斗鱼2019年度弹幕的报道另将它列入“拔高题”。B站活动专栏页面标编辑于2020年7月13日，现文用全句转述7月9日开播时的观众反应；同年11月18日新快报所报道的微信新增表情名是短式“裂开”。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -2371,16 +2371,55 @@
     "evidence_status": "partial",
     "evidence": [
       {
+        "source_id": "mid-src-cracked-962-2019",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "用语已进入游戏圈表情包介绍，日期来自该页的更新标记。"
+      },
+      {
+        "source_id": "mid-src-cracked-bili-gala-2019",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "完整词形在当前稿件题名中，其语境是对节目单感到意外。"
+      },
+      {
         "source_id": "mid-src-memes19",
         "claims": [
           "meaning",
-          "platform_usage",
           "date"
         ],
-        "note": "我裂开了段落。"
+        "note": "新浪看点页面标2020年1月11日，文内称B站2019流行梗大赏于1月9日发布，电竞类一节解释本词。它与正文另述的2019年度弹幕单项AWSL和各自计数分开。"
+      },
+      {
+        "source_id": "mid-src-cracked-douyu-2019",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "斗鱼年度分类与B站活动是两套记录，不沿用排行数字。"
+      },
+      {
+        "source_id": "mid-src-cracked-bili-vup-2020",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "实际站内文章写出全句，正文所指直播与页面编辑日期分开登记。"
+      },
+      {
+        "source_id": "mid-src-cracked-wechat-2020",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "写清社交工具采用的短式表情名与2020年公布日期；不收录图像。"
       }
     ],
-    "notes": "不采单一盘点对CSGO或某主播最早首创的绝对归因。"
+    "notes": "节目单标题是作者的惊讶用法，站内活动专栏是对观众反应的文字转述。斗鱼报道所称超过2.16亿次仅指“666”；微信表情名是短式，而非完整句。"
   },
   {
     "id": "mid-as-expected-me",
@@ -3292,16 +3331,17 @@
     "term": "歪比巴卜",
     "aliases": [
       "歪比歪比",
-      "大司马加密通话"
+      "大司马加密通话",
+      "歪比歪比歪比巴卜"
     ],
     "category": "game",
     "era": "2016-2020",
-    "meaning": "模仿《植物大战僵尸》疯狂戴夫难以听懂的声音，用来表现鸡同鸭讲或玩笑式密语。",
+    "meaning": "用汉字模仿《植物大战僵尸》角色疯狂戴夫含糊的说话声。大司马也拿它装作在和戴夫对话；后来可借来调侃明明在说话、旁人却听不懂的场面。",
     "origin": {
-      "summary": "游戏语音经主播大司马互动与网友二创传播；2020 B站梗词单与斗鱼榜单均有记录。",
-      "date": "2020",
-      "precision": "year",
-      "bilibili_role": "adaptation"
+      "summary": "2020年2月17日差评在澎湃号发文，把两种写法解释为网友对戴夫说话声的拟音，并分别记述大司马在直播中模仿和B站相关二创。4月8日游戏陀螺文章并用两种短式；9月16日18183的站外词单列出连写式。2021年1月7日斗鱼发布的2020年十大弹幕将两种短式合列在第7项。B站《用鬼畜回顾2020》现文第12项的大司马条目写有“歪比巴卜”；页面标编辑于2022年12月22日。",
+      "date": null,
+      "precision": "unknown",
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -3319,23 +3359,46 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "mid-src-douyu20",
+        "source_id": "mid-src-encrypted-dave-chaping-2020",
         "claims": [
           "meaning",
-          "origin",
           "date"
         ],
-        "note": "歪比巴卜段落。"
+        "note": "同期报道区分游戏角色说话、大司马的模仿和站内再创作；这里没有游戏录音原件。"
+      },
+      {
+        "source_id": "mid-src-encrypted-dave-tuoluo-2020",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "呈现带逗号的连续写法，报道时间不是直播首场日期。"
       },
       {
         "source_id": "mid-src-index20",
         "claims": [
           "date"
         ],
-        "note": "2020 B站主题词单列出该词；这是词单节点，不是直接站内使用实例。"
+        "note": "2020年9月16日词单分列“大司马加密通话”和连写式“歪比歪比歪比巴卜”；属于站外词项登记，不是站内实例。"
+      },
+      {
+        "source_id": "mid-src-douyu20",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "斗鱼页面日期2021年1月7日，2020年度榜第7项合列“歪比歪比/歪比巴卜”；正文联系戴夫拟声与主播模仿，年全站总量不是该项次数。"
+      },
+      {
+        "source_id": "mid-src-encrypted-dave-bili-recap",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "完整词形实际位于B站个人专栏作者的关键词中；不给稿件题名、最早使用或人数作替代证明。"
       }
     ],
-    "notes": "斗鱼材料支持拟声与主播关联；18183只提供B站梗词表列名，不是站内实际使用实例，因此平台使用缺少直接来源。"
+    "notes": "差评的直播和二创叙述、斗鱼榜单以及B站个人作者的关键词各自独立。2020年是回顾对象和斗鱼榜统计年度；2022年12月22日是专栏页面编辑标记。中文拟声不是可逐字校勘的游戏台词或正式译文。"
   },
   {
     "id": "mid-pain-mask",
@@ -3667,16 +3730,18 @@
     "id": "mid-cabinet",
     "term": "我柜子动了，我不玩了",
     "aliases": [
-      "柜子动了"
+      "柜子动了",
+      "我柜子动了",
+      "我不玩了，我柜子动了"
     ],
     "category": "game",
     "era": "2016-2020",
-    "meaning": "观看恐怖内容后把现实环境也想象成危险，用夸张退出表达害怕。",
+    "meaning": "借恐怖游戏主播的反应说自己被吓到了，拿身边的柜子之类的东西作借口，夸张地表示不玩或不看了。两半的顺序可以换，也可只说“我柜子动了”。",
     "origin": {
-      "summary": "2020游戏圈盘点将此句联系主播茄子玩恐怖游戏的反应。",
+      "summary": "2019年5月27日标日的搜狐号文章在主播茄子的恐怖游戏段落写“我不玩了！我柜子动了！”。同年10月22日标日的腾讯云转载稿把相反语序列入“茄语”，2020年12月9日17173游戏盘点也用先说柜子、再说不玩的写法。B站收藏夹所选动画稿件标2022年7月15日投稿，其现题把同一语序的连写式写成BOSS的反应。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -3694,16 +3759,39 @@
     "evidence_status": "partial",
     "evidence": [
       {
+        "source_id": "mid-src-cabinet-sohu-2019",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "同期游戏文章段落题名保留先说不玩、再提柜子的语序。"
+      },
+      {
+        "source_id": "mid-src-cabinet-tencent-2019",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "明确呈现先说柜子、再说不玩的写法；是同期书面记录。"
+      },
+      {
         "source_id": "mid-src-game20",
         "claims": [
           "meaning",
-          "origin",
           "date"
         ],
-        "note": "柜子动了段落。"
+        "note": "2020年12月9日17173盘点把完整句与主播玩恐怖游戏相联系；这里只采表达与游戏情境，不采对个人状态的推测。"
+      },
+      {
+        "source_id": "mid-src-cabinet-bili-animation-2022",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "收藏夹所选动画稿件的公开元数据给出作者现题的连写转用，稿件日期与直播原话分开。"
       }
     ],
-    "notes": "缺原直播录像和B站具体首发。"
+    "notes": "同期文字转述留有两种语序，B站动画现题另提供一次转用。标题和投稿日期分别登记；原直播发言的顺序、动画音轨与站内最早用例仍需直接材料。"
   },
   {
     "id": "mid-aba",
@@ -6758,16 +6846,17 @@
     "id": "extra-square-jungle",
     "term": "正方形打野",
     "aliases": [
-      "正方形刷野"
+      "正方形刷野",
+      "马氏入侵"
     ],
     "category": "game",
     "era": "2016-2020",
-    "meaning": "大司马相关打法称谓：把双方四片野区视作四角，通过侵占野区资源扩大经济优势；也被当作几何化讲解的梗。",
+    "meaning": "《英雄联盟》中大司马讲解的一种打野思路：把双方四片野区比作四角，视对方打野动向取用野区资源。正方形是理解资源路线的比喻，这个称呼也被借来写线下仿照游戏的任务。",
     "origin": {
-      "summary": "2017年的游戏报道已详细解释名称与大司马的关联。",
-      "date": "2017",
-      "precision": "year",
-      "bilibili_role": "amplifier"
+      "summary": "2017年1月9日九游刊载的Hao76游戏稿以“正方形打野”作题名，正文并列“正方形刷野”和“马氏入侵”。标1月20日投稿的B站录像合集现标签与第3段现题使用完整词形。2月24日17173刊载的直播问答整理用该词提问；4月10日转载的特玩LOL攻略说明双方四片野区与正方形的比喻。2019年1月玩加电竞刊载的赛事中心节目预告又把这叫法用在线下任务。",
+      "date": null,
+      "precision": "unknown",
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -6790,23 +6879,52 @@
     "evidence_status": "partial",
     "evidence": [
       {
+        "source_id": "extra-src-square-ninegame-jan2017",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "同篇同期游戏稿同时见到三种称呼，报页日期不是创制日期。"
+      },
+      {
+        "source_id": "extra-src-square-bili-tag-jan2017",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "站内现标签和分段题名可见完整词形，稿件主标题与直播原话不作同一层证据。"
+      },
+      {
+        "source_id": "extra-src-square-17173-qa2017",
+        "claims": [
+          "date"
+        ],
+        "note": "精确词形在提问文本里；答复未给名称起源或推广平台。"
+      },
+      {
         "source_id": "extra-src-square-17173",
         "claims": [
           "meaning",
-          "origin",
           "date"
         ],
-        "note": "同期打法说明。"
+        "note": "4月10日发布的转载稿分开说明地图比喻、具体打法及经济收益；仅按当时版本的解释登记。"
+      },
+      {
+        "source_id": "extra-src-square-wanplus-show2019",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "文字预告把地图打法的称呼借给节目线下任务。"
       },
       {
         "source_id": "extra-src-dasima-ithome",
         "claims": [
-          "origin"
+          "meaning"
         ],
-        "note": "2019年再次列为大司马经典梗。"
+        "note": "2019年回顾把它和回首掏、边缘OB并列为大司马经典说法；直播出处那一句说的是回首掏。"
       }
     ],
-    "notes": "缺原始直播和B站最初传播页面，不确认具体首创日。",
+    "notes": "同期攻略给出称呼和地图比喻，问答整理与综艺预告各有自己的文字语境。B站现标签和分段现题只证稿件当前用语；原直播、文字写入及站内传播起点仍缺直接材料。",
     "tags": [
       "马氏入侵"
     ]
@@ -6820,12 +6938,12 @@
     ],
     "category": "game",
     "era": "2016-2020",
-    "meaning": "游戏里在团战边缘观察技能和状态、择机切入的说法；跨圈“围观不参与”的泛化用法待补具体用例。",
+    "meaning": "游戏里指先在团战边缘观察双方状态、等合适时机再进场。挪到日常语境，也指先在旁边看看、不急着参与。",
     "origin": {
-      "summary": "与大司马直播讲解紧密关联，2017年媒体已解释这种打法说法。",
-      "date": "2017",
-      "precision": "year",
-      "bilibili_role": "amplifier"
+      "summary": "2017年2月13日闽南网综合稿把“边缘ob”联系到大司马的《英雄联盟》团战讲解，也用它表示先看着。标5月9日投稿的B站游戏稿现分段标题使用该词；7月31日杭州电子科技大学学生会把“边缘OB法”写入校园介绍的题名。标2018年7月26日投稿的站内漫展稿现简介用它自述从旁观察。2019年2月搜狐号综艺回顾又把说法借给未首发的候场情境；编辑标记为2023年9月5日的B站专栏现文用它批评《王者荣耀》团战时从旁围观。",
+      "date": null,
+      "precision": "unknown",
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -6847,30 +6965,69 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "extra-src-edge-mnw",
+        "source_id": "extra-src-edge-mnw-feb-2017",
         "claims": [
           "meaning",
-          "origin",
           "date"
         ],
-        "note": "同期释义。"
+        "note": "同期报道连接《英雄联盟》团战观察和日常“先看着”的含义，不据此断定直播首用。"
+      },
+      {
+        "source_id": "extra-src-edge-bili-replay-2017",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "站内早期稿件的对战语境只按元数据登记。"
+      },
+      {
+        "source_id": "extra-src-edge-hdu-2017",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "提供早期游戏以外标题用法，正文属于校园组织介绍。"
+      },
+      {
+        "source_id": "extra-src-edge-bili-vlog-2018",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "有实际非游戏的站内自述，但限当前稿件文字。"
+      },
+      {
+        "source_id": "extra-src-edge-sohu-show-2019",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "是把团战说法用于节目候场的报道，不是游戏打法指引。"
       },
       {
         "source_id": "extra-src-dasima-ithome",
         "claims": [
-          "origin"
+          "meaning"
         ],
-        "note": "经典梗归属记录。"
+        "note": "2019年报道把该用语列为大司马的经典套路之一，未给具体释义或最早发言时间。"
       },
       {
         "source_id": "extra-src-dasima-industry",
         "claims": [
           "meaning"
         ],
-        "note": "跨游戏圈传播回顾。"
+        "note": "既有行业回顾摘要将‘边缘OB’与其他游戏说法并列，概述跨游戏圈传播；不用作某一场直播或评论的原始定位。"
+      },
+      {
+        "source_id": "extra-src-edge-bili-king-2023",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "站内专栏给出另一款竞技游戏团战中的作者现文用例。"
       }
     ],
-    "notes": "OB的通用观战含义早于该口头禅；不声称大司马发明所有观察打法。B站首传待核。"
+    "notes": "团战观察、校园题名、漫展自述和综艺候场是不同用法。B站分段现题、简介和作者正文各只登记所见文字；稿件投稿日和专栏编辑标记均不是词句写入、直播首用或弹幕发送日期。"
   },
   {
     "id": "extra-no-loss",
