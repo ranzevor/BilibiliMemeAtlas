@@ -5788,12 +5788,12 @@
     ],
     "category": "esports",
     "era": "2016-2020",
-    "meaning": "对选手、作品或表现作夸张赞美；在电竞语境先识别为对Uzi的代表性称呼。",
+    "meaning": "用来夸人或作品特别出色，有时也夸张到带反讽。电竞社区的完整句常用来夸Uzi（乌兹）；同一句式也会换成其他选手、角色或作品。后来常写成“永远的神”或缩写YYDS。",
     "origin": {
-      "summary": "山泥若直播赞叹Uzi的片段在电竞社区传播；2020B站重播页面可核。",
+      "summary": "标2020年2月11日投稿的B站稿件现题用“永远滴神”称赞S1mple，题中的2019年指集锦所述年份。B站《战双帕弥什》专栏页面标2020年3月5日，文末同日落款，作者在现正文用完整词形称赞游戏角色。3月的Reddit玩家帖用英语解释乌兹称呼及套用句式，3月16日玩加电竞以中文转述同一帖子，正文写出完整句。5月25日标作投稿日期的B站重播稿所见标题也写出完整句；6月4日《毒眸》刊文则用它解释2020年春季电竞社区的用法。2021年10月21日回顾将乌兹一例归到山泥若解说2019年RNG对CG，12月6日“汉语盘点2021”发布的年度十大网络用语收录的是缩写YYDS。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -5813,23 +5813,69 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "mid-src-yyds-retrospective",
+        "source_id": "mid-src-eternal-god-bili-s1mple-title-2020",
+        "claims": [
+          "meaning"
+        ],
+        "note": "站内稿件现题的称赞对象是S1mple，和乌兹的LPL用法分别记载。"
+      },
+      {
+        "source_id": "mid-src-eternal-god-bili-pgr-2020",
         "claims": [
           "meaning",
-          "origin"
+          "platform_usage",
+          "date"
         ],
-        "note": "回顾稿记录山泥若与Uzi关联；不据冲突资料确定最早年份。"
+        "note": "提供把完整用语套到其他游戏角色的早期站内文字，区别于乌兹原故事。"
+      },
+      {
+        "source_id": "mid-src-eternal-god-reddit-2020",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "保留翻译传播的原帖；B站观看指南与举例不能合并为一条B站原弹幕。"
+      },
+      {
+        "source_id": "mid-src-eternal-god-wanplus-2020",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "确切中文词形见这一译述的正文，不回填到英文原帖。"
       },
       {
         "source_id": "mid-src-yyds-bili",
         "claims": [
-          "platform_usage",
+          "meaning"
+        ],
+        "note": "2020年5月25日是页面所列投稿日；现标题用“乌兹！永远滴神”，不把重播的标签写成原直播信息。"
+      },
+      {
+        "source_id": "mid-src-eternal-god-dumou-2020",
+        "claims": [
+          "meaning",
           "date"
         ],
-        "note": "2020-05-25页面元数据。"
+        "note": "刊文正文早已写出完整句，并解释其调侃语境。"
+      },
+      {
+        "source_id": "mid-src-yyds-retrospective",
+        "claims": [
+          "meaning"
+        ],
+        "note": "2021年10月21日文章把完整句回顾性归于山泥若解说2019年RNG对CG；这只是后来报道的具体场次归因。"
+      },
+      {
+        "source_id": "mid-src-hanyp-annual2021-net-cp",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "同题关联条目YYDS用来区分后来的缩写泛用阶段，不把榜单日期移作原话出处。"
       }
     ],
-    "notes": "报道多指2019，部分百科称2018；缺原始录播裁决，date留空。缩写后续大流行还需与2021条目衔接。"
+    "notes": "游戏集锦现题、站内专栏、双语传播、重播稿现题和年度缩写榜单分别记录不同材料；重播稿日期不等于原直播日期。2019年场次是后来的报道归因，现有材料不定位完整原直播或首次发言。"
   },
   {
     "id": "mid-abstract-speech",
@@ -6151,12 +6197,12 @@
     ],
     "category": "esports",
     "era": "2016-2020",
-    "meaning": "电竞语境中用来指厂长一场盲僧比赛的伤害数字，后被用作低输出表现的调侃标记。",
+    "meaning": "《英雄联盟》赛事语境里，指EDG选手Clearlove（厂长）使用盲僧在一局比赛打出的4396点对英雄伤害；后来也被借来调侃这一局或其他选手在一整局里输出偏低。",
     "origin": {
-      "summary": "来源指向2016年S6全球总决赛EDG对ROX四分之一决赛中的盲僧表现，不是四强半决赛。",
+      "summary": "Riot的赛事回顾把ROX对EDG列入2016年全球总决赛四分之一决赛，比分为3比1。Games of Legends第4局数据表在Clearlove的盲僧栏记录4396点对英雄伤害，页面标10月16日；同期Inven赛前预告把同轮对阵排在太平洋夏令时间10月15日、中欧和韩国当地时间10月16日。10月17日新浪游戏报道已解释观众怎样借这个数字调侃赛场表现；2018年12月2日标日的B站专栏第3节以该数字为标题，并说明已有人把它借来评价其他比赛表现。",
       "date": "2016",
       "precision": "year",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -6179,31 +6225,68 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "extra-src-sina-lpl",
+        "source_id": "extra-src-4396-riot-worlds-2016",
         "claims": [
-          "meaning",
+          "origin"
+        ],
+        "note": "确认是四分之一决赛，而非四强半决赛。"
+      },
+      {
+        "source_id": "extra-src-4396-gol-game4-2016",
+        "claims": [
           "origin",
           "date"
         ],
-        "note": "2017年同期回顾交代比赛阶段与数字。"
+        "note": "直接按英雄、选手、位置和数据行交叉定位该数字。"
+      },
+      {
+        "source_id": "extra-src-4396-inven-preview-2016",
+        "claims": [
+          "date"
+        ],
+        "note": "第三组四分之一决赛是对阵顺序，并非第3局。"
+      },
+      {
+        "source_id": "extra-src-4396-sina-2016",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "当天刊文已解释作为调侃的数字用法；它不是首帖。"
+      },
+      {
+        "source_id": "extra-src-sina-lpl",
+        "claims": [
+          "meaning"
+        ],
+        "note": "2017年的赛事文化回顾再次把数字与具体对阵联系起来；不采用文章评价。"
+      },
+      {
+        "source_id": "extra-src-4396-bili-2018",
+        "claims": [
+          "platform_usage",
+          "meaning"
+        ],
+        "note": "这是站内作者的回顾和用法说明，不是早期弹幕的转录。"
       }
     ],
-    "notes": "未核官方逐帧录像和B站同期具体投稿；不采用错误将四分之一决赛称四强赛的网页说法。"
+    "notes": "4396是第4局对英雄伤害总计，不是每分钟伤害、整轮累计或职业生涯表现。比赛的数据与日期、早期报道和B站作者的回顾各指不同记录；现有材料给出数字出处，不定位最初的玩梗帖或站内弹幕。"
   },
   {
     "id": "extra-7777",
     "term": "7777",
     "aliases": [
-      "7777777"
+      "7777777",
+      "777777"
     ],
     "category": "esports",
     "era": "2016-2020",
-    "meaning": "LPL语境中常是对Clearlove／厂长的应援或调侃，重复7与其Clearlove7 ID相关，不是比赛伤害数字。",
+    "meaning": "《英雄联盟》LPL语境中，把多个7连写，用来指代厂长Clearlove，也能表达欢迎、应援或调侃。数字取自他在2017年使用过的ID Clearlove7，连写几个7随用例而异；不是比赛伤害计数。",
     "origin": {
-      "summary": "2017年改名Clearlove7后形成相关称呼；2019年赛事报道直接记录观众用7777迎接其上场。",
-      "date": "2017",
-      "precision": "year",
-      "bilibili_role": "amplifier"
+      "summary": "Riot的2017全球总决赛阵容把EDG打野列为Clearlove7，同年6月27日新浪游戏在回顾中把这个ID与“7酱”“赛文哥”联系起来。标2018年4月8日投稿的B站稿件现题以三个7写厂长复出；2018年7月27日SGamer报道用四个7记录厂长广告在比赛间歇播出时的弹幕应援。2019年2月22日荔枝网转载的腾讯体育报道用六个7写厂长归队时的直播反应，2月25日Inven Global周报用四个7报道观众在EDG对苏宁时欢迎他归队。页面标注2021年11月8日的B站专栏则把“7777公里”写成数字7与EDG相关的庆祝玩笑。",
+      "date": null,
+      "precision": "unknown",
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -6224,24 +6307,61 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "extra-src-sina-lpl",
+        "source_id": "extra-src-seven-riot-roster-2017",
         "claims": [
-          "origin",
           "date"
         ],
-        "note": "改名和七酱称呼。"
+        "note": "2017年是赛事方阵容所见ID的年份。"
+      },
+      {
+        "source_id": "extra-src-sina-lpl",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "2017年6月27日回顾将Clearlove7与昵称“7酱”“赛文哥”联系起来；此段不记录四个7的首例。"
+      },
+      {
+        "source_id": "extra-src-seven-bili-title-2018",
+        "claims": [
+          "meaning"
+        ],
+        "note": "这里是站内稿件现题的三个7，与报道中四个或六个7的形式分开。"
+      },
+      {
+        "source_id": "extra-src-seven-sgamer-2018",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "现可核的早期见证是带日期的报道文字，不是广告对白或弹幕原件。"
+      },
+      {
+        "source_id": "extra-src-seven-jstv-2019",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "与Inven Global报告同一对阵的不同书写长度，不合并为同一条弹幕。"
       },
       {
         "source_id": "extra-src-seven-inven",
         "claims": [
           "meaning",
-          "origin",
           "date"
         ],
-        "note": "2019年实录粉丝数字应援。"
+        "note": "2019年2月25日周报的Suning vs EDG节用四个7记录应援；日期是刊日，不是该场比赛或弹幕的发送日期。"
+      },
+      {
+        "source_id": "extra-src-seven-bili-2021",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "此处见证站内作者自己使用四个7做延展，不当成直播评论。"
       }
     ],
-    "notes": "改名动机有不同报道，不写唯一心理原因；B站特定同期弹幕仍待补证。",
+    "notes": "2017年对应选手ID，2018年的B站日期是稿件投稿日，2018年和2019年的媒体日期是刊日。B站专栏的里程是作者的玩笑。首次应援弹幕和改名动机仍待考。",
     "tags": [
       "七酱",
       "7酱",
@@ -6259,12 +6379,12 @@
     ],
     "category": "esports",
     "era": "2016-2020",
-    "meaning": "对iG战队胜利的强烈庆祝和应援，2018年世界赛夺冠时成为跨圈口号。NB、牛批是常见变体。",
+    "meaning": "给《英雄联盟》iG战队喝彩的直白说法，常联系2018年世界赛夺冠；“IGNB”“IG牛批”是避写，“埃及牛逼”把队名听成国名来开玩笑。",
     "origin": {
-      "summary": "随2018年iG夺得英雄联盟全球总决赛冠军大范围传播；赞叹句式本身更早存在。",
-      "date": "2018",
-      "precision": "year",
-      "bilibili_role": "amplifier"
+      "summary": "2018年11月3日澎湃新闻同日报道iG在韩国仁川以3比0战胜Fnatic获S8冠军；《清新时报》一篇页标2018年11月的文章在11月3日傍晚宿舍欢呼的叙述中写出完整口号。标11月3日投稿的B站宿舍稿索引显示该词在简介中，11月6日标日的B站专栏作者则在现正文结尾用“iG牛逼”祝贺夺冠。11月8日标日的V2EX推广帖用“埃及牛逼”模拟听错；12月10日17173盘点还并列了更早的RNG、LPL同句式庆祝语。",
+      "date": null,
+      "precision": "unknown",
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -6285,24 +6405,51 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "extra-src-ig-17173",
+        "source_id": "extra-src-ig-thepaper-2018",
         "claims": [
-          "meaning",
-          "origin",
           "date"
         ],
-        "note": "年度流行语回顾。"
+        "note": "为冠军事件定日，不为完整口号或站内语料定日。"
+      },
+      {
+        "source_id": "extra-src-ig-tsinghua-2018",
+        "claims": [
+          "date",
+          "meaning"
+        ],
+        "note": "校园报道记述了11月3日宿舍庆祝场景及其中的完整口号。"
       },
       {
         "source_id": "extra-src-ig-bili",
         "claims": [
-          "platform_usage",
-          "date"
+          "meaning"
         ],
-        "note": "2018-11-03站内直接用例。"
+        "note": "索引简介的词形不是可定位的原话或弹幕。"
+      },
+      {
+        "source_id": "extra-src-ig-bili-column-2018",
+        "claims": [
+          "platform_usage",
+          "meaning"
+        ],
+        "note": "站内文字作者的庆贺，不是配图中文字或弹幕原记录。"
+      },
+      {
+        "source_id": "extra-src-ig-v2ex-2018",
+        "claims": [
+          "meaning"
+        ],
+        "note": "与国名的谐音已有明确、带页面日期的公开文字用例。"
+      },
+      {
+        "source_id": "extra-src-ig-17173",
+        "claims": [
+          "meaning"
+        ],
+        "note": "游戏编辑盘点收录一般句式，援引的口号是盘点中的例子，不是官方奖项。"
       }
     ],
-    "notes": "埃及是语音玩笑变体；现有材料未核实领事馆响应原帖，未写进起源事实。"
+    "notes": "2018年11月3日是夺冠日和校园报道所述庆祝日；完整口号的起点仍待考。B站索引所见词形属于稿件现简介。有关现场录音、观众弹幕和领事机构原帖的说法需要各自的原始记录。"
   },
   {
     "id": "extra-turnback",

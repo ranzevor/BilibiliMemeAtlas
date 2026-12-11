@@ -2498,14 +2498,14 @@
   },
   {
     "id": "extra-src-ig-17173",
-    "title": "游戏这一年：2018年游戏界十大流行语",
+    "title": "游戏这一年：2018年游戏界十大流行语，去年渣渣辉，今年鲲当道",
     "url": "https://news.17173.com/content/12102018/060032884_all.shtml",
     "publisher": "17173",
     "source_type": "secondary",
-    "access_level": "snippet",
-    "checked_at": "2026-10-23",
-    "supports": "2018年RNG、LPL和IG牛逼的赛事庆祝语传播，指出一般句式早已存在。",
-    "limitations": "仅读摘要；不能把IG夺冠日当“牛逼”句式诞生日。"
+    "access_level": "full",
+    "supports": "2018年12月10日盘点在“xxx牛逼”项下依次举RNG、LPL的2018年5月庆祝语和后来S8夺冠庆祝的“IG牛逼”，并写句式此前已有。",
+    "limitations": "采用编辑盘点对句式、不同赛事和庆祝例的分列；“IG牛逼”不是独立评出的一项，报道不能确定一般句式起点或某条弹幕。",
+    "checked_at": "2026-12-04"
   },
   {
     "id": "extra-src-ig-bili",
@@ -2514,9 +2514,9 @@
     "publisher": "惶恐ink／哔哩哔哩",
     "source_type": "primary",
     "access_level": "metadata",
-    "checked_at": "2026-10-23",
-    "supports": "2018-11-03投稿与简介中直接出现IG牛逼。",
-    "limitations": "未播放视频，不推断具体地点和所有参与者身份；日期只证明该上传用例。"
+    "supports": "既有登记和公开索引显示稿件投稿日期为2018年11月3日，索引所见简介用小写的“ig牛逼”。",
+    "limitations": "仅采索引所见稿件元数据；不据投稿日判定简介写入时间，不借标题核对地点，不采音画或弹幕。",
+    "checked_at": "2026-12-04"
   },
   {
     "id": "extra-src-dasima-ithome",
@@ -8952,5 +8952,225 @@
     "checked_at": "2026-12-09",
     "supports": "B站稿件页标2020年7月15日；现题含“爷青结”，现简介把它写作网友对公开消息的反应。",
     "limitations": "只采用页面投稿日期、现题及作者现简介；简介转述不定位网友原评论、发送时间、标题写入时刻或视频对白。"
+  },
+  {
+    "id": "extra-src-4396-riot-worlds-2016",
+    "title": "Relive Worlds 2016",
+    "url": "https://na.leagueoflegends.com/en/featured/relive-worlds-2016",
+    "publisher": "Riot Games",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "赛事方回顾在Quarterfinals下列ROX对EDG，显示ROX以3比1胜出。",
+    "limitations": "只据赛事实况回顾中的轮次、对阵与系列比分；不以系列比分代替第4局选手统计，不从回顾推定数字何时成为梗。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "extra-src-4396-gol-game4-2016",
+    "title": "ROX Tigers vs EDG game 4 stats - World Championship 2016 QF",
+    "url": "https://gol.gg/game/stats/4688/page-fullstats/",
+    "publisher": "Games of Legends",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "独立赛事数据页标2016年10月16日和QF；第4局表中Clearlove使用盲僧打野，其Total damage to Champion为4396。",
+    "limitations": "数据页所示日期未标时区；4396是该选手在此局的对英雄伤害，不是每分钟伤害、其他目标伤害、整轮或全职业统计。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "extra-src-4396-inven-preview-2016",
+    "title": "Worlds 2016 Quarterfinals Day 3: ROX Tigers vs Edward Gaming",
+    "url": "https://www.invenglobal.com/datalab/articles/82/worlds-2016-quarterfinals-day-3-rox-tigers-vs-edward-gaming",
+    "publisher": "Inven Global",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "页面标2016年10月15日，预告ROX对EDG为第三组四分之一决赛，对阵的预定观赛时间按PDT标10月15日、按CEST和KST标10月16日。",
+    "limitations": "此为系列赛的赛前预告；两种日历日期按报道所列时区呈现，不以预告时刻断言第4局开始时间或首次使用该数字。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "extra-src-4396-sina-2016",
+    "title": "S6厂长被黑4396什么意思？LOL厂长为什么被叫4396？",
+    "url": "https://games.sina.com.cn/yxbk/wy/lol/2016-10-17/doc-ifxwvpaq1491553.shtml",
+    "publisher": "新浪游戏",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2016年10月17日的报道把上一次EDG对ROX比赛的盲僧输出数字与网民调侃联系起来。",
+    "limitations": "采用该日刊文里对数字含义和早期传播的表述；不复述对选手的评价，不将所指直播或网上评论指认为B站原弹幕。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "extra-src-4396-bili-2018",
+    "title": "7酱是谁，盘点厂长明凯的十个知名梗",
+    "url": "https://www.bilibili.com/opus/192791701708882034",
+    "publisher": "哔哩哔哩",
+    "source_type": "community",
+    "access_level": "full",
+    "supports": "B站专栏页面标2018年12月2日，现正文第3节标题为“4396”，作者同时解释所指比赛和用于形容其他低迷表现的扩展用法。",
+    "limitations": "只使用第3节的作者现文作为明确的站内文本；不采用其全网流行程度判断、邻段材料或配图，不把专栏当成2016年站内弹幕。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "extra-src-seven-riot-roster-2017",
+    "title": "Meet the Teams / Edward Gaming",
+    "url": "https://na.leagueoflegends.com/en/featured/worlds-2017-meet-the-teams/",
+    "publisher": "Riot Games",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "赛事方2017全球总决赛阵容在Edward Gaming节列Clearlove7为JUNGLE。",
+    "limitations": "赛事方当届阵容确认ID及职业位置，不提供第一次改用ID的具体日子、理由或数字梗首帖。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "extra-src-seven-bili-title-2018",
+    "title": "厂长复出时的b站弹幕，满屏的777",
+    "url": "https://www.bilibili.com/video/av21840245/",
+    "publisher": "EAST求败／哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "B站稿件标2018年4月8日投稿，现题用三个7描述厂长复出时的弹幕，现简介也写到厂长上场。",
+    "limitations": "采用公开稿件现题、现简介和页面所示投稿日；标题是作者对弹幕的描述，不是原弹幕，投稿日不等于题名写入日。",
+    "checked_at": "2026-12-10"
+  },
+  {
+    "id": "extra-src-seven-sgamer-2018",
+    "title": "厂长影响力真的大 吃鸡比赛弹幕全是7",
+    "url": "https://www.sgamer.com/news/201807/25299.html",
+    "publisher": "SGamer",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2018年7月27日报道正文写赛事间歇播放厂长广告时有人刷“7777”，并把数字与Clearlove7相联系。",
+    "limitations": "采用正文记下的四个7和应援语境；同篇绝地求生段落另写“7”和“77”，不能把该段改称原始四字形弹幕或定位到B站。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "extra-src-seven-jstv-2019",
+    "title": "167天的等待！厂长首发登热搜弹幕刷爆7 米勒：EDG回来了",
+    "url": "https://news.jstv.com/a/20190222/1550841749634.shtml",
+    "publisher": "荔枝网／腾讯体育",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "荔枝网页面标2019年2月22日，转载腾讯体育报道，以六个7记录同日EDG对苏宁前后直播间观众欢迎Clearlove回归的用法。",
+    "limitations": "采用六个7的文字报道及该语境；不采用报道估算的刷屏比例，不指定其中任一平台为原帖或首用。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "extra-src-seven-bili-2021",
+    "title": "EDG击败DK夺冠后，又创造了哪些梗和鲨鱼掉落图？请收藏并保存！",
+    "url": "https://www.bilibili.com/opus/590736411856475234",
+    "publisher": "哔哩哔哩",
+    "source_type": "community",
+    "access_level": "full",
+    "supports": "B站专栏页面标2021年11月8日；现正文讨论“7的意志”时明确连上Clearlove7，并将“7777公里”用作庆祝EDG夺冠的玩笑。",
+    "limitations": "采用这一节的作者现文，只作数字7的派生用法；不是严肃的地理距离、原始应援或弹幕原件。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "extra-src-ig-thepaper-2018",
+    "title": "iG夺冠刷屏奖金人均百万，中国电竞逐渐站上制高点",
+    "url": "https://m.thepaper.cn/newsDetail_forward_2591187?hotComm=true",
+    "publisher": "澎湃新闻",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2018年11月3日同日赛事新闻正文报道中国iG在韩国仁川举办的S8决赛以3比0战胜FNC并夺冠。",
+    "limitations": "只采比赛日期、地点、对阵与成绩；报道所说刷屏不当成逐条口号或最早起源。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "extra-src-ig-tsinghua-2018",
+    "title": "IG夺冠之夜的欢呼",
+    "url": "https://qxcm.tsjc.tsinghua.edu.cn/pc/folder120/folder129/2018-11-23/1024.html",
+    "publisher": "清新时报／清华大学新闻与传播学院",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "《清新时报》页面标2018年11月；正文开头记述2018年11月3日傍晚宿舍欢呼，并写出完整的“IG牛逼”。",
+    "limitations": "页面刊期只标年月；11月3日是正文叙述的场景日期，不是文章刊日。本文记载所述场景和口号，不定位具体喊话者、首次用语或B站素材。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "extra-src-ig-bili-column-2018",
+    "title": "iG喜提世界冠军 一大波表情包来袭",
+    "url": "https://www.bilibili.com/opus/182997432520259714",
+    "publisher": "哔哩哔哩",
+    "source_type": "community",
+    "access_level": "full",
+    "supports": "B站专栏页面标2018年11月6日，作者现正文在总结夺冠时写出“iG牛逼”，用于直接祝贺。",
+    "limitations": "只采用现正文中的作者用词与页面日期；不采用文中图片、视频、截图或他人互动，不用刊日证明首发或词语写入时间。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "extra-src-ig-v2ex-2018",
+    "title": "还记得 10 月的简单粗暴吗？这次我们送 LPL 冠军皮肤！（再次嫉妒）",
+    "url": "https://hk.v2ex.com/t/505775?p=2",
+    "publisher": "V2EX",
+    "source_type": "community",
+    "access_level": "full",
+    "supports": "页面标2018年11月8日的推广帖，开头在模拟对话中将“IG 牛逼”与“埃及牛逼”并写，笑话建立在误听上。",
+    "limitations": "所见内容是作者在推广帖子中演绎的误听，不当成真实当事人的逐字记录、领事机构的原帖或第一例。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "mid-src-eternal-god-bili-s1mple-title-2020",
+    "title": "2019 S1mple高光时刻，简单男孩永远滴神！",
+    "url": "https://www.bilibili.com/video/av88121920/",
+    "publisher": "Sabertan_／哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "B站稿件标2020年2月11日投稿，现题用“永远滴神”称赞S1mple，并把2019年作为集锦所述年份。",
+    "limitations": "只采用现题和页面所示投稿日。2019年指题名所述内容年份；投稿日不证明题名写入时刻。此稿不涉及乌兹原直播的时间。",
+    "checked_at": "2026-12-10"
+  },
+  {
+    "id": "mid-src-eternal-god-bili-pgr-2020",
+    "title": "战双帕弥什：备战新版本",
+    "url": "https://www.bilibili.com/read/cv4962696/",
+    "publisher": "哔哩哔哩",
+    "source_type": "community",
+    "access_level": "full",
+    "supports": "B站专栏页面标2020年3月5日，文末为同日落款；作者在现正文结尾用“永远滴神”称赞游戏角色。",
+    "limitations": "采用作者现文、页面标注及正文落款；词形来自作者自己的评语，不是Uzi原话、游戏对白或弹幕。",
+    "checked_at": "2026-12-10"
+  },
+  {
+    "id": "mid-src-eternal-god-reddit-2020",
+    "title": "Nothing to watch? Try LPL, here are some LPL memes!",
+    "url": "https://www.reddit.com/r/leagueoflegends/comments/fix5qc/",
+    "publisher": "Reddit／r/leagueoflegends",
+    "source_type": "community",
+    "access_level": "full",
+    "supports": "2020年3月的玩家帖在RNG. UZI段把这一称呼翻译为the eternal god，并并列用于Uzi与Betty等的例子。",
+    "limitations": "文中选手段用英语释义；只据作者的用法说明，不把其说法当作原始直播、站内弹幕或另一份中文出处。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "mid-src-eternal-god-wanplus-2020",
+    "title": "粉丝向外国网友安利LPL并介绍“永远滴神”等选手梗",
+    "url": "https://wanplus.cn/article/285248.html",
+    "publisher": "玩加电竞",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2020年3月16日报道译述Reddit帖子，RNG.Uzi段使用“乌兹，永远滴神”，也展示句子可套到其他选手。",
+    "limitations": "此页是同一Reddit内容的中文报道与译述，不作为独立发生的直播事件，不使用评论区内容。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "mid-src-eternal-god-dumou-2020",
+    "title": "Uzi宣布退役，LOL江湖再无“永远滴神”",
+    "url": "https://m.thepaper.cn/newsDetail_forward_7698872",
+    "publisher": "毒眸／澎湃号",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2020年6月4日刊文开头用“乌兹，永远滴神”表述在当年春季LPL圈的调侃。",
+    "limitations": "只采正文开头的词形与使用语境；不据文章判断最早时间、具体开播比赛或站内弹幕，也不使用其他人物材料。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "mid-src-hanyp-annual2021-net-cp",
+    "title": "“汉语盘点2021”之年度十大网络用语发布",
+    "url": "https://www.cp.com.cn/Content/2021/12-08/1508424782.html",
+    "publisher": "商务印书馆",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "商务印书馆2021年12月8日页面记12月6日发布年度十大网络用语，其中正式列YYDS，并释为“永远的神”的拼音缩写。",
+    "limitations": "此项为全国网络用语榜的缩写词形记录，不表示长句单列、B站年度榜入选或首次创作发生于2021年。",
+    "checked_at": "2026-12-04"
   }
 ]
