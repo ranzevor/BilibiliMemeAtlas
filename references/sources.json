@@ -3300,17 +3300,6 @@
     "limitations": "只采用素材角色、作品身份与搬运背景；不采用标题的排名，不由文章讨论的其他创作者推定本作原作者，也未直接播放原片。"
   },
   {
-    "id": "mid-src-rich-power-explainer",
-    "title": "有钱真的可以为所欲为是什么意思 出处哪里哪部作品",
-    "url": "https://www.mnw.cn/news/ent/2188111.html",
-    "publisher": "闽南网",
-    "source_type": "secondary",
-    "access_level": "snippet",
-    "checked_at": "2026-10-31",
-    "supports": "检索摘要解释借有钱人的行动空间与普通人形成反差的自嘲，并将流行句式与电视剧《读心神探》关联。",
-    "limitations": "正文请求超时，只登记实际可读摘要；没有逐句核对原剧、原始表情包或B站首传，不填写精确起源日。"
-  },
-  {
     "id": "mid-src-welcome-home-return",
     "title": "《暴走大事件》回归复播：网友齐呼欢迎回家",
     "url": "https://news.mydrivers.com/1/613/613807.htm",
@@ -6354,7 +6343,7 @@
     "source_type": "primary",
     "access_level": "full",
     "checked_at": "2026-12-04",
-    "supports": "标注2019年7月29日的B站专栏现正文第12条用“我有特别的朗诵技巧”介绍其在游戏剧情中的借用，并把它联系到朗诵表演后的说明。",
+    "supports": "标注2019年7月29日的B站专栏现正文第12条用“我有特别的朗诵技巧”介绍其在游戏剧情中的借用，并把它联系到朗诵表演后的说明。同篇另一段用“名场面”称电影《美人鱼》的一段情节。",
     "limitations": "只确认作者现有正文和所作归因；不把专栏当成游戏官方台词校对、朗诵原声转录或B站首用。"
   },
   {
@@ -8751,7 +8740,7 @@
     "publisher": "商务印书馆",
     "source_type": "primary",
     "access_level": "full",
-    "supports": "商务印书馆2019年12月20日的揭晓报道将“是个狼人”列在12月2日发布的年度十大网络用语，并与另行发布的年度十大流行语、十大新词语分列。",
+    "supports": "商务印书馆2019年12月20日的揭晓报道将“是个狼人”列在12月2日发布的年度十大网络用语，并与另行发布的年度十大流行语、十大新词语分列。同一份名单也收录“雨女无瓜”。",
     "limitations": "12月20日是揭晓报道的日期；12月2日是相应名单的发布日期，不是词语首用日、B站年度榜或站内发送量。",
     "checked_at": "2026-12-04"
   },
@@ -9172,5 +9161,346 @@
     "supports": "商务印书馆2021年12月8日页面记12月6日发布年度十大网络用语，其中正式列YYDS，并释为“永远的神”的拼音缩写。",
     "limitations": "此项为全国网络用语榜的缩写词形记录，不表示长句单列、B站年度榜入选或首次创作发生于2021年。",
     "checked_at": "2026-12-04"
+  },
+  {
+    "id": "mid-src-famous-scene-itmedia-2001",
+    "title": "ジェイ・アニメ・ドットコム，「世界名作劇場」をモチーフとしたJ-フォン向け「世界名作Journey」を配信",
+    "url": "https://www.itmedia.co.jp/mobile/news/0111/01/janime.html",
+    "publisher": "ITmedia",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "标2001年11月1日更新的日文报道介绍动画服务内容，用“名場面”指可观看的《世界名作劇場》选段。",
+    "limitations": "这是日文报道中用语的记录，网页的更新日不代表服务首次对外使用该词、中文借用日或任何具体动画原播日。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "mid-src-famous-scene-4gamer-2012",
+    "title": "PSP用ソフト「境界線上のホライゾン PORTABLE」の発売日が2013年2月28日に決定。ゲームシステムや初回限定版の新情報も一挙公開に",
+    "url": "https://www.4gamer.net/games/175/G017557/20120814009/",
+    "publisher": "4Gamer.net",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2012年8月14日的日文稿在战斗画面文字说明中，用“名場面”标记游戏还原的一段动画，图注同时提到喜美及“高嶺舞”。",
+    "limitations": "只取相应的图注文字，本文同节段落也用“名シーン”；题内2013年日期为所报的计划发售日，与该稿文字刊日不同。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "mid-src-famous-scene-gnn-2012",
+    "title": "《境界線上的地平線 攜帶版》2013 年 2 月 28 日發售 系統及限定版新情報",
+    "url": "https://gnn.gamer.com.tw/detail.php?sn=69520",
+    "publisher": "巴哈姆特GNN",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "中文页面标2012年8月15日，经4Gamer授权转载，和原稿对应的喜美图注同样用“名場面”指动画片段的还原。",
+    "limitations": "这是能定位到原稿的同一报道文字链；只采中文图注和刊日，不把两版算成两个独立传播事件，不据它定中文第一例。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "mid-src-famous-scene-bili-meta-2018",
+    "title": "〖动漫万恶之源名场面〗—你为什么这么熟练，我不做人了！",
+    "url": "https://www.bilibili.com/video/av33978432/",
+    "publisher": "哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "B站稿件页标2018年10月16日投稿，现题和现简介都用“名场面”指动画选段。",
+    "limitations": "采用稿件现题、现简介和页面所示投稿日；投稿日不用于判定标题或简介何时写入，不采用视频、截图或弹幕。",
+    "checked_at": "2026-12-10"
+  },
+  {
+    "id": "mid-src-geyou-sohu-anniversary",
+    "title": "《我爱我家》20年：我们怀念的，不止是一套剧",
+    "url": "https://tv.sohu.com/s2013/wawj20/",
+    "publisher": "搜狐视频",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "剧集回顾专题的客串表把葛优列于《我爱我家》第17、18集《不速之客》。",
+    "limitations": "此专题用于核对节目、演员与集名；不给这两集的首播日、镜头位置或表情包的创作日期。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "mid-src-geyou-cq-ifeng-2016",
+    "title": "“葛优躺”成网红刷屏朋友圈 几种用法你知道吗？",
+    "url": "https://news.ifeng.com/c/7fcQ1mrRnfY",
+    "publisher": "凤凰网／华龙网",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "凤凰网页面标2016年7月6日，转载华龙网同日发稿；正文将《我爱我家》葛优饰演的纪春生与正在流传的沙发表情包联系，并说明聊天中用以表达疲累等。",
+    "limitations": "这条报道已确切书写词语；不据此定为第一个帖子，不引用配图、剧中故事高潮或健康推断。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "mid-src-geyou-newrank-2016",
+    "title": "一个葛优躺下了，千万个“葛优躺”冒出来了",
+    "url": "https://www.newrank.cn/article/detail/2067",
+    "publisher": "新榜",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "2016年7月6日新榜文章同时写“葛优躺”“葛优瘫”，并报告其微信监测样本中最近一周有196篇文章提到“葛优躺”，统计截点为7月6日中午。",
+    "limitations": "数字按该文的微信样本及文章计数口径采用，不是人数、全网频次或B站弹幕；标题里的‘千万个’不是统计结果。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "mid-src-geyou-yaowen-2016",
+    "title": "《咬文嚼字》公布年度十大流行语，“小目标”等入选",
+    "url": "https://m.thepaper.cn/newsDetail_forward_1580156",
+    "publisher": "澎湃新闻",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2016年12月14日同期报道列“葛优躺”入选《咬文嚼字》年度十大流行语；释例把沙发放松姿势与《我爱我家》相联，并称7月25日有一组表情包出现。",
+    "limitations": "保留入选和释义；7月25日不能当词语首次记录，早于这天的同期报道已经使用完整称呼。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "mid-src-hanyp-annual2016-net-cp",
+    "title": "快讯︱世界频起“变”，中国重立“规”：“汉语盘点2016”揭晓",
+    "url": "https://www.cp.com.cn/Content/2016/12-20/1635083233.html",
+    "publisher": "商务印书馆",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "商务印书馆2016年12月20日发布的揭晓报道把“葛优躺”列在当年十大网络用语中。",
+    "limitations": "只用所属榜类、词形及揭晓日期；与年度十大流行语、新词语、杂志评选不同，不确立出处。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "mid-src-geyou-cnr-2018",
+    "title": "“葛优躺”侵权案落判 葛优获赔7.5万元",
+    "url": "https://news.cnr.cn/native/gd/20180224/t20180224_524142157.shtml",
+    "publisher": "央广网／北京青年报",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "央广网2018年2月24日转载报道记2016年7月25日一则艺龙商业微博使用“葛优躺”文字和相关剧照，并载个案裁判结果。",
+    "limitations": "这里只取报道记载的具体帖日期和对象，不当成首张表情包，也不把这篇个案报道写成对其他使用的授权或法律定性。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "mid-src-geyou-bili-2021",
+    "title": "人物志·南条爱乃，日本女性声优，拥有天使般声音的歌手！",
+    "url": "https://www.bilibili.com/opus/540833225495881291",
+    "publisher": "哔哩哔哩",
+    "source_type": "community",
+    "access_level": "full",
+    "supports": "B站专栏页面标2021年6月27日，现正文用“葛优躺”比喻另一位演出者在节目中表现出的放松姿势。",
+    "limitations": "只记用语与它在作者叙述中的对比；不引用人物其他资料、配图、节目台词或站内弹幕。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "mid-src-geyou-wenhui-cnr-2016",
+    "title": "从痞子蔡到葛优躺，到底发生了什么？",
+    "url": "https://ent.cnr.cn/ylzt/wypl/gd/20160722/t20160722_522757906.shtml",
+    "publisher": "文汇报／央广网刊载",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "央广网2016年7月22日刊载《文汇报》文章，正文把“葛优躺”指向《我爱我家》第18集《不速之客（下）》中葛优饰演纪春生的剧照姿势。",
+    "limitations": "采用同期文字对角色和集数的定位；刊日属于网络用法报道，原剧首播与首张表情包各需独立资料。",
+    "checked_at": "2026-12-10"
+  },
+  {
+    "id": "mid-src-geyou-bili-description-2016",
+    "title": "〖洛天依原创〗御剑红尘〖御剑红尘印象曲/COP〗",
+    "url": "https://www.bilibili.com/video/av5145971/",
+    "publisher": "哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "标2016年6月30日投稿的《御剑红尘》游戏印象曲，现简介用“葛优躺沙发.jpg”自嘲。",
+    "limitations": "采用题名、现简介和页面标示的投稿日；投稿日不确定简介写入时刻，不采用音视频、配图和弹幕。",
+    "checked_at": "2026-12-10"
+  },
+  {
+    "id": "mid-src-geyou-sina-gala-2019",
+    "title": "春晚亮点都在这里!葛优瘫重现江湖千玺戴假发",
+    "url": "https://ent.sina.com.cn/tv/zy/2019-02-05/doc-ihqfskcp3139115.shtml",
+    "publisher": "新浪娱乐",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "新浪娱乐2019年2月5日报道，葛优在央视春晚小品《“儿子”来了》中配合剧情重现“葛优躺”。",
+    "limitations": "采用报道正文所述舞台重演及刊日，与情景喜剧原集、网络表情创作和舞台具体时码分开，不采后台照片或演出音像。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-rain-melon-bili-series",
+    "title": "巴啦啦小魔仙",
+    "url": "https://www.bilibili.com/bangumi/media/md22701724/",
+    "publisher": "哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "B站剧集资料列《巴啦啦小魔仙》于2008年4月12日开播、全52集。",
+    "limitations": "只采资料页对剧集名称和开播的记载，不将节目开播等同于此站上架，页面并未给出所指台词及其时码。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "mid-src-rain-melon-bili-edit-2019",
+    "title": "〖巴啦啦小魔仙〗全员口胡（口音）系列之游乐",
+    "url": "https://www.bilibili.com/video/BV1J4411E7C9/",
+    "publisher": "哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "B站稿件页面标2019年5月19日投稿，所见题名用游乐标记该口音系列，所见简介提到剪辑及可能的既有相似素材。",
+    "limitations": "题名和简介是稿件页元数据，不见完整词形，不能据作准确台词或发言时间、首次创作或单条弹幕。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "mid-src-rain-melon-ciwei-2019",
+    "title": "“雨女无瓜”创造者：能火起来，因为它真实和可爱",
+    "url": "https://www.36kr.com/p/1723829452801",
+    "publisher": "刺猬公社／36氪",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "36氪授权刊载的2019年6月11日报道采访剪辑者吴木木-，记其5月4日上传自己的首个该剧口音剪辑，后有其他创作者制作相似内容。",
+    "limitations": "5月4日是报道记述的个人首支系列剪辑，不确立该词在其中出现或首创；标题给人的第一人印象不作词源裁决。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "mid-src-rain-melon-cyol-2019",
+    "title": "“雨女无瓜”成流行语，老剧靠“梗”翻红",
+    "url": "https://zqb.cyol.com/html/2019-06/18/nw.D110000zgqnb_20190618_1-08.htm",
+    "publisher": "中国青年报",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2019年6月18日第08版正文并写“雨女无瓜”和“与你无关”，采访游乐口音剪辑者，并写到同题剪辑在微博被转发。",
+    "limitations": "只采与词义、系列题名和跨平台传播有关的报道；不据被转述的文字确认微博原帖、最早上传、台词逐字原音或具体原集。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "mid-src-rain-melon-ifanr-recap",
+    "title": "从《处处吻》到《回家的诱惑》，老歌和老剧的「文艺复兴」",
+    "url": "https://www.ifanr.com/1313813",
+    "publisher": "爱范儿",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "爱范儿回顾将2019年5月4日的个人首支口音剪辑定位为占星魔仙与魔仙女王，游乐王子在之后的系列剪辑中出现。",
+    "limitations": "采用回顾文章所述的剪辑对象和归属日期；不据这篇报道核对稿件音轨、第一条写法或站内首传。",
+    "checked_at": "2026-12-10"
+  },
+  {
+    "id": "mid-src-rich-power-tvb-program",
+    "title": "讀心神探",
+    "url": "https://tvbanywherena.com/series/1573-Every-Move-You-Make",
+    "publisher": "TVBAnywhere 北美",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "TVB北美官方节目资料把《讀心神探》标2010年、共20集；可定位第17集。",
+    "limitations": "仅采目录剧名、年份和集数；没有用节目列表核对原播日期、普通话字幕、原片台词或站内传播时间。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "mid-src-rich-power-mnw-2017",
+    "title": "有钱真的可以为所欲为是什么梗 出处图片及段子表情包",
+    "url": "https://www.mnw.cn/keji/internet/1833576.html",
+    "publisher": "闽南网／2345软件资讯",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "闽南网转载页标2017年9月8日，标题和正文使用完整词形；正文将表情包联系到《读心神探》第17集并举自嘲用法。",
+    "limitations": "只取刊日和相关释义，不用未定位的微博截图证明首帖，不采用旁例与附图，也不把报道整理写法当原片逐字字幕。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "mid-src-rich-power-handtalk-2018",
+    "title": "sorry，有钱是真的可以为所欲为的",
+    "url": "https://www.sohu.com/a/225733905_398212",
+    "publisher": "手谈姬／搜狐",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2018年3月16日刊文标题用“是真的可以”的写法；正文把改图与《读心神探》关联，并介绍可替换文字的在线表情工具。",
+    "limitations": "这是在同期写的改图和工具介绍，不是开发者原发布、实际首创或2010年字幕记录；不采用文中动图。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "mid-src-rich-power-hk01-2018",
+    "title": "〖有錢真係為所欲為〗鄭子誠8年前舊作突爆紅　國內手遊邀拍廣告",
+    "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/212854/%E6%9C%89%E9%8C%A2%E7%9C%9F%E4%BF%82%E7%82%BA%E6%89%80%E6%AC%B2%E7%82%BA-%E9%84%AD%E5%AD%90%E8%AA%A08%E5%B9%B4%E5%89%8D%E8%88%8A%E4%BD%9C%E7%AA%81%E7%88%86%E7%B4%85-%E5%9C%8B%E5%85%A7%E6%89%8B%E9%81%8A%E9%82%80%E6%8B%8D%E5%BB%A3%E5%91%8A",
+    "publisher": "香港01",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "页面标2018年7月21日刊出、2025年2月12日更新；现正文把粤语“有錢真係大晒”归于第17集，另把“有錢是真的能為所欲為的”写作截图配文，并登演员对网络流传的回忆。",
+    "limitations": "粤语归属和普通话图中文字为记者现文的区分；未核剧本、首发字幕或截图日期。受访者的回忆不当成原片转写。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "mid-src-rich-power-bili-2021",
+    "title": "表情包 | SORRY，有钱真的可以为所欲为",
+    "url": "https://www.bilibili.com/opus/516377089004494354",
+    "publisher": "哔哩哔哩",
+    "source_type": "community",
+    "access_level": "full",
+    "supports": "B站专栏页面标2021年4月22日，现文题名和正文用完整词形给有钱类表情包作标记。",
+    "limitations": "只使用站内作者写的题名和紧随的正文标签；不将所附图片当作文字原件，不收录图片，不作原剧片段、首传、字幕或弹幕记录。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "mid-src-rich-power-tvb-recall-2025",
+    "title": "鄭子誠被偶遇私下人品曝光 霸氣拋金句：有錢真係大晒！網民錯重點呢樣嘢",
+    "url": "https://www.tvb.com/artiste-news-c/%E9%84%AD%E5%AD%90%E8%AA%A0%E8%A2%AB%E5%81%B6%E9%81%87%E7%A7%81%E4%B8%8B%E4%BA%BA%E5%93%81%E6%9B%9D%E5%85%89-%E9%9C%B8%E6%B0%A3%E6%8B%8B%E9%87%91%E5%8F%A5-%E6%9C%89%E9%8C%A2%E7%9C%9F%E4%BF%82%E5%A4%A7%E6%99%92-%E7%B6%B2%E6%B0%91%E9%8C%AF%E9%87%8D%E9%BB%9E%E5%91%A2%E6%A8%A3%E5%98%A2-1009784",
+    "publisher": "TVB 无綫集团",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "TVB页面标2025年11月4日发布、12月11日更新；现节目相关报道把“有錢真係大晒”联系至《讀心神探》的表情包卡牌。",
+    "limitations": "所见为剧方站点的现代回顾，不当成2010年原片、台词时刻、原字幕出处或普通话改图首发。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "mid-src-teaching-me-litv-film",
+    "title": "逃學威龍2(粵)",
+    "url": "https://www.litv.tv/movie/watch/VOD00396990",
+    "publisher": "LiTV 立視線上影視",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "LiTV粤语电影页列《逃學威龍2(粵)》的影片年份为1992，并在剧情简介把曹达华与演员吴孟达对应。",
+    "limitations": "只登记粤语版本的电影资料与剧情摘要，不把电影年份当作流行语年份，也未据目录核定电影原声、各国字幕或台词时码。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "mid-src-teaching-me-bili-cut-2020",
+    "title": "“你在教我做事啊？！”重案组之虎-曹达华",
+    "url": "https://www.bilibili.com/video/BV13J411n7Cb/",
+    "publisher": "哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "公开索引所见B站稿件标2020年1月12日投稿，题名同时出现带‘啊’的反问和曹达华，简介也用角色名。",
+    "limitations": "只采索引稿件元数据，不以投稿时间替代标题写入时间，也不作为电影对白或站内弹幕原件。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "mid-src-teaching-me-acfun-2020",
+    "title": "“你在教我做事啊?”出处之：逃学威龙曹达华",
+    "url": "https://m.acfun.cn/v/?ac=16472036",
+    "publisher": "AcFun",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "AcFun稿件页标2020年6月27日，所见题名把“你在教我做事啊?”与电影简称和曹达华联系起来。",
+    "limitations": "此为稿件页标题、日期与角色关联，不能证明影片原声的具体写法或标题起草、词语首用日期。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "mid-src-teaching-me-bili-creator-class",
+    "title": "UP主成长课堂：巧用功能 提升稿件互动曝光量",
+    "url": "https://activity.hdslb.com/blackboard/static/20220506/c74857cd3d199e15a1fbada58d8a9a44/zRr8btE8r9.pdf#page=13",
+    "publisher": "哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "B站《UP主成长课堂》教材PDF第13页评论区示例截图中，显示标2020年8月3日的一条回复写有“你在教我做事”。",
+    "limitations": "日期是图中那条回复的显示日期，不是文件出版日、B站视频弹幕或数据库原始时间戳；仅登记目标短语、日期与页面定位。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "mid-src-teaching-me-apple-film-versions",
+    "title": "逃學威龍 2",
+    "url": "https://tv.apple.com/hk/movie/%E9%80%83%E5%AD%B8%E5%A8%81%E9%BE%8D-2/umc.cmc.5pdr670o455r4j2c4j0o14xg4",
+    "publisher": "Apple TV 香港",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "发行目录将影片标为1992年，演员表列吴孟达饰曹达华，音讯栏列可选的广东话（AAC）和国语（AAC）。",
+    "limitations": "采用发行目录所列的年份、角色和音讯语言；各版本逐字对白、台词时码和首次文字转用日期不由目录确定。",
+    "checked_at": "2026-12-10"
+  },
+  {
+    "id": "mid-src-teaching-me-bili-esports-parody-2020",
+    "title": "王者荣耀：夫赖+吕德华+树叶名梗大合集（铁粉必知）！",
+    "url": "https://www.bilibili.com/opus/422238943541614591",
+    "publisher": "哔哩哔哩",
+    "source_type": "community",
+    "access_level": "full",
+    "supports": "B站专栏页面标2020年8月11日，作者在自写的游戏人物戏仿段落里用“你在教我做事？”写角色反问。",
+    "limitations": "采用作者写出的戏仿用语与页面标示日期；虚构段落并非实际主播话语、比赛或人事记录，也非影视逐字台词或原始弹幕。",
+    "checked_at": "2026-12-10"
   }
 ]

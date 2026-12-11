@@ -418,15 +418,17 @@
   {
     "id": "mid-famous-scene",
     "term": "名场面",
-    "aliases": [],
+    "aliases": [
+      "名場面"
+    ],
     "category": "film",
     "era": "2016-2020",
-    "meaning": "指辨识度高、让人印象深刻或被反复引用的经典片段，既可赞叹也可调侃反差。",
+    "meaning": "观众一看就记得、会拿出来回味或反复引用的经典片段。可用来赞叹某个表演或画面，也可把好笑、出人意料的桥段戏称为“名场面”。",
     "origin": {
-      "summary": "2019年度B站弹幕名单收录；首创与更早演变未核。",
+      "summary": "ITmedia在2001年11月1日更新的日文报道用“名場面”指动画选段。2012年8月14日4Gamer日文稿及8月15日巴哈姆特授权刊载的中文稿，都在同一动画还原图注中使用“名場面”。标2018年10月16日投稿的B站动画合集现题和简介都用“名场面”；页面标2019年7月29日的站内游戏剧情专栏现文另用它称电影《美人鱼》的一段情节。2019年12月4日IT之家确认它入选B站年度十大弹幕热词，12月5日Lens解释它可指让人记忆深刻的经典画面。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -443,23 +445,60 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "mid-src-annual19",
+        "source_id": "mid-src-famous-scene-itmedia-2001",
         "claims": [
-          "platform_usage",
+          "meaning",
           "date"
         ],
-        "note": "正文列出词名；具体语义为本库按通行语境编写，榜单不直接详释。"
+        "note": "作为中文材料之外的早期日文实词用例，不填写中文起源。"
+      },
+      {
+        "source_id": "mid-src-famous-scene-4gamer-2012",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "可和巴哈姆特明确链接的授权中文稿比对同一图注。"
+      },
+      {
+        "source_id": "mid-src-famous-scene-gnn-2012",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "繁体中文译文已采用同形，不推断更早中文译用或平台传入路径。"
+      },
+      {
+        "source_id": "mid-src-annual19",
+        "claims": [
+          "date"
+        ],
+        "note": "2019年12月4日报道确认该词进入B站年度十大弹幕热词；榜首及登载的单词发送次数属于AWSL。"
       },
       {
         "source_id": "mid-src-2019-danmu-lens",
         "claims": [
+          "meaning"
+        ],
+        "note": "2019年12月5日文章“名场面”小节以印象深刻的片段和经典画面释义；不作为某条站内弹幕。"
+      },
+      {
+        "source_id": "early-src-liangyifeng-bili-game-2019",
+        "claims": [
           "meaning",
           "platform_usage"
         ],
-        "note": "正文以经典、令人难忘的片段解释名场面。"
+        "note": "页面标2019年7月29日，专栏作者现文用“名场面”称电影片段。"
+      },
+      {
+        "source_id": "mid-src-famous-scene-bili-meta-2018",
+        "claims": [
+          "meaning"
+        ],
+        "note": "作者现题和现简介的用语与投稿日期分别记载。"
       }
     ],
-    "notes": "2019年正文解释了经典、可辨认片段的用法；最早中文转用与特定名场面的原作出处需分别核对。"
+    "notes": "中日两版是同一报道可对照的文字，中文早期转用仍需更多材料。站内稿件保留现题、现简介与独立发布日期，专栏是作者现文。2019年榜单记录入选，“AWSL”的榜首和发送次数不属于“名场面”。"
   },
   {
     "id": "mid-teary",
@@ -1629,16 +1668,17 @@
     "id": "mid-rich-power",
     "term": "有钱真的可以为所欲为",
     "aliases": [
-      "有钱可以为所欲为"
+      "有钱可以为所欲为",
+      "有钱是真的能为所欲为的"
     ],
     "category": "film",
     "era": "2016-2020",
-    "meaning": "借影视台词夸张调侃财富带来的选择和行动空间，也用于面对明显财富差距时的自嘲。",
+    "meaning": "借港剧画面和改图里的夸张口吻，调侃有钱带来的行动空间，或反过来拿自己的预算有限开玩笑。常见说法有“可以”和“是真的能”等版本。",
     "origin": {
-      "summary": "2018表情包报道将其与真香、不打工并列；现有材料未核实原影视素材。",
+      "summary": "TVB北美节目目录把《读心神探》列作2010年剧集，并列第17集。2017年9月8日闽南网所载文章已用完整普通话词形作题，并把表情包联系到该剧第17集。2018年3月16日手谈姬刊文以另一普通话写法介绍改图工具；香港01页面标2018年7月21日刊出，现文分列第17集的粤语短句和普通话截图配文，并刊出演员访谈。标2021年4月22日的B站专栏现正文仍用完整词形标示表情包；TVB标2025年11月4日发布的现文再将“有錢真係大晒”联系到该剧。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -1656,23 +1696,60 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "mid-src-xiang",
+        "source_id": "mid-src-rich-power-tvb-program",
         "claims": [
-          "platform_usage",
           "date"
         ],
-        "note": "摘要明确2018模板传播，但未核 B站首发。"
+        "note": "官方目录只提供影视材料的基本时间与集次。"
       },
       {
-        "source_id": "mid-src-rich-power-explainer",
+        "source_id": "mid-src-rich-power-mnw-2017",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "能确证2017年媒体正文已有“可以”词形，早于2018年广传的报道。"
+      },
+      {
+        "source_id": "mid-src-rich-power-handtalk-2018",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "为表情模板再传播及当时另一种普通话写法提供例证。"
+      },
+      {
+        "source_id": "mid-src-xiang",
+        "claims": [
+          "date"
+        ],
+        "note": "旧摘要把这套表情模板与真香、不打工并列，支持2018年传播背景，不作为站内用法或原片来源。"
+      },
+      {
+        "source_id": "mid-src-rich-power-hk01-2018",
         "claims": [
           "meaning",
           "origin"
         ],
-        "note": "摘要解释反差、自嘲及影视关联；不据此填写原片日期。"
+        "note": "采访与报道文字提供两种语体的区分，不把图片捆入登记。"
+      },
+      {
+        "source_id": "mid-src-rich-power-bili-2021",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "站内明确用完整词形标记表情包的作者文字。"
+      },
+      {
+        "source_id": "mid-src-rich-power-tvb-recall-2025",
+        "claims": [
+          "origin"
+        ],
+        "note": "补充粤语短式与剧集关联，不采用文章中其余个人信息。"
       }
     ],
-    "notes": "释义与《读心神探》的关联目前来自可读摘要；原剧逐字台词、最早表情包和B站首传仍未核定。",
+    "notes": "2010年是该剧目录年份。香港01分别记录第17集粤语引句、普通话截图配文和演员对走红的回忆；TVB现文印证粤语短式与剧集的联系。普通话配文、最初改图及B站首传各有独立的时间问题。",
     "tags": [
       "为所欲为"
     ]
@@ -3408,15 +3485,19 @@
   {
     "id": "mid-teaching-me",
     "term": "你在教我做事？",
-    "aliases": [],
+    "aliases": [
+      "你在教我做事",
+      "你在教我做事啊",
+      "你在教我做事啊？"
+    ],
     "category": "film",
     "era": "2016-2020",
-    "meaning": "摆出不接受指教的强硬姿态；既可真不满，也可用来反讽自大。",
+    "meaning": "用反问摆出不接受指教的姿态。既能认真表示不满，也可模仿影视角色的气势来开玩笑，特别是反讽自己明明理亏却嘴硬。",
     "origin": {
-      "summary": "影视台词在2020游戏直播场景中再传播，年度游戏热词报道提供路径。",
+      "summary": "LiTV粤语页和Apple TV香港发行目录将《逃学威龙2》列为1992年电影，吴孟达饰曹达华；后者的音讯选项为广东话（AAC）和国语（AAC）。标2020年1月12日投稿的B站索引标题和6月27日标日的AcFun稿件现题都把完整反问和该角色放在一起。B站《UP主成长课堂》公开教材第13页保留一条截图中标2020年8月3日的评论区用例。页面标注2020年8月11日的B站作者专栏在虚构电竞段落中用同一句反问。12月9日17173游戏盘点将反问联系到《逃学威龙2》，并另转述《王者荣耀》主播的用法。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -3436,16 +3517,62 @@
     "evidence_status": "partial",
     "evidence": [
       {
+        "source_id": "mid-src-teaching-me-litv-film",
+        "claims": [
+          "date"
+        ],
+        "note": "用于确认作品版本及角色演员，不用于转录。"
+      },
+      {
+        "source_id": "mid-src-teaching-me-bili-cut-2020",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "索引所见词形附角色名，作为早期题名线索。"
+      },
+      {
+        "source_id": "mid-src-teaching-me-acfun-2020",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "提供另一平台的同期稿件元数据，不是B站弹幕。"
+      },
+      {
+        "source_id": "mid-src-teaching-me-bili-creator-class",
+        "claims": [
+          "platform_usage",
+          "meaning",
+          "date"
+        ],
+        "note": "教材留存评论区例子，不据截图确认原帖地址或评论者身份。"
+      },
+      {
         "source_id": "mid-src-game20",
         "claims": [
           "meaning",
-          "origin",
           "date"
         ],
-        "note": "你在教我做事段落。"
+        "note": "2020年12月9日游戏盘点第一项将它与曹达华及《逃学威龙2》联系，并转述王者荣耀主播夫赖的常用说法；不把同节的粉丝玩笑当经历或实录。"
+      },
+      {
+        "source_id": "mid-src-teaching-me-apple-film-versions",
+        "claims": [
+          "date"
+        ],
+        "note": "发行目录列广东话（AAC）和国语（AAC）两项可选音讯；电影年份与反问首次使用分开。"
+      },
+      {
+        "source_id": "mid-src-teaching-me-bili-esports-parody-2020",
+        "claims": [
+          "platform_usage",
+          "meaning"
+        ],
+        "note": "站内电竞戏仿的作者现文，和现实主播话语及电影角色区分。"
       }
     ],
-    "notes": "原电影片段与B站初传尚缺。"
+    "notes": "发行目录说明作品、角色和音讯，剪辑题名只反映用语转引。教材保存评论区示例，专栏是作者戏仿，年度盘点是文字转述；相应版本的原片逐字句、主播原直播与B站初传日期仍待核。"
   },
   {
     "id": "mid-no-way",
@@ -4291,12 +4418,12 @@
     ],
     "category": "film",
     "era": "2016-2020",
-    "meaning": "把“与你无关”等台词按口音谐写，代表游乐王子相关的语言二创。",
+    "meaning": "把“与你无关”按《巴啦啦小魔仙》游乐王子的发音写成“雨女无瓜”。常用来俏皮地表示和对方没关系，也能单独用来接梗。",
     "origin": {
-      "summary": "《巴啦啦小魔仙》人物台词经2019前后短视频与B站再传播。",
+      "summary": "B站剧集资料标《巴啦啦小魔仙》2008年4月12日开播。2019年6月11日刺猬公社采访一位剪辑者，报道他5月4日上传自己的首个口音剪辑；爱范儿回顾写明该稿涉及占星魔仙和魔仙女王，游乐王子是后续剪辑对象。B站另一个以游乐为题的口音合集页面标5月19日投稿，6月18日《中国青年报》采访该题名的剪辑者并报道微博转载，说明笑写对应“与你无关”。商务印书馆2019年12月20日的揭晓报道记载，该词列入12月2日发布的全国年度十大网络用语。标2020年1月10日的B站专栏现文另用这四字作为一节标题。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -4314,17 +4441,58 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "mid-src-acg19",
+        "source_id": "mid-src-rain-melon-bili-series",
         "claims": [
-          "meaning",
-          "origin",
-          "platform_usage",
           "date"
         ],
-        "note": "专栏雨女无瓜节；原文误写无你无关，本库校回与你无关。"
+        "note": "提供作品目录背景，不作为谐写出现年份。"
+      },
+      {
+        "source_id": "mid-src-rain-melon-bili-edit-2019",
+        "claims": [
+          "date"
+        ],
+        "note": "以题名定位采访报道所谈剪辑；不以浏览量或显示昵称确认历史作者标识。"
+      },
+      {
+        "source_id": "mid-src-rain-melon-ciwei-2019",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "被采访者的剪辑经历和报道所记传播，不等同于另一位作者的游乐剪辑。"
+      },
+      {
+        "source_id": "mid-src-rain-melon-cyol-2019",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "同期采访补足剪辑传播和俏皮拒答用法，不把不同剪辑者合并。"
+      },
+      {
+        "source_id": "mid-src-acg19",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "标2020年1月10日的专栏现文有“雨女无瓜”小标题及相关谐写；该节将普通话原式写作“无你无关”，以《中国青年报》等现文佐定义，不采其误写为原台词。"
+      },
+      {
+        "source_id": "mid-src-hanyp-annual2019-cp",
+        "claims": [
+          "date"
+        ],
+        "note": "主办方揭晓页在12月2日公布的全国年度十大网络用语中列出完整词形。"
+      },
+      {
+        "source_id": "mid-src-rain-melon-ifanr-recap",
+        "claims": [
+          "date"
+        ],
+        "note": "报道所述的5月4日只对应另一支剪辑，不是“雨女无瓜”的可核投稿日。"
       }
     ],
-    "notes": "未核最早原剧集与首次剪辑。",
+    "notes": "剧集开播、不同人物的剪辑、稿件元数据与年度入选分别记录。站内专栏的小标题是现文用例，普通话形式“与你无关”据《中国青年报》；原音、台词时码和第一条写法仍待核。",
     "tags": [
       "你怎么这个亚子",
       "要你寡"
@@ -4761,12 +4929,12 @@
     ],
     "category": "film",
     "era": "2016-2020",
-    "meaning": "指身体瘫坐、无力动弹的放松或疲惫姿态，来源于角色剧照再传播。",
+    "meaning": "借葛优在《我爱我家》中演出的沙发瘫坐姿态，调侃放松、疲惫或懒得动的状态。既可形容类似坐姿，也可作表情包标签自嘲。",
     "origin": {
-      "summary": "旧电视剧葛优角色画面在2016年被广泛用作表情。",
-      "date": "2016",
-      "precision": "year",
-      "bilibili_role": "imported"
+      "summary": "搜狐视频二十周年专题将葛优客串列在《我爱我家》第17、18集《不速之客》。2016年7月22日央广网刊载的《文汇报》正文具体指第18集《不速之客（下）》中纪春生的剧照姿势。标同年6月30日投稿的B站游戏印象曲现简介用“葛优躺沙发.jpg”自嘲。7月6日凤凰网所载华龙网报道和新榜文章分别记下聊天表情用法及微信样本。12月14日《咬文嚼字》十大流行语和12月20日“汉语盘点”十大网络用语均收录“葛优躺”。2019年2月5日新浪娱乐记葛优在春晚小品《“儿子”来了》中重演该姿势。页面标注2021年6月27日的B站专栏现文把另一种放松姿势比作葛优躺。",
+      "date": null,
+      "precision": "unknown",
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -4784,16 +4952,93 @@
     "evidence_status": "partial",
     "evidence": [
       {
+        "source_id": "mid-src-geyou-sohu-anniversary",
+        "claims": [
+          "origin"
+        ],
+        "note": "作为剧集客串的文字定位，不使用该专题视频与照片。"
+      },
+      {
+        "source_id": "mid-src-geyou-cq-ifeng-2016",
+        "claims": [
+          "origin",
+          "meaning",
+          "date"
+        ],
+        "note": "带有明确题名和日期的早期报刊文字，早于12月回顾所列7月25日。"
+      },
+      {
+        "source_id": "mid-src-geyou-newrank-2016",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "两种词形及其早期传播在同篇现文直接可核。"
+      },
+      {
+        "source_id": "mid-src-geyou-yaowen-2016",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "这是杂志评选，不是商务印书馆“汉语盘点”的名单。"
+      },
+      {
+        "source_id": "mid-src-hanyp-annual2016-net-cp",
+        "claims": [
+          "date"
+        ],
+        "note": "另一个独立的公布节点，明确收录的是“葛优躺”。"
+      },
+      {
         "source_id": "mid-src-2016",
         "claims": [
           "meaning",
-          "origin",
           "date"
         ],
-        "note": "葛优瘫段落。"
+        "note": "12月30日新华网转载的《北京日报》年末回顾以“葛优瘫”为节名，解释它与夏季社交表情的联系；不据这段判定唯一传播源。"
+      },
+      {
+        "source_id": "mid-src-geyou-cnr-2018",
+        "claims": [
+          "date"
+        ],
+        "note": "商业帖有具体语境，与夏初表情包开始流行分开。"
+      },
+      {
+        "source_id": "mid-src-geyou-bili-2021",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "站内作者把完整词形用作姿态类比，不推断B站首发或首轮传播。"
+      },
+      {
+        "source_id": "mid-src-geyou-wenhui-cnr-2016",
+        "claims": [
+          "origin",
+          "meaning",
+          "date"
+        ],
+        "note": "第17、18集是客串范围；这篇报道具体把剧照姿势定位到第18集。"
+      },
+      {
+        "source_id": "mid-src-geyou-bili-description-2016",
+        "claims": [
+          "meaning"
+        ],
+        "note": "歌曲稿件现简介的文字用法，与电视剧镜头和对应投稿日分别记载。"
+      },
+      {
+        "source_id": "mid-src-geyou-sina-gala-2019",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "春晚小品中的同一姿势是重演。"
       }
     ],
-    "notes": "年份为表情流行阶段，不是电视剧拍摄年份。"
+    "notes": "客串集数、报道指认的剧照姿势与春晚重演是三件事。2016年只记录表情传播和用例；7月6日同期报道已有完整词形，法院报道所记7月25日只对应一则商业微博。"
   },
   {
     "id": "mid-blue-mushroom",
