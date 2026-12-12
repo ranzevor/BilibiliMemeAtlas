@@ -5282,12 +5282,12 @@
     "aliases": [],
     "category": "life",
     "era": "2016-2020",
-    "meaning": "夸张表示已经用尽或爆发很大力量。",
+    "meaning": "仙侠语境里夸称想象中的强大力量，也常借来强调自己已使尽全力，或调侃突然爆发的力量。",
     "origin": {
-      "summary": "既有影视表达经2016年傅园慧赛后采访进一步广泛传播。",
-      "date": "2016",
-      "precision": "year",
-      "bilibili_role": "imported"
+      "summary": "凤凰娱乐2015年8月12日报道《花千骨》剧情时已经用“洪荒之力”指可被封印的力量。央视2016年8月8日刊载的里约采访记录，傅园慧在女子100米仰泳半决赛后用这句话说自己已使出全力。B站标同年8月20日投稿的成都漫展稿现题也使用本词，现简介提到8月13日的活动。央视网8月30日所载《面对面》问答中，她只说明说法与读过的玄幻古代武侠小说有关。12月《咬文嚼字》把它列入年度十大流行语，“汉语盘点2016”又列进年度十大新词语和十大网络用语。页面标2020年10月18日的B站个人专栏现正文以本词写《赛尔号》角色觉醒。",
+      "date": null,
+      "precision": "unknown",
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -5305,16 +5305,68 @@
     "evidence_status": "partial",
     "evidence": [
       {
+        "source_id": "mid-src-flood-power-ifeng-tv-2015",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "早于奥运采访的仙侠剧情用例，不确认为傅园慧所读作品。"
+      },
+      {
+        "source_id": "mid-src-flood-power-cctv-rio-2016",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "央视文字记录的是女子100米仰泳半决赛后的发言，不是决赛。"
+      },
+      {
+        "source_id": "mid-src-flood-power-bili-cos-2016",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "站内现题把该词用于成都漫展；8月13日活动、8月20日稿件与写入词形的时间彼此分开。"
+      },
+      {
+        "source_id": "mid-src-flood-power-cctv-interview-2016",
+        "claims": [
+          "meaning"
+        ],
+        "note": "傅园慧本人解释借词的阅读语境，但没有点名具体书或剧。"
+      },
+      {
+        "source_id": "mid-src-yaowen-annual2016-xinhua",
+        "claims": [
+          "date"
+        ],
+        "note": "《咬文嚼字》2016年度十大流行语列“洪荒之力”；新华社报道和新华网页标各有日期。"
+      },
+      {
+        "source_id": "mid-src-hanyp-annual2016-net-cp",
+        "claims": [
+          "date"
+        ],
+        "note": "12月20日“汉语盘点2016”同时列入十大新词语和十大网络用语，不是大会十大流行语。"
+      },
+      {
         "source_id": "mid-src-2016",
         "claims": [
           "meaning",
-          "origin",
           "date"
         ],
-        "note": "洪荒之力段落。"
+        "note": "12月30日新华网刊载的《北京日报》回顾另证当年传播，不代替采访原页。"
+      },
+      {
+        "source_id": "mid-src-flood-power-bili-seer-2020",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "B站作者现正文借完整词形描述虚构角色觉醒，并非赛场引用或弹幕。"
       }
     ],
-    "notes": "不称该运动员首次创造词语；B站传播路径未独立核。"
+    "notes": "影视报道、赛后采访、后来的个人解释、站内用例和年度评选各有时间依据。2016年是采访传播节点；作品报道与采访都不确定四字短语首见。"
   },
   {
     "id": "mid-geyou-recline",
@@ -5443,12 +5495,12 @@
     ],
     "category": "life",
     "era": "2016-2020",
-    "meaning": "“难受，想哭”的口音谐写，用于轻度失落或夸张自嘲。",
+    "meaning": "“难受，想哭”的口音谐写，用来调侃自己碰上令人懊恼的小事，也可以夸张地表达失落。",
     "origin": {
-      "summary": "2016年一段失落自拍视频的发音被提炼成谐音词。",
-      "date": "2016",
-      "precision": "year",
-      "bilibili_role": "imported"
+      "summary": "央广网2016年10月13日刊载的东方头条文章把“蓝瘦香菇”解释为“难受，想哭”的谐写，并将它和一段南宁口音的自拍视频联系起来。新浪娱乐10月18日所载文章转述当事人称拍摄是为了娱乐。B站一份选集所选稿件标10月19日投稿，现题用这句话引出另一组谐音。新华社报道《咬文嚼字》12月14日把“蓝瘦，香菇”列入年度十大流行语；12月20日“汉语盘点2016”把连写的“蓝瘦香菇”列入年度十大网络用语。标2018年12月22日投稿的B站建模稿，现简介借这个词调侃制作困难。",
+      "date": null,
+      "precision": "unknown",
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -5468,16 +5520,61 @@
     "evidence_status": "partial",
     "evidence": [
       {
+        "source_id": "mid-src-blue-mushroom-cnr-2016",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "报道提供谐音对应和视频归因，转载页日期不是原视频发出时间。"
+      },
+      {
+        "source_id": "mid-src-blue-mushroom-sina-2016",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "报道转述当事人说法，拍摄动机不从短片情节推断。"
+      },
+      {
+        "source_id": "mid-src-blue-mushroom-bili-afu-2016",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "选集登记所选稿件现题中的转用和稿件标日，不作为作者首次写入或音轨依据。"
+      },
+      {
+        "source_id": "mid-src-yaowen-annual2016-xinhua",
+        "claims": [
+          "date"
+        ],
+        "note": "新华社报道的《咬文嚼字》2016年度十大流行语写作“蓝瘦，香菇”，12月14日公布、新华网页标12月15日。"
+      },
+      {
+        "source_id": "mid-src-hanyp-annual2016-net-cp",
+        "claims": [
+          "date"
+        ],
+        "note": "12月20日“汉语盘点2016”在十大网络用语中写“蓝瘦香菇”；这是另一项评选。"
+      },
+      {
+        "source_id": "mid-src-blue-mushroom-bili-zbrush-2018",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "稿件现简介把它用来调侃重复建模，是后来文字用例。"
+      },
+      {
         "source_id": "mid-src-2016",
         "claims": [
           "meaning",
-          "origin",
           "date"
         ],
-        "note": "蓝瘦香菇段落。"
+        "note": "12月30日新华网所载《北京日报》回顾记录当年传播，不作原视频取证。"
       }
     ],
-    "notes": "原视频日期及B站首传未核。"
+    "notes": "2016年是文字资料确认的传播年。自拍视频所述情境与当事人对拍摄目的的解释分别登记；原视频初次公开及站内正文用例仍待定位。"
   },
   {
     "id": "mid-body-empty",

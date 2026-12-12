@@ -9191,9 +9191,9 @@
     "publisher": "商务印书馆",
     "source_type": "primary",
     "access_level": "full",
-    "supports": "商务印书馆2016年12月20日发布的揭晓报道把“葛优躺”列在当年十大网络用语中。",
-    "limitations": "只用所属榜类、词形及揭晓日期；与年度十大流行语、新词语、杂志评选不同，不确立出处。",
-    "checked_at": "2026-12-04"
+    "supports": "商务印书馆2016年12月20日发布的揭晓报道把“葛优躺”列在当年十大网络用语中。同一揭晓报道把“蓝瘦香菇”列入十大网络用语，把“洪荒之力”同时列入十大新词语和十大网络用语。",
+    "limitations": "“葛优躺”：只用所属榜类、词形及揭晓日期；与年度十大流行语、新词语、杂志评选不同，不确立出处。“蓝瘦香菇”和“洪荒之力”分别按原页所列的榜类登记；揭晓日期不确定任何词形的首用。",
+    "checked_at": "2026-12-11"
   },
   {
     "id": "mid-src-geyou-cnr-2018",
@@ -10238,6 +10238,116 @@
     "access_level": "metadata",
     "supports": "B站稿件页标2020年4月29日投稿，现题以“注入灵魂”形容给立绘添加动画，现简介把稿件说明为功能演示。",
     "limitations": "仅采用现题、现简介和标注投稿日，题名中的短语不是一条原始弹幕，也不能凭稿件日期确定题名写入。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-yaowen-annual2016-xinhua",
+    "title": "《咬文嚼字》公布2016年十大流行语",
+    "url": "https://www.xinhuanet.com/politics/2016-12/15/c_1120121641.htm",
+    "publisher": "新华社／新华网",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "新华社上海2016年12月14日电，新华网页面标12月15日；正文记《咬文嚼字》杂志于14日公布十大流行语，原榜词形分别为“洪荒之力”和“蓝瘦，香菇”。",
+    "limitations": "14日是报道所记公布日，15日是新华网页标。只用榜项、标点和时间；《咬文嚼字》与“汉语盘点2016”是不同评选，不据榜单认定词语起源。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-blue-mushroom-cnr-2016",
+    "title": "蓝瘦香菇是个什么梗？原来是这意思 小伙成为新一代网红",
+    "url": "https://edu.cnr.cn/list/20161013/t20161013_523193715.shtml",
+    "publisher": "央广网／东方头条",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "央广网页标2016年10月13日、来源东方头条。正文解释“蓝瘦”“香菇”分别对应“难受”“想哭”，并把流传的写法与一段南宁口音的自拍视频联系起来。",
+    "limitations": "采用谐音释义与报道所述情境；文中10月11日是消息日期，不是原视频上传时间。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-blue-mushroom-sina-2016",
+    "title": "“蓝瘦香菇”当事人：只为娱乐不想红（原标题节录）",
+    "url": "https://ent.sina.com.cn/s/m/2016-10-18/doc-ifxwvpar8365818.shtml",
+    "publisher": "今日网红／新浪娱乐",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "新浪娱乐页面标2016年10月18日，正文署“今日网红”；转述当事人说拍视频只是为了娱乐。",
+    "limitations": "采用该文转述的拍摄动机；视频的叙事情境与现实经历分开，其他来源指认及个人生活不用于释义。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-blue-mushroom-bili-afu-2016",
+    "title": "〖阿福来了〗什么蓝瘦香菇？（现题节录）",
+    "url": "https://www.bilibili.com/list/25807917?bvid=BV1zs41147cL&oid=6742762",
+    "publisher": "阿福Thomas／哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "B站选集的所选稿件标2016年10月19日，现题以“什么蓝瘦香菇”带出作者使用的另一组谐音。",
+    "limitations": "只采用所选稿件的现题及页标；稿件日期不证明题名写入时间，稿件并非报道所指的原自拍视频。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-blue-mushroom-bili-zbrush-2018",
+    "title": "〖装备道具制作〗Zbrush铠甲模型 锁子甲制作，700G到手",
+    "url": "https://www.bilibili.com/video/av38651905/",
+    "publisher": "哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "B站稿件标2018年12月22日投稿，现简介借“蓝瘦香菇”调侃难做的重复建模。",
+    "limitations": "用例来自现简介，稿件日期不等于简介写入日期；不据此认定原画面、音轨或使用次数。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-flood-power-ifeng-tv-2015",
+    "title": "《花千骨》白子画代徒受刑 网友：霍建华承包女娲后人",
+    "url": "https://ient.ifeng.com/c/7e1zxN93CHX",
+    "publisher": "凤凰娱乐",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "凤凰娱乐页面标2015年8月12日，报道同期《花千骨》剧情，正文把‘洪荒之力’写为角色所具、可封印的力量。",
+    "limitations": "这是对《花千骨》虚构情节的同期报道，仅证词形和仙侠语义，不确认剧中原声或傅园慧的用词来源。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-flood-power-cctv-rio-2016",
+    "title": "〖里约奥运会〗傅园慧晋级女子100米仰泳决赛：我已用了洪荒之力",
+    "url": "https://news.cctv.com/2016/08/08/ARTIRVkeFkdalB6wzGn29FLS160808.shtml",
+    "publisher": "央视网／央视新闻客户端",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "2016年8月8日央视网页刊载央视新闻客户端的现场采访文字，傅园慧在里约奥运会女子100米仰泳半决赛后说她已经用了“洪荒之力”。",
+    "limitations": "采访对应半决赛而不是决赛；8月8日是央视页面刊载日期及报道采用的北京时间，不据原句确认短语首用。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-flood-power-cctv-interview-2016",
+    "title": "傅园慧：我这一生不可能只是“网红”",
+    "url": "https://tv.cctv.com/2016/08/30/ARTIQIsyHBhP8djKjR6fWHJw160830.shtml",
+    "publisher": "央视网／《面对面》",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "央视网2016年8月30日刊载的《面对面》问答里，傅园慧把所用说法联系到读过的玄幻古代武侠小说，说明原意是虚构的强大远古力量。",
+    "limitations": "8月30日为网页刊载日期；受访者没有指名具体书籍或电视剧。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-flood-power-bili-cos-2016",
+    "title": "〖Co视〗洪荒之力的漫展视频〖成都漫展〗",
+    "url": "https://www.bilibili.com/video/av5910578/",
+    "publisher": "Co视／哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "B站稿件标2016年8月20日投稿，现题以“洪荒之力”描述一期成都漫展视频；现简介说明活动在8月13日。",
+    "limitations": "8月13日是现简介所说的活动日，8月20日是稿件标注投稿日；两者均不确定题名词句写入、原声内容或B站首用。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-flood-power-bili-seer-2020",
+    "title": "玩赛尔号也能学语文系列：时移世易，洪荒觉醒",
+    "url": "https://www.bilibili.com/opus/447432968295703884",
+    "publisher": "哔哩哔哩专栏",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "B站个人专栏页标2020年10月18日，现正文借‘洪荒之力’形容《赛尔号》角色觉醒时的力量。",
+    "limitations": "只采用个人专栏作者现文中的虚构叙述，不当作《赛尔号》原作台词或实际弹幕。",
     "checked_at": "2026-12-11"
   }
 ]

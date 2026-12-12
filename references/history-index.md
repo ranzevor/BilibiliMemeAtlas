@@ -19,7 +19,7 @@
 | 2013 | 0 | 本索引条件未命中；需继续研究，不表示不存在材料 |
 | 2014 | 1 | 张全蛋（early-zhang-quandan） |
 | 2015 | 3 | Duang（early-duang）；Are you OK（early-are-you-ok）；普通DISCO（early-ordinary-disco）；反向Q（extra-reverse-q） |
-| 2016 | 3 | 感觉身体被掏空（mid-body-empty）；先定一个小目标（mid-small-goal）；洪荒之力（mid-flood-power）；蓝瘦香菇（mid-blue-mushroom） |
+| 2016 | 3 | 感觉身体被掏空（mid-body-empty）；先定一个小目标（mid-small-goal）；4396（extra-4396） |
 | 2017 | 2 | 不要停下来啊（mid-dont-stop）；你有freestyle吗（mid-freestyle）；大碗宽面（mid-big-bowl） |
 | 2018 | 3 | 念诗之王（mid-nianshi-king）；skr（mid-skr）；这只竹鼠中暑了（mid-heatstroke） |
 | 2019 | 3 | 律师函警告（mid-lawyer-letter）；猛男版新宝岛（mid-new-treasure-island）；影流之主（mid-shadow-lord） |
@@ -173,8 +173,8 @@
 | 132 | 念诗之王 | `mid-nianshi-king` | 2016-2020 / guichu | 部分核实 | 无 | 2018年2月11日记录的是这件具体B站作品的投稿日。央视台词页和春晚演出各有日期，小可儿的二创、疯猴PME的配乐、后续翻唱和混剪传播属于不同节点。 |
 | 133 | 我大意了，没有闪 | `mid-no-dodge` | 2016-2020 / guichu | 部分核实 | 无 | 2020年的引述和文字改写记录的是流传。报道中的“啊”、逗号及“大E”谐写分别有据，最初的自述视频发布日期仍待定位。游戏道具文案和视频现简介是后来的转用。 |
 | 134 | 注入灵魂 | `mid-soul-injection` | 2016-2020 / guichu | 部分核实 | origin | 普通比喻、作者的站内题文和年度弹幕传播各有来源。榜单只证明当年入选，稿件日期不等于题名或简介写入时间；这类材料尚不能确定弹幕义首见或具体的跨平台传播链。 |
-| 135 | 蓝瘦香菇 | `mid-blue-mushroom` | 2016-2020 / life | 部分核实 | platform_usage | 原视频日期及B站首传未核。 |
-| 136 | 洪荒之力 | `mid-flood-power` | 2016-2020 / life | 部分核实 | platform_usage | 不称该运动员首次创造词语；B站传播路径未独立核。 |
+| 135 | 蓝瘦香菇 | `mid-blue-mushroom` | 2016-2020 / life | 部分核实 | origin、platform_usage | 2016年是文字资料确认的传播年。自拍视频所述情境与当事人对拍摄目的的解释分别登记；原视频初次公开及站内正文用例仍待定位。 |
+| 136 | 洪荒之力 | `mid-flood-power` | 2016-2020 / life | 部分核实 | origin | 影视报道、赛后采访、后来的个人解释、站内用例和年度评选各有时间依据。2016年是采访传播节点；作品报道与采访都不确定四字短语首见。 |
 | 137 | 内卷 | `mid-involution` | 2016-2020 / life | 部分核实 | origin | 不把学术首创与流行语传播混同，B站最早实例未核。 |
 | 138 | 奥利给 | `mid-oli` | 2016-2020 / life | 部分核实 | 无 | 证实的是传播者与代表视频，不证明词语由其首次创造。 |
 | 139 | 盘他 | `mid-pan` | 2016-2020 / life | 部分核实 | 无 | 表演准确首播日期未核。 |
