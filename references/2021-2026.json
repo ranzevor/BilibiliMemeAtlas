@@ -2936,12 +2936,12 @@
     ],
     "category": "esports",
     "era": "2021-2026",
-    "meaning": "借游戏过热状态描述激动、尴尬或恼怒到脸红；也会被用来挑衅。",
+    "meaning": "《英雄联盟》攻略把兰博的机体过热俗称为“红温”。引申指人情绪上头，常用于形容恼火或激动，也可自嘲做事不顺。它不一定真指皮肤变红；拿来评价别人时也可能带挑衅。",
     "origin": {
-      "summary": "与《英雄联盟》兰博过热机制相连的游戏说法跨圈传播，2024进入流行语报道。",
+      "summary": "2014年10月26日17173转载的兰博攻略已经用“红温”解释游戏里的过热操作，可与Riot正式角色页区分危险温度和机体过热的说明对照。2022年1月16日游侠手游记录用“红温兰博”调侃选手Uzi的说法。2024年12月12日《语言文字周报》把“红温”列入当年十大网络流行语；12月29日B站作者的模型总结现文用它表达制作受挫，语境已不涉及比赛或角色过热。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -2965,16 +2965,43 @@
     "evidence_status": "partial",
     "evidence": [
       {
+        "source_id": "recent-src-hongwen-riot-rumble",
+        "claims": [
+          "meaning"
+        ],
+        "note": "确定游戏机制中的两段状态，不把技能强化简单等同于过热。"
+      },
+      {
+        "source_id": "recent-src-hongwen-17173-oct14",
+        "claims": [
+          "meaning"
+        ],
+        "note": "以2014年可定位的字面游戏用法区别后来的情绪引申。"
+      },
+      {
+        "source_id": "recent-src-hongwen-ali213-jan22",
+        "claims": [
+          "meaning"
+        ],
+        "note": "描述玩家群体使用的比喻，不把选手写成词作者或转载中提到的赛事写成首出。"
+      },
+      {
         "source_id": "recent-src-slang24-language",
         "claims": [
-          "meaning",
-          "origin",
-          "date"
+          "meaning"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "2024年12月12日正式公布的流行语一项为“红温”，释义涉及兰博、玩家状态和一般情绪；语气评语不适用于所有场景。"
+      },
+      {
+        "source_id": "recent-src-hongwen-bili-model-dec24",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "区别于电竞现场的B站作者用例，明确是自述。"
       }
     ],
-    "notes": "不把官方释义中的“相对中性”理解为任何场合都不会冒犯。"
+    "notes": "游戏术语、针对选手的调侃、泛用的情绪表达各有实证。2014年是可定位攻略的刊日，不是电竞引申义的首用；已核对的站内文章记录使用场景，首条弹幕、首创者和跨平台传播先后另考。"
   },
   {
     "id": "recent-mambo",
@@ -4441,16 +4468,17 @@
     "term": "为什么不ban猛犸",
     "aliases": [
       "不ban猛犸",
-      "猛犸不上ban但我要上班"
+      "猛犸不上ban但我要上班",
+      "猛犸不上BAN，你却要上班"
     ],
     "category": "esports",
     "era": "2021-2026",
-    "meaning": "追问Dota2关键比赛为何不禁用猛犸英雄，后借指漏掉显而易见的应对。",
+    "meaning": "原是Dota 2观众追问为何没有禁用英雄猛犸（Magnus）；“ban”指赛前禁选。后来也用作复盘时对漏掉关键应对的调侃，或用“BAN／班”的近音改成观赛后还得上班的玩笑。",
     "origin": {
-      "summary": "2021TI10决赛后，围绕LGD对Team Spirit选人决策产生的观赛情绪梗。",
+      "summary": "2021年Dota 2第十届国际邀请赛（TI10）总决赛，Team Spirit在第五局先选Magnus并赢得冠军，Valve赛后公告记明这手选择。10月18日游侠网原稿已用“为什么不Ban猛犸”报道赛后议论；10月20日竞核文章记录“猛犸不上BAN，你却要上班”的改说，10月23日《羊城晚报》说明它已被借到其他内容。B站有索引标10月18日的释梗稿，11月29日，mumu在BB姬Studio的B站文章中以完整疑问句引出另一场Dota 2社区邀请赛。",
       "date": "2021",
       "precision": "year",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -4473,24 +4501,52 @@
     "evidence_status": "partial",
     "evidence": [
       {
+        "source_id": "recent-src-mammoth-valve-recap21",
+        "claims": [
+          "date"
+        ],
+        "note": "Valve记录2021年决胜局先选英雄和赛果，不把公告日当比赛或热梗当天。"
+      },
+      {
+        "source_id": "recent-src-mammoth-ali213-oct21",
+        "claims": [
+          "meaning",
+          "origin"
+        ],
+        "note": "赛后直接用完整疑问句的同期报道，不是原始评论或赛事精确时间表。"
+      },
+      {
+        "source_id": "recent-src-mammoth-36kr-wordplay21",
+        "claims": [
+          "meaning"
+        ],
+        "note": "题句扩成上班双关的一种同期书面变体。"
+      },
+      {
         "source_id": "recent-src-mammoth",
         "claims": [
           "meaning",
-          "origin",
-          "date"
+          "origin"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "10月23日评论把问句与TI10决胜局选人争论联系，并记录它复用到无关内容；作者对输因的评断单独看待。"
       },
       {
         "source_id": "recent-src-mammoth-bili",
         "claims": [
-          "platform_usage",
-          "date"
+          "platform_usage"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "既有索引登记10月18日的站内释梗稿及其题名，发布日期属于稿件。"
+      },
+      {
+        "source_id": "recent-src-mammoth-bili-bbj-nov21",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "mumu署名现文用完整问句引出玩家社区邀请赛；页面标注11月29日。"
       }
     ],
-    "notes": "ban在这里是比赛禁用；精确日期涉及赛地与北京时间差异，本条只记年份。"
+    "notes": "赛事记录提供决胜局选人和结果；10月18日是中文报道及释梗稿所标日期，决赛赛程另按赛地记日。本条按2021年TI10作赛事锚点；报道中的选人讨论不等于对输因的判定，改说、稿件与专栏各不作首发记录。"
   },
   {
     "id": "recent-no-armor-deagle",
