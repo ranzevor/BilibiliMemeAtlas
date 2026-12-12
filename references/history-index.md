@@ -214,8 +214,8 @@
 | 173 | 你CPU我 | `recent-cpu` | 2021-2026 / community | 部分核实 | origin、platform_usage | 媒体转引的第三人称和后来第二人称用法分开。年度入选支持流传，并不确定采访录制日、完整原话或缩写替换的最早使用。 |
 | 174 | 含金量还在上升 | `recent-gold-content` | 2021-2026 / community | 部分核实 | origin | 围棋与表演是不同语境的例子，标题里的价值判断属于作者。年度名单、平台页面日期和词句写入时间不可互换。 |
 | 175 | 古希腊掌管XX的神 | `recent-greek-god` | 2021-2026 / community | 部分核实 | origin、platform_usage | 日常夸人、自嘲和讲解梗的题名各有用途。报道提到的早期科普帖没有可定位原帖；节目及投稿时间不核词形首次出现。 |
-| 176 | 绝绝子 | `recent-juejuezi` | 2021-2026 / community | 部分核实 | origin、platform_usage | 未确认B站传播起点；反讽义需由当前语境支持。 反讽为可能的语用解释，尚需具体用例，不纳入当前已核释义。 |
-| 177 | 伤害性不高，侮辱性极强 | `recent-low-damage` | 2021-2026 / community | 部分核实 | platform_usage | 未找到最初评论原件，不据二手叙述给首创者定名。 |
+| 176 | 绝绝子 | `recent-juejuezi` | 2021-2026 / community | 部分核实 | origin | 赞美和反讽需要分别看上下文。热搜是报纸的回顾，两个年度榜单是不同的评选；都不能定位首次使用。 |
+| 177 | 伤害性不高，侮辱性极强 | `recent-low-damage` | 2021-2026 / community | 部分核实 | origin | 公交让座与同桌夹菜是两份来源各自讲述的例子。文章、题名和专栏所列引语分别见证不同写法，不能代替最初评论。 |
 | 178 | 主打一个XX | `recent-mainly-one` | 2021-2026 / community | 部分核实 | meaning、origin、platform_usage | 句式早期使用未精确定位。 |
 | 179 | 嘴替 | `recent-mouthpiece` | 2021-2026 / community | 部分核实 | platform_usage | B站最早传播节点未核验。 |
 | 180 | 预制XX | `recent-prefabricated` | 2021-2026 / community | 部分核实 | meaning、origin、platform_usage | “预制人”容易直接贬低他人，识别时可解释，默认不用于称呼真人。 |

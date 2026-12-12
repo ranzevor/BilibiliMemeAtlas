@@ -8938,8 +8938,8 @@
     "publisher": "商务印书馆",
     "source_type": "primary",
     "access_level": "full",
-    "supports": "商务印书馆2021年12月8日页面记12月6日发布年度十大网络用语，其中正式列YYDS，并释为“永远的神”的拼音缩写。",
-    "limitations": "此项为全国网络用语榜的缩写词形记录，不表示长句单列、B站年度榜入选或首次创作发生于2021年。",
+    "supports": "商务印书馆2021年12月8日页面记12月6日发布年度十大网络用语，其中正式列YYDS，并释为“永远的神”的拼音缩写。同榜还列“绝绝子”与“伤害性不高，侮辱性极强”，分别举粉丝加油与虽未受实质损害却很难堪的例子。",
+    "limitations": "此项为全国网络用语榜的缩写词形记录，不表示长句单列、B站年度榜入选或首次创作发生于2021年。这两个词项也仅记录榜单入选及释义，不作为原节目、原评论或首用的证据。",
     "checked_at": "2026-12-04"
   },
   {
@@ -11822,6 +11822,105 @@
     "access_level": "metadata",
     "supports": "B站公开索引标2024年3月29日投稿，题名把句式的空位实填为“调色”。",
     "limitations": "仅采用索引现题和稿件日期，不把作者的夸张题名当作对调色能力的事实评级，不确定题名写入时刻。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-jue-bili-art-dec21",
+    "title": "花城谢怜好好嗑！甜哭我了……〖花怜CP〗",
+    "url": "https://www.bilibili.com/opus/602790804505605366",
+    "publisher": "哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "页面标2021年12月11日，B站个人专栏作者在现正文以“这画风绝绝子”称赞作品画风。",
+    "limitations": "仅据作者现有文字，不据此确认配图授权、评论内容、首次使用或该词如何引入B站。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-jue-liaoshen-jul21",
+    "title": "绝绝子——最让人讨厌的网络流行语",
+    "url": "https://epaper.lnd.com.cn/lswbepaper/pad/con/202107/17/content_120576.html",
+    "publisher": "《辽沈晚报》电子报",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "《辽沈晚报》2021年7月17日刊文分别说明“绝绝子”可赞许或反讽，并把构式扩展及流行联系到《创造营2020》相关热搜。",
+    "limitations": "文中对热搜的叙述是回顾性报道；正文没有足以定位原帖的完整时间、原链接或首发账号。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-jue-newweekly-dec21",
+    "title": "才两个月，你就把“绝绝子”彻底忘了",
+    "url": "https://www.woshipm.com/it/5244303.html",
+    "publisher": "甄米粒康斯坦丁／新周刊（人人都是产品经理刊载）",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "2021年12月9日的《新周刊》作者文章并列赞美糕点与嫌才到周一的“绝绝子”写法。",
+    "limitations": "只采文字例句和刊载日，不采文章引用的配图、朗诵、热度或流行周期推断。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-jue-ywzj-exclusion21",
+    "title": "《咬文嚼字》公布2021年十大流行语！社恐、YYDS、绝绝子都被放弃，原因是…",
+    "url": "https://static.zhoudaosh.com/files/cnews/2021/20211208/8F82B739A0A0B6C4358E98B61468D0D43F3CF833B21DE5BC0869CD4FD91F0F67/16.html",
+    "publisher": "周到（新闻晨报）",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2021年12月8日稿列《咬文嚼字》发布的名单，并引主编说明未将“绝绝子”纳入该刊十大流行语。",
+    "limitations": "仅指该编辑部的年度榜，不包含“汉语盘点2021”网络用语名单，也不排除其他评选。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-low-damage-sina-2021-jan20",
+    "title": "成都：水果摊卖甘蔗卖出新花样，“伤害不大，侮辱性极强”",
+    "url": "https://k.sina.cn/article_5280276255_13aba9f1f00100ua94.html",
+    "publisher": "新浪号·魅力山河间",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "页面标2021年1月20日；作者在现题用“伤害不大，侮辱性极强”评论摊位广告，正文把实际伤害与主观冒犯感并列。",
+    "limitations": "只据作者题文用词，不转述摊位人员身份、评价对象或报道的具体时间，文章日期不等于短语首用。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-low-damage-3dm-2021-jan24",
+    "title": "伤害不大，侮辱性极强，只因小丑竟是我自己",
+    "url": "https://www.3dmgame.com/original/3742813.html",
+    "publisher": "3DM原创专栏",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "2021年1月24日刊文题名采用“伤害不大，侮辱性极强”，正文称抖音热用，并将公交让座的故事作为一种溯源。",
+    "limitations": "刊文使用短式可以直接核对；文中描述的公交视频没有可核原帖定位，不以描述或平台播放量认证首发。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-low-damage-bili-2021-hunter",
+    "title": "〖怪物猎人冰原〗伤害性不高，侮辱性极强，凶爪龙只是想吃肉，夺笋呐！",
+    "url": "https://www.bilibili.com/video/BV1Vh411h7Js/",
+    "publisher": "哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "站方搜索索引所见稿件现题含完整词形，载投稿日2021年7月3日；现索引简介把剧情语境指向游戏中凶爪龙想吃肉的片段。",
+    "limitations": "只据索引现题、简介和投稿日期，不确认视频内容、当日标题或弹幕。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-low-damage-bili-2025-fanren",
+    "title": "凡人167集：云海听潮托孤重，洞府运巧筑基深。侯爷妄试雷霆刃，怎识天尊已转身。1.5W字硬核解析（下）",
+    "url": "https://www.bilibili.com/opus/1130365070818148353",
+    "publisher": "哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "页面标编辑于2025年11月2日。B站个人专栏作者在分析动画人物被冷落的段落，以“弹幕”起行列写“伤害性不大，侮辱性极强”的变体。",
+    "limitations": "是作者现正文的转列；未据此认证原弹幕、发送时间、发送人或剧情角色曾说出该词。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-jue-bili-food-jun21",
+    "title": "太香了吧❗一口流心的芝士爆浆脆皮卷，绝绝子❗️",
+    "url": "https://www.bilibili.com/video/BV1wh411h7dk/",
+    "publisher": "哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "站方索引所见题名以“绝绝子”称赞点心，稿件标2021年6月26日投稿。",
+    "limitations": "只采索引现题及稿件日期，不核画面、原话、食物实际品质或题名写入时刻。",
     "checked_at": "2026-12-12"
   }
 ]
