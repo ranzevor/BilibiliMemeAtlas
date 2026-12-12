@@ -1524,12 +1524,12 @@
     ],
     "category": "life",
     "era": "2021-2026",
-    "meaning": "外表普通却在结账时价格远超预期的商品，后扩为“XX刺客”。",
+    "meaning": "把价格超出预期、常到结账才发现的雪糕戏称为「雪糕刺客」。把前半换成其他商品，就能用「XX刺客」表示类似的价格落差。",
     "origin": {
-      "summary": "2022围绕高价雪糕的消费讨论形成可迁移的比喻。",
+      "summary": "B站一则标2022年5月20日投稿的稿件，索引现题写「雪糕刺客」。《茂名晚报》6月27日刊新华社6月26日电，文中以价格超出预期解释这一说法。7月21日央广网刊载《经济日报》文章，另记平价对应称法「雪糕护卫」。《语言文字周报》年底评选记录一般化的「XX刺客」；12月26日《咬文嚼字》年度流行语榜列完整的「雪糕刺客」，B站一篇标2023年2月7日的整理文章也在正文回顾此词。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -1550,14 +1550,47 @@
       {
         "source_id": "recent-src-slang22b",
         "claims": [
-          "meaning",
-          "origin",
-          "date"
+          "meaning"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "《语言文字周报》榜材料列一般化的「XX刺客」。"
+      },
+      {
+        "source_id": "recent-src-ice-assassin-bili-may22",
+        "claims": [
+          "meaning"
+        ],
+        "note": "所据为站内稿件现题。"
+      },
+      {
+        "source_id": "recent-src-ice-assassin-xinhua-jun22",
+        "claims": [
+          "meaning"
+        ],
+        "note": "纸版所刊新华社电解释结账时发现价格超出预期。"
+      },
+      {
+        "source_id": "recent-src-ice-assassin-cnr-jul22",
+        "claims": [
+          "meaning"
+        ],
+        "note": "记录「雪糕护卫」与「雪糕刺客」的对应。"
+      },
+      {
+        "source_id": "recent-src-ice-assassin-bjd-dec22",
+        "claims": [
+          "meaning"
+        ],
+        "note": "北京日报客户端记《咬文嚼字》12月26日公布的榜项。"
+      },
+      {
+        "source_id": "recent-src-ice-assassin-bili-essay-feb23",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "站内整理文章的流行语部分回顾该词。"
       }
     ],
-    "notes": "描述价格意外，不替代商品事实核对。"
+    "notes": "新华社电头与纸版刊日分列；「雪糕刺客」和「XX刺客」各有年度榜出处。B站一条来源为制作者的现题，另一条是回顾段落。"
   },
   {
     "id": "recent-hextech",
