@@ -4906,12 +4906,12 @@
     ],
     "category": "tech",
     "era": "2016-2020",
-    "meaning": "罗翔讲授法律案例时反复使用的虚构人物，被观众概括为不断涉案的戏剧化角色。",
+    "meaning": "罗翔在刑法课上讲案情时用的虚构人物“张三”，被观众戏称为“法外狂徒”。合起来可指这个例示人物，也可指用他做剪辑、歌曲等二创时的夸张形象。",
     "origin": {
-      "summary": "2020年罗翔课程片段在B站走红，张三成为相关弹幕与二创称呼。",
-      "date": "2020",
-      "precision": "year",
-      "bilibili_role": "amplifier"
+      "summary": "澎湃新闻2020年4月26日转载的《新华每日电讯》报道记罗翔于3月9日受邀把刑法课搬上B站，并把“法外狂徒”写作网友对虚构“张三”的戏称。B站站方索引中一则标3月12日投稿的歌曲二创现题使用分隔写法，页面标3月15日的一篇B站个人专栏在现文里写出连写的“法外狂徒张三”。罗翔口述刊于2021年2月8日《中国新闻周刊》、2月11日经中新网转载，分别说明“张三”是课堂虚构人物，“法外狂徒”是粉丝给这个虚构角色的称呼。",
+      "date": null,
+      "precision": "unknown",
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -4929,17 +4929,39 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "mid-src-zhangsan",
+        "source_id": "mid-src-zhangsan-bili-song-march12-2020",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "站方索引中的现题采用分隔书写；3月12日是投稿标注，非题名写入日期。"
+      },
+      {
+        "source_id": "mid-src-zhangsan-bili-column-march15-2020",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "站内个人专栏现文写出连写词形，不采作者文中对课程原话、排行或流量的判断。"
+      },
+      {
+        "source_id": "mid-src-zhangsan-xh-paper-2020",
         "claims": [
           "meaning",
           "origin",
-          "platform_usage",
           "date"
         ],
-        "note": "2020-03-10报道摘要。"
+        "note": "报道分别记课程搬到B站、网友戏称和围绕角色的剪辑；刊载日期不同于所报道的课程节点。"
+      },
+      {
+        "source_id": "mid-src-zhangsan-luo-dictated-2021",
+        "claims": [
+          "meaning",
+          "origin"
+        ],
+        "note": "口述区分为教学而虚构的人物与观众所加的称呼；首刊与中新网转载分开。"
       }
     ],
-    "notes": "来源读取范围为2020-03-10报道的检索摘要，正文不可访问。"
+    "notes": "3月9日是报道和口述所记的课程入站时间。粉丝给虚构角色的称呼、二创稿件现题与专栏现文各有出处，不能用入站日给完整词形定首用。"
   },
   {
     "id": "mid-dont-stop",
