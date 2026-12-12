@@ -13935,5 +13935,60 @@
     "checked_at": "2026-12-12",
     "supports": "站内索引标2024年6月9日投稿；当前作者简介用「偷感很重」自嘲在公共场合拍摄时的拘谨。",
     "limitations": "索引中的稿件标注和作者现简介分别提供日期与用例。"
+  },
+  {
+    "id": "recent-src-social-bold-bili-aug21",
+    "title": "社交牛逼症！⚡华 强 萨 日 朗⚡鬼畜舞蹈版",
+    "url": "https://www.bilibili.com/video/BV1wU4y177mn/",
+    "publisher": "哔哩哔哩·稿件元数据",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "站方索引显示标为2021年8月31日的舞蹈稿件现题有完整词形「社交牛逼症」。",
+    "limitations": "所据为题名和稿件标注。",
+    "checked_at": "2026-12-05"
+  },
+  {
+    "id": "recent-src-social-bold-kbl-sep21",
+    "title": "13亿“社恐”，在抖音观摩“自信的味道”",
+    "url": "https://www.thepaper.cn/newsDetail_forward_14380675",
+    "publisher": "澎湃号·开菠萝财经",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "页面标2021年9月7日，正文解释社交无包袱的词义，并转述网友所提7月26日B站评论线索。",
+    "limitations": "7月26日评论由作者转述网友追溯结果。",
+    "checked_at": "2026-12-05"
+  },
+  {
+    "id": "recent-src-social-bold-pku-sep21",
+    "title": "社交牛逼症，有啥好牛的？",
+    "url": "https://www.thepaper.cn/newsDetail_forward_14414613",
+    "publisher": "澎湃号·北京大学出版社",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "2021年9月9日的文章解释该词形容社交不怯场，作者明称其溯源不可考。",
+    "limitations": "所据为出版社署名文章的释义和作者对溯源的表述。",
+    "checked_at": "2026-12-05"
+  },
+  {
+    "id": "recent-src-social-bold-bili-oct21",
+    "title": "〖不齐舞团〗你们要的女团舞来了！社交牛逼症版",
+    "url": "https://www.bilibili.com/video/BV1cb4y1Y7g3/",
+    "publisher": "哔哩哔哩·稿件元数据",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "站方索引显示标为2021年10月6日的稿件现题用了「社交牛逼症版」。",
+    "limitations": "所据为题名和稿件标注。",
+    "checked_at": "2026-12-05"
+  },
+  {
+    "id": "recent-src-social-bold-bili-music-sep21",
+    "title": "徜徉乐海！《我的音乐你听吗》热播！",
+    "url": "https://www.bilibili.com/opus/575341578316367917",
+    "publisher": "哔哩哔哩·作者专栏",
+    "source_type": "community",
+    "access_level": "full",
+    "checked_at": "2026-12-12",
+    "supports": "页面标2021年9月28日；作者现文推荐综艺《我的音乐你听吗》，以「社交牛逼症」形容节目里的唱作人。",
+    "limitations": "引文取推荐文章中对参演者的称呼。"
   }
 ]
