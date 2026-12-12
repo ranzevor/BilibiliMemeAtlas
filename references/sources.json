@@ -12835,5 +12835,71 @@
     "supports": "页面标2024年4月11日，公开可读释义分别解释MOBA角色控制及「××硬控我×秒/分钟」表示内容吸引。",
     "limitations": "只采公开显示的词条释义，不采订阅提示之后的材料，也不据正文提到的社交平台推定具体首帖。",
     "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-laoliu-sgamer-mar20",
+    "title": "CSGO弹幕文化盘点之那些神秘的表哥和院长们",
+    "url": "https://csgo.sgamer.com/news/202003/4144.html",
+    "publisher": "SGamer超玩网",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "2020年3月25日署名稿的「老六」小节记述断后和自由人选手的外号，并写到观众有「全员老六」的调侃。",
+    "limitations": "只采作者原文的描述，未独立取回原弹幕或其发送时间；这是用法盘点，不证明第一名被称者、造词者或平台原发。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-laoliu-sohu-sep20",
+    "title": "和平精英：战场隐形人？决赛圈中的伏地魔！当一个合格的老六",
+    "url": "https://www.sohu.com/a/417517339_120167104",
+    "publisher": "搜狐号·电竞小驿站",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "2020年9月10日标为原创的《和平精英》作者文章以「老六」称不作正面交战、侧重隐藏的游戏玩家。",
+    "limitations": "只采称呼所指和刊日，不复载游戏攻略、装备信息，不从另一游戏中见到同一词而预设传入先后。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-laoliu-bili-you-oct22",
+    "title": "你个老六",
+    "url": "https://www.bilibili.com/video/BV1we411V7BT/",
+    "publisher": "哔哩哔哩",
+    "source_type": "community",
+    "access_level": "metadata",
+    "supports": "站方搜索索引所见稿名「你个老六」，标2022年10月20日投稿，列娱乐、搞笑等标签。",
+    "limitations": "只核索引里作者标题、标签和投稿日；不读原影音，不推断实际段子、音轨或用语写入时刻。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-deagle-taptap-forward-2017",
+    "title": "爆破模式攻略",
+    "url": "https://www.taptap.cn/moment/15216143170015177?group_id=36752",
+    "publisher": "TapTap·Forward Assault: 战术射手论坛",
+    "source_type": "community",
+    "access_level": "full",
+    "supports": "《Forward Assault》攻略现文在谈开局经济时写「不听不听，无甲沙鹰了」，页面标2017年8月17日修改。",
+    "limitations": "只采游戏中这句现文，日期是页面标示的修改日，不认证原帖发布时间、该句写入日或源自该游戏。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-deagle-taptap-csgo-2019",
+    "title": "梗的讲解2——700/800块的大狙（CSGO）",
+    "url": "https://www.taptap.cn/moment/15227639912468192",
+    "publisher": "TapTap·玩家原创",
+    "source_type": "community",
+    "access_level": "full",
+    "supports": "页面标2019年2月7日，作者在《CS:GO》讨论的括注用「不听不听，无甲沙鹰」。",
+    "limitations": "只采括注词形及上下文的游戏内选择，不引用游戏参数、截图、技巧或装备评价，不从刊日推及首创。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-deagle-bili-cs2-oct24",
+    "title": "玩机器看NIKO无甲沙鹰三杀 太有预瞄了老尼 纯粹的个人能力拿下ECO翻盘",
+    "url": "https://www.bilibili.com/video/BV1ibSnYEEEq/",
+    "publisher": "哔哩哔哩",
+    "source_type": "community",
+    "access_level": "metadata",
+    "supports": "站方搜索索引现题用短式「无甲沙鹰」，标2024年10月31日投稿，稿件归入「畅玩CS2日常分享」。",
+    "limitations": "只核索引所示题名、分区活动与投稿日，不读影音、核定赛果或断言完整戏语当日写入。",
+    "checked_at": "2026-12-04"
   }
 ]
