@@ -4898,12 +4898,12 @@
     ],
     "category": "community",
     "era": "2021-2026",
-    "meaning": "把“胆子真肥”说成软萌的“胆子真是肥嘟嘟的”，常叠加美团黄色袋鼠形象和夸张配音，戏谑别人过于大胆。",
+    "meaning": "用叠词“肥嘟嘟”把“胆子真肥”的责备说得像打趣，多用于调侃对方很敢做某件事。这个说法可搭黄色袋鼠表情，也有人把它用在配音、开学或生活话题里。",
     "origin": {
-      "summary": "网络聊天截图和袋鼠表情包在2026年8月已传播，9月品牌玩梗与B站配音投稿继续扩散；聊天记录真实性未核实。",
+      "summary": "B站标2026年8月15日投稿的索引现题写“胆子真是肥嘟嘟的”，标8月19日投稿的配音稿件则在现题写出带“你的”的全句。数英9月1日刊发的文章分开介绍网传聊天截图、黄色袋鼠表情及品牌接梗。另一则标9月3日投稿的B站稿件把全句放进开学场景的现题。10月30日，投资界刊载的Vista氢商业文章直接借完整表达调侃骑行相关的反差。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "adaptation"
     },
     "usage": {
       "contexts": [
@@ -4923,22 +4923,44 @@
     "evidence_status": "partial",
     "evidence": [
       {
+        "source_id": "recent-src-26-feidudu-bili-aug15",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "短式直接见站方索引的作者题名，只取字形与所标投稿时间。"
+      },
+      {
+        "source_id": "recent-src-26-feidudu-bili-dubbing-aug19",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "全句见配音类型稿件现题，节目或短片原声另当别论。"
+      },
+      {
         "source_id": "recent-src-26-feidudu-report",
         "claims": [
           "meaning",
-          "origin"
+          "date"
         ],
-        "note": "9月文章解释短语、黄色袋鼠表情包和品牌跟进，明确原聊天截图真实性疑点。"
+        "note": "9月1日行业文章分别叙述网传截图、表情及品牌借用，明说截图真伪难辨。"
       },
       {
         "source_id": "recent-src-26-feidudu-dubbing",
         "claims": [
           "platform_usage"
         ],
-        "note": "9月B站配音演员对开学场景的再创作标题。"
+        "note": "旧已登记来源及站方索引现题将全句放进开学场景，不从题名验证录音内容。"
+      },
+      {
+        "source_id": "recent-src-26-feidudu-vista-oct30",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "刊载文章的作者现文以全句直接调侃骑行相关话题，不是原订单记录。"
       }
     ],
-    "notes": "8月已经走红，收录的是9月仍活跃的跨圈传播；原截图真伪与首创者未核实。"
+    "notes": "“你的”有无是现题写法的差别；投稿日不等于题名写入日。媒体只转述网传截图，由此不能确定真实订单、当事人或最早说法；其它品牌的接梗也不是角色授权。"
   },
   {
     "id": "recent-26-bushaoxin",
