@@ -209,7 +209,7 @@
 | 168 | 吃了不烧心 | `recent-26-bushaoxin` | 2021-2026 / community | 部分核实 | platform_usage | 短剧里的夸赞和现实食品质量并不相同。稿件时间与现题分别记录；共同句式不等于同一原作、作者或转载链。 |
 | 169 | 你的胆子真是肥嘟嘟的 | `recent-26-feidudu` | 2021-2026 / community | 部分核实 | origin、platform_usage | “你的”有无是现题写法的差别；投稿日不等于题名写入日。媒体只转述网传截图，由此不能确定真实订单、当事人或最早说法；其它品牌的接梗也不是角色授权。 |
 | 170 | 红果体 | `recent-26-hongguoti` | 2021-2026 / community | 部分核实 | origin、platform_usage | “红果体”是对一类作品和仿写的称呼，不等于一句固定台词，也不涵盖红果短剧平台上的全部作品。站内题名只显示所用套话，不能给流派命名、某个模型、人或作品定首创。 |
-| 171 | 算了嘛警官 | `recent-26-suanle` | 2021-2026 / community | 部分核实 | meaning、origin、platform_usage | 原节目准确期次、原片版权与本轮跨平台传播先后未确证。 |
+| 171 | 算了嘛警官 | `recent-26-suanle` | 2021-2026 / community | 部分核实 | origin、platform_usage | 节目关联是后来的文字归因和稿件标签，并非原片的期次、原声或授权记录。各稿件时间只用来定位再传播，不能给现场问答与首创定日。 |
 | 172 | 蚌埠住了 | `recent-bengbu` | 2021-2026 / community | 部分核实 | meaning、origin、platform_usage | 已找到2021使用记录；存在多个网络溯源版本，不认定唯一首创。 |
 | 173 | 你CPU我 | `recent-cpu` | 2021-2026 / community | 部分核实 | platform_usage | 谐音模板不改变CPU等技术缩写的正式定义。 |
 | 174 | 含金量还在上升 | `recent-gold-content` | 2021-2026 / community | 部分核实 | origin、platform_usage | 官方释义和当前投稿标题支持通用语义及站内使用。首创来源、最早站内用例和该标题用语的出现时间待考证。 |

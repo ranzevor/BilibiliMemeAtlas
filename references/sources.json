@@ -2553,14 +2553,14 @@
   },
   {
     "id": "recent-src-26-tantan-discussion",
-    "title": "算了嘛警官：谭谈交通经典名场面与讨论",
+    "title": "“算了嘛警官”（标题节录）",
     "url": "https://www.douyin.com/video/7689849336587420123",
-    "publisher": "抖音投稿及公开评论",
-    "source_type": "community",
-    "access_level": "snippet",
-    "checked_at": "2026-10-29",
-    "supports": "2026年9月26日公开视频与公开评论摘要描述“有没有驾照—请出示驾照—算了嘛警官”的循环对话玩梗。",
-    "limitations": "来源为公开检索摘要，不是谭谈交通原始录像全文，准确节目期次和首次传播未核验。"
+    "publisher": "抖音投稿公开索引",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-12",
+    "supports": "抖音公开索引标2026年9月26日发布，题名用“算了嘛警官”，条目标注《谭谈交通》相关标签。",
+    "limitations": "只采用公开索引题名、标签和投稿日期，不采相关人物或评论，不核节目原片、权限或逐句对白。"
   },
   {
     "id": "recent-src-26-feidudu-report",
@@ -11646,6 +11646,39 @@
     "access_level": "full",
     "supports": "投资界页面标2026年10月30日；刊载的Vista氢商业文章借“你的胆子真是肥嘟嘟的”调侃骑行相关的话题。",
     "limitations": "采用作者当下写出的句子和刊载时间，不据此还原订单或验证所涉骑行制度、数据与品牌主张。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-26-suanle-geng8",
+    "title": "算了嘛警官 是什么意思？算了嘛警官的出处和用法",
+    "url": "https://www.geng8.com/word/suanlemashenguan.html",
+    "publisher": "梗吧词典",
+    "source_type": "community",
+    "access_level": "full",
+    "supports": "梗吧词典正文把流传的反复问答归于《谭谈交通》，并举受追问时请求放过的玩笑口吻。",
+    "limitations": "采用现词条释义及其公开归因；不使用列出的节目年份、事件个人细节、排行榜或逐句转录。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-26-suanle-douyin-state",
+    "title": "谭警官这段对话，竟是状态机（文案节录）",
+    "url": "https://www.douyin.com/video/7692399174788320099",
+    "publisher": "抖音公开文案索引",
+    "source_type": "primary",
+    "access_level": "snippet",
+    "supports": "作者在公开索引所见文案中称把问答画成线稿与箭头循环，用于解释状态机中的返回原状态。",
+    "limitations": "只采公开索引所见的作者文案，不索取原片或私人信息，不验证实际画面、期次、原始音轨或首个流程改编。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-26-suanle-bili-repair-oct05",
+    "title": "万界修理铺| 算了嘛警官〖AI全民制作人〗",
+    "url": "https://www.bilibili.com/video/BV1qnHs6HE3Q",
+    "publisher": "哔哩哔哩投稿索引",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "B站公开索引标2026年10月5日投稿，现题并列“万界修理铺”和“算了嘛警官”。",
+    "limitations": "仅取现题和稿件日期；标题里的活动标签不证明具体生成方式，题名也不确定原节目对白或授权。",
     "checked_at": "2026-12-12"
   }
 ]
