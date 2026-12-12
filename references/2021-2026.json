@@ -3029,12 +3029,12 @@
     ],
     "category": "life",
     "era": "2021-2026",
-    "meaning": "对年纪小却熟练、清醒或表现出成熟能力的孩子的趣味尊称。",
+    "meaning": "用平辈或敬称式的「哥」「姐」叫做事出色的孩子，常带佩服、惊讶和轻松的语气。它可用在生活技能或学习场景，也能被视频题名移用于虚构人物。",
     "origin": {
-      "summary": "2024报道把该称呼用于技能或表现突出的儿童。",
+      "summary": "央视新闻2024年4月15日的文字用「小孩哥」「小孩姐」谈儿童劳动体验。B站一则动画稿标5月22日投稿，现题把两种叫法用于虚构人物；标9月2日的B站品牌专栏在现文开头把它们解释为对孩子本领的认可。《咬文嚼字》12月2日发布的年度名单将「小孩哥/小孩姐」合列一项。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -3057,13 +3057,33 @@
       {
         "source_id": "recent-src-slang24",
         "claims": [
-          "meaning",
-          "date"
+          "meaning"
         ],
-        "note": "正文对本词有专门释义段落；只支持该有限含义和报道节点，不证明B站首用。"
+        "note": "《咬文嚼字》年度流行语报道中的合列与释文。"
+      },
+      {
+        "source_id": "recent-src-little-cctv-apr24",
+        "claims": [
+          "meaning"
+        ],
+        "note": "央视新闻在劳动体验报道中并用两词。"
+      },
+      {
+        "source_id": "recent-src-little-bili-fiction-may24",
+        "claims": [
+          "meaning"
+        ],
+        "note": "动画稿的现题用两个词称虚构人物。"
+      },
+      {
+        "source_id": "recent-src-little-bili-brand-sep24",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "站内品牌作者在正文开头将两种称呼解释为对本领的认可。"
       }
     ],
-    "notes": "需补B站原始使用样本；不声称2024才首次出现。"
+    "notes": "央视新闻用于儿童劳动体验；站内品牌正文解释为认可，动画稿现题则借它称虚构角色。"
   },
   {
     "id": "recent-greek-god",

@@ -13594,5 +13594,38 @@
     "supports": "站方列表索引所示稿件标2022年10月12日，现题把「科技与狠活」用于《我的世界》的红石主题。",
     "limitations": "所据为站内列表现题及稿件日期。",
     "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-little-cctv-apr24",
+    "title": "学历： 幼儿园大班，厨龄三年",
+    "url": "https://news.cctv.com/2024/04/15/ARTI9o2n7TL0wUQqZAXNtu7d240415.shtml",
+    "publisher": "央视网·央视新闻",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2024年4月15日刊载正文并用「小孩哥」「小孩姐」称做饭劳动活动中的孩子。",
+    "limitations": "引文限于报道使用两个称呼的劳动体验场景。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-little-bili-fiction-may24",
+    "title": "〖GBC〗小孩姐 ⚡我的圣剑⚡井芹仁菜 Nina 闺泣 哭泣少女乐队 小孩哥",
+    "url": "https://www.bilibili.com/video/BV1gZ421s7sf/",
+    "publisher": "哔哩哔哩·稿件元数据",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "站方索引给出2024年5月22日所标投稿，题名在动画人物命名中并列「小孩姐」「小孩哥」。",
+    "limitations": "所据为同一动画人物稿件的现题及稿件标注。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-little-bili-brand-sep24",
+    "title": "深圳最强小孩哥，已经在用AI寄快递了",
+    "url": "https://www.bilibili.com/opus/972405558198927376",
+    "publisher": "哔哩哔哩·快递100官方号",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "页面标2024年9月2日；品牌专栏开头现文并写「小孩哥」「小孩姐」，说是认可显出的本领，不是嘲讽。",
+    "limitations": "所据为文章开头对两个称呼表达认可的解释。",
+    "checked_at": "2026-12-04"
   }
 ]
