@@ -278,12 +278,12 @@
     ],
     "category": "community",
     "era": "2021-2026",
-    "meaning": "“绷不住了”的地名谐音，可表示忍不住笑、想哭或情绪失守。",
+    "meaning": "用安徽地名“蚌埠”的近音改写“绷不住了”，表示忍不住想笑、要哭或有别的强烈反应。说到蚌埠当地时，还能同时借用真实地名做双关。",
     "origin": {
-      "summary": "以安徽蚌埠地名替代“绷不”；2021媒体和B站投稿均有记录。",
+      "summary": "B站公开索引有一则标2021年10月2日投稿的旅行稿件，现题把“蚌埠住了”和实际地名并在一起。澎湃号10月19日刊载的走着瞧旅行文章也在标题与正文用这层双关。新浪科技12月6日刊载的快科技文章记录搜狗输入法“十大流行语”收录该词；深圳日报双语词语页标12月7日更新，解释它可以表示想笑、想哭等反应。12月28日，游民星空另报道斗鱼把它评为年度最佳弹幕。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -303,23 +303,46 @@
     "evidence_status": "partial",
     "evidence": [
       {
+        "source_id": "recent-src-bengbu-bili",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "B站旅行稿件标题中网语和真实地名并置；投稿日只属于稿件。"
+      },
+      {
         "source_id": "recent-src-bengbu",
         "claims": [
           "meaning",
-          "origin"
-        ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
-      },
-      {
-        "source_id": "recent-src-bengbu-bili",
-        "claims": [
-          "platform_usage",
           "date"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "旅行文章标题和正文用近音双关，并解释与“绷不住了”的关系。"
+      },
+      {
+        "source_id": "recent-src-bengbu-sogou-fasttech-2021",
+        "claims": [
+          "date"
+        ],
+        "note": "快科技文章在搜狗输入法榜的“十大流行语”部分列词；不是弹幕榜。"
+      },
+      {
+        "source_id": "recent-src-bengbu-shenzhen-daily-2021",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "双语词语栏释义包括笑、哭等反应，所举对话是忍不住笑的一例。"
+      },
+      {
+        "source_id": "recent-src-bengbu-douyu-gamersky-2021",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "游民星空报道斗鱼将其列为年度最佳弹幕；同篇平台总量不属于一个词。"
       }
     ],
-    "notes": "已找到2021使用记录；存在多个网络溯源版本，不认定唯一首创。"
+    "notes": "地名双关、情绪用法和年度列词分别有语境。搜狗输入法的流行语和斗鱼的弹幕是两份榜单，所列用法和稿件日期都不证明首创。"
   },
   {
     "id": "recent-yyds",
@@ -951,12 +974,12 @@
     ],
     "category": "community",
     "era": "2021-2026",
-    "meaning": "故意把PUA替换为CPU等缩写，吐槽被绕晕、施压或操控。",
+    "meaning": "用CPU、KTV、PPT等缩写故意替换网络口语里的PUA，借“你在CPU我”调侃对方的话让自己觉得被绕或被施压；这个玩笑不等于对具体行为的认定，CPU在技术语境里仍指处理器。",
     "origin": {
-      "summary": "2022口误视频带动CPU/KTV等错置缩写的使用。",
+      "summary": "2022年9月27日，新东方英语发布文章，转引演员许娣受访的第三人称说法“他在CPU你”，并推测这是把PUA说错；原采访片段未据此还原。B站一则标9月30日投稿的稿件现索引题名以“他在CPU你”作解释对象。12月7日，17173文章标题和正文写“我怀疑你在CPU我”。澎湃新闻12月9日刊载报道，记《语言文字周报》12月8日公布的十大网络流行语把这些写法合在“PUA（CPU/KTV/PPT/ICU）”一项。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -977,16 +1000,38 @@
     "evidence_status": "partial",
     "evidence": [
       {
+        "source_id": "recent-src-cpu-neworiental-sep27-2022",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "文章转引“他在CPU你”；把它解释为口误的是文章作者，不是受访者本人留下的解释。"
+      },
+      {
+        "source_id": "recent-src-cpu-bili-sep30-2022",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "B站现索引题名用第三人称提问这个梗；词形、稿件日期和现场对白分开。"
+      },
+      {
+        "source_id": "recent-src-cpu-17173-dec07-2022",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "标题及正文用第二人称写法，作为当时文字实例，不采作者推测的传入渠道。"
+      },
+      {
         "source_id": "recent-src-slang22",
         "claims": [
           "meaning",
-          "origin",
           "date"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "12月9日刊载内容记12月8日公布结果，列PUA及四种缩写在同一组；不是四项独立入选。"
       }
     ],
-    "notes": "谐音模板不改变CPU等技术缩写的正式定义。"
+    "notes": "媒体转引的第三人称和后来第二人称用法分开。年度入选支持流传，并不确定采访录制日、完整原话或缩写替换的最早使用。"
   },
   {
     "id": "recent-yuan-zhong",
