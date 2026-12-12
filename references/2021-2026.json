@@ -3151,12 +3151,12 @@
     ],
     "category": "community",
     "era": "2021-2026",
-    "meaning": "把对象按“夯、顶级、人上人、NPC、拉完了”等档位做主观趣味排名。",
+    "meaning": "用戏谑的档位给游戏角色、作品、美食等作主观排序。常见顺序从高到低为“夯、顶级、人上人、NPC、拉完了”；末档也写作“拉”。“夯”表示高度赞赏，“拉完了”表示很差，移用游戏术语的“NPC”在这套表里是倒数第二档。",
     "origin": {
-      "summary": "中文网络中的五档趣味排名模板；B站已有专门解释与使用投稿。",
+      "summary": "B站索引所见《植物大战僵尸2》排行稿标2025年9月5日投稿，现题已有“从夯到拉”；另有同月标明主题的释梗稿索引。2026年1月16日数英原创文章把它用于品牌营销事件的非官方分档；7月21日《都市快报》报道了五档次序及“拉”“拉完了”的对应。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -3177,22 +3177,42 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "recent-src-tier-sina",
+        "source_id": "recent-src-tier-bili-pvz-sep25",
         "claims": [
           "meaning"
         ],
-        "note": "全文支持五档顺序、各档含义和主观排名用法；不据此认定唯一源头或起始日期。"
+        "note": "提供站内现题实例，投稿日属于稿件而非该词形成。"
       },
       {
         "source_id": "recent-src-tier-bili",
         "claims": [
-          "platform_usage",
-          "date"
+          "platform_usage"
         ],
-        "note": "投稿元数据支持B站解释视频的存在及发布日期；未观看视频，不据此认定最早出处。"
+        "note": "既有索引登记2025年9月14日投稿的站内释梗稿；记录的是所见题名和稿件日期。"
+      },
+      {
+        "source_id": "recent-src-tier-digitaling-jan26",
+        "claims": [
+          "meaning"
+        ],
+        "note": "同一模板从游戏评价延伸到营销事件的文字例。"
+      },
+      {
+        "source_id": "recent-src-tier-hzdaily-jul26",
+        "claims": [
+          "meaning"
+        ],
+        "note": "支持档位及末档的两种写法；报道对夯字原有字义的讨论不是本模板的源流证据。"
+      },
+      {
+        "source_id": "recent-src-tier-sina",
+        "claims": [
+          "meaning"
+        ],
+        "note": "既有作者型语义说明支持常见五档顺序与主观分档；不作为唯一源头。"
       }
     ],
-    "notes": "五档名称属于常见版本，不代表唯一格式；不认定2025是Tier list概念起点。"
+    "notes": "站内索引给出所见题名及稿件日期；数英和《都市快报》正文分别记录实际分档和档位用法。题名写入时间、站内可核正文和首创记录另考。"
   },
   {
     "id": "recent-best-lamb",

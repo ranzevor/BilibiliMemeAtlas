@@ -223,7 +223,7 @@
 | 182 | 尊嘟假嘟 | `recent-really` | 2021-2026 / community | 部分核实 | origin | 剪辑稿件的索引区分现题与素材直播日期；宠物文案来源是同期报道所述线索。词形首发帖及原配图权属仍需原件。 |
 | 183 | 水灵灵地XX | `recent-shuilingling` | 2021-2026 / community | 部分核实 | origin | 汉语的普通形容义、节目转译说和站内新写法分开；现有报道未给出可核的原节目场次、译者或首条发布。 |
 | 184 | 那咋了 | `recent-so-what` | 2021-2026 / community | 部分核实 | origin | 方言用语的普通问句与网络语境里的立场回应应分别理解；挑战稿、转述和年榜对应传播节点，首发录屏、原句首用尚待定位。 |
-| 185 | 从夯到拉 | `recent-tier-list` | 2021-2026 / community | 部分核实 | origin、platform_usage | 五档名称属于常见版本，不代表唯一格式；不认定2025是Tier list概念起点。 |
+| 185 | 从夯到拉 | `recent-tier-list` | 2021-2026 / community | 部分核实 | origin、platform_usage | 站内索引给出所见题名及稿件日期；数英和《都市快报》正文分别记录实际分档和档位用法。题名写入时间、站内可核正文和首创记录另考。 |
 | 186 | 一种很新的XX | `recent-very-new` | 2021-2026 / community | 部分核实 | platform_usage | 来源为年度语义归纳，没有唯一原评论。 |
 | 187 | 我真的会谢 | `recent-will-thank` | 2021-2026 / community | 部分核实 | platform_usage | 释义和不同源关系有全文报道；尚缺原微博与B站最早用例，2022是报道锚点，不当成确定造词年。 |
 | 188 | 为什么不ban猛犸 | `recent-ban-magnus` | 2021-2026 / esports | 部分核实 | platform_usage | ban在这里是比赛禁用；精确日期涉及赛地与北京时间差异，本条只记年份。 |
