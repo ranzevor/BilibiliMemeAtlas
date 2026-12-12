@@ -265,7 +265,7 @@
 | 224 | 人类高质量男性 | `recent-high-quality-human` | 2021-2026 / life | 部分核实 | origin、platform_usage | 报道记录公开自我介绍的用语；B站稿件以二创活动及摇滚为对象，后者采用逐字间隔写法。 |
 | 225 | 小孩哥/小孩姐 | `recent-little-expert` | 2021-2026 / life | 部分核实 | origin | 央视新闻用于儿童劳动体验；站内品牌正文解释为认可，动画稿现题则借它称虚构角色。 |
 | 226 | 爱你老己 | `recent-love-self` | 2021-2026 / life | 部分核实 | origin、platform_usage | 逗号式见稿件现题，无逗号式见青年热词名单及年末日记现简介。游戏台词的联系见中国青年网刊载评论。 |
-| 227 | 丝瓜汤 | `recent-luffa-soup` | 2021-2026 / life | 部分核实 | platform_usage | 已读报道的对话机制；最早投稿与逐字台词未独立核验。 |
+| 227 | 丝瓜汤 | `recent-luffa-soup` | 2021-2026 / life | 部分核实 | origin | 浙江宣传和羊城晚报评论转述家庭短剧，B站动态把它用作调侃，羊城晚报另举职场关系中的套用。 |
 | 228 | 躺平 | `recent-lying-flat` | 2021-2026 / life | 部分核实 | origin、platform_usage | 资料支持流行阶段与一般语义；具体作者状态不可由一个词推断。 |
 | 229 | 班味 | `recent-office-vibe` | 2021-2026 / life | 部分核实 | meaning、origin、platform_usage | 未核验B站最早使用记录。 |
 | 230 | 雪糕刺客 | `recent-price-assassin` | 2021-2026 / life | 部分核实 | platform_usage | 描述价格意外，不替代商品事实核对。 |
