@@ -1679,7 +1679,7 @@
     "source_type": "secondary",
     "access_level": "full",
     "checked_at": "2026-10-24",
-    "supports": "红温；包XX的；那咋了；2024年度语言用法 明确解释“偷感”为谨慎、不愿被注意的状态，不指实际偷窃。",
+    "supports": "红温；包XX的；那咋了；2024年度语言用法 明确解释“偷感”为谨慎、不愿被注意的状态，不指实际偷窃。2024年12月12日刊文引《语言文字周报》同日正式公布的十大网络流行语，单列“红温”，解释其从游戏过热用语到玩家状态和一般情绪的转用。",
     "limitations": "年度归纳，不证明某主播是唯一创造者。"
   },
   {
@@ -12317,6 +12317,94 @@
     "access_level": "full",
     "supports": "2022年9月14日《人民日报海外版》评论将“我真的会谢”解释为不是致谢而是带反讽的吐槽。",
     "limitations": "只记作者所举用例及反讽释义，不把评论的评价推广为人群或平台统计，也不把刊日作词源日期。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-mammoth-valve-recap21",
+    "title": "Marci Marches In（The International Grand Champions 一节）",
+    "url": "https://store.steampowered.com/news/posts/?appids=570&enddate=1635810320",
+    "publisher": "Valve（Steam Dota 2 公告）",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "2021年10月28日公告回顾Team Spirit对PSG.LGD在第五局先选Magnus并获胜夺冠。",
+    "limitations": "10月28日是公告日；只据官方赛事复盘记录选人与比分语境，不据此确认问句来源、首帖或赛果唯一原因。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-mammoth-ali213-oct21",
+    "title": "LGD痛失Ti10冠军！为什么不Ban猛犸 登上多平台热搜！",
+    "url": "https://www.ali213.net/news/html/2021-10/629583.html",
+    "publisher": "游侠网",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "页面标2021年10月18日，原创报道题名与正文均写“为什么不Ban猛犸”，把选人争论联系到当届决胜局。",
+    "limitations": "10月18日为中文报道刊日；只取可见报道文字，不用热搜宣传语估算全网热度，不复述对个人、队伍的评价。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-mammoth-36kr-wordplay21",
+    "title": "五年无冠，CN DOTA将何去何从",
+    "url": "https://www.36kr.com/p/1447997662635910",
+    "publisher": "36氪（经授权刊发竞核文章）",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2021年10月20日刊页在观赛讨论中写“猛犸不上BAN，你却要上班”，体现将禁用与上班并置的改说。",
+    "limitations": "支持署名文章所见变体与语境，不据此确认双关作者、最早写法或原始帖。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-mammoth-bili-bbj-nov21",
+    "title": "郑翔Zard的直播间里，正上演着没有奖金的Ti邀请赛",
+    "url": "https://www.bilibili.com/opus/598376535903910238",
+    "publisher": "哔哩哔哩（BB姬Studio）",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "页面标2021年11月29日；mumu署名正文开篇列“为什么不BAN猛犸？”，用来引出The Internet这场Dota 2玩家社区邀请赛。",
+    "limitations": "支持站内署名文章的现文用法；开篇列举的句子不作可定位的直播弹幕、赛事台词或口号创作记录。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-hongwen-riot-rumble",
+    "title": "Rumble — Abilities: Junkyard Titan",
+    "url": "https://www.leagueoflegends.com/en-gb/champions/rumble/",
+    "publisher": "Riot Games",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "Riot当前角色页在被动技能说明中区分危险温度（Danger Zone）和过热（Overheating）：前者强化基础技能，后者短时不能施放技能但强化普通攻击。",
+    "limitations": "仅用当前角色页机制文字，站方该英文页面不为中文俗称或早期版本数值作证。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-hongwen-17173-oct14",
+    "title": "后期无解的团战分割器机械公敌兰博上单攻略（第2页）",
+    "url": "https://lol.17173.com/content/2014-10-26/20141026170103280_2.shtml",
+    "publisher": "17173英雄联盟专区",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2014年10月26日刊的转载攻略第2页在兰博被动解析中并用“黄温”“红温”，后者形容升温后的过热打法。",
+    "limitations": "只采该期中文玩家术语及刊日，旧版技能和数值不当作现行规则；转载刊日不等于词的首用。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-hongwen-ali213-jan22",
+    "title": "红温兰博uzi什么梗 uzi红温梗介绍",
+    "url": "https://m.ali213.net/news/gl2201/771795.html",
+    "publisher": "游侠手游",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2022年1月16日释梗文章把“红温兰博”写成用于揶揄Uzi脸红的比喻。",
+    "limitations": "只采同期文章归纳的用语关系，不采对个人真切情绪、比赛结果或所谓最早画面和作者的判断。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-hongwen-bili-model-dec24",
+    "title": "2024年模型总结",
+    "url": "https://www.bilibili.com/opus/1016306733927104512",
+    "publisher": "哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "B站文章页面标2024年12月29日，作者回顾做模型时漆面受损，用“给我整红温了”自述受挫。",
+    "limitations": "取作者现文中的引申用法和页面所标日期；模型制作月份不等于用语写入月份，不采附图。",
     "checked_at": "2026-12-04"
   }
 ]
