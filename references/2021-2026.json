@@ -763,12 +763,12 @@
     ],
     "category": "life",
     "era": "2021-2026",
-    "meaning": "模仿一本正经的自我包装，常用“人类高质量XX”反讽或自嘲。",
+    "meaning": "模仿公开求偶式自我介绍里一本正经的自夸语气。把「男性」换成「摇滚」等对象，可以用来夸张宣传、反讽或自嘲。",
     "origin": {
-      "summary": "2021求偶视频中的自称引发模仿和二创。",
+      "summary": "B站一则标2021年7月4日投稿的稿件，索引现题写「人类高质量男性求偶视频」。8月1日澎湃号刊载的DT财经署名文，分别记录公开求偶视频的自称和后来出现的模仿、套写。田一名sir的B站稿件标8月13日投稿，现题把「人类高质量」用于二创活动。另有标8月19日投稿的稿件，现题逐字间隔写作「人 类 高 质 量 摇 滚」。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "amplifier"
     },
     "usage": {
       "contexts": [
@@ -791,14 +791,40 @@
       {
         "source_id": "recent-src-high-quality",
         "claims": [
-          "meaning",
-          "origin",
-          "date"
+          "meaning"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "梅花网评论讨论这种反讽式自称。"
+      },
+      {
+        "source_id": "recent-src-high-quality-bili-jul21",
+        "claims": [
+          "meaning"
+        ],
+        "note": "所据为同期稿件的索引题名。"
+      },
+      {
+        "source_id": "recent-src-high-quality-dt-aug21",
+        "claims": [
+          "meaning"
+        ],
+        "note": "署名报道将词形归于公开求偶式自我介绍。"
+      },
+      {
+        "source_id": "recent-src-high-quality-bili-call-aug21",
+        "claims": [
+          "meaning"
+        ],
+        "note": "二创活动的索引现题与话题。"
+      },
+      {
+        "source_id": "recent-src-high-quality-bili-rock-aug21",
+        "claims": [
+          "meaning"
+        ],
+        "note": "题名把「男性」替换为「摇滚」，逐字间隔书写。"
       }
     ],
-    "notes": "仅保留公开表演的模板，不保留无关个人信息。"
+    "notes": "报道记录公开自我介绍的用语；B站稿件以二创活动及摇滚为对象，后者采用逐字间隔写法。"
   },
   {
     "id": "recent-happy-planet",
@@ -2362,12 +2388,12 @@
     ],
     "category": "life",
     "era": "2021-2026",
-    "meaning": "回看某个普通瞬间，强调它后来成了转折，也可反差自嘲。",
+    "meaning": "用齿轮转动比喻事后看来改变走向的瞬间。常用于回顾个人经历，也能用于宣布比赛入围等转折。",
     "origin": {
-      "summary": "2023前后对照视频与回忆文案推动这类叙事句式传播。",
+      "summary": "标2021年第3卷第11期的《现代教育与实践》论文，第2页第3.2.2节的作者叙述用了完整句。B站一则释梗稿标2023年7月19日投稿，现题用完整句；7月29日刊载的《浙江宣传丨命运的齿轮正在悄悄转动》正文讨论回顾人生转折的用法。B站猫邮杯8月15日所标公告现文把这句话用于公布入围。华中师大12月23日刊文记录12月20日揭晓的「汉语盘点2023」年度十大网络用语，其中列有此句。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -2389,14 +2415,40 @@
       {
         "source_id": "recent-src-fate",
         "claims": [
-          "meaning",
-          "origin",
-          "date"
+          "meaning"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "浙江宣传的变体题名与正文中的完整写法。"
+      },
+      {
+        "source_id": "recent-src-gears-pedagogy-vol3",
+        "claims": [
+          "meaning"
+        ],
+        "note": "卷期文字中的情节叙述，见论文第2页第3.2.2节。"
+      },
+      {
+        "source_id": "recent-src-gears-bili-explainer-jul23",
+        "claims": [
+          "meaning"
+        ],
+        "note": "释梗稿的现题和稿件标注。"
+      },
+      {
+        "source_id": "recent-src-gears-bili-owlpost-aug23",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "活动作者现文中把这句话用于入围公告。"
+      },
+      {
+        "source_id": "recent-src-gears-ccnu-annual23",
+        "claims": [
+          "meaning"
+        ],
+        "note": "校方报道记载12月20日揭晓的年度十大网络用语。"
       }
     ],
-    "notes": "相似成句早已见于文艺作品，首创不可由2023流行倒推。"
+    "notes": "论文作者用它写人物关系的转折，猫邮杯活动作者用它宣布入围。7月释梗稿另据索引题名。"
   },
   {
     "id": "recent-far-ahead",
