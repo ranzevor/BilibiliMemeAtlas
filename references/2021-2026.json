@@ -2468,16 +2468,18 @@
     "term": "水灵灵地XX",
     "aliases": [
       "就这么水灵灵地",
-      "水灵灵的"
+      "水灵灵的",
+      "水灵灵地×××",
+      "（就这么）水灵灵地××"
     ],
     "category": "community",
     "era": "2021-2026",
-    "meaning": "为普通动作添活泼或突然的感觉，也可用轻快语气反衬尴尬。",
+    "meaning": "原来形容人好看有精神，或事物润泽有生气；放在动作前的网络句式把一件事说得生动、引人注意，也能用轻快语气反衬意外或尴尬。",
     "origin": {
-      "summary": "2024偶像视频中的说法被改写成可替换的动作模板。",
+      "summary": "B站一条标2024年7月10日投稿的妆教索引，题名用“就这样水灵灵地”，简介又写“水灵灵的”；8月9日标为编辑的萌宠活动动态现文用“就这么水灵灵地来啦”预告活动。12月2日《咬文嚼字》十大流行语收录形式“水灵灵地×××”，同期报道将动作套式与韩国艺人展示合照的中文译法联系起来。12月12日《语言文字周报》另以“（就这么）水灵灵地××”收入年度十大网络流行语。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -2496,16 +2498,37 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "recent-src-slang24",
+        "source_id": "recent-src-water-bili-cos-jul24",
         "claims": [
           "meaning",
-          "origin",
-          "date"
+          "platform_usage"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "记录同一公开稿件题名和简介分别写“地”和“的”；投稿时间不是用语写入记录。"
+      },
+      {
+        "source_id": "recent-src-water-bili-pet-aug24",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "作者现文真实使用句式强调即将到来的活动，不是转贴的排行榜或后置弹幕。"
+      },
+      {
+        "source_id": "recent-src-water-ywzj-people-dec24",
+        "claims": [
+          "meaning"
+        ],
+        "note": "收录的是该编辑部当年榜中的形式，采访画面与翻译版本仍需原件。"
+      },
+      {
+        "source_id": "recent-src-2024-language-weekly-wenhui",
+        "claims": [
+          "meaning"
+        ],
+        "note": "《语言文字周报》名录采用括号标可省略的起头，乘号数也与《咬文嚼字》所列写法不同。"
       }
     ],
-    "notes": "来源只描述偶像视频背景，不给出未经核实的首发日期。"
+    "notes": "汉语的普通形容义、节目转译说和站内新写法分开；现有报道未给出可核的原节目场次、译者或首条发布。"
   },
   {
     "id": "recent-office-vibe",
@@ -3867,12 +3890,12 @@
     ],
     "category": "community",
     "era": "2021-2026",
-    "meaning": "用反问表示“不必因此否定自己”或“不在乎该评价”，也可能是拒绝沟通。",
+    "meaning": "字面上可问“那又怎么了”；用作网络接话时，常以反问表示不必被别人的评价左右，也能用来调侃、反驳或结束话题。",
     "origin": {
-      "summary": "方言短句更早存在，2024以拒绝内耗的短视频用法流行。",
+      "summary": "抖音索引标2024年6月9日的稿件以“那咋了火遍全网！”作题；6月30日另一条索引写“那咋了挑战”。10月28日西安交大新闻与传播研究所转载的评论把2024年的传播和抖音博主宣传这句接话的录屏联系起来。12月12日，《语言文字周报》将它收入年度十大网络流行语；12月20日光明网刊文分别讨论舒缓自我怀疑和拿短句终结谈话的情形。一份页面标编辑于2025年5月2日的B站品牌动态也直接在正文用它作玩笑式反问。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -3891,16 +3914,57 @@
     "evidence_status": "partial",
     "evidence": [
       {
+        "source_id": "recent-src-naza-douyin-2024-jun09",
+        "claims": [
+          "meaning"
+        ],
+        "note": "标题显示该短句已是解说对象；标题中‘火遍全网’是作者措辞，不作流量统计。"
+      },
+      {
+        "source_id": "recent-src-naza-douyin-2024-jun30",
+        "claims": [
+          "meaning"
+        ],
+        "note": "另一份可定位的挑战题名，传播时间与首发日期是不同事实。"
+      },
+      {
+        "source_id": "recent-src-naza-xjtu-2024",
+        "claims": [
+          "meaning"
+        ],
+        "note": "只作录屏说法的明确归属，不将其当成原视频或断定更早普通短句的出处。"
+      },
+      {
         "source_id": "recent-src-naza",
         "claims": [
-          "meaning",
-          "origin",
-          "date"
+          "meaning"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "上观报道转述《语言文字周报》对反问功能的说明，所述短视频不是该词最早出现的可定位记录。"
+      },
+      {
+        "source_id": "recent-src-2024-language-weekly-wenhui",
+        "claims": [
+          "meaning"
+        ],
+        "note": "2024年12月12日《语言文字周报》的年度入选记录，榜单日期不是首用。"
+      },
+      {
+        "source_id": "recent-src-naza-gmw-context-dec24",
+        "claims": [
+          "meaning"
+        ],
+        "note": "同一反问可在不同场合表示释然或拒绝交流。"
+      },
+      {
+        "source_id": "recent-src-naza-bili-keyboard-may25",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "原动态正文实际使用完整词面，不把话题标记或普通问句日期作首用。"
       }
     ],
-    "notes": "不确定最早平台和作者；普通反问与流行模板应消歧。"
+    "notes": "方言用语的普通问句与网络语境里的立场回应应分别理解；挑战稿、转述和年榜对应传播节点，首发录屏、原句首用尚待定位。"
   },
   {
     "id": "recent-bella-warden",
