@@ -12527,5 +12527,49 @@
     "supports": "2024年10月22日页面标题用“对宁弹墙”，正文用“对宁谈墙”评论双方各说各话。",
     "limitations": "只记报道作者现文两种写法和语境，不将图中转录、评论截图或作者立场作原始语料。",
     "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-musicbox-douyin-apr23",
+    "title": "载物的音乐盒还有这么多打开方式呀",
+    "url": "https://www.douyin.com/video/7225794324842188089",
+    "publisher": "抖音（CSGO 解说马西西）",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "站方索引的现题含“载物的音乐盒”，并标2023年4月25日上传。",
+    "limitations": "只用索引题名及投稿日标记，未用媒体、评论、附带用户字段或展示量；不据此断首发与原比赛。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-musicbox-vitality-jun23",
+    "title": "TEAM VITALITY WINS THE BLAST.TV PARIS MAJOR",
+    "url": "https://vitality.gg/en-na/blogs/presse/team-vitality-remporte-le-blast-tv-paris-major",
+    "publisher": "Team Vitality",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "2023年6月22日的俱乐部巴黎Major战报将ZywOo与apEX列在同一阵容。",
+    "limitations": "只记赛事当时队内身份，不把俱乐部官文作中文绰号、比赛当日或具体反应的凭证。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-musicbox-hupu-jun25",
+    "title": "盘点cs2职业哥外号——apEX篇",
+    "url": "https://bbs.hupu.com/633368192.html",
+    "publisher": "虎扑CS2社区",
+    "source_type": "community",
+    "access_level": "full",
+    "supports": "2025年6月23日的作者正文把“载物的专属音乐盒”列在apEX名下，以载物高光之后的反应解释该说法。",
+    "limitations": "引用范围为社区作者对该绰号及赛场反应的解释。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-musicbox-bili-reverse-mar25",
+    "title": "玩机器看Apex四杀1v3！ZywOo直接开喊！这下身份互换载物成音乐盒了",
+    "url": "https://www.bilibili.com/video/BV1j292YiE8c/",
+    "publisher": "哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "站方索引给出标2025年3月7日的稿件；现题用‘身份互换’打趣让载物成为‘音乐盒’。",
+    "limitations": "只按题名解释变用，不确认素材行为、对局或投稿日即题名写入时间。",
+    "checked_at": "2026-12-04"
   }
 ]
