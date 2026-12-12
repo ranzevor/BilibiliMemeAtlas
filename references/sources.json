@@ -1574,14 +1574,14 @@
   },
   {
     "id": "recent-src-mainly",
-    "title": "Learn New Chinese Slang on Companionship",
+    "title": "How to “Focus” Like a Chinese Netizen",
     "url": "https://www.theworldofchinese.com/2023/06/all-that-matters-is-companionship/",
-    "publisher": "汉语世界",
+    "publisher": "《汉语世界》",
     "source_type": "secondary",
-    "access_level": "snippet",
-    "checked_at": "2026-10-23",
-    "supports": "主打一个陪伴等模板的自嘲和突出特点用法",
-    "limitations": "未给出可确证的唯一首创。"
+    "access_level": "full",
+    "supports": "2023年6月17日现正文列出上学、上班、游戏和淄博烧烤语境，例如突出陪伴、玩得尽兴或做得走心，兼见“主打的就是一个”填法。",
+    "limitations": "采用作者刊文的解释和例句，不凭概述认定原生帖、唯一首创者或平台传播路径。",
+    "checked_at": "2026-12-12"
   },
   {
     "id": "recent-src-fate",
@@ -11921,6 +11921,105 @@
     "access_level": "metadata",
     "supports": "站方索引所见题名以“绝绝子”称赞点心，稿件标2021年6月26日投稿。",
     "limitations": "只采索引现题及稿件日期，不核画面、原话、食物实际品质或题名写入时刻。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-prefab-2025-ywzj-announcement-cns",
+    "title": "为何它们成为2025年十大流行语？",
+    "url": "https://www.chinanews.com/m/cul/2025/12-02/10525514.shtml",
+    "publisher": "中国新闻网",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "中国新闻网2025年12月2日报道《咬文嚼字》编辑部当天公布十大流行语，名单列“预制××”。",
+    "limitations": "只据当日报道确认名单、公布日与实际词形，不将入选日用作首次出现时间，也不将公布范围当作站内热度。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-mainly-bili-apr22",
+    "title": "〖直播回放〗开船，主打一个陪伴 2023年4月22日11点场",
+    "url": "https://www.bilibili.com/list/14313134?bvid=BV1wk4y1J7Xv&oid=740302139",
+    "publisher": "哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "站方选集的匹配稿件现题写“主打一个陪伴”，并由题名标注2023年4月22日11点场。",
+    "limitations": "场次来自现题，非上传时间或该句入题时刻；只据公开元数据，不使用直播画面、声音或评论。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-mainly-bili-aug07",
+    "title": "热血江湖手游：强化装备武器＋10技巧分享，全靠九分技巧一分运气，强化主打一个陪伴。",
+    "url": "https://www.bilibili.com/opus/826941922180333618",
+    "publisher": "哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "作者专栏现题用“强化主打一个陪伴”写游戏装备强化，现正文谈技巧与运气；专栏页面标编辑于2023年8月7日。",
+    "limitations": "用作者当前题文判断语境，不从编辑标记推断首发日，不把该句当成游戏官方术语或攻略有效性证明。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-2023-hypd-commerce-network",
+    "title": "快讯 | “汉语盘点2023”之年度十大网络用语发布",
+    "url": "https://www.cp.com.cn/Content/2023/12-12/1219021077.html",
+    "publisher": "商务印书馆",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "主办方官网记载国家语言资源监测与研究中心于2023年12月12日发布年度十大网络用语，名单列“主打一个××”“显眼包”“多巴胺穿搭”“命运的齿轮开始转动”等；正文分别解说强调一个特点、以戏谑方式称呼勇于展示的人或物、用穿搭营造愉悦感、标记人生转折。",
+    "limitations": "只据该届年度十大网络用语的入选及解读，不据榜单断定最早使用、来源平台或原帖。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-prefab-bili-life-oct23",
+    "title": "吃着预制菜，过着预制人生",
+    "url": "https://www.bilibili.com/video/BV1994y1t7Yb/",
+    "publisher": "哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "站方索引所见投稿现题并列“预制菜”和“预制人生”，所列投稿日2023年10月16日。",
+    "limitations": "只采索引题名及投稿日，不据此确定当时标题、视频对白、首发或近义形式的来源。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-prefab-cqnews-friends-2024",
+    "title": "预制朋友圈火了！出去玩一次发五年，网友：还以为只有我这样？",
+    "url": "https://www.cqnews.net/1/detail/1288461746653822976/web/content_1288461746653822976.html",
+    "publisher": "华龙网转载《潇湘晨报》",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2024年9月25日转载页解释“预制朋友圈”为预先准备内容、随后按不同时间发布，并转述“拍预制朋友圈，享预制人生”的说法。",
+    "limitations": "据报道现文字，不收录用户图像、评论原帖或热榜数据；报道举例不能给首创定名或定日。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-prefab-lifeweek-dec24",
+    "title": "过“预制生活”，年轻人“攻略人生”的终极形态？",
+    "url": "https://www.lifeweek.com.cn/h5/article/detail.do?artId=240293",
+    "publisher": "三联生活周刊",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "2024年12月25日刊文并举预制朋友圈、预制婚礼、预制留学等，区别主动安排以节省准备精力与被动套用固定流程。",
+    "limitations": "只据作者的现文解释及示例，不转述受访人身份和个人生活细节，不把专题视为普及率调查或首用证据。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-prefab-gmw-life-feb25",
+    "title": "光明网评论员：多一些勇气，打破“预制人生”",
+    "url": "https://guancha.gmw.cn/2025-02/27/content_37875257.htm",
+    "publisher": "光明网",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "2025年2月27日评论员正文在举例说明内容提前准备之后，用“预制人生”批评按标准编排、排除意外的生活。",
+    "limitations": "评论员对生活方式的用语例，不采其他话题的交易信息或食品质量判断，不据此确定词源。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-2025-ywzj-awards-pds",
+    "title": "前沿动态 | 《咬文嚼字》编辑部发布“2025年十大流行语”",
+    "url": "https://wxy.pdsu.edu.cn/info/1119/7238.htm",
+    "publisher": "平顶山学院文学院转载《咬文嚼字》公众号",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "2025年12月11日转载的编辑部文字列“预制××”“活人感”“从从容容、游刃有余，匆匆忙忙、连滚带爬”等入该刊十大流行语；“预制××”项以“预制人”“预制内容”解释模板化及去个性表达。",
+    "limitations": "学院页面日期是转载标记；只采编辑部名单和释义，不据此证实文中提到的商业指控、食品指标或首创。",
     "checked_at": "2026-12-12"
   }
 ]
