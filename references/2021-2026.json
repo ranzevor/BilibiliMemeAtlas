@@ -744,9 +744,9 @@
     ],
     "category": "life",
     "era": "2021-2026",
-    "meaning": "夸张形容在社交场合自在大胆、敢表现自己，也可能调侃过度打扰。",
+    "meaning": "用类似病名的形式夸张形容社交时不怯场、敢主动表达；既可赞人自如，也可调侃过于张扬的举动。",
     "origin": {
-      "summary": "2021短视频与评论中的“社牛”标签传播，B站评论起点说法仍属考证线索。",
+      "summary": "B站一则舞蹈稿标2021年8月31日投稿，索引现题写完整词形。澎湃号9月7日刊载的开菠萝财经文章转述网友把线索指到7月26日的一条B站评论；9月9日刊载的北京大学出版社文章解释社交不怯场的说法，并写其溯源不可考。B站一篇标9月28日的综艺推荐专栏，现文用它形容唱作人；10月6日标注投稿的另一舞团稿件，索引现题写「社交牛逼症版」。",
       "date": null,
       "precision": "unknown",
       "bilibili_role": "uncertain"
@@ -773,14 +773,47 @@
       {
         "source_id": "recent-src-she-niu",
         "claims": [
-          "meaning",
-          "origin",
+          "meaning"
+        ],
+        "note": "沿用讨论行为语义及传播分歧的报道。"
+      },
+      {
+        "source_id": "recent-src-social-bold-bili-aug21",
+        "claims": [
+          "meaning"
+        ],
+        "note": "舞蹈改编稿的索引现题。"
+      },
+      {
+        "source_id": "recent-src-social-bold-kbl-sep21",
+        "claims": [
+          "meaning"
+        ],
+        "note": "7月26日评论日期是媒体转述网友的线索。"
+      },
+      {
+        "source_id": "recent-src-social-bold-pku-sep21",
+        "claims": [
+          "meaning"
+        ],
+        "note": "出版社文章解释用法并明确称溯源不可考。"
+      },
+      {
+        "source_id": "recent-src-social-bold-bili-music-sep21",
+        "claims": [
           "platform_usage"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "推荐文章作者用词评价综艺唱作人。"
+      },
+      {
+        "source_id": "recent-src-social-bold-bili-oct21",
+        "claims": [
+          "meaning"
+        ],
+        "note": "舞团稿的索引现题另用「社交牛逼症版」。"
       }
     ],
-    "notes": "来源明确列出不同溯源说法，故不写精确首创时间。"
+    "notes": "8月和10月两则舞蹈稿提供现题用法，9月的综艺推荐提供站内作者现文。7月评论节点来自媒体转述。"
   },
   {
     "id": "recent-high-quality-human",
