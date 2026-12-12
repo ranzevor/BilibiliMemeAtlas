@@ -13099,5 +13099,38 @@
     "supports": "站方索引标2021年5月27日，所示题名含「肌肉金轮」；简介另写一个标作「原版视频」的稿件编号。",
     "limitations": "仅限题名、所标稿件日期及当前简介引用关系；不连带核定被引用作品是首发、署名或所有素材的权利，也不收录原样人像。",
     "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-ccb-bili-jan25",
+    "title": "〖白给梗科普〗xx笑传之ccb是什么梗",
+    "url": "https://www.bilibili.com/video/BV18FrWYxEGx/",
+    "publisher": "哔哩哔哩·稿件元数据",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "站方索引给出的稿件日期为2025年1月5日，所示题名直接写小写的「xx笑传之ccb」。",
+    "limitations": "仅取站方索引所见题名与稿件日期；两者不等于标题写入时间，未据此认定稿件原话、观众回复或首用。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-ccb-gamersky-feb25",
+    "title": "回顾2024年全部烂梗后，我脑中竟只剩下“踩踩背”",
+    "url": "https://www.gamersky.com/news/202502/1880268.shtml",
+    "publisher": "游民星空",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2025年2月5日作者回顾2024年流行的题式，区分同名漫画情节、动画与电棍二创，以「拆拆包」等说明如何替换后半。",
+    "limitations": "为作者回顾和举例，不是各例的原帖、模板首创记录或唯一规则；仅保留中性的短词形，不采粗俗变体、攻击性评价或原画。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-ccb-rule-wiki-jul25",
+    "title": "规则怪谈笑传之踩踩背",
+    "url": "https://rule-wiki.wikidot.com/ccb",
+    "publisher": "规则怪谈档案馆",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "用户虚构作品现题按「规则怪谈笑传之踩踩背」替换前段；作品信息写页面创建于2025年7月28日。",
+    "limitations": "只采现题和所标页面创建日，不绑定题名最初写入时刻或最早使用，也不转载创作正文、角色台词或图像。",
+    "checked_at": "2026-12-04"
   }
 ]
