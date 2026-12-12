@@ -1771,17 +1771,6 @@
     "limitations": "未观看视频；未据此认定最早出处或全站热度。"
   },
   {
-    "id": "recent-src-lamb",
-    "title": "看了毛尖和许知远的diss局，一时不知道站谁",
-    "url": "https://m.huxiu.com/article/4816697.html",
-    "publisher": "虎嗅",
-    "source_type": "secondary",
-    "access_level": "snippet",
-    "checked_at": "2026-10-23",
-    "supports": "最棒的小羊关联懒羊羊和自我肯定",
-    "limitations": "文章并非最早原视频；B站传播节点待补。"
-  },
-  {
     "id": "recent-src-soup",
     "title": "浙江宣传 | 这碗“丝瓜汤”，你喝了吗",
     "url": "https://zjnews.zjol.com.cn/zjxc/202509/t20250916_31232742.shtml?v=1.0",
@@ -11481,6 +11470,50 @@
     "access_level": "metadata",
     "supports": "B站站方索引显示稿件标2026年9月1日，所见题名为“你怎么知道我钓到了蓝色大肥鱼？”。现简介自述基于上善无形原角色开展二创，并列CC BY-NC-SA 4.0与非商业使用。",
     "limitations": "作者只对该稿件作上述表述。采用站方索引题名、投稿日及简介声明，不采第三方图像，不据此认定原作、标志或其他改编的授权。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-lamb-bili-group-sep21-2025",
+    "title": "我们都是最棒的小羊！！！",
+    "url": "https://www.bilibili.com/video/BV1HyJdzbEfd/",
+    "publisher": "哔哩哔哩投稿索引",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "公开索引显示稿件标2025年9月21日22:41:35，现题名用‘我们都是最棒的小羊’。",
+    "limitations": "只取站方公开索引的题名和投稿日期，不用日期校定这些字的写入时间或把音视频内容当已读。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-lamb-bjnews-sep23-2025",
+    "title": "“小羊啊我长大了”，一次跨越时空的情感共鸣 | 新京报快评",
+    "url": "https://m.bjnews.com.cn/detail/1758623865168607.html",
+    "publisher": "新京报",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "新京报2025年9月23日快评以“最棒的小羊”称对方，正文写网友借喜羊羊、懒羊羊等形象分享日常。",
+    "limitations": "采用快评自身的说法及所述传播语境；不凭其定位原片、第一张配图、画师或首帖。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-lamb-bili-song-sep30-2025",
+    "title": "循环歌单|《最棒的小羊の小曲》奇思妙想喜羊羊",
+    "url": "https://www.bilibili.com/video/BV1hSnkzrEBq/",
+    "publisher": "哔哩哔哩投稿索引",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "公开索引显示稿件标2025年9月30日08:56:48，现题名把‘最棒的小羊の小曲’与‘奇思妙想喜羊羊’写在一起。",
+    "limitations": "此为投稿者现题的音乐关联，不核实际音轨、歌词、配图、版权或初次配用。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-lamb-univs-lijiang-oct22-2025",
+    "title": "校园“小羊”成长记，以青春底色绘就成长华章",
+    "url": "https://xyh.univs.cn/a/xyh_xyh_ljwhlyxyynrmgzs/251022/2021577.shtml?source=xyh",
+    "publisher": "丽江文化旅游学院艺宁融媒通讯站／中国大学生在线校园号",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "2025年10月22日署为原创的校园全文称‘我是最棒的小羊’为‘小羊文学’的核心短语，并以校园日常举例解释自我肯定。",
+    "limitations": "采用校园号作者现文总结的网络用语和自我肯定语境，不采个人例子、不依据文章日期判断首用或心理效果。",
     "checked_at": "2026-12-12"
   }
 ]

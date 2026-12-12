@@ -2889,12 +2889,12 @@
     ],
     "category": "acg",
     "era": "2021-2026",
-    "meaning": "借懒羊羊等童年形象，肯定普通人的努力和成长，常用来鼓励自己。",
+    "meaning": "借《喜羊羊与灰太狼》中的小羊形象，肯定日常努力、小成就或长大后的自己。说“我是最棒的小羊”可以给自己打气，说“你是”或“我们都是”则用来肯定对方或彼此。",
     "origin": {
-      "summary": "2025懒羊羊画面与个人经历文案合流成模仿模板。",
+      "summary": "B站一则标2025年9月21日投稿的稿件，站方索引所见题名写“我们都是最棒的小羊”。新京报9月23日的快评用“最棒的小羊”肯定成长，并写到网友借喜羊羊、懒羊羊分享生活。标9月30日投稿的另一B站稿件在现索引题名把“最棒的小羊の小曲”与《奇思妙想喜羊羊》并列。10月22日，丽江文化旅游学院校园号文章以“我是最棒的小羊”概括用小成就给自己打气的“小羊文学”。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -2913,16 +2913,37 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "recent-src-lamb",
+        "source_id": "recent-src-lamb-bili-group-sep21-2025",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "站方索引题名是复数形式，投稿日期不代替题名书写时间，也不是原动画台词。"
+      },
+      {
+        "source_id": "recent-src-lamb-bjnews-sep23-2025",
         "claims": [
           "meaning",
-          "origin",
           "date"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "快评现文用第二人称鼓励，并写借喜羊羊、懒羊羊分享日常，和第一人称模板不同。"
+      },
+      {
+        "source_id": "recent-src-lamb-bili-song-sep30-2025",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "站方索引题名同时出现“小曲”和《奇思妙想喜羊羊》，只说明该稿件题名的关联。"
+      },
+      {
+        "source_id": "recent-src-lamb-univs-lijiang-oct22-2025",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "校园号作者说明第一人称说法用来肯定日常小成就。"
       }
     ],
-    "notes": "未核验最早配图文案和B站传播起点。"
+    "notes": "原动画、网络文案和投稿所写的音乐关联分别记录。文章日期与稿件时间不用于确定原动画对白、音轨、配图来源或网络文案的最先出现。"
   },
   {
     "id": "recent-luffa-soup",
