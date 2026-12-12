@@ -1683,17 +1683,6 @@
     "limitations": "年度归纳，不证明某主播是唯一创造者。"
   },
   {
-    "id": "recent-src-gold",
-    "title": "班味、city不city最流行",
-    "url": "https://www.chinawriter.com.cn/n1/2024/1213/c403994-40381439.html",
-    "publisher": "中国作家网",
-    "source_type": "secondary",
-    "access_level": "snippet",
-    "checked_at": "2026-10-24",
-    "supports": "2024年度网络用语榜单列出“含金量还在上升”；不支持该表达的具体释义。",
-    "limitations": "榜单只证实流行阶段，非精确首创时间。 正文仅列名，不能从full层级推导meaning命题。"
-  },
-  {
     "id": "recent-src-mambo",
     "title": "那些你没玩过游戏也知道的表情包，都是怎么火的？（三）",
     "url": "https://news.17173.com/content/02202025/015404938.shtml",
@@ -11745,6 +11734,94 @@
     "access_level": "metadata",
     "supports": "B站公开索引所见题名以“他在CPU你”问网络用法，稿件标2022年9月30日投稿。",
     "limitations": "采用站方索引现题和稿件日期；不从该稿推断原始采访文字、首播、首帖或标题写入时刻。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-gold-bili-go-nov24-2023",
+    "title": "战老的含金量还在上升！（题名节录）",
+    "url": "https://www.bilibili.com/video/BV1n94y1J7Dv/",
+    "publisher": "哔哩哔哩稿件页",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "站内稿件页面标2023年11月24日，现题首句使用“战老的含金量还在上升！”作围棋语境的评价。",
+    "limitations": "只用现题首句与稿件日期，不引用后半部分的商业判断，不看播放内容或从稿件时间确定现题何时写入。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-gold-jinwan-sina-nov03-2024",
+    "title": "含金量还在上升",
+    "url": "https://k.sina.com.cn/article_7517400647_1c0126e47059062swu.html",
+    "publisher": "今晚报／新浪转载",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "2024年11月3日转载页的正文用影视翻拍后重看旧版为例，解释事后重新评价的‘含金量还在上升’。",
+    "limitations": "只取作者写出的语义说明和新浪页面所示刊载时间，不评估作品评级、首用或资金含义。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-gold-bili-artist-column-jan01-2025",
+    "title": "檀健次“全能艺人”的含金量还在上升！我们来分析一下他爆火的原因吧",
+    "url": "https://www.bilibili.com/opus/1017476755994181639?bsource=toutiao_bilibilih5",
+    "publisher": "哔哩哔哩个人专栏",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "B站个人专栏页面标2025年1月1日；现题借这句话评价演员，正文谈到表演、节目与音乐作品。",
+    "limitations": "只用专栏作者撰写的文章题名与相应正文语境，不独立验证艺人的成绩陈述、标题写入时刻，也不收文中影音素材。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-greek-god-bili-guide-jan06",
+    "title": "古希腊掌管XX的神是什么梗〖梗指南〗",
+    "url": "https://www.bilibili.com/list/ml2946073604?bvid=BV12e411i7hD&oid=240893186",
+    "publisher": "哔哩哔哩合集稿件页",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "B站合集所选稿件页面标2024年1月6日，同稿的站方中文索引现题用XX作为空位。",
+    "limitations": "合集阅读时题头为英文版；中文题名以同一稿件站方索引为准。只采用标题元数据与日期，不从说明推原帖、素材或首用。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-greek-god-podcast-apr20",
+    "title": "Vol.122 古希腊掌管纠结的神，是我",
+    "url": "https://podcasts.apple.com/sg/podcast/vol-122-%E5%8F%A4%E5%B8%8C%E8%85%8A%E6%8E%8C%E7%AE%A1%E7%BA%A0%E7%BB%93%E7%9A%84%E7%A5%9E-%E6%98%AF%E6%88%91/id1494093522?i=1000653062118",
+    "publisher": "没理想编辑部／Apple Podcasts",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "节目页显示2024年4月20日，第122期题名自称‘古希腊掌管纠结的神’，概要讨论日常选择中的犹豫。",
+    "limitations": "以节目方题名和概要为限，不转述节目原音、来宾个人经历或认定自嘲句式由此开始。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-greek-god-nfnews-may30",
+    "title": "“古希腊掌管xx的神”是什么梗？",
+    "url": "https://static.nfnews.com/content/202405/30/c8952661.html",
+    "publisher": "南周有梗／南方＋",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2024年5月30日南周有梗正文把题名里的格式解释为夸擅长某事的语言，并举柠檬茶、猜拳等填项。",
+    "limitations": "只取释义与例子；文章溯及的某科普帖没有具体引用定位，不把神话事实或作者推测用作网络首创证据。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-2024-language-weekly-wenhui",
+    "title": "为什么这些词成了互联网“嘴替”",
+    "url": "https://www.chinawriter.com.cn/n1/2024/1216/c403994-40382887.html",
+    "publisher": "文汇报（许旸）／中国作家网",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2024年12月16日转载页正文称12月12日《语言文字周报》公布年度十大网络流行语，包含‘古希腊掌管××的神’和‘偷感（很重）’；同天另一机构另发十大网络用语。",
+    "limitations": "仅据报道确定两项榜单各自的类别及列词，不并榜、不当首次使用，也不据其他词条入选推定出处。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-greek-god-bili-color-mar29-2024",
+    "title": "古希腊掌管调色的神！！！",
+    "url": "https://www.bilibili.com/video/BV12C411t7q9/",
+    "publisher": "哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "B站公开索引标2024年3月29日投稿，题名把句式的空位实填为“调色”。",
+    "limitations": "仅采用索引现题和稿件日期，不把作者的夸张题名当作对调色能力的事实评级，不确定题名写入时刻。",
     "checked_at": "2026-12-12"
   }
 ]
