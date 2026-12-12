@@ -1279,23 +1279,23 @@
     "id": "recent-src-bengbu",
     "title": "安徽神隐的美食小城，这次真的“蚌埠住了”",
     "url": "https://www.thepaper.cn/newsDetail_forward_14958623",
-    "publisher": "澎湃号·湃客",
-    "source_type": "secondary",
-    "access_level": "snippet",
-    "checked_at": "2026-10-23",
-    "supports": "蚌埠住了是绷不住了的地名谐音；2021传播",
-    "limitations": "专栏文章只支持释义和当时存在，不支持唯一首创。"
+    "publisher": "五月／走着瞧旅行（澎湃号刊载）",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-12",
+    "supports": "2021年10月19日澎湃号刊载的旅行文章，现题和正文写“蚌埠住了”，文中解释“蚌埠”是安徽当地地名、“蚌埠住了”是“绷不住了”的谐音。",
+    "limitations": "采用作者的现文用法与刊载日期，不凭文章判定网络首用，不收录像或图像。"
   },
   {
     "id": "recent-src-bengbu-bili",
     "title": "我真蚌埠住了！去蚌埠旅游2天2夜会好玩吗?",
     "url": "https://www.bilibili.com/video/BV1wf4y1J7KX/",
-    "publisher": "B站视频发布者",
+    "publisher": "哔哩哔哩",
     "source_type": "primary",
-    "access_level": "snippet",
-    "checked_at": "2026-10-23",
-    "supports": "2021年10月B站以该词命名旅游视频",
-    "limitations": "未观看视频；未据此认定最早出处或全站热度。"
+    "access_level": "metadata",
+    "checked_at": "2026-12-12",
+    "supports": "B站公开索引标2021年10月2日投稿；现题同时用“我真蚌埠住了”与“去蚌埠旅游”，简介用同一网络词形引入旅行目的地。",
+    "limitations": "采用站方索引所见题名、简介和稿件日期，不看录像或确定题名写入时刻。"
   },
   {
     "id": "recent-src-she-niu",
@@ -11679,6 +11679,72 @@
     "access_level": "metadata",
     "supports": "B站公开索引标2026年10月5日投稿，现题并列“万界修理铺”和“算了嘛警官”。",
     "limitations": "仅取现题和稿件日期；标题里的活动标签不证明具体生成方式，题名也不确定原节目对白或授权。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-bengbu-shenzhen-daily-2021",
+    "title": "Catch Phrase | 蚌埠住了（bèngbùzhùle）",
+    "url": "https://www.eyeshenzhen.com/content/2021-12/07/content_24796051.htm",
+    "publisher": "Shenzhen Daily／EYESHENZHEN",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "页面标2021年12月7日更新，双语正文解释地名近音和情绪反应，例句以难以忍笑使用‘蚌埠住了’。",
+    "limitations": "日期是词语页标注的更新日；对话是语言栏示例，不冒充当日站内弹幕、真人原话或首次书写。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-bengbu-sogou-fasttech-2021",
+    "title": "搜狗输入法发布2021年度榜单：十大流行语、十大网民现象",
+    "url": "https://finance.sina.com.cn/tech/2021-12-06/doc-ikyakumx2381925.shtml",
+    "publisher": "快科技／新浪科技",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2021年12月6日报道搜狗输入法发布2021国民年度流行语TOP100超级榜，正文的‘十大流行语’分类包括‘蚌埠住了’。",
+    "limitations": "只记录该输入法榜单的日期和名单，不把列表顺序断言为票数名次、汉语盘点、斗鱼或B站发布。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-bengbu-douyu-gamersky-2021",
+    "title": "斗鱼2021年弹幕又双叒叕破百亿了 看完你就“蚌埠住了”",
+    "url": "https://ol.gamersky.com/news/202112/1448677.shtml",
+    "publisher": "游民星空（整理）",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2021年12月28日稿报道斗鱼发布该年十大弹幕词，把‘蚌埠住了’列作年度最佳，同时解释该句可指忍不住哭或笑。",
+    "limitations": "属于斗鱼的年度弹幕，并非输入法或B站榜单。报道所示117亿条是斗鱼当年全部弹幕，不是本词次数。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-cpu-neworiental-sep27-2022",
+    "title": "“他在CPU你”“他在KTV你”……互联网PUA进化史能有多离谱",
+    "url": "https://k.sina.cn/article_1653662315_6290e26b01900zdfi.html",
+    "publisher": "新东方英语官方账号／新浪",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2022年9月27日的文章转引演员许娣受访时说“他在CPU你”；作者推测是把PUA说错，并在标题、正文用其它缩写的写法。",
+    "limitations": "受访者的字面话语来自文章转引，口误是作者推测；日期属于文章，不是原采访录制或首播日。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-cpu-17173-dec07-2022",
+    "title": "游戏这一年：我怀疑你在CPU我！2022年游戏圈流行语，原神一个带火一大半！",
+    "url": "https://news.17173.com/content/12072022/090045134_all.shtml",
+    "publisher": "17173",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "2022年12月7日标题与正文小节使用‘我怀疑你在CPU我’，将CPU替换PUA作为用语解释。",
+    "limitations": "采用作者写出的标题和正文用例，不采用文章对人际关系的评价或对缩写的传入猜测。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-cpu-bili-sep30-2022",
+    "title": "大家都在说的“他在CPU你”是什么梗，你知道吗？",
+    "url": "https://www.bilibili.com/video/BV12P411n7Xq/",
+    "publisher": "哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "B站公开索引所见题名以“他在CPU你”问网络用法，稿件标2022年9月30日投稿。",
+    "limitations": "采用站方索引现题和稿件日期；不从该稿推断原始采访文字、首播、首帖或标题写入时刻。",
     "checked_at": "2026-12-12"
   }
 ]
