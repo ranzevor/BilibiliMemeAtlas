@@ -1294,12 +1294,12 @@
     "aliases": [],
     "category": "music",
     "era": "2016-2020",
-    "meaning": "熟悉或具有特定意义的背景音乐响起，让观众预期情节进入关键段落；也用于美食等非战斗场景，并不限定同一首音乐。",
+    "meaning": "熟悉或有特殊意义的配乐要响起时，用来提示关键场面、给观看气氛助兴。除了战斗剪辑，也可用于美食节目等非战斗场景；说的是配乐在当下的作用，不是固定曲名。",
     "origin": {
-      "summary": "2018年度B站弹幕名单收录；不是该年首创的证明。",
+      "summary": "IT之家2018年12月27日的报道列出B站当年十大弹幕，“战歌起”在列。虎嗅的同期解释以《孤独的美食家》的进食配乐为例。新榜2020年3月6日报道，大祥哥视频使用另行制作的《美味》向这部日剧致敬，并转述观众使用“战歌起”。B站“云视听小电视-TV”专栏现文借它介绍这部剧，页面标注编辑于2020年4月28日。同年12月31日，周到上海的晚会报道以《战歌起》称“最美的夜”开场表演。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -1320,21 +1320,43 @@
       {
         "source_id": "mid-src-annual18",
         "claims": [
-          "platform_usage",
           "date"
         ],
-        "note": "正文列名，语义未逐词展开。"
+        "note": "IT之家12月27日报道把“战歌起”列入2018年度十大弹幕。477065次是同文“真实”的统计；报道刊日与所述榜单发布日分开。"
       },
       {
         "source_id": "mid-src-2018-danmu-huxiu",
         "claims": [
+          "meaning"
+        ],
+        "note": "以《孤独的美食家》进食场景的配乐说明触发语境；是文章解释，不是弹幕原件。"
+      },
+      {
+        "source_id": "mid-src-battle-song-newrank-2020",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "报道区分视频配乐《美味》、受致敬的日剧及所转述的观众用语。"
+      },
+      {
+        "source_id": "mid-src-battle-song-bili-tv-2020",
+        "claims": [
           "meaning",
           "platform_usage"
         ],
-        "note": "正文以美食节目中的特定配乐说明战歌起，不作为唯一词源。"
+        "note": "站内专栏现文把“战歌起”用于电视端限免的美食剧介绍，不是节目原声或弹幕。"
+      },
+      {
+        "source_id": "mid-src-battle-song-zhoudao-2020",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "晚会报道用《战歌起》指开场表演，是特定演出的节目称谓。"
       }
     ],
-    "notes": "2018年正文记录《孤独的美食家》等非战斗语境；具体音乐和作品应分别辨认，最早造词记录未核。"
+    "notes": "《孤独的美食家》的剧中配乐、向该剧致敬的《美味》与晚会开场表演各有语境；榜单、记者转述和站内专栏各自支持不同的用例。"
   },
   {
     "id": "mid-thanks-treat",
@@ -6092,12 +6114,12 @@
     ],
     "category": "music",
     "era": "2016-2020",
-    "meaning": "为喜欢的表演者、人物或作品应援；来自演出中呼喊、挥动荧光棒等互动方式，网络中可泛指支持，不是打电话。",
+    "meaning": "在演出现场跟着音乐喊声、挥荧光棒等，为表演者加油。网络上“为……打call”也可表示赞同、支持某人、某事或某部作品，不是打电话。",
     "origin": {
-      "summary": "2017官方网络用语名单见证其普及；不是2017年才产生的应援方式。",
+      "summary": "吉村基2017年3月的毕业论文回顾日本偶像演出中跟曲喊声的“コール”。澎湃新闻2017年12月12日刊载《咬文嚼字》年度十大流行语，“打call”在列；商务印书馆同月刊载的“汉语盘点2017”年度十大网络用语也收录它，并解释现场应援和泛化支持义。页面标2018年4月16日的B站个人专栏在现文里用“打Call”介绍演出听众如何呼应。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -6115,22 +6137,38 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "mid-src-2017-official",
+        "source_id": "mid-src-call-yoshimura-2017",
         "claims": [
+          "meaning"
+        ],
+        "note": "论文回顾日本现场跟曲喊声的“コール”，与中文混写的形成和流传分开。"
+      },
+      {
+        "source_id": "mid-src-call-yaowen-paper-2017",
+        "claims": [
+          "meaning",
           "date"
         ],
-        "note": "名单含打call。"
+        "note": "澎湃新闻刊载《咬文嚼字》的年度十大流行语；该项列出现场互动及泛化支持义。"
       },
       {
         "source_id": "mid-src-2017-publisher",
         "claims": [
           "meaning",
-          "origin"
+          "date"
         ],
-        "note": "发布方解释台下应援与网络支持义，不把2017年榜单日期当作应援文化起点。"
+        "note": "商务印书馆刊载的是“汉语盘点2017”年度十大网络用语，正文解释应援及泛化支持义。"
+      },
+      {
+        "source_id": "mid-src-call-bili-live-column-2018",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "B站个人作者现文解释“打Call”的演出应援用法，页面日期不等于这几个字的写入时间。"
       }
     ],
-    "notes": "发布方正文说明演出应援和泛化支持义；最早演出文化记录、中文转用和B站早期用例仍需补充。"
+    "notes": "日语演出术语、2017年两项中文评选和站内个人应援指南是不同层次的证据。"
   },
   {
     "id": "mid-heart-pierced",
