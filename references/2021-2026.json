@@ -1157,12 +1157,12 @@
     ],
     "category": "community",
     "era": "2021-2026",
-    "meaning": "替自己把想法清楚说出来的人；表示共鸣和认同。",
+    "meaning": "别人把自己想说、说不出或说不清的想法讲出来时，可以叫对方“嘴替”，表示认同或共鸣；对方可以是网友、节目嘉宾，也可以是虚构角色；能代为表达情绪的表情包也可被这样称呼。",
     "origin": {
-      "summary": "“替身”构词方式被用于表达者，2022进入网络流行语榜。",
+      "summary": "2022年6月25日发表的新熵文章已用“互联网嘴替”评论综艺嘉宾和电视剧角色说出观众心声的现象。11月21日“汉语盘点2022”启动稿把这个词列作企鹅有调推荐；《语言文字周报》12月8日在自己的评选中把简称“嘴替”列入十大网络流行语。《人民论坛》2023年2月刊文把这个词与“文替”“武替”的仿拟构词联系起来。B站一条页面标2023年8月18日投稿的短片现题以“如果医生有‘互联网嘴替’”引入医师节语境。B站另一篇页面标2024年11月18日的BB姬Studio专栏，现正文把替网友表达情绪的插画表情包称为“精神嘴替”。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -1181,16 +1181,51 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "recent-src-slang22b",
+        "source_id": "recent-src-mouthpiece-xinseng-jun22",
+        "claims": [
+          "meaning"
+        ],
+        "note": "当期作者用语跨综艺嘉宾、虚构角色，不把提及的要素确定为首个实例。"
+      },
+      {
+        "source_id": "recent-src-mouthpiece-hypd-start22",
+        "claims": [
+          "meaning"
+        ],
+        "note": "完整式的出版社现文，列的是外部机构在启动仪式的推荐，不是入选。"
+      },
+      {
+        "source_id": "recent-src-2022-wenhui-lang-weekly-awards",
+        "claims": [
+          "meaning"
+        ],
+        "note": "12月8日揭晓的入选分类及语义由次日同期报道见证。"
+      },
+      {
+        "source_id": "recent-src-mouthpiece-people-lang-analysis23",
+        "claims": [
+          "meaning"
+        ],
+        "note": "给出“替”的构词参照，不把分析当成对实际造词过程的直接记录。"
+      },
+      {
+        "source_id": "recent-src-mouthpiece-bili-aug23",
         "claims": [
           "meaning",
-          "origin",
-          "date"
+          "platform_usage"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "职业语境的站内题名见证；只据现题与标签等公开元数据。"
+      },
+      {
+        "source_id": "recent-src-mouthpiece-bili-bbj-nov24",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "专栏作者借“精神嘴替”形容能表达用户心声的插画表情包，站内现文不是网友原评论。"
       }
     ],
-    "notes": "B站最早传播节点未核验。"
+    "notes": "两项年度活动分别留下推荐与入选记录；构词分析与首次使用是不同问题。B站稿件现题和专栏作者现文分别登记，早期正文、最早用例与传播链仍待定位。"
   },
   {
     "id": "recent-very-new",
