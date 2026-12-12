@@ -4197,63 +4197,63 @@
       {
         "source_id": "recent-src-song25",
         "claims": [
-          "meaning"
+          "origin"
         ],
         "note": "旧媒体资料归述质询片段改编后的传播。"
       },
       {
         "source_id": "recent-src-slang25",
         "claims": [
-          "meaning"
+          "date"
         ],
         "note": "旧年度报道作为流行记录。"
       },
       {
         "source_id": "recent-src-composed-taipei-2017",
         "claims": [
-          "meaning"
+          "date"
         ],
         "note": "市府同日新闻稿记录总质询与世大运场馆议题。"
       },
       {
         "source_id": "recent-src-composed-ftv-2025",
         "claims": [
-          "meaning"
+          "origin"
         ],
         "note": "民视报道把两段对照短句归于2017年世大运质询。"
       },
       {
         "source_id": "recent-src-composed-nownews-2026",
         "claims": [
-          "meaning"
+          "origin"
         ],
         "note": "后来的报道把该发言归至2017年6月12日。"
       },
       {
         "source_id": "recent-src-composed-apple-extended25",
         "claims": [
-          "meaning"
+          "date"
         ],
         "note": "Apple Music目录的加长版发行日期为2025年10月9日。"
       },
       {
         "source_id": "recent-src-composed-apple-complete25",
         "claims": [
-          "meaning"
+          "date"
         ],
         "note": "Apple Music目录的正式完整版发行日期为2025年10月21日。"
       },
       {
         "source_id": "recent-src-composed-apple-final25",
         "claims": [
-          "meaning"
+          "date"
         ],
         "note": "Apple Music目录的最终版发行日期为2025年10月27日。"
       },
       {
         "source_id": "recent-src-composed-bili-wang-extended25",
         "claims": [
-          "meaning"
+          "platform_usage"
         ],
         "note": "账号稿件现题写加长版、现简介另提完整版。"
       },
@@ -6329,14 +6329,16 @@
       {
         "source_id": "recent-src-26-zhuan-aug27",
         "claims": [
-          "meaning"
+          "platform_usage",
+          "date"
         ],
         "note": "比赛稿索引现题写短形，另有稿件标注。"
       },
       {
         "source_id": "recent-src-26-zhuan-rap-bili",
         "claims": [
-          "meaning"
+          "platform_usage",
+          "date"
         ],
         "note": "站内稿件现题接「而我专升本」，并以说唱为标签。"
       },
@@ -6350,7 +6352,7 @@
       {
         "source_id": "recent-src-zhuan-newrank-interview26",
         "claims": [
-          "meaning"
+          "origin"
         ],
         "note": "新榜采访写创作者购得伴奏，自作主旋律、节奏设计和歌词文本。"
       }
