@@ -1618,12 +1618,12 @@
     ],
     "category": "game",
     "era": "2021-2026",
-    "meaning": "先假意赞同，再突然插入游戏介绍的复制文模板；笑点在无关转折。",
+    "meaning": "先用「你说得对」装作接话，再用「但是」把话题突然转成《原神》介绍或仿介绍的长段。常见改写把游戏名和说法一并替换，重点是答非所问，不是普通转折。",
     "origin": {
-      "summary": "2022游戏社区把宣传文案接到“你说得对，但是”后，产生大量替换版本。",
+      "summary": "2022年10月18日游民星空作者记下贴吧把「你说得对，但原神是一款……」复制、调序和套写。Steam群组10月26日所标公告的现文并列原神和《碧蓝幻想》等仿介绍段。B站一条标注2022年9月19日投稿的释梗稿索引现题只有较短引子；另一条标注11月17日投稿的稿件，其索引现题含「你说得对但是原神」。Apple商店中开发者现行简介可见相似的开放世界游戏描述，没有该接话句。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -1649,21 +1649,40 @@
       {
         "source_id": "recent-src-genshin-copy",
         "claims": [
-          "meaning",
-          "origin"
+          "meaning"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "早期记者式观察可核复读与改写，不把记者叙述当初次发帖。"
+      },
+      {
+        "source_id": "recent-src-genshin-copy-steam-oct22",
+        "claims": [
+          "meaning"
+        ],
+        "note": "见实际并列文本和套用写法；它是社区汇列，不是发行方公告。"
       },
       {
         "source_id": "recent-src-genshin-copy-bili",
         "claims": [
-          "platform_usage",
-          "date"
+          "meaning"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "既有2022年9月19日所标释梗稿题名只含「你说得对，但是……」，不把它补成含原神的完整题名。"
+      },
+      {
+        "source_id": "recent-src-genshin-copy-bili-nov22",
+        "claims": [
+          "meaning"
+        ],
+        "note": "11月稿件的索引现题写有游戏名，与只见引子的另一题名分列。"
+      },
+      {
+        "source_id": "recent-src-genshin-copy-apple-cn",
+        "claims": [
+          "meaning"
+        ],
+        "note": "商店简介作为对照，区分官方宣传口吻与玩家添加的接话部分。"
       }
     ],
-    "notes": "不收录完整营销文案；首发评论尚未核验。"
+    "notes": "玩家公告、媒体记述、站内索引和现行商店介绍是不同文本。商店现文并非2022年官网历史版，类似介绍并不等于官方发过梗句。原始拼接帖及可以直接核读的早期B站正文待考。"
   },
   {
     "id": "recent-you-are-my-god",
@@ -5050,12 +5069,12 @@
     ],
     "category": "game",
     "era": "2021-2026",
-    "meaning": "以“一方只要做某事，另一方要考虑的很多”形成轻重倒置的反讽句式。",
+    "meaning": "先说一方「只要」做一件事，再说另一方要操心的多得多。套用者借这种轻重倒置来讽刺拉踩；并列说明双方都辛苦不是同一种语气。",
     "origin": {
-      "summary": "2024《鸣潮》剧情对话在玩家中引发争议并被改写成模板。",
+      "summary": "TapTap标2024年5月24日的玩家原帖先把改写所据句子归于《鸣潮》角色秧秧，再把原对照换成可填槽位，并当场套写。6月5日B站个人专栏正文直接讨论「鸣潮公式」的反讽；7月5日另一篇专栏再列简化结构并称它也叫「秧式新文」。12月18日17173年末报道回顾该模板的流传。",
       "date": "2024",
       "precision": "year",
-      "bilibili_role": "adaptation"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -5078,24 +5097,46 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "recent-src-game-memes24",
+        "source_id": "recent-src-wuwa-taptap-may24",
         "claims": [
           "meaning",
           "origin",
           "date"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "同期玩家原帖已把对照句抽成可替换结构，2024年份据此记录，不证明最初造句者。"
+      },
+      {
+        "source_id": "recent-src-wuwa-bili-article-jun24",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "B站个人正文明确认出公式并用来做文本解读。"
+      },
+      {
+        "source_id": "recent-src-wuwa-bili-article-jul24",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "正文明确结构和作者记录的异名，不把文内图像计为已授权素材。"
+      },
+      {
+        "source_id": "recent-src-game-memes24",
+        "claims": [
+          "meaning"
+        ],
+        "note": "2024年12月18日当年游戏回顾描述玩家套用和解读，不给改写或原台词定首日。"
       },
       {
         "source_id": "recent-src-wuwa-bili",
         "claims": [
-          "platform_usage",
-          "date"
+          "meaning"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "2024年6月3日是索引里的释梗投稿标日，不认当前题名写入或视频正文。"
       }
     ],
-    "notes": "原句、反讽改写与普通分工陈述应分开；不引用完整原台词。"
+    "notes": "2024是玩家已写出公式的年份。《鸣潮》剧情原句据当时玩家转述，模板是社群改写；未把角色意图、确切客户端文本、删改时间或首创归给任何一页。"
   },
   {
     "id": "recent-shawarma",
