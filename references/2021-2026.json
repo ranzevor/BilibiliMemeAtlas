@@ -1297,12 +1297,12 @@
     ],
     "category": "life",
     "era": "2021-2026",
-    "meaning": "自嘲花了冤枉钱、白忙或承担了不对等付出的人。",
+    "meaning": "泛指吃亏、白忙或替人承担负担的冤大头；加「大」或「纯纯」可以加强调侃，也可用于自嘲。",
     "origin": {
-      "summary": "东北方言“冤种”经网络扩散，2022集中流行。",
+      "summary": "B站一则标2022年2月18日投稿的释义稿，其索引现简介用「纯纯大冤种」；另一则标7月13日投稿的稿件，现题把「大冤种」用在培训场景。B站一篇标8月10日的游戏攻略，作者正文另用「纯纯大冤种」调侃亏本的游戏选择。《语言文字周报》12月8日的十大网络流行语列「冤种（大冤种）」，12月9日澎湃刊载的释义区分东北方言中蒙受委屈的用法和网络上「冤大头」「倒霉鬼」的引申；2023年《人民论坛》文章回顾方言背景及网络自嘲。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -1323,14 +1323,40 @@
       {
         "source_id": "recent-src-slang22",
         "claims": [
-          "meaning",
-          "origin",
-          "date"
+          "meaning"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "12月9日报道所刊12月8日榜将「冤种（大冤种）」列一项，并释方言和网络引申。"
+      },
+      {
+        "source_id": "recent-src-yuanzhong-bili-feb22",
+        "claims": [
+          "meaning"
+        ],
+        "note": "「纯纯大冤种」见稿件索引的现简介。"
+      },
+      {
+        "source_id": "recent-src-yuanzhong-bili-jul22",
+        "claims": [
+          "meaning"
+        ],
+        "note": "培训情境来自站内稿件现题。"
+      },
+      {
+        "source_id": "recent-src-yuanzhong-bili-game-aug22",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "游戏攻略作者在现文中调侃亏本选择。"
+      },
+      {
+        "source_id": "recent-src-mouthpiece-people-lang-analysis23",
+        "claims": [
+          "meaning"
+        ],
+        "note": "《人民论坛》2023年2月20日刊面讨论「冤种」的东北方言用法与网络自嘲。"
       }
     ],
-    "notes": "方言存在早于2022，未定首次网络使用时间。"
+    "notes": "年度榜释义分别记方言旧义和网络引申；站内三个例子来自释义稿现简介、培训稿现题和游戏攻略作者现文。"
   },
   {
     "id": "recent-mouthpiece",

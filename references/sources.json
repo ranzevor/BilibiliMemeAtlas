@@ -13990,5 +13990,38 @@
     "checked_at": "2026-12-12",
     "supports": "页面标2021年9月28日；作者现文推荐综艺《我的音乐你听吗》，以「社交牛逼症」形容节目里的唱作人。",
     "limitations": "引文取推荐文章中对参演者的称呼。"
+  },
+  {
+    "id": "recent-src-yuanzhong-bili-feb22",
+    "title": "“冤种、怨种”什么意思？",
+    "url": "https://www.bilibili.com/video/BV1R34y1C7r6/",
+    "publisher": "哔哩哔哩·稿件元数据",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "站方索引显示稿件所标日期为2022年2月18日，现简介释义用到「纯纯大冤种」。",
+    "limitations": "所据为稿件标注与索引中的现简介。",
+    "checked_at": "2026-12-05"
+  },
+  {
+    "id": "recent-src-yuanzhong-bili-jul22",
+    "title": "银行培训经典开局之考试（大冤种",
+    "url": "https://www.bilibili.com/video/BV1eB4y1v74g/",
+    "publisher": "哔哩哔哩·稿件元数据",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "站方索引所示2022年7月13日培训题材稿件现题含「大冤种」。",
+    "limitations": "所据为培训题材稿件的现题及稿件标注。",
+    "checked_at": "2026-12-05"
+  },
+  {
+    "id": "recent-src-yuanzhong-bili-game-aug22",
+    "title": "潘德的预言新手教程（二），骑士团引荐指南",
+    "url": "https://www.bilibili.com/opus/692600907370594313",
+    "publisher": "哔哩哔哩·作者专栏",
+    "source_type": "community",
+    "access_level": "full",
+    "checked_at": "2026-12-12",
+    "supports": "页面标2022年8月10日，游戏攻略作者现文用「纯纯大冤种」调侃一项游戏内选择不划算。",
+    "limitations": "这里只取游戏攻略作者所写的调侃短语。"
   }
 ]
