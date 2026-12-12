@@ -4691,11 +4691,11 @@
     "aliases": [],
     "category": "music",
     "era": "2016-2020",
-    "meaning": "借大壮演唱的同名歌曲及其配乐，调侃自己与他人在处境、表现或结果上的差异，常形成反差或自嘲。",
+    "meaning": "借大壮演唱的《我们不一样》或其歌名调侃自己与他人的处境、表现或结果不同，用于自嘲或营造反差。",
     "origin": {
-      "summary": "2017年B站全明星鬼畜投稿已使用这首歌曲；原曲由大壮演唱，音乐平台元数据标注高进作曲。歌曲发行与站内改编分别记录。",
-      "date": "2017",
-      "precision": "year",
+      "summary": "凤凰科技2018年1月4日刊载的《Today今日网红》回顾称，大壮演唱、高进作曲的《我们不一样》于2017年6月6日发布，Apple Music曲目页也标这一天。B站旧索引登记一则2017年12月8日发布的全明星稿件，所见现题使用歌名；娱乐硬糖12月30日另记用歌名和“有啥不一样”制造反转。页面标2018年3月11日的B站《青鬼的控诉》现简介把这首歌列为填词翻唱的选曲；媒介360同年6月23日的文章另记以歌曲作恶搞配乐、以歌名自嘲或调侃差异。",
+      "date": null,
+      "precision": "unknown",
       "bilibili_role": "adaptation"
     },
     "usage": {
@@ -4714,30 +4714,61 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "mid-src-different",
+        "source_id": "mid-src-different-credits",
         "claims": [
-          "platform_usage",
+          "meaning"
+        ],
+        "note": "JOOX旧索引列出大壮和作曲高进；曲目资料只支持原歌曲署名。"
+      },
+      {
+        "source_id": "mid-src-different-apple-song",
+        "claims": [
+          "meaning",
           "date"
         ],
-        "note": "2017-12-08代表投稿元数据。"
+        "note": "Apple Music曲目字段是2017年6月6日；同名两轨商品目录为2023年5月1日。"
+      },
+      {
+        "source_id": "mid-src-different-ifeng-annual18",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "2018年刊载的行业回顾分别给大壮演唱、高进创作和2017年的单曲发布节点。"
+      },
+      {
+        "source_id": "mid-src-different",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "保留旧站方索引现题和稿件日期，不据此核定播放中的配乐或文字写入日。"
+      },
+      {
+        "source_id": "mid-src-different-hardcandy-2017",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "当年报道另记配合歌名的反转接话；接话短式与作品题名分开。"
+      },
+      {
+        "source_id": "mid-src-different-bili-cover-2018",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "作者现简介把同名曲署为另一作品的填词翻唱选曲，作品页标是稿件时间。"
       },
       {
         "source_id": "mid-src-different-meaning",
         "claims": [
           "meaning",
-          "origin"
+          "date"
         ],
-        "note": "正文解释歌曲作为恶搞配乐后转为反差表达，不据原创歌曲一词推断词曲作者。"
-      },
-      {
-        "source_id": "mid-src-different-credits",
-        "claims": [
-          "origin"
-        ],
-        "note": "音乐平台检索元数据列出大壮与作曲高进，不作为完整音轨核验。"
+        "note": "媒介360文章写明恶搞视频配乐、调侃差异和自嘲；署名依据独立来源。"
       }
     ],
-    "notes": "反差表达有正文支持；音乐平台检索元数据区分大壮演唱与高进作曲，原曲发行和B站改编是不同节点，最早改编仍未核。"
+    "notes": "单曲目录和发行报道给出原歌曲日期；新闻里的反转接话与B站作者登记的全明星剪辑、填词翻唱各有语境。现题和现简介不为这个网络用法或站内改编标定最早时间。"
   },
   {
     "id": "mid-new-treasure-island",
@@ -5372,12 +5403,12 @@
     ],
     "category": "music",
     "era": "2016-2020",
-    "meaning": "《如龙》歌曲的片段被用于伤感反差及让图片人物对口型的二创。",
+    "meaning": "《如龙》卡拉OK歌曲《ばかみたい》中的唱词短语，后来也被用作网络模因名称。二创常让图中人物看起来在跟唱，用抒情唱腔和画面形成反差。",
     "origin": {
-      "summary": "歌曲先存在于如龙系列，2020图片对口型模因跨平台扩散，B站同期有投稿。",
-      "date": "2020",
-      "precision": "year",
-      "bilibili_role": "imported"
+      "summary": "JOYSOUND于2012年10月24日宣布先行配信《如龙5》卡拉OK曲目，其中《ばかみたい》列在角色冴岛大河名下；世嘉产品页另记该作PS3版于12月6日发售。2021年4月28日，电ファミニコゲーマー采访中的提问回顾歌曲在2020年7月成为模因，编辑脚注把Dame Da Ne与原曲唱词联系起来。既有B站索引登记一则稿件页标2020年8月13日，所见题名使用Dame Da Ne；标8月15日的B站作者专栏现文讨论《如龙0》的桐生版本与后来的对口型二创。",
+      "date": null,
+      "precision": "unknown",
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -5395,23 +5426,46 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "mid-src-dame",
+        "source_id": "mid-src-dame-joysound-2012",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "公告把角色冴岛大河与《ばかみたい》并列，日期属于所述卡拉OK先行配信。"
+      },
+      {
+        "source_id": "mid-src-dame-sega-game5",
+        "claims": [
+          "date"
+        ],
+        "note": "世嘉页面日期仅用于该作的PS3版发行。"
+      },
+      {
+        "source_id": "mid-src-dame-denfami-localization-2021",
         "claims": [
           "meaning",
           "origin",
           "date"
         ],
-        "note": "KYM正文区分歌曲、早期翻改与2020模因。"
+        "note": "编辑说明模因名称与唱词的关系并回顾传播；英语录音是本地化制作人另述的工作。"
       },
       {
         "source_id": "mid-src-dame-bili",
         "claims": [
           "platform_usage"
         ],
-        "note": "2020-08-13站内投稿元数据。"
+        "note": "既有站方索引记录稿件日期和含Dame Da Ne的题名；两者不能用于确定标题写入时间、播放内容或音轨。"
+      },
+      {
+        "source_id": "early-src-source-of-all-bili-damedane-2020",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "作者在现文以Dame Da Ne为模因名称，区分游戏里桐生所唱的版本与后来的模仿视频；其对首发的归因是作者说法。"
       }
     ],
-    "notes": "年份只指本条所述模因传播阶段，不是歌曲首发。"
+    "notes": "2012年指先行配信和原游戏发行；桐生在《如龙0》中的版本是另一材料。2020年7月是采访编辑回顾的走红时段，不是原歌发行日或已定位的首个对口型二创。"
   },
   {
     "id": "mid-coffin-dance",

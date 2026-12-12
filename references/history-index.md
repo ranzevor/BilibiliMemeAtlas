@@ -23,7 +23,7 @@
 | 2017 | 2 | 不要停下来啊（mid-dont-stop）；你有freestyle吗（mid-freestyle） |
 | 2018 | 3 | 念诗之王（mid-nianshi-king）；skr（mid-skr）；这只竹鼠中暑了（mid-heatstroke） |
 | 2019 | 3 | 律师函警告（mid-lawyer-letter）；猛男版新宝岛（mid-new-treasure-island）；影流之主（mid-shadow-lord） |
-| 2020 | 4 | 后浪（mid-next-wave）；歪嘴龙王（mid-dragon-king）；芜湖起飞（mid-wuhu）；Dame Da Ne（mid-dame-dane） |
+| 2020 | 3 | 后浪（mid-next-wave）；歪嘴龙王（mid-dragon-king）；芜湖起飞（mid-wuhu） |
 | 2021 | 2 | 既见未来，为何不Buy（recent-why-not-buy）；为什么不ban猛犸（recent-ban-magnus） |
 | 2022 | 0 | 本索引条件未命中；需继续研究，不表示不存在材料 |
 | 2023 | 0 | 本索引条件未命中；需继续研究，不表示不存在材料 |
@@ -197,8 +197,8 @@
 | 156 | 打call | `mid-call` | 2016-2020 / music | 部分核实 | origin | 日语演出术语、2017年两项中文评选和站内个人应援指南是不同层次的证据。 |
 | 157 | 网抑云 | `mid-cloud-sad` | 2016-2020 / music | 部分核实 | origin | 报刊与论坛的日期标明这些词形已经出现的时间；平台回应是后续事件。“网抑云”也可带有对他人表达的嘲讽，词形和常见句式并不说明他人的实际感受。 |
 | 158 | 黑人抬棺 | `mid-coffin-dance` | 2016-2020 / music | 部分核实 | origin、platform_usage | 加纳的葬礼表演、报道影像、原曲和混音、后来的网络配画是不同对象。2020年是报道和站内稿件所见的传播时段；首条合成短片与B站传播链路仍需原始证据。 |
-| 159 | Dame Da Ne | `mid-dame-dane` | 2016-2020 / music | 部分核实 | platform_usage | 年份只指本条所述模因传播阶段，不是歌曲首发。 |
-| 160 | 我们不一样 | `mid-different-song` | 2016-2020 / music | 部分核实 | platform_usage | 反差表达有正文支持；音乐平台检索元数据区分大壮演唱与高进作曲，原曲发行和B站改编是不同节点，最早改编仍未核。 |
+| 159 | Dame Da Ne | `mid-dame-dane` | 2016-2020 / music | 部分核实 | 无 | 2012年指先行配信和原游戏发行；桐生在《如龙0》中的版本是另一材料。2020年7月是采访编辑回顾的走红时段，不是原歌发行日或已定位的首个对口型二创。 |
+| 160 | 我们不一样 | `mid-different-song` | 2016-2020 / music | 部分核实 | origin、platform_usage | 单曲目录和发行报道给出原歌曲日期；新闻里的反转接话与B站作者登记的全明星剪辑、填词翻唱各有语境。现题和现简介不为这个网络用法或站内改编标定最早时间。 |
 | 161 | 你有freestyle吗 | `mid-freestyle` | 2016-2020 / music | 部分核实 | platform_usage | B站最早改编未核。 |
 | 162 | 开口跪 | `mid-singing-awe` | 2016-2020 / music | 部分核实 | origin | 社区正文解释正向赞叹与反差调侃；最早出处和各场景的使用链仍不明，不能仅凭词语判定对声音的评价方向。 |
 | 163 | skr | `mid-skr` | 2016-2020 / music | 部分核实 | platform_usage | 2018年年度解释支持拟声与中文赞叹用法；英语前史、中文谐音变体和B站最早使用仍未核，不以入榜年当作词语诞生年。 |
