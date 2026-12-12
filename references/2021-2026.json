@@ -1405,12 +1405,12 @@
     ],
     "category": "game",
     "era": "2021-2026",
-    "meaning": "调侃躲藏、偷袭、出其不意或不按常规配合的玩家，也扩展到日常捣乱。",
+    "meaning": "竞技游戏中对躲藏、出其不意或偏离常规配合的队友及对手的调侃；熟人间也会用「你个老六」吐槽意外的举动。",
     "origin": {
-      "summary": "射击游戏语境传播，2022进入全网流行语榜。",
+      "summary": "2020年3月25日SGamer文章以「老六」为小节，记录《CS:GO》断后和自由人选手外号、观众「全员老六」的说法；9月10日搜狐号一篇《和平精英》原创则把这词用于不作正面交锋的玩家。2022年《语言文字周报》网络流行语报道所列词形是「服了你个老六」，B站索引现题为「你个老六」的一条稿件标注同年10月20日投稿。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -1431,16 +1431,35 @@
     "evidence_status": "partial",
     "evidence": [
       {
+        "source_id": "recent-src-laoliu-sgamer-mar20",
+        "claims": [
+          "meaning"
+        ],
+        "note": "刊日支持这种职业观众叫法已见文字；自由人是语境，不是这个词的唯一义。"
+      },
+      {
+        "source_id": "recent-src-laoliu-sohu-sep20",
+        "claims": [
+          "meaning"
+        ],
+        "note": "同年另一款游戏的独立用例，不与《CS:GO》分工混作一个定义。"
+      },
+      {
         "source_id": "recent-src-slang22b",
         "claims": [
-          "meaning",
-          "origin",
-          "date"
+          "meaning"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "年度流行语报导正文使用带前缀的「服了你个老六」，支持这一口语形态，不定位其起点。"
+      },
+      {
+        "source_id": "recent-src-laoliu-bili-you-oct22",
+        "claims": [
+          "meaning"
+        ],
+        "note": "索引现题用单独叫法「你个老六」；10月20日为稿件投稿标注。"
       }
     ],
-    "notes": "网络有多套源头解释，此处只保留可确认的射击游戏语境。"
+    "notes": "2020年两个不同游戏的用法已见文字。报道记录或解释称法，不等于实际弹幕原件，也不指定唯一造词者；B站稿件索引不能说明词语写入时间、稿件内容或平台放大作用。"
   },
   {
     "id": "recent-price-assassin",
@@ -4782,12 +4801,12 @@
     ],
     "category": "game",
     "era": "2021-2026",
-    "meaning": "CS语境下调侃经济不足仍执意买沙漠之鹰、却不买护甲的操作。",
+    "meaning": "CS等游戏里对预算紧张时买了游戏内道具沙鹰、没买角色护甲的自嘲。「不听不听」模仿没听进提醒，整句调侃这项游戏内选择。",
     "origin": {
-      "summary": "2020B站专栏标题及登记资料已有相关记录；后续CS2持续使用需另补具体用例。",
+      "summary": "TapTap一篇《Forward Assault》攻略现文写「不听不听，无甲沙鹰了」，页面标2017年8月17日修改；2019年2月7日另一篇TapTap《CS:GO》文章现文写无句末助词的完整式。B站「CSGO国服」一篇标注2020年2月11日的专栏，索引节录中的正文片段用了完整式。2024年小米游戏中心文章解释其游戏内语境；B站一条标注同年10月31日投稿的CS2稿件，其索引现题用短式「无甲沙鹰」。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -4807,23 +4826,42 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "recent-src-deagle",
+        "source_id": "recent-src-deagle-taptap-forward-2017",
         "claims": [
-          "meaning",
-          "origin"
+          "meaning"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "所见带「了」的短语是可复核的另一游戏例子，不能据此排定传播方向。"
+      },
+      {
+        "source_id": "recent-src-deagle-taptap-csgo-2019",
+        "claims": [
+          "meaning"
+        ],
+        "note": "现文见不带句末助词的完整式，与另一游戏帖子分列。"
       },
       {
         "source_id": "recent-src-deagle-bili",
         "claims": [
-          "platform_usage",
-          "date"
+          "meaning"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "B站索引片段所引的正文有完整式，页面题名仅是装备话题；2020年2月11日是索引所标日期。"
+      },
+      {
+        "source_id": "recent-src-deagle",
+        "claims": [
+          "meaning"
+        ],
+        "note": "2024年3月15日本文的《CS:GO》小节解释选购语境，只采本词，不引用其他小节的比赛叙述。"
+      },
+      {
+        "source_id": "recent-src-deagle-bili-cs2-oct24",
+        "claims": [
+          "meaning"
+        ],
+        "note": "明确的后续CS2题名用到短式，不代替完整句式的独立使用或站内正文。"
       }
     ],
-    "notes": "本分片仅作检索导航，2020记录不证明近期持续传播；首创日期与后续CS2用例仍待核。"
+    "notes": "2017是现存页面标示的修改日，2019是所见文章刊载日，二者不指认整句首创。两个B站实例分别是专栏索引中的完整式和CS2标题索引的短式，题名写入、已验证的站内正文及CS2中的完整口号待考。"
   },
   {
     "id": "recent-zywoo-musicbox",
