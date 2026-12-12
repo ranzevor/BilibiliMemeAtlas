@@ -2684,9 +2684,9 @@
     ],
     "category": "acg",
     "era": "2021-2026",
-    "meaning": "关联待兼诗歌剧哼唱和Q版形象的音声梗，后进入调音与抽象配音。",
+    "meaning": "《赛马娘》待兼诗歌剧的一段哼唱所衍生的称呼。网络二创常把这一音声和该角色的Q版形象搭配，也有人借它创作配音、调音或跨作品改编。",
     "origin": {
-      "summary": "《赛马娘》角色待兼诗歌剧的台词和二创传播；与东海帝皇的哈基米来源不同。",
+      "summary": "Cygames角色页列日文名マチカネタンホイザ与声优遠野ひかる。日文玩家论坛归档一则标2022年3月2日的留言已在角色讨论中提到含“マンボ”的口号。B站一则标2024年6月14日投稿的稿件现索引题名以“曼波”配“日语配音”和待兼诗歌剧。另一则标8月29日投稿的稿件现题为《陕北曼波说书》，署名一根华仔；wuhu动画人空间在9月20日刊载的文章中把它作为B站跨作品二创举例。2025年2月20日，17173盘点把哼唱联系到待兼诗歌剧个人剧情第七章，并把待兼诗歌剧的Q版循环音声与东海帝王的“哈基米”分开讲述。",
       "date": null,
       "precision": "unknown",
       "bilibili_role": "adaptation"
@@ -2712,15 +2712,55 @@
     "evidence_status": "partial",
     "evidence": [
       {
+        "source_id": "recent-src-mambo-cygames-character",
+        "claims": [
+          "meaning"
+        ],
+        "note": "官方档案支持正式日文角色名和声优，不提供这段哼唱的原音或剧情章次。"
+      },
+      {
+        "source_id": "recent-src-mambo-umamusume-archive-2022",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "玩家讨论归档第43条以含“マンボ”的号子举例，日期属于留言。"
+      },
+      {
+        "source_id": "recent-src-mambo-bili-japanese-jun14-2024",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "B站索引所见题名标注日语配音、待兼诗歌剧与“曼波”，不拿它核对声音。"
+      },
+      {
+        "source_id": "recent-src-mambo-bili-shuoshu-2024",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "站方索引直接给出一根华仔的稿件题名与投稿标注，后续媒体说明的传播背景另记。"
+      },
+      {
+        "source_id": "recent-src-mambo-wuhu-17173-2024",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "文章把《陕北曼波说书》作为站内出现的改编实例；列出的播放量不是本词的全站统计。"
+      },
+      {
         "source_id": "recent-src-mambo",
         "claims": [
           "meaning",
-          "origin"
+          "origin",
+          "date"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "2025年盘点将相关哼唱归于待兼诗歌剧个人剧情第七章，写到用Q版大头和循环音声再创，并区别“哈基米”的角色。"
       }
     ],
-    "notes": "首条站内二创与具体传播峰值待核。"
+    "notes": "角色档案、玩家留言、站内稿件题名和媒体的剧情归因是不同记录。章次来自盘点作者，投稿日期不等于题名写入、游戏音轨或最早配用时间。"
   },
   {
     "id": "recent-north-south-beans",
