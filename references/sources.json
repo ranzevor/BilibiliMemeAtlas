@@ -14023,5 +14023,104 @@
     "checked_at": "2026-12-12",
     "supports": "页面标2022年8月10日，游戏攻略作者现文用「纯纯大冤种」调侃一项游戏内选择不划算。",
     "limitations": "这里只取游戏攻略作者所写的调侃短语。"
+  },
+  {
+    "id": "recent-src-zhuan-newrank-interview26",
+    "title": "“专升本说唱”如何引发全网二创？｜对话“上饶天选之子”（标题节录）",
+    "url": "https://www.newrank.cn/article/detail/34840?tag=AI",
+    "publisher": "新榜",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "2026年11月11日采访稿区分《升本后醒来》的外部伴奏与创作者自己的主旋律、节奏设计、歌词文本，并讨论衍生创作。",
+    "limitations": "采用采访对《升本后醒来》创作分工的记载。",
+    "checked_at": "2026-12-05"
+  },
+  {
+    "id": "recent-src-composed-taipei-2017",
+    "title": "議員質詢世大運籌備 柯文哲：一定會把世大運辦好",
+    "url": "https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&s=7828F9FF9094202F&sms=72544237BBE4C5F6",
+    "publisher": "臺北市政府",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "2017年6月12日市府新闻稿记录市长当日接受市议会总质询，议题包括世大运场馆进度。",
+    "limitations": "市府新闻稿著录会议议题及答复摘要。",
+    "checked_at": "2026-12-05"
+  },
+  {
+    "id": "recent-src-composed-ftv-2025",
+    "title": "質詢金句變神曲〈沒出息〉爆紅　王世堅開金嗓畫面曝（标题节录）",
+    "url": "https://sport.ftvnews.com.tw/news/detail/2025B21W0165",
+    "publisher": "民視新聞",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2025年11月21日报道将从容与匆忙的对照归于王世坚在2017年世大运筹备期间的质询，并记录《没出息》改编。",
+    "limitations": "词句归属出自民视后续报道对质询的回顾。",
+    "checked_at": "2026-12-05"
+  },
+  {
+    "id": "recent-src-composed-nownews-2026",
+    "title": "王世堅洗腦男神了！張凌赫受訪：從從容容游刃有餘 台灣人全笑瘋",
+    "url": "https://www.nownews.com/news/6857986",
+    "publisher": "NOWnews今日新聞",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2026年7月18日的娱乐报道回顾称，王世坚在2017年6月12日就世大运场馆进度质询时使用该表达。",
+    "limitations": "质询日期与词句由2026年的回顾报道转述。",
+    "checked_at": "2026-12-05"
+  },
+  {
+    "id": "recent-src-composed-bili-oct25",
+    "title": "〖MV〗沒出息 Useless｜基層版 Working-Class Version (cover by 音樂人王搏)",
+    "url": "https://www.bilibili.com/video/BV1zB4bzPEEU/",
+    "publisher": "哔哩哔哩·稿件元数据",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "站方索引所见稿件标2025年10月15日，现简介把从容、游刃有余、匆忙与狼狈拆到不同年龄段。",
+    "limitations": "资料为稿件标注和作者现简介。",
+    "checked_at": "2026-12-05"
+  },
+  {
+    "id": "recent-src-composed-apple-extended25",
+    "title": "没出息 (加长版)",
+    "url": "https://music.apple.com/us/song/1846264556",
+    "publisher": "Apple Music",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-12",
+    "supports": "Apple Music美国区目录将《没出息》加长版标作2025年10月9日发行。",
+    "limitations": "所据为具体版本的目录日期。"
+  },
+  {
+    "id": "recent-src-composed-apple-complete25",
+    "title": "没出息 (正式完整版)",
+    "url": "https://music.apple.com/us/song/1860161327",
+    "publisher": "Apple Music",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-12",
+    "supports": "Apple Music美国区目录将《没出息》正式完整版标作2025年10月21日发行。",
+    "limitations": "所据为具体版本的目录日期。"
+  },
+  {
+    "id": "recent-src-composed-apple-final25",
+    "title": "没出息 (最终版)",
+    "url": "https://music.apple.com/us/album/%E6%B2%A1%E5%87%BA%E6%81%AF-%E6%9C%80%E7%BB%88%E7%89%88-single/1860162944",
+    "publisher": "Apple Music",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-12",
+    "supports": "Apple Music美国区目录将《没出息》最终版标作2025年10月27日发行。",
+    "limitations": "所据为具体版本的目录日期。"
+  },
+  {
+    "id": "recent-src-composed-bili-wang-extended25",
+    "title": "全网催更的《没出息》原作加长版终于来了！",
+    "url": "https://www.bilibili.com/video/BV1cW4wzfEm2/",
+    "publisher": "哔哩哔哩·音乐人王搏",
+    "source_type": "community",
+    "access_level": "metadata",
+    "checked_at": "2026-12-12",
+    "supports": "署名账号的稿件标2025年10月11日投稿，现题称《没出息》加长版，现简介另提之后的正式完整版。",
+    "limitations": "所据为当前题名、简介与稿件标注。"
   }
 ]
