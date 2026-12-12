@@ -6631,10 +6631,10 @@
     "era": "2016-2020",
     "meaning": "对胜局极有把握却立刻被逆转的反差模板，常用于提醒不要提前庆祝。",
     "origin": {
-      "summary": "卢本伟斗地主时放出豪言后被对手一次出完牌；2017B站稿与2019英语改编均有传播记录。",
-      "date": "2017",
-      "precision": "year",
-      "bilibili_role": "amplifier"
+      "summary": "搜狐2017年7月26日刊载的英雄联盟掌游宝报道转述卢本伟的提问及地主一次出完17张牌的结果；另有同日投稿标记的B站索引题名。观察者网2020年1月20日报道称这段斗地主的课堂英语改编在2019年12月见于B站，后来在虎扑再次流传。B站标编辑于2022年10月30日的作者专栏现题将完整反问借用于《萌宠大冒险》的刷牌教学。",
+      "date": null,
+      "precision": "unknown",
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -6656,24 +6656,45 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "mid-src-cards-explained",
+        "source_id": "mid-src-seventeen-cards-sohu-2017",
         "claims": [
           "meaning",
-          "origin",
-          "platform_usage"
+          "date"
         ],
-        "note": "正文解释游戏反转并记录2019B站改编。"
+        "note": "同期报道用完整反问并写出对方一次出完牌的结果；报道不等于原录播。"
       },
       {
         "source_id": "mid-src-cards-bili",
         "claims": [
-          "date",
           "platform_usage"
         ],
-        "note": "2017-07-26仅核该稿索引时间。"
+        "note": "既有索引记2017年7月26日为投稿标记并登记题名；该日期不作为直播日期或题名写入日。"
+      },
+      {
+        "source_id": "mid-src-cards-explained",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "观察者网分别转述中文反问与后来的课堂英语改编流传；不认定该报道已给反问逐字英译。"
+      },
+      {
+        "source_id": "mid-src-cappuccino-bili-cards-2018",
+        "claims": [
+          "meaning"
+        ],
+        "note": "站内作者另行讨论一次出完17张牌，未把这一段写成流通的完整反问。"
+      },
+      {
+        "source_id": "mid-src-seventeen-cards-bili-other-2022",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "完整反问出现在现题中，作者实际讨论另一游戏的牌组玩法；编辑标记不作写入时间。"
       }
     ],
-    "notes": "年份来自可见的站内投稿元数据；原直播时间没有来源支持。",
+    "notes": "同期报道、站方索引、英语改编的回述和B站作者跨作品借用分别登记。直播日、完整英译和早期首用未定位。",
     "tags": [
       "吃电脑屏幕"
     ]
@@ -6688,10 +6709,10 @@
     "era": "2016-2020",
     "meaning": "斗地主片段中的夸张助兴语；引用时通常邀请队友亮出操作或制造反差。",
     "origin": {
-      "summary": "与卢本伟十七张牌同一斗地主段落，因夸张语气被反复改编。",
+      "summary": "检索标2017年8月的搜狐文章正文把完整句归入卢本伟的斗地主牌局，2020年1月20日观察者网报道把它放在招呼队友出牌的位置，并另记同一牌局题材的课堂英语改编于2019年12月见于B站。B站标2018年11月25日的作者专栏现文借这句指认一段牌局；标2020年6月30日的咖啡专栏页面所嵌评测则把它写进实际咖啡题名。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -6711,23 +6732,38 @@
     "evidence_status": "partial",
     "evidence": [
       {
+        "source_id": "mid-src-cappuccino-sohu-2017",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "2017年同期报道写出完整句与牌局反差，刊日不当首次直播日。"
+      },
+      {
         "source_id": "mid-src-cards-explained",
         "claims": [
           "meaning",
-          "origin",
-          "platform_usage"
+          "date"
         ],
-        "note": "叙述给队友助兴与后续B站英语翻译改编。"
+        "note": "中文稿把句子放在招呼队友的情境，课堂英语文段未逐字列出本句的英译。"
       },
       {
-        "source_id": "mid-src-cards-bili",
+        "source_id": "mid-src-cappuccino-bili-cards-2018",
         "claims": [
+          "meaning",
           "platform_usage"
         ],
-        "note": "同梗族的2017投稿锚点，不证明具体逐句内容。"
+        "note": "站内作者现文用完整句指认一段牌局，不把作者说的‘出处’当原始直播核验。"
+      },
+      {
+        "source_id": "mid-src-cappuccino-bili-coffee-2020",
+        "claims": [
+          "meaning"
+        ],
+        "note": "实际咖啡话题中的用法定位于内嵌旧评测题名，不作当页作者原创句。"
       }
     ],
-    "notes": "原直播的具体语序和首发日期未核验。",
+    "notes": "同场说法和后来的英译改编按媒体叙述登记；独立核到的是不同作者的站内文字和题名。原直播日期、具体语序及整段英译未定位。",
     "tags": [
       "开始你的炸弹秀"
     ]
