@@ -3721,10 +3721,10 @@
     "era": "2016-2020",
     "meaning": "“真不错”的口音谐写，用来轻松夸赞体验或景色。",
     "origin": {
-      "summary": "2020直播热词；斗鱼榜单将其与CS:GO主播茄子的山中视频联系。",
-      "date": "2020",
-      "precision": "year",
-      "bilibili_role": "imported"
+      "summary": "3DM在2020年10月29日的文章把“针不戳”解释为“真不错”的谐写并联系茄子的出游感叹，另记站内观众用法和字面二创。斗鱼2021年1月7日刊载的2020年度弹幕榜把此词列在第二项。B站标2024年12月31日的作者专栏现文以“针不戳”赞叹自己的生态观察。",
+      "date": null,
+      "precision": "unknown",
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -3742,16 +3742,39 @@
     "evidence_status": "partial",
     "evidence": [
       {
+        "source_id": "mid-src-needle-3dm-2020",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "文章区分主播感叹和后来传播；不把作者回述用作原录音或站内弹幕原件。"
+      },
+      {
         "source_id": "mid-src-douyu20",
         "claims": [
           "meaning",
-          "origin",
           "date"
         ],
-        "note": "针不戳段落给出释义。"
+        "note": "2021年1月7日刊载的斗鱼榜回顾2020年；第二项把本词与“真不错”相联。"
+      },
+      {
+        "source_id": "mid-src-douyu20-emotes-sohu",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "斗鱼作者的另文将本词列第二；文首109亿是年度总量，未列本词独立次数。"
+      },
+      {
+        "source_id": "mid-src-needle-bili-ecology-2024",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "作者现文为独立的站内赞叹例子，不是茄子出游视频。"
       }
     ],
-    "notes": "本条缺 B站特定早期实例。"
+    "notes": "用词、榜项和站内独立例子各自登记。名次与全站年度弹幕量分开，本词原视频日期和最早借用仍待定位。"
   },
   {
     "id": "mid-encrypted-dave",
@@ -3975,10 +3998,10 @@
     "era": "2016-2020",
     "meaning": "用极短反问表示不屑、失望或夸张挑衅，有时是熟人反向开玩笑。",
     "origin": {
-      "summary": "2020游戏直播榜单和报道记录其挑衅用法，普通短句首创不可据此确定。",
-      "date": "2020",
-      "precision": "year",
-      "bilibili_role": "imported"
+      "summary": "2020年7月8日凤凰WEEKLY在澎湃号刊载的文章用重复式“就这？就这？”举例。12月9日17173盘点转述炫神在游戏对线时以重复式表示不屑。斗鱼在2021年1月7日刊载的2020年度弹幕榜把“就这？”列第一项，同日刊载于搜狐的斗鱼署名表情包文则写“就这”；界面新闻同日刊载的游戏观察文章将本词次数记为4000万。B站标2022年10月6日的专栏现文也用“就这？”写对动画的期待落差。",
+      "date": null,
+      "precision": "unknown",
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -3998,22 +4021,54 @@
     "evidence_status": "partial",
     "evidence": [
       {
+        "source_id": "mid-src-just-this-paper-2020",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "同年文章直接写出重复反问，和主播口头禅转述不是同一证据。"
+      },
+      {
+        "source_id": "mid-src-game20",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "同期游戏盘点转述主播的对线用语，不用文中的赛季回顾确定喊话或首用日期。"
+      },
+      {
         "source_id": "mid-src-douyu20",
         "claims": [
           "meaning",
           "date"
         ],
-        "note": "就这段落。"
+        "note": "斗鱼官网2021年1月7日刊载的名单在正文第一项写“就这？”；页头省问号，榜单只记录2020年弹幕传播。"
       },
       {
-        "source_id": "mid-src-game20",
+        "source_id": "mid-src-douyu20-emotes-sohu",
         "claims": [
-          "origin"
+          "meaning",
+          "date"
         ],
-        "note": "记载主播传播但不证明首次创造。"
+        "note": "斗鱼作者另发的表情包释义把无标点的“就这”列第一；文前109亿是全站概数，不是本词次数。"
+      },
+      {
+        "source_id": "mid-src-just-this-douyu-observation-2021",
+        "claims": [
+          "date"
+        ],
+        "note": "界面刊游戏观察另记4000万次属于“就这？”，不外推到其他词或站点。"
+      },
+      {
+        "source_id": "mid-src-just-this-bili-anime-2022",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "B站作者直接写出完整短式评价动画，与直播嘲讽语境分开。"
       }
     ],
-    "notes": "缺B站最早使用证明。"
+    "notes": "斗鱼榜列项、全站总量和报道估算分别登记；站内作者现文用来证明期待落差的表达。本词首次用法及平台流传链未定位。"
   },
   {
     "id": "mid-teaching-me",
