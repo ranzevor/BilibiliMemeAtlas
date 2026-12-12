@@ -1435,10 +1435,10 @@
     "url": "https://www.gamersky.com/zl/202210/1527117.shtml",
     "publisher": "游民星空",
     "source_type": "secondary",
-    "access_level": "snippet",
-    "checked_at": "2026-10-23",
-    "supports": "你说得对但原神是一款的复制文模板；改写与无关回复",
-    "limitations": "评论文章，不是最早评论记录。"
+    "access_level": "full",
+    "supports": "2022年10月18日署名文章在「最缝合的贴吧」一节写其所见的「你说得对，但原神是一款……」，并概述复读、调序和另行改写。",
+    "limitations": "文字报道记录当时已流通的现象，并未定位首创评论或官方文案历史版本；不采截图、完整营销文案或对玩家的评价。",
+    "checked_at": "2026-12-04"
   },
   {
     "id": "recent-src-genshin-copy-bili",
@@ -12966,6 +12966,72 @@
     "access_level": "full",
     "supports": "2024年8月20日稿用「既见未来，出了就buy」描述巡礼作者支持游戏的方式；另段记游戏迷把原句的「拜」戏写为 buy。",
     "limitations": "前一式见于记者的叙述，后一式是报道所记的玩家谐音。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-wuwa-taptap-may24",
+    "title": "鸣潮发明了新公式，建议申请诺贝尔数学奖!",
+    "url": "https://www.taptap.cn/moment/543228104043136913",
+    "publisher": "TapTap·鸣潮玩家论坛",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "页面标2024年5月24日；帖子先转述角色秧秧的称说，再明列可替换结构，随后给出一则自行套写。",
+    "limitations": "转述不是首版本体文本。只采玩家正文的结构、对照与帖日期，不复制完整游戏台词、攻击性套写和附图。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-wuwa-bili-article-jun24",
+    "title": "对“鸣潮公式”的一些看法",
+    "url": "https://www.bilibili.com/opus/939320213904556032",
+    "publisher": "哔哩哔哩·个人专栏",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "页面标2024年6月5日，作者正文以「鸣潮公式」名之，写出抽象的对照结构，并讨论自己对一捧一踩的解读。",
+    "limitations": "文章评论不是站方或游戏制作方说明，不用于证明角色意图、版本删改或该句的站内首发；不引用完整剧情对白。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-wuwa-bili-article-jul24",
+    "title": "公式做题就是快！鸣潮公式梗来源&表情包",
+    "url": "https://www.bilibili.com/opus/950534687075336260",
+    "publisher": "哔哩哔哩·个人专栏",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "页面标2024年7月5日，作者正文用A/B概括轻重对照，记下「鸣潮公式」与「秧式新文」两个称法。",
+    "limitations": "只采现行正文文字，不采嵌入的截图、表情包及他人完整台词；不确认这些形态的全站流行频次或首次出现。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-genshin-copy-steam-oct22",
+    "title": "你说得对，但是",
+    "url": "https://steamcommunity.com/groups/anti-ggk/announcements/detail/3388422300261253996",
+    "publisher": "Steam 社区·群组公告",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "群组公告显示2022年10月26日，标题「你说得对，但是」，正文并置《原神》《碧蓝幻想》等主题不同的仿介绍段。",
+    "limitations": "仅采公开的发文页日期与重复结构，保留页面当地日期，不推知时区、段落各自作者及更早原帖；不收录群员数据、完整文案和其他段落。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-genshin-copy-bili-nov22",
+    "title": "你说得对但是原神",
+    "url": "https://www.bilibili.com/video/BV1hK411Z7ru/",
+    "publisher": "哔哩哔哩",
+    "source_type": "community",
+    "access_level": "metadata",
+    "supports": "站方检索索引所示标题「你说得对但是原神」，标2022年11月17日投稿。",
+    "limitations": "只采索引题名与所标投稿日，不确认上传时的题名写法、视频内容、最早正文或平台放大作用。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-genshin-copy-apple-cn",
+    "title": "原神 App",
+    "url": "https://apps.apple.com/cn/app/%E5%8E%9F%E7%A5%9E/id1467190251",
+    "publisher": "Apple App Store 中国区·miHoYo Games",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "App Store中国区《原神》开发者现行简介以自研开放世界冒险RPG描述游戏，与社区仿介绍段形式相近，未见「你说得对，但是」引子。",
+    "limitations": "仅比较现行商店介绍的文字结构；不是旧官网原件，不能给片段复制路径或首次拼接日期定论。不收录游戏简介正文。",
     "checked_at": "2026-12-04"
   }
 ]
