@@ -4365,12 +4365,12 @@
     ],
     "category": "game",
     "era": "2021-2026",
-    "meaning": "《崩坏：星穹铁道》开拓者的搞怪称号，社区也常写成“银河棒球侠”。",
+    "meaning": "《崩坏：星穹铁道》开拓者自我介绍时可选的搞怪称号。玩家也使用「银河棒球侠」这一换序写法；官方活动标题用「银河球棒侠传说」。",
     "origin": {
-      "summary": "游戏主角的自称进入玩家讨论和B站二创，2023站内投稿已有记录。",
+      "summary": "BWIKI现行任务整理《行遏流云，身入魔阴》列出开拓者以「银河球棒侠」自我介绍的一个可选回答；本站旧索引所见的2023年5月2日B站投稿标题则用换序写法。游戏官方2024年5月28日活动说明预告《银河球棒侠传说》5月29日开放，2025年5月21日3.3公告另列《银河球棒侠传说：魔王篇》开启。2025年11月4日所标的B站官方动态正文又把「银河球棒侠」写为昔涟人物专题的「监制」。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -4392,23 +4392,56 @@
     "evidence_status": "partial",
     "evidence": [
       {
+        "source_id": "recent-src-bat-bwiki-luofu-scene",
+        "claims": [
+          "meaning"
+        ],
+        "note": "现行任务整理证明这是选项，不泛指开拓者在每局固定说出。"
+      },
+      {
         "source_id": "recent-src-sr-nicknames",
         "claims": [
-          "meaning",
-          "origin"
+          "meaning"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "玩家术语盘点解释其所指开拓者，同源仍保留对「垃圾桶文学」的其他原有支持。"
       },
       {
         "source_id": "recent-src-sr-bat-bili",
         "claims": [
-          "platform_usage",
-          "date"
+          "meaning"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "2023年5月2日是旧索引稿件日期，索引标题用「银河棒球侠」，不能核题名字序何时写入。"
+      },
+      {
+        "source_id": "recent-src-bat-taptap-may24",
+        "claims": [
+          "meaning"
+        ],
+        "note": "官方活动题名与基于开拓者的设定。"
+      },
+      {
+        "source_id": "recent-src-bat-taptap-may25",
+        "claims": [
+          "meaning"
+        ],
+        "note": "同一官方用字的后续活动，标题保留后缀。"
+      },
+      {
+        "source_id": "recent-src-bat-4399-variant-jun24",
+        "claims": [
+          "meaning"
+        ],
+        "note": "同一编辑帖子区分可检索的换序与活动正字。"
+      },
+      {
+        "source_id": "recent-src-bat-bili-official-nov25",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "在B站官方现文中可直接核到称号的具体文字用途。"
       }
     ],
-    "notes": "首版对话未完整核验；球棒侠与棒球侠可用于检索，但不要自动替换所有正式活动名。"
+    "notes": "现存任务整理、站内投稿索引、官方活动及人物专题是不同材料。换序可用于检索，不代替官方标题；称号首次出现的客户端版本、开拓者最早一处自称及早期站内传入路径另考。"
   },
   {
     "id": "recent-trash-literature",
@@ -6151,12 +6184,12 @@
     ],
     "category": "game",
     "era": "2021-2026",
-    "meaning": "《三角洲行动》周年音乐会玩家一呼一应的口号：先喊“三角洲”，再由周围玩家接“牛X”，形成游戏圈现场暗号与后续玩梗。",
+    "meaning": "《三角洲行动》玩家以短促接话表达喝彩的口号。二周年音乐会上可见一人先喊「三角洲」，周围玩家再接「牛X」；短式也可写成一句。",
     "origin": {
-      "summary": "2026年9月《三角洲行动》二周年音乐会现场形成可核的集体应答，媒体报道其从零星喊法变成整齐回应；站内同期有社区热梗回顾。",
+      "summary": "《三角洲行动》官方在TapTap预告9月26日举行二洲年音乐会；2026年9月27日游戏葡萄的在场报道明确记述，喊声从零星几人的整句渐变为有人先喊「三角洲」、旁人接应。9月30日17173的报道也描写了同场的呼应，并把「我来同你玩」列为周年主题。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -6176,21 +6209,29 @@
     "evidence_status": "partial",
     "evidence": [
       {
+        "source_id": "recent-src-delta-call-taptap-sep26",
+        "claims": [
+          "date"
+        ],
+        "note": "排期只对应音乐会日期，结构化起源日期不以排期填补。"
+      },
+      {
+        "source_id": "recent-src-delta-call-grape-sep26",
+        "claims": [
+          "meaning",
+          "origin"
+        ],
+        "note": "在场作者直接记述应答形式及同一场内从零星到集体的变化。"
+      },
+      {
         "source_id": "recent-src-26-delta-festival",
         "claims": [
           "meaning",
           "origin"
         ],
-        "note": "17173全文记录音乐会现场的引出口号和集体回应。"
-      },
-      {
-        "source_id": "recent-src-26-delta-bili",
-        "claims": [
-          "platform_usage"
-        ],
-        "note": "同期B站有三角洲社区热梗合集；未证明该合集必含此特定现场口号。"
+        "note": "9月30日报道确认对应同一场庆典的玩家应答，「我来同你玩」是主办方周年主题，两句分别记。"
       }
     ],
-    "notes": "目前最强证据对应特定庆典，缺后续B站不同投稿独立复用该口号的可检索正文。"
+    "notes": "9月26日是官方预告的音乐会档期，报道支持这场庆典的集体用法，不能代表全体玩家的立场。较早的两段式用例、具体起点和B站稿件中对该口号的独立使用待考。"
   }
 ]

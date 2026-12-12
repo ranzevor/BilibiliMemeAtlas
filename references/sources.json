@@ -2706,17 +2706,6 @@
     "limitations": "报道说明特定庆典现场，不证明该口号由主办方创作或全站常年流行。"
   },
   {
-    "id": "recent-src-26-delta-bili",
-    "title": "三角洲行动2026十大洲梗合集",
-    "url": "https://www.bilibili.com/video/BV1JFa56HEFj/",
-    "publisher": "哔哩哔哩投稿者",
-    "source_type": "primary",
-    "access_level": "metadata",
-    "checked_at": "2026-10-29",
-    "supports": "2026年9月《三角洲行动》社区梗主题投稿；可作为同期游戏圈话语传播背景。",
-    "limitations": "不能仅凭“十大洲梗”标题确认其中必有音乐会应答口号。"
-  },
-  {
     "id": "recent-src-26-zhuan-aug27",
     "title": "专是专本是本！让五个专科和专升本打一场5V5的LOL比赛，哪边会赢呢？",
     "url": "https://www.bilibili.com/video/BV1bX4R6zEkT/",
@@ -12713,6 +12702,83 @@
     "access_level": "full",
     "supports": "页面标2023年2月16日，署名评论的「新潮复古」小节以「欧豪，你是我的神」回述2022年的综艺热梗。",
     "limitations": "只采专栏现文的称呼与短句并列形式，不视为2013台词的逐字版或首次在B站使用，也不依作者的概述确定主要传播渠道。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-delta-call-taptap-sep26",
+    "title": "三角洲行动二洲年庆典 · 二洲年音乐会 明星阵容官宣",
+    "url": "https://www.taptap.cn/moment/847845419730865882",
+    "publisher": "《三角洲行动》官方账号（TapTap）",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "官方预告明列二洲年音乐会和9月26日19:20的官方帐号全平台直播安排；页面显示9月12日修改。",
+    "limitations": "是音乐会排期预告，不等于现场声音或接龙记录，不能确定一句口号在哪一刻由谁先喊。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-delta-call-grape-sep26",
+    "title": "天美旗舰大作，今晚在哭声和牛逼声中创造了一片星河",
+    "url": "https://www.sohu.com/a/1081223064_204824",
+    "publisher": "游戏葡萄（搜狐号署名发布）",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "2026年9月27日发布的作者在场报道写「三角洲牛逼」由零星喊声发展为有人带头喊「三角洲」、周围玩家跟着附和。",
+    "limitations": "9月27日是文章页面标日，不与官方列9月26日的活动档期混用；只采现场行为的文字，不复录影像、不确定首喊者，也不把其他口号等同于这一句。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-bat-bwiki-luofu-scene",
+    "title": "行遏流云，身入魔阴",
+    "url": "https://wiki.biligame.com/sr/%E8%A1%8C%E9%81%8F%E6%B5%81%E4%BA%91%EF%BC%8C%E8%BA%AB%E5%85%A5%E9%AD%94%E9%98%B4",
+    "publisher": "哔哩哔哩游戏BWIKI·崩坏：星穹铁道",
+    "source_type": "community",
+    "access_level": "full",
+    "supports": "任务「行遏流云，身入魔阴」剧情中，停云询问姓名时的可选回复有开拓者以「银河球棒侠」自称。",
+    "limitations": "社区维护的当前剧情文本是现有选项的转录，不是首版客户端或整个对白的直接存档；仅采一处称号及用途，不转载剧情。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-bat-taptap-may24",
+    "title": "「银河球棒侠传说」活动说明",
+    "url": "https://www.taptap.cn/moment/544097267330581263",
+    "publisher": "《崩坏：星穹铁道》官方账号（TapTap）",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "2024年5月28日公告写正式活动名「银河球棒侠传说」，列5月29日12:00开放，并介绍乔瓦尼邀请开拓者试玩以其为原型的游戏。",
+    "limitations": "公告日期与活动开始日期分列，只采文字；活动名不同于称号初次进入剧情或站内发表。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-bat-taptap-may25",
+    "title": "3.3版本「在黎明升起时坠落」已开启",
+    "url": "https://www.taptap.cn/moment/673936688648552708",
+    "publisher": "《崩坏：星穹铁道》官方账号（TapTap）",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "2025年5月21日3.3版本公告写「银河球棒侠传说：魔王篇」活动已开启。",
+    "limitations": "为后续版本的明确官方名称与公告日，不承接为前一活动的日期或称号首见。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-bat-4399-variant-jun24",
+    "title": "〖星铁电台·36〗「来一棒？」银河棒球侠登场，波提欧卡池上线",
+    "url": "https://bbs.4399.cn/thread-view-tid-45030291",
+    "publisher": "4399游戏论坛·星铁电台",
+    "source_type": "community",
+    "access_level": "full",
+    "supports": "2024年6月3日汇整文章标题用「银河棒球侠」；其正文提到活动时用「银河球棒侠传说」。",
+    "limitations": "论坛署名正文同页两式是字序用例，不把编辑标题当成游戏官方活动名。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-bat-bili-official-nov25",
+    "title": "CHRYSOS黄金裔 | 昔涟《我往前飞，飞过一片时间海》",
+    "url": "https://www.bilibili.com/opus/1131284090790608964",
+    "publisher": "哔哩哔哩·《崩坏：星穹铁道》官方账号",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "B站页面标2025年11月4日，官方昔涟人物动态正文的虚构署名栏写「监制：银河球棒侠」。",
+    "limitations": "只采现行动态的文字署名，不视为实际员工名、首版剧情或B站最早用例；不采配图、抽奖或评论。",
     "checked_at": "2026-12-04"
   }
 ]
