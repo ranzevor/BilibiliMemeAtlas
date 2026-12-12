@@ -217,7 +217,7 @@
 | 176 | 绝绝子 | `recent-juejuezi` | 2021-2026 / community | 部分核实 | origin | 赞美和反讽需要分别看上下文。热搜是报纸的回顾，两个年度榜单是不同的评选；都不能定位首次使用。 |
 | 177 | 伤害性不高，侮辱性极强 | `recent-low-damage` | 2021-2026 / community | 部分核实 | origin | 公交让座与同桌夹菜是两份来源各自讲述的例子。文章、题名和专栏所列引语分别见证不同写法，不能代替最初评论。 |
 | 178 | 主打一个XX | `recent-mainly-one` | 2021-2026 / community | 部分核实 | origin | 早期B站回放只用其题名与场次标识，专栏给出直接的站内书面用法；尚未定位句式首发或传入B站的记录。 |
-| 179 | 嘴替 | `recent-mouthpiece` | 2021-2026 / community | 部分核实 | platform_usage | B站最早传播节点未核验。 |
+| 179 | 嘴替 | `recent-mouthpiece` | 2021-2026 / community | 部分核实 | origin | 两项年度活动分别留下推荐与入选记录；构词分析与首次使用是不同问题。B站稿件现题和专栏作者现文分别登记，早期正文、最早用例与传播链仍待定位。 |
 | 180 | 预制XX | `recent-prefabricated` | 2021-2026 / community | 部分核实 | origin、platform_usage | 食品用语和生活比喻是两个语境；提前准备并不必然带贬义。站内出处限于已见题名及投稿索引，首次使用和直接原帖尚待定位。 |
 | 181 | 我是真人 | `recent-real-person` | 2021-2026 / community | 部分核实 | origin | 该场直播的统计与社区分析分别支持使用记录和语境解释。首创来源、春晚前的独立用例与起源日期待考证。 |
 | 182 | 尊嘟假嘟 | `recent-really` | 2021-2026 / community | 部分核实 | platform_usage | 未取得最早微博原帖；不把宠物图片来源认定为已获授权。 |

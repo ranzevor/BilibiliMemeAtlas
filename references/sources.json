@@ -12021,5 +12021,71 @@
     "supports": "2025年12月11日转载的编辑部文字列“预制××”“活人感”“从从容容、游刃有余，匆匆忙忙、连滚带爬”等入该刊十大流行语；“预制××”项以“预制人”“预制内容”解释模板化及去个性表达。",
     "limitations": "学院页面日期是转载标记；只采编辑部名单和释义，不据此证实文中提到的商业指控、食品指标或首创。",
     "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-mouthpiece-xinseng-jun22",
+    "title": "谁是下一个“互联网嘴替”？",
+    "url": "https://www.woshipm.com/it/5500508.html",
+    "publisher": "人人都是产品经理（新熵授权发布）",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "页面标2022年6月25日，新熵署名文在题文用“互联网嘴替”，举综艺嘉宾与《梦华录》等虚构角色的观众共鸣。",
+    "limitations": "只据作者当年题文及其例子；节目台词、微博热搜和B站二创归属文内叙述，不作为原片或首发。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-mouthpiece-hypd-start22",
+    "title": "快讯 | “汉语盘点2022”正式启动",
+    "url": "https://www.cp.com.cn/Content/2022/11-21/1339212212.html",
+    "publisher": "商务印书馆",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "主办方2022年11月21日启动稿列企鹅有调推荐的流行语，原写“互联网嘴替”。",
+    "limitations": "属于启动阶段第三方推荐，不是年度十大网络用语最终名单，也不是《语言文字周报》年度榜。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-2022-wenhui-lang-weekly-awards",
+    "title": "“嘴替”“栓Q”等词热度高，网络流行语会重塑汉语生态吗",
+    "url": "https://wenhui.whb.cn/zhuzhan/xinwen/20221209/499295.html",
+    "publisher": "文汇报",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2022年12月9日稿记载前一晚《语言文字周报》年度热词揭晓，区分“十大网络流行语”与“十大网络热议语”；“嘴替”“一种很新的XX”“服了你个老六”“XX刺客”列于前者，并释“嘴替”是替网友表达心声的人。",
+    "limitations": "报道所见评选与“汉语盘点”分开，不证明词的首用、首创或站内传播。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-mouthpiece-people-lang-analysis23",
+    "title": "2022年度流行语的社会文化分析",
+    "url": "https://paper.people.com.cn/rmlt/html/2023-02/20/content_25984584.htm",
+    "publisher": "《人民论坛》",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "2023年2月20日第8版文章在分析构词时把“嘴替”归为对“文替”“武替”等的仿拟，也释作替网民说出心声。",
+    "limitations": "作者的构词解释与结构类比，不是原造词现场、可定位早期帖子或时间证据。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-mouthpiece-bili-aug23",
+    "title": "如果医生有“互联网嘴替”｜医师节快乐！",
+    "url": "https://www.bilibili.com/video/BV1sN4y1d74c/",
+    "publisher": "哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "稿件页现题和标签含“互联网嘴替”，页面标2023年8月18日投稿，以医师节职业情境设问。",
+    "limitations": "只采公开现题、标签、投稿日，不据此确认原片内容、当日标题、发布机构或实际医生发言。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-mouthpiece-bili-bbj-nov24",
+    "title": "网络泛滥的“日本插画小人”表情包，怎么成了国内年轻人的精神嘴替？",
+    "url": "https://www.bilibili.com/opus/1000994063098314792",
+    "publisher": "BB姬Studio／哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "B站BB姬Studio专栏页面标2024年11月18日，星彡P署名的现正文称能替用户表达情绪的插画表情包是“精神嘴替”。",
+    "limitations": "只用现正文的表达用法，不取插画、评论原件或社会流行程度；页面日期不能确定词句写入或词语首用。",
+    "checked_at": "2026-12-12"
   }
 ]
