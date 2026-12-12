@@ -13044,5 +13044,27 @@
     "supports": "站方索引给出当前稿件题名，问句之后以叠写的「哼」「啊」作夸张反应。",
     "limitations": "采用结果中该实况的索引现题，音源归因由另列社区文章记述。",
     "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-tour-rockhall-bucharest",
+    "title": "Michael Jackson, live in Bucharest: The Dangerous Tour",
+    "url": "https://catalog.rockhall.com/rrhof-ais/Details/fullCatalogue/200027906",
+    "publisher": "Rock & Roll Hall of Fame Library and Archives",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "馆藏目录列《危险之旅》布加勒斯特现场于1992年10月1日拍摄，HBO原播为1992年，影碟发行项为2005年；曲目含《Jam》《Billie Jean》。",
+    "limitations": "只采图书馆目录的现场/发行字段和曲名，不认定具体AI作品取用该影碟、按目录获得许可，或这是任何流行模板的起点。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-tour-cover-oct26",
+    "title": "86秒“黄仁勋世界巡演”火到海外，AI二创为何频频出圈？｜文化观察",
+    "url": "https://finance.sina.com.cn/stock/t/2026-10-10/doc-iniutyze0601598.shtml",
+    "publisher": "新浪财经·封面新闻",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2026年10月10日刊载的封面新闻报道把《黄仁勋世界巡演》描述为取材《Jam》表演的AI舞台改编，并举多人名套用「XXX世界巡演」标题的情况。",
+    "limitations": "只采用记者对虚构作品和题名模板的叙述；不据此还原真实行程、身份与许可、引用影音画面、估算播放量或复述生成方法。",
+    "checked_at": "2026-12-04"
   }
 ]
