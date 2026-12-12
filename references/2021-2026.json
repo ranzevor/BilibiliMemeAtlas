@@ -5616,12 +5616,12 @@
     ],
     "category": "life",
     "era": "2021-2026",
-    "meaning": "山东鼓子秧歌中快速抖动、拍鼓意象的舞蹈动作俗称；旧教学视频2026年秋翻红后被用于节奏模仿、喜剧剪辑。",
+    "meaning": "山东鼓子秧歌一个民间舞步名称。参与教材录制者解释，示范中的抖动表达拍鼓起舞的意象。2026年秋旧教学片段走红后，名字也出现在模仿、舞台再演与游戏二创标题中。",
     "origin": {
-      "summary": "旧民族民间舞教学录像由明文军示范；动作属于山东鼓子秧歌，名称为民间叫法，并非B站网友临时造词。",
+      "summary": "中国非遗数字博物馆名录把山东商河的鼓子秧歌列为2006年第一批国家级传统舞蹈项目。2026年9月30日凤凰网新黄河署名页（文末注明好客山东微信公众号）把明文军示范的教材录像追溯到2001年。澎湃10月2日新闻记录参与录制教师对民间名称及教材用途的说明；文中2018年上传回忆指另一段安徽花鼓灯。B站两条稿件分别标注9月25日、10月1日投稿，其索引现题分别以「狗熊哆嗦毛」称《大染坊》谢幕和游戏版本。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -5648,17 +5648,45 @@
           "meaning",
           "origin"
         ],
-        "note": "当年教材参与者解释该名称与山东鼓子秧歌渊源。"
+        "note": "田露称本动作是来自山东鼓子秧歌的民间名称，描述整套教材性质；文中2018年上传者说的是安徽花鼓灯。"
       },
       {
         "source_id": "recent-src-26-gouxiong-bili",
         "claims": [
-          "platform_usage"
+          "meaning"
         ],
-        "note": "9月站内有关两种舞蹈翻红的视频索引。"
+        "note": "9月两舞步翻红的题名和索引元数据，不等于核看画面或首发。"
+      },
+      {
+        "source_id": "recent-src-gouxiong-ihchina-archive",
+        "claims": [
+          "meaning"
+        ],
+        "note": "用官方名录说明舞种层级，与受访者提供的具体动作名称分开。"
+      },
+      {
+        "source_id": "recent-src-gouxiong-xinhuanghe-sep26",
+        "claims": [
+          "meaning"
+        ],
+        "note": "仅提供对应录像的归属与年代线索。"
+      },
+      {
+        "source_id": "recent-src-gouxiong-bili-stage-sep26",
+        "claims": [
+          "meaning"
+        ],
+        "note": "舞台再演的题名文字，不当原教学录像。"
+      },
+      {
+        "source_id": "recent-src-gouxiong-bili-game-oct26",
+        "claims": [
+          "meaning"
+        ],
+        "note": "与谢幕表演的题名用途不同。"
       }
     ],
-    "notes": "未确认原教材出版年份及B站首次剪辑作者。"
+    "notes": "2006年是舞种入名录，2001年是报道对教学录像的追溯，2018年涉及另一段教学视频的上传；不混作舞步名称的创制、教材出版或站内首发。站内例子为稿件题名。"
   },
   {
     "id": "recent-26-world-tour",
