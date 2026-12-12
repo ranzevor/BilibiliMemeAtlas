@@ -13550,5 +13550,49 @@
     "supports": "站方索引所示稿件标2021年8月19日，现题用间隔的「人 类 高 质 量 摇 滚」替换后段。",
     "limitations": "所据为现题的间隔写法及稿件日期。",
     "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-hextech-gamersky-2016",
+    "title": "英雄联盟海克斯科技战利品库玩法介绍 LOL海克斯科技战利品库怎么玩",
+    "url": "https://ol.gamersky.com/news/201607/781590.shtml?tag=wap",
+    "publisher": "游民星空",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2016年7月19日标注为整理的游戏文章用「海克斯科技战利品库」作系统名并把海克斯科技解释为皮尔特沃夫的科技与魔法设定。",
+    "limitations": "据2016年刊载的整理稿著录游戏专名。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-hextech-bili-food-sep22",
+    "title": "全是科技与狠活！被称为“海克斯科技”的食品添加剂，有什么危害",
+    "url": "https://www.bilibili.com/video/BV1AP411p7Lr/",
+    "publisher": "哔哩哔哩·稿件元数据",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "站方索引列一条标2022年9月23日的稿件，题名并写「科技与狠活」与食品语境的「海克斯科技」。",
+    "limitations": "来源为当前索引题名和稿件标注。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-hextech-cctv-oct22",
+    "title": "“科技与狠活”背后 你应该知道的食品添加剂真相",
+    "url": "https://news.cctv.cn/2022/10/27/ARTIrows8m9tv9m8bOwh1hXL221027.shtml",
+    "publisher": "央视网",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2022年10月27日文字报道说美食评论并用两种称呼，并写制作演示用夸张口吻说「科技与狠活」。",
+    "limitations": "所据为报道所见的食品评论和短视频演示用语。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-hextech-bili-mc-oct22",
+    "title": "我的世界：切一下镐子就能回家？新的无线红石，科技与狠活",
+    "url": "https://www.bilibili.com/list/470839152?bvid=BV1KG4y1p7EM&oid=816422495",
+    "publisher": "哔哩哔哩·稿件元数据",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "站方列表索引所示稿件标2022年10月12日，现题把「科技与狠活」用于《我的世界》的红石主题。",
+    "limitations": "所据为站内列表现题及稿件日期。",
+    "checked_at": "2026-12-04"
   }
 ]
