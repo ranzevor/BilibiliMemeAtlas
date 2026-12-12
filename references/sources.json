@@ -798,9 +798,9 @@
     "publisher": "轨迹君讲游戏 / 新浪看点",
     "source_type": "community",
     "access_level": "full",
-    "checked_at": "2026-10-23",
-    "supports": "你在想桃子、盘他、我裂开了、不愧是我等的当时解释和名单。",
-    "limitations": "二手社区盘点；部分首创归因过强，只采可限定的解释和传播记录。只狼原台词和网友续句须分开。"
+    "checked_at": "2026-12-11",
+    "supports": "你在想桃子、盘他、我裂开了、不愧是我等的当时解释和名单。 同页称“奥力给”在2019年12月7日至15日B站流行梗大赏用户提名阶段获最多提名。",
+    "limitations": "二手社区盘点；部分首创归因过强，只采可限定的解释和传播记录。只狼原台词和网友续句须分开。 提名阶段不等于最终评选，更不是弹幕发送次数。"
   },
   {
     "id": "mid-src-acg19",
@@ -3185,9 +3185,9 @@
     "publisher": "商务印书馆",
     "source_type": "primary",
     "access_level": "full",
-    "checked_at": "2026-10-31",
-    "supports": "年度用语说明将好家伙解释为表达惊讶的感叹语，并记录它从相声等口头表达进入网络的使用背景。",
-    "limitations": "年度发布说明不证明该普通感叹语始于2020年，也不确认唯一创造者或B站最早用例。"
+    "checked_at": "2026-12-11",
+    "supports": "年度用语说明将好家伙解释为表达惊讶的感叹语，并记录它从相声等口头表达进入网络的使用背景。 同页标2020年12月4日，记录“奥利给”入选年度十大网络用语，并列赞美、加油打气等感情色彩。",
+    "limitations": "年度发布说明不证明该普通感叹语始于2020年，也不确认唯一创造者或B站最早用例。 “奥利给”部分只取该年度的入选与释义，不用于判断词源、B站名次或提名统计。"
   },
   {
     "id": "mid-src-2017-danmu-yys",
@@ -10436,6 +10436,94 @@
     "access_level": "full",
     "supports": "澎湃新闻报道《咬文嚼字》于2020年12月4日公布年度十大流行语；“内卷”为入选项，该节另举对高度投入者使用“卷王”的例子。",
     "limitations": "采用报道列出的榜项及语言用例，不拿其中提到的照片、学生或热搜来认定词语首创，也与《语言文字周报》的评选分开。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-oli-jiemian-2019",
+    "title": "“奥利给”、“影流之主”B站刷屏，土味才是鬼畜的归宿？",
+    "url": "https://www.jiemian.com/article/3730067.html",
+    "publisher": "ACGx／界面新闻·JMedia",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "界面新闻2019年11月29日刊载的ACGx报道写到朝阳冬泳怪鸽在2019年5月发布的快手鼓劲短视频及其在B站鬼畜区的二创传播，另将2016年快手用语列为不同说法之一。",
+    "limitations": "2016年是报道转述的说法，2019年5月是报道所记视频节点；只取与本词相关的文字，不用来确定原始音轨、首发稿件、最早用者或单站传播贡献。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-oli-bili-author-2020",
+    "title": "冬泳怪鸽——奇怪的不是我，而是这个世界",
+    "url": "https://www.bilibili.com/opus/415147548810651114",
+    "publisher": "哔哩哔哩专栏／蓝月亮与哈士奇",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "B站页面标2020年7月23日；作者现文用“奥利给”讨论冬泳怪鸽的鼓劲语录，也以该词称呼视频人物。",
+    "limitations": "只取作者转述及现文用词；页面标日不等于原视频发布或语录写入时间，不采用所述播放量、其他个人细节或原音。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-pan-bili-vlog-2020",
+    "title": "盘它！回顾2019那些奥利给的时刻！",
+    "url": "https://www.bilibili.com/opus/339394848380496436",
+    "publisher": "哔哩哔哩创作中心",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "哔哩哔哩创作中心回顾文页面标记编辑于2020年1月1日；现题以“盘它”号召回顾，用“奥利给”形容2019年的高光时刻。",
+    "limitations": "只取文章现题和回顾语境；2019年是回顾对象，2020年1月1日是编辑标记，不是题名写入时间、活动榜单日期、弹幕记录或相声原文。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-pan-chinanews-preview-2018",
+    "title": "《相声有新人》田野相声PK佛系单口 周培岩顶压力备战",
+    "url": "https://www.chinanews.com/yl/2018/09-15/8627982.shtml",
+    "publisher": "中国新闻网",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2018年9月15日中新网预告当晚东方卫视《相声有新人》第六期，说明孟鹤堂、周九良表演涉及父亲爱文玩的故事。",
+    "limitations": "只取节目排期、期数及文玩情节，预告不是播出原件，未给可核的录制日期、播放位置、相声题名或目标短句。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-pan-sina-review-2018",
+    "title": "不认识、我让了、腿疼站不住，孟鹤堂自己挑的对手,含着泪也得PK",
+    "url": "https://k.sina.cn/article_6421521841_17ec0a5b100100s3a4.html",
+    "publisher": "新浪看点／思服发愁文弱浅",
+    "source_type": "community",
+    "access_level": "full",
+    "supports": "新浪看点页面标2018年9月16日，赛后评论回顾孟鹤堂、周九良在十强争夺节目中从盘核桃讲到盘其他物件的情节。",
+    "limitations": "只取评论对已播节目的文玩情节描述；页面标日是评论日期，不是节目首次播出或录制日期，也不校订目标短句。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-pan-thepaper-retro-2020",
+    "title": "谁是德云新一哥？他靠两个字爆红，曾替于谦打杂多年",
+    "url": "https://www.thepaper.cn/newsDetail_forward_9203744",
+    "publisher": "澎湃号·湃客／一日一度",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2020年9月17日澎湃号回顾将孟鹤堂、周九良在《相声有新人》表演的文玩情节记为相声《文玩》，文中转写短式为“盘它”。",
+    "limitations": "只取作品名、表演者和短式的回顾性记载，不采文章估计的节目时长、完整对白或原字幕。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-pan-chinanews-interview-2019",
+    "title": "〖中国风〗德云社孟鹤堂：万物皆可“盘”独觉相声深",
+    "url": "https://www.chinanews.com/cul/shipin/cns/2019/03-28/news809316.shtml",
+    "publisher": "中国新闻网",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "2019年3月28日中新网采访页文字写“盘它”，解说区分文玩义与流行用法，另记孟鹤堂谈把可把玩的对象扩大为相声包袱。",
+    "limitations": "只取采访页的文字、解说与受访者的创作说明；其转写不等于2018年原节目字幕、准确台词或首次上台记录。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-pan-iqilu-spring-retro-2019",
+    "title": "孟鹤堂周九良喊黄子韬助阵山东春晚！这是..",
+    "url": "https://sdxw.iqilu.com/share/YS0yMS02MjIxNzA3.html",
+    "publisher": "山东电视影视频道／闪电新闻",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "2019年12月24日山东电视影视频道在报道2020年山东春晚筹备时，用“盘他”回顾《文玩》，并把2019年山东春晚节目《有话好好说》称为《文玩》2.0，从“盘他”改到“杠他”。",
+    "limitations": "只取报道中所用文字及明确区分的节目，不把2019年春晚表演、2020年春晚预告或2018年《相声有新人》当成同一次演出、同一版台词或创作日期。",
     "checked_at": "2026-12-11"
   }
 ]

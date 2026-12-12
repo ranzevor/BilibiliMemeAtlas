@@ -10,7 +10,7 @@
     "version": "0.1.8",
     "knowledge_cutoff": "2026-12-11",
     "entries": 303,
-    "sources": 949,
+    "sources": 957,
     "by_evidence": {
       "partial": 248,
       "verified": 55
@@ -34,7 +34,7 @@
       "vtuber": 7
     },
     "source_access": {
-      "full": 681,
+      "full": 689,
       "metadata": 160,
       "snippet": 108
     },
