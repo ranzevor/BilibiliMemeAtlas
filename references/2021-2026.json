@@ -630,12 +630,12 @@
     ],
     "category": "film",
     "era": "2021-2026",
-    "meaning": "承认没完全理解，同时表达强烈惊讶；可赞叹也可吐槽。",
+    "meaning": "说自己没完全看明白，却被眼前的作品或事情强烈触动。可认真赞叹意料之外的效果，也可用强烈反差吐槽离谱的情况；“大受震撼”可单独使用。",
     "origin": {
-      "summary": "常见版本关联李安在2013纪录片《打扰伯格曼》中的评论，2021再次流行。",
-      "date": "2013",
-      "precision": "year",
-      "bilibili_role": "adaptation"
+      "summary": "《新京报》2013年3月2日刊载李安口述书节选，谈观看《处女之泉》的震撼，所见用词不同于后来流行的完整句。威尼斯电影节片目把纪录片《打扰伯格曼》列于2013年并列李安；《新周刊》2021年6月10日的转载页把流行句和他在该片里谈《处女泉》的回忆连在一起。B站一则标2021年4月21日投稿的释梗稿，公开索引现题含该句；页面标12月25日的影评专栏正文也用该句评别的作品。国家语言资源监测与研究中心12月6日发布的年度十大网络用语收录带逗号的完整写法。",
+      "date": null,
+      "precision": "unknown",
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -655,16 +655,57 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "recent-src-shock21",
+        "source_id": "recent-src-shock-bjnews-book-mar13",
         "claims": [
-          "meaning",
-          "origin",
+          "meaning"
+        ],
+        "note": "以作者口述书节选确证观影主题及不同中文表达。"
+      },
+      {
+        "source_id": "recent-src-shock-venice-film13",
+        "claims": [
           "date"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "档案只标影片年份及入选年份，不定完整流行句或字幕的起始时间。"
+      },
+      {
+        "source_id": "recent-src-shock-sohu-newweekly-jun21",
+        "claims": [
+          "meaning"
+        ],
+        "note": "可核现代报道和句式用途，不把文中译引当电影逐字原话。"
+      },
+      {
+        "source_id": "recent-src-shock-bili-explainer-apr21",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "早期同题稿件的日期不等于句式首次出现。"
+      },
+      {
+        "source_id": "recent-src-shock-bili-review-dec21",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "站内作者用句本身为实证，与他所记12月22日观影日期分开。"
+      },
+      {
+        "source_id": "mid-src-hanyp-annual2021-net-cp",
+        "claims": [
+          "meaning"
+        ],
+        "note": "全国年度网络用语带逗号的正式词形和当年用途，不为影片或首见另定日期。"
+      },
+      {
+        "source_id": "recent-src-shock21",
+        "claims": [
+          "meaning"
+        ],
+        "note": "既有报道转述同一榜单释义，只记它对流通句和纪录片的关联。"
       }
     ],
-    "notes": "原片逐字台词尚未独立比对；流行文本可能经过简化。"
+    "notes": "2013年是片目刊载的影片年份；书中口述、报道引语、网传句和B站用例是不同文本。书里讲的是同一观影主题，不是纪录片引语校勘；成句最早字幕、首帖和首次传播另考。"
   },
   {
     "id": "recent-social-bold",
@@ -3636,9 +3677,9 @@
     ],
     "category": "film",
     "era": "2021-2026",
-    "meaning": "借电影台词要求检查规则、凭证或真假，也可对离谱结果开玩笑。",
+    "meaning": "电影中的验牌请求被借来表示‘我想核实一下’，可用于对结果、账单或说法提出轻松质疑。搭配使用的“牌没有问题”是接话，不是事实已核实的凭证。",
     "origin": {
-      "summary": "来自1991《赌侠Ⅱ之上海滩赌圣》，2026通过二创翻红并进入B站春晚高频弹幕。",
+      "summary": "影片发行页面将《赌侠Ⅱ之上海滩赌圣》列于1991年；《光明日报》2026年3月25日原文把“我要验牌”归于该片，说明游戏画面二创和日常求证的用法。B站索引已有一条标2025年11月12日投稿、现题使用这句话的稿件。2026年2月16日总台马年春晚B站直播中，它列发送量第三；站方2月17日公布数据，直播吧将它与魔术《惊喜定格》对应。",
       "date": "1991",
       "precision": "year",
       "bilibili_role": "amplifier"
@@ -3661,25 +3702,44 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "recent-src-card-check",
+        "source_id": "recent-src-check-cards-apple-film",
+        "claims": [
+          "date"
+        ],
+        "note": "只作影片年份独立支撑；片中短句的关联见署名报道。"
+      },
+      {
+        "source_id": "recent-src-check-cards-gmw-orig26",
         "claims": [
           "meaning",
           "origin",
-          "date",
+          "date"
+        ],
+        "note": "报纸原文给出影片年代、台词归属和引申义；不是逐字核对电影版本。"
+      },
+      {
+        "source_id": "recent-src-check-cards-bili-nov25",
+        "claims": [
           "platform_usage"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "单独区分入题索引与电影原版内容；日期不赋给词或首次流行。"
       },
       {
         "source_id": "recent-src-gala26",
         "claims": [
-          "platform_usage",
-          "date"
+          "platform_usage"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "共有三层日期：2月16日直播、17日发统计、18日转载页；只记该晚会‘我要验牌’的排名。"
+      },
+      {
+        "source_id": "recent-src-gala26-program",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "2月17日的同期稿把该词转述为魔术节目相关弹幕，不是演员说出的台词或独立发送记录。"
       }
     ],
-    "notes": "2026是再传播证据，不是台词产生年份。"
+    "notes": "1991年是电影发行年，电影用句来自报道所归；索引、春晚统计和刊日是另外的传播节点。魔术节目与弹幕的对应不等于节目对白，初次二创与电影原版逐字文本另需原件。"
   },
   {
     "id": "recent-real-person",

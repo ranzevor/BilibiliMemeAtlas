@@ -1793,26 +1793,15 @@
     "limitations": "不复用完整歌词；未独立核实质询的最初日期。"
   },
   {
-    "id": "recent-src-card-check",
-    "title": "网络热梗应让公共表达更有温度",
-    "url": "https://yn.people.com.cn/BIG5/n2/2026/0325/c372453-41533037.html",
-    "publisher": "人民网云南频道",
-    "source_type": "secondary",
-    "access_level": "snippet",
-    "checked_at": "2026-10-23",
-    "supports": "我要验牌来自1991电影；2026翻红和B站春晚使用",
-    "limitations": "搜索索引可读正文，直接打开502；不把翻红年当电影上映年。"
-  },
-  {
     "id": "recent-src-gala26",
     "title": "B站春晚直播弹幕总数达1.33亿，年轻人发送“啊？”最多",
     "url": "https://news.sina.com.cn/c/2026-02-18/doc-inhneskt5516491.shtml",
     "publisher": "新浪新闻",
     "source_type": "secondary",
     "access_level": "full",
-    "checked_at": "2026-11-10",
-    "supports": "北京日报客户端报道记录2026年2月16日春晚直播的弹幕总数1.33亿，并列出包括“我是真人”在内的五条高频弹幕。",
-    "limitations": "统计范围为该场春晚直播，文中给出的2026年2月16日是直播日期。"
+    "supports": "北京日报客户端报道记录2026年2月16日春晚直播的弹幕总数1.33亿，并列出包括“我是真人”在内的五条高频弹幕。该文记载站方于2月17日发布数据，按发送量列“我要验牌”为第三项。",
+    "limitations": "统计范围为该场春晚直播，文中给出的2026年2月16日是直播日期。",
+    "checked_at": "2026-12-04"
   },
   {
     "id": "recent-src-duck",
@@ -3240,9 +3229,9 @@
     "publisher": "直播吧",
     "source_type": "secondary",
     "access_level": "full",
-    "checked_at": "2026-11-10",
-    "supports": "报道公布2026年春晚直播的五条高频弹幕，将“我是真人”对应到开场表演《马上有奇迹》。",
-    "limitations": "报道提供该场直播的统计与节目对应关系，具体语义另见观众语境分析。"
+    "supports": "报道公布2026年春晚直播的五条高频弹幕，将“我是真人”对应到开场表演《马上有奇迹》。同一榜单将“我要验牌”对应到魔术《惊喜定格》。",
+    "limitations": "报道提供该场直播的统计与节目对应关系，具体语义另见观众语境分析。",
+    "checked_at": "2026-12-04"
   },
   {
     "id": "recent-src-real-person-context",
@@ -8938,7 +8927,7 @@
     "publisher": "商务印书馆",
     "source_type": "primary",
     "access_level": "full",
-    "supports": "商务印书馆2021年12月8日页面记12月6日发布年度十大网络用语，其中正式列YYDS，并释为“永远的神”的拼音缩写。同榜还列“绝绝子”与“伤害性不高，侮辱性极强”，分别举粉丝加油与虽未受实质损害却很难堪的例子。",
+    "supports": "商务印书馆2021年12月8日页面记12月6日发布年度十大网络用语，其中正式列YYDS，并释为“永远的神”的拼音缩写。同榜还列“绝绝子”与“伤害性不高，侮辱性极强”，分别举粉丝加油与虽未受实质损害却很难堪的例子。同榜列“我看不懂，但我大受震撼”，释为面对不解之事所感到的震惊。",
     "limitations": "此项为全国网络用语榜的缩写词形记录，不表示长句单列、B站年度榜入选或首次创作发生于2021年。这两个词项也仅记录榜单入选及释义，不作为原节目、原评论或首用的证据。",
     "checked_at": "2026-12-04"
   },
@@ -12570,6 +12559,94 @@
     "access_level": "metadata",
     "supports": "站方索引给出标2025年3月7日的稿件；现题用‘身份互换’打趣让载物成为‘音乐盒’。",
     "limitations": "只按题名解释变用，不确认素材行为、对局或投稿日即题名写入时间。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-check-cards-apple-film",
+    "title": "賭俠 2 之上海灘賭聖",
+    "url": "https://tv.apple.com/hk/movie/%E8%B3%AD%E4%BF%A0-2-%E4%B9%8B%E4%B8%8A%E6%B5%B7%E7%81%98%E8%B3%AD%E8%81%96/umc.cmc.5jitn0prhlujuu6vtb65kh9ba",
+    "publisher": "Apple TV（香港）",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "Apple TV香港影片页列片名、发行年份1991、香港，并另标2006年版本版权信息。",
+    "limitations": "仅取发行目录字段，不用版权年份替代上映年，也不能证明某语言版本的台词或播放内容。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-check-cards-gmw-orig26",
+    "title": "网络热梗应让公共表达更有温度",
+    "url": "https://epaper.neamco.com/gmrb/html/content/202603/25/content_9418.html",
+    "publisher": "光明日报",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2026年3月25日第13版将“我要验牌”归于1991年香港电影《赌侠Ⅱ之上海滩赌圣》，并记录二次创作、理解为核验凭证或真假以及伴用短句。",
+    "limitations": "只采署名报道的归属和用法论述，不复录台词段或图像，不把作者提到的游戏画面当可定位原片、上传或作弊证据。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-check-cards-bili-nov25",
+    "title": "我要验牌原版视频",
+    "url": "https://www.bilibili.com/video/BV1eFCEB7E77/",
+    "publisher": "哔哩哔哩",
+    "source_type": "community",
+    "access_level": "metadata",
+    "supports": "站方索引显示现题含“我要验牌”，页面所标投稿日期为2025年11月12日。",
+    "limitations": "题名自称‘原版’是上传者的标记，不核定影片版本、发布时间、题名写入时刻、画面原音或首传。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-shock-bjnews-book-mar13",
+    "title": "李安谈李安 十年一觉电影梦",
+    "url": "https://m.bjnews.com.cn/detail/155146066114341.html",
+    "publisher": "新京报",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2013年3月2日刊页所摘李安口述书写第一部艺术电影《处女之泉》带给他极大震撼，连看两场。",
+    "limitations": "只采口述书已刊节选；不同文本不互作逐字字幕，不用该刊日确定当初观影或录影时间。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-shock-venice-film13",
+    "title": "Trespassing Bergman",
+    "url": "https://asac.labiennale.org/attivita/cinema/235532",
+    "publisher": "威尼斯双年展历史档案",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "电影节档案将片名列入2013年第70届威尼斯电影节纪录片单元，出品年为2013并列Ang Lee。",
+    "limitations": "仅采片目、入选年份和署名，不用它确认访谈录制日、确切对白、字幕翻译或视频首发。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-shock-sohu-newweekly-jun21",
+    "title": "“大受震撼”，到底是怎样一种体验？",
+    "url": "https://www.sohu.com/a/471468265_100024718",
+    "publisher": "搜狐号（新周刊）",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2021年6月10日刊页用完整网络句，文章归述《打扰伯格曼》中李安观看《处女泉》的故事，并举短式用于日常琐事的例子。",
+    "limitations": "把影片关联与例句归于文章，不采无原件支撑的最早出现或其他影视作者归属，也不复制段落和影视图片。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-shock-bili-explainer-apr21",
+    "title": "这是什么梗：我看不懂，但我大受震撼！",
+    "url": "https://www.bilibili.com/video/BV1WQ4y1Z7V3/",
+    "publisher": "哔哩哔哩",
+    "source_type": "community",
+    "access_level": "metadata",
+    "supports": "站方索引所见释梗稿现题使用完整句式，标2021年4月21日投稿。",
+    "limitations": "只采现题及所标投稿日期，不确认题名写入时刻、稿件所用影片、字幕或最早发布。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-shock-bili-review-dec21",
+    "title": "2021年末给长颈鹿最棒的礼物——少女歌剧·真星为你",
+    "url": "https://www.bilibili.com/opus/608094857180834852",
+    "publisher": "哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "页面标2021年12月25日；作者评《少女歌剧》剧场版最后一次表演时在正文用“我看不懂，但我大受震撼.jpg”。",
+    "limitations": "只采作者现文对另一部作品的评语；“.jpg”在这段是正文中的文字，不复录或认定它为一张附图。",
     "checked_at": "2026-12-04"
   }
 ]
