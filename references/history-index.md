@@ -224,8 +224,8 @@
 | 183 | 水灵灵地XX | `recent-shuilingling` | 2021-2026 / community | 部分核实 | origin | 汉语的普通形容义、节目转译说和站内新写法分开；现有报道未给出可核的原节目场次、译者或首条发布。 |
 | 184 | 那咋了 | `recent-so-what` | 2021-2026 / community | 部分核实 | origin | 方言用语的普通问句与网络语境里的立场回应应分别理解；挑战稿、转述和年榜对应传播节点，首发录屏、原句首用尚待定位。 |
 | 185 | 从夯到拉 | `recent-tier-list` | 2021-2026 / community | 部分核实 | origin、platform_usage | 站内索引给出所见题名及稿件日期；数英和《都市快报》正文分别记录实际分档和档位用法。题名写入时间、站内可核正文和首创记录另考。 |
-| 186 | 一种很新的XX | `recent-very-new` | 2021-2026 / community | 部分核实 | platform_usage | 来源为年度语义归纳，没有唯一原评论。 |
-| 187 | 我真的会谢 | `recent-will-thank` | 2021-2026 / community | 部分核实 | platform_usage | 释义和不同源关系有全文报道；尚缺原微博与B站最早用例，2022是报道锚点，不当成确定造词年。 |
+| 186 | 一种很新的XX | `recent-very-new` | 2021-2026 / community | 部分核实 | origin | 论坛页面、站内图文与同期乐评各有可定位文字。年度解读提供音乐评论语境的说法；首位评论者、首条原评及跨平台流向需要另有材料。榜单题头写“XX”，释义小标题写“××”。 |
+| 187 | 我真的会谢 | `recent-will-thank` | 2021-2026 / community | 部分核实 | origin | 专栏与报刊的日期分别对应现文页面所标日期和刊日；共列榜单说明当年流行时的联系。微博用语说法出自同期榜单释义，首条原帖与可独立定位的最初用例另需原始记录。 |
 | 188 | 为什么不ban猛犸 | `recent-ban-magnus` | 2021-2026 / esports | 部分核实 | platform_usage | ban在这里是比赛禁用；精确日期涉及赛地与北京时间差异，本条只记年份。 |
 | 189 | 红温 | `recent-hongwen` | 2021-2026 / esports | 部分核实 | platform_usage | 不把官方释义中的“相对中性”理解为任何场合都不会冒犯。 |
 | 190 | 寄了 | `recent-ji` | 2021-2026 / esports | 部分核实 | meaning、origin、platform_usage | 不确认某主播独占首创；GG本身也可表示赛后礼貌。 |
