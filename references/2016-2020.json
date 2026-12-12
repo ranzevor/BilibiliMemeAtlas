@@ -4999,12 +4999,12 @@
     ],
     "category": "music",
     "era": "2016-2020",
-    "meaning": "五条人歌曲被用于突然出现的朴素或反差爱情场面，动画使用又加强传播。",
+    "meaning": "五条人的歌曲名。《刺客伍六七》把这首歌配在带有喜感的感情场面，后来也被借来形容质朴的爱情。",
     "origin": {
-      "summary": "歌曲与《刺客伍六七》中的配乐使用形成常见关联；2020 B站词典已有解释。",
+      "summary": "Qobuz目录标五条人的《梦幻丽莎发廊》于2016年12月12日发行，第11轨为《阿珍爱上了阿强》。摩登天空2018年5月21日发布的采访记仁科的取名思路，导演何小疯说明选用歌曲是为了配合感情戏的喜感；编辑引子记第三、第四集已经使用，末段另预告第八集。B站标2021年11月24日的专栏现文也以完整曲名谈动画配乐。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -5022,16 +5022,40 @@
     "evidence_status": "partial",
     "evidence": [
       {
+        "source_id": "mid-src-azhen-qobuz-album-2016",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "曲名、专辑与第11轨各有目录依据，目录日期不作网络用法首见。"
+      },
+      {
+        "source_id": "mid-src-azhen-modernsky-2018",
+        "claims": [
+          "origin",
+          "meaning",
+          "date"
+        ],
+        "note": "乐队成员与导演分别说明写歌、选曲，编辑引子和第八集预告各自归属。"
+      },
+      {
+        "source_id": "mid-src-azhen-bili-essay-2021",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "B站专栏配乐段现文用完整曲名，未核嵌入媒体。"
+      },
+      {
         "source_id": "mid-src-index20",
         "claims": [
           "meaning",
-          "origin",
-          "platform_usage"
+          "date"
         ],
-        "note": "词典对歌曲和动画场景有具体说明。"
+        "note": "既有转载词单只支持2020年流通解释，不当B站原稿或首用。"
       }
     ],
-    "notes": "原歌发行和动画具体集数未核。"
+    "notes": "发行目录、创作者和导演说明、该刊对剧集的报道以及站内现文是不同证据。未核最早演出、动画准确时码或社群首用。"
   },
   {
     "id": "mid-interesting-woman",
@@ -5927,10 +5951,10 @@
     "era": "2016-2020",
     "meaning": "形容很累、精力消耗殆尽的夸张表达，也关联合唱作品的职场笑话。",
     "origin": {
-      "summary": "广告用语后被上海彩虹室内合唱团歌曲带动，在2016年再传播。",
-      "date": "2016",
-      "precision": "year",
-      "bilibili_role": "imported"
+      "summary": "第一财经2016年8月4日的采访报道记金承志说，他在当年5月看到“感觉身体被掏空”并据此创作合唱作品，报道记作品7月27日发布。LINE MUSIC同日标记的数字目录列金承志词曲与上海彩虹室内合唱团演唱；同日标投稿的B站稿题见于站方索引。北京日报的年终回顾转述某广告用语；澎湃新闻2017年报道明确转述一则电视广告的写法，两篇文字未定位同一原广告或首播日期。B站标2020年11月16日的音乐周报现文另列同名作品。",
+      "date": null,
+      "precision": "unknown",
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -5948,16 +5972,54 @@
     "evidence_status": "partial",
     "evidence": [
       {
+        "source_id": "mid-src-body-empty-yicai-2016",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "5月和7月27日分别是受访者所述见词与作品发布，不是短语创作时点。"
+      },
+      {
+        "source_id": "mid-src-body-empty-line-release-2016",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "读取数字目录发布日期及词曲、演唱署名，不作为首演日期。"
+      },
+      {
+        "source_id": "mid-src-body-empty-bili-chorus-2016",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "站方索引显示7月27日投稿和完整现题，和原始视频的呈现内容分开。"
+      },
+      {
+        "source_id": "mid-src-body-empty-paper-ad-2017",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "报道确写广告中的完整短语，只采文字，不据此将广告指为词语原始出处。"
+      },
+      {
         "source_id": "mid-src-2016",
         "claims": [
           "meaning",
-          "origin",
           "date"
         ],
-        "note": "文章说明广告前史与合唱作品。"
+        "note": "年末报道将某广告用语与2016年合唱传播并列，未说明广告媒介。"
+      },
+      {
+        "source_id": "mid-src-body-empty-bili-musicnews-2020",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "音乐周报现文直接把它作为曲名使用，不当作合唱原音或版权证明。"
       }
     ],
-    "notes": "B站原投稿未独立核验。"
+    "notes": "广告转述、创作者说见到短句的时间、数字目录、稿件索引与站内作者现文分别登记。原广告、短句首次使用及站内原音仍待定位。"
   },
   {
     "id": "mid-prawn",
@@ -6340,12 +6402,12 @@
     "aliases": [],
     "category": "music",
     "era": "2016-2020",
-    "meaning": "一段面馆即兴说唱先被模因化，后成为同名歌曲自嘲回应的素材。",
+    "meaning": "指面馆即兴说唱及围绕它的二创，也指后来发行的同名歌曲。DiESi的伴奏与正式发表的单曲是不同音乐。",
     "origin": {
-      "summary": "2017即兴片段与2019歌曲属于两个时间节点，不能把歌当成最早梗源。",
-      "date": "2017",
-      "precision": "year",
-      "bilibili_role": "amplifier"
+      "summary": "新浪娱乐在2017年6月28日的节目预告中已写到《七十二层奇楼》的西安面馆即兴说唱；B站有索引题名写《大碗宽面》、简介标称DiESi音频的二创。环球音乐国语部2019年4月19日宣布吴亦凡同名单曲上线，并将灵感联系到面馆表演。2020年刊载的DiESi专访将2017年伴奏前身、次年在B站被用作鬼畜配乐及后来的单曲分开。B站标2020年3月5日的专栏现文另用完整曲名评价跨年演唱。",
+      "date": null,
+      "precision": "unknown",
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -6363,16 +6425,55 @@
     "evidence_status": "partial",
     "evidence": [
       {
+        "source_id": "mid-src-big-bowl-sina-show-2017",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "2017年刊载预告记面馆即兴说唱，不认定节目首播、录制或词形第一次出现。"
+      },
+      {
+        "source_id": "mid-src-big-bowl-bili-beat-2018",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "索引题名与音频署名自述分别摘取，不作为音轨核验或2019年发行证据。"
+      },
+      {
+        "source_id": "mid-src-big-bowl-universal-2019",
+        "claims": [
+          "origin",
+          "meaning",
+          "date"
+        ],
+        "note": "唱片方说明2019年发行及其灵感，只确认这首单曲的作品关系。"
+      },
+      {
+        "source_id": "mid-src-big-bowl-diesi-2020",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "专访区分前身、站内相关二创与后发单曲，不认定版权合同或首条稿件。"
+      },
+      {
+        "source_id": "mid-src-big-bowl-bili-essay-2020",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "个人专栏现文以同名曲讨论晚会表演，区别于伴奏的站内索引。"
+      },
+      {
         "source_id": "mid-src-noodles",
         "claims": [
           "meaning",
-          "origin",
           "date"
         ],
-        "note": "正文区分2017片段和2019歌曲。"
+        "note": "既有媒体记述面馆片段和后来的歌曲；原共享引用保留。"
       }
     ],
-    "notes": "B站参与传播的具体原稿需另核。",
+    "notes": "即兴片段、伴奏及其二创、2019年单曲和后来演唱应分开。作品出版与节目报道日期不作为短句第一次写出或原片上传的证明。",
     "tags": [
       "又大又圆",
       "又长又宽"
