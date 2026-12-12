@@ -258,8 +258,8 @@
 | 217 | 黄毛理论 | `recent-26-huangmao` | 2021-2026 / life | 部分核实 | origin、platform_usage | 索引现题记录对谈的介绍方式；索引节录记录改写作者所用两种词形，10月11日是页面的编辑标记。 |
 | 218 | 闪身步 | `recent-26-shanshenbu` | 2021-2026 / life | 部分核实 | platform_usage | 2006是舞种名录，2018指被报道的早期网络分享，9月站内用例仅限所示稿件题名。教材录制年份、最新词形写入和站内最早再创作仍分别待考。 |
 | 219 | 显眼包 | `recent-attention-grabber` | 2021-2026 / life | 部分核实 | origin、platform_usage | 社交稿件题名与主办方语词分类分别提供当时的用例和年度传播记录；不据此把地方口语定在某一地区，或把榜单日期当造词和站内首发日期。 |
-| 220 | 重庆落地签 | `recent-chongqing-visa` | 2021-2026 / life | 部分核实 | meaning、origin、platform_usage | 直接页面打开超时，仅核到可读索引；首创时间未知。 |
-| 221 | city不city | `recent-city` | 2021-2026 / life | 部分核实 | platform_usage | 流行义与英语city的通常词性不同；B站起点未核验。 |
+| 220 | 重庆落地签 | `recent-chongqing-visa` | 2021-2026 / life | 部分核实 | origin | 稿件索引、站内文字、新闻和展馆报道证明不同语境中的用法。题名写入日、最初命名及平台先后仍待考。 |
+| 221 | city不city | `recent-city` | 2021-2026 / life | 部分核实 | origin | 06/30是索引所标稿件日，07/04为记者会，专栏为页面现文，07/14为采访报道刊载日，年度入选只说明传播。旅行片段的原上传及完整句式最初形成仍待考。 |
 | 222 | 命运的齿轮开始转动 | `recent-gears-of-fate` | 2021-2026 / life | 部分核实 | meaning、origin、platform_usage | 相似成句早已见于文艺作品，首创不可由2023流行倒推。 |
 | 223 | 科技与狠活 | `recent-hextech` | 2021-2026 / life | 部分核实 | meaning、origin、platform_usage | 海克斯科技原有《英雄联盟》设定义；本条聚焦2022食品语境。 泛指技术操作的扩展用法待补实际用例。 |
 | 224 | 人类高质量男性 | `recent-high-quality-human` | 2021-2026 / life | 部分核实 | meaning、origin、platform_usage | 仅保留公开表演的模板，不保留无关个人信息。 |

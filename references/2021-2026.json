@@ -2662,12 +2662,12 @@
     ],
     "category": "life",
     "era": "2021-2026",
-    "meaning": "把city当形容词，问场景是否都市、时髦、洋气或有气氛。",
+    "meaning": "把英文 city 放进汉语的「A不A」「好A」「最A」框里，像形容词那样评价场景是否洋气、有都市感或有新鲜劲。判断的是说话者此刻的体验，不必真在城市。",
     "origin": {
-      "summary": "2024外国博主旅行对话的语音和句式传播。",
+      "summary": "B站一条标注2024年6月30日投稿的释梗稿，其索引现题使用「City不City」。外交部7月4日例行记者会记录中，澎湃新闻记者以「city不city啊」「好city啊」问流行现象，发言人回应来华旅行。7月11日所标的B站卓特视觉文章，现题问「city不city啊」，正文用「最city」形容城市图片。7月14日央广网刊载的《中国新闻周刊》采访中，受访博主将灵感归于 citywalk 和中英语码混用，并回忆6月的旅行拍摄。12月2日《咬文嚼字》年度流行语报道另记其当年传播。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -2689,14 +2689,40 @@
       {
         "source_id": "recent-src-slang24",
         "claims": [
-          "meaning",
-          "origin",
-          "date"
+          "meaning"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "《咬文嚼字》12月2日年度流行语报道用于当年传播与释义，不当作创制来源。"
+      },
+      {
+        "source_id": "recent-src-city-bili-jun24",
+        "claims": [
+          "meaning"
+        ],
+        "note": "6月末索引记下释义性标题。"
+      },
+      {
+        "source_id": "recent-src-city-mfa-jul04-24",
+        "claims": [
+          "meaning"
+        ],
+        "note": "两种用词由澎湃新闻记者在问题中提出，发言人答的是来华旅行。"
+      },
+      {
+        "source_id": "recent-src-city-bili-photo-jul24",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "现文的「最」后用法为形容式扩展。"
+      },
+      {
+        "source_id": "recent-src-city-cnr-jul24",
+        "claims": [
+          "meaning"
+        ],
+        "note": "解释语意和创作回忆，不自动升格为首个明确用例。"
       }
     ],
-    "notes": "流行义与英语city的通常词性不同；B站起点未核验。"
+    "notes": "06/30是索引所标稿件日，07/04为记者会，专栏为页面现文，07/14为采访报道刊载日，年度入选只说明传播。旅行片段的原上传及完整句式最初形成仍待考。"
   },
   {
     "id": "recent-hard-control",
@@ -4106,12 +4132,12 @@
     "aliases": [],
     "category": "life",
     "era": "2021-2026",
-    "meaning": "用“入城仪式”比喻重庆机车后座夜景打卡；不是真实出入境签证。",
+    "meaning": "把重庆夜景里的机车约拍说成「入城仪式」，用「落地签」借称要在当地拍的一组照片或短片。这个玩笑也被借给展馆的静态合影，不是出入境签证。",
     "origin": {
-      "summary": "2026重庆媒体报道及B站上半年盘点有记录。",
+      "summary": "B站一条标注2026年4月20日投稿的稿件，索引现题写「去体验一下重庆落地签」。新榜5月21日文章以「入庆」的戏问开篇，正文解释重庆机车约拍，另转述一条标为4月20日的帖子配文。标注7月9日的B站闻旅文章现文把机车约拍称作旅行打卡式的「落地签」。9月24日华龙网报道用该词称第48届世界技能大赛重庆展馆内的机车合影。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -4135,22 +4161,47 @@
       {
         "source_id": "recent-src-chongqing",
         "claims": [
-          "meaning",
-          "origin",
-          "date"
+          "meaning"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "只保留重庆日报既有索引对夜景机车打卡的说明，不当做首发或实际政策。"
       },
       {
         "source_id": "recent-src-green-cat-bili",
         "claims": [
-          "platform_usage",
-          "date"
+          "meaning"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "6月13日盘点中词形仅为既有索引记录，不当成站内正文、排名或首发。"
+      },
+      {
+        "source_id": "recent-src-chongqing-bili-apr26",
+        "claims": [
+          "meaning"
+        ],
+        "note": "与5月报道所举同日发文的说法分别记录，不据此证明两平台同源原始上传。"
+      },
+      {
+        "source_id": "recent-src-chongqing-newrank-may26",
+        "claims": [
+          "meaning"
+        ],
+        "note": "4月20日是在5月文章中被转引的帖子日期，非原帖已取得。"
+      },
+      {
+        "source_id": "recent-src-chongqing-bili-wenlv-jul26",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "闻旅署名文章第一节实际用词，称之为民间旅行打卡的戏称。"
+      },
+      {
+        "source_id": "recent-src-chongqing-cqnews-exhibit-sep26",
+        "claims": [
+          "meaning"
+        ],
+        "note": "展场拍照是语词扩展用例，不等于同一路面形态。"
       }
     ],
-    "notes": "直接页面打开超时，仅核到可读索引；首创时间未知。"
+    "notes": "稿件索引、站内文字、新闻和展馆报道证明不同语境中的用法。题名写入日、最初命名及平台先后仍待考。"
   },
   {
     "id": "recent-maodie",
