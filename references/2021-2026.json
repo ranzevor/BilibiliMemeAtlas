@@ -3078,12 +3078,12 @@
     "aliases": [],
     "category": "life",
     "era": "2021-2026",
-    "meaning": "在压力或公开场面仍显得自然从容的状态。",
+    "meaning": "形容遇到压力或身处公开场合时仍从容自如，也可用来讲居家环境、作品或声音给人的自然舒展之感。",
     "origin": {
-      "summary": "2024报道以日常和运动场景解释，词语本身在此前已流行。",
+      "summary": "界面新闻2022年10月4日刊文把走红与同年8月12日的家庭出行微博相联系。B站一则标2022年12月26日投稿的家居稿，现题把「松弛感」与居家仪式感并提。2024年12月2日《咬文嚼字》十大流行语、12月12日国家语言资源监测与研究中心发布的十大网络用语各列此词。两篇B站署名文章的现文后来分别用它描述《乐透人生》曲目的风格和耳机声音。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -3105,13 +3105,54 @@
       {
         "source_id": "recent-src-slang24-sixth",
         "claims": [
-          "meaning",
-          "date"
+          "meaning"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "沿用跨平台用法报道。"
+      },
+      {
+        "source_id": "recent-src-relaxed-jiemian-22",
+        "claims": [
+          "meaning"
+        ],
+        "note": "作者于10月报道8月的微博讨论。"
+      },
+      {
+        "source_id": "recent-src-relaxed-bili-home22",
+        "claims": [
+          "meaning"
+        ],
+        "note": "居家用法来自稿件的索引现题。"
+      },
+      {
+        "source_id": "recent-src-relaxed-ywjz24",
+        "claims": [
+          "meaning"
+        ],
+        "note": "澎湃12月2日刊载《咬文嚼字》流行语榜，另用奥运表现举例。"
+      },
+      {
+        "source_id": "recent-src-hanyp-2024-network-cp",
+        "claims": [
+          "meaning"
+        ],
+        "note": "商务印书馆记12月12日年度十大网络用语列「松弛感」，释文谈面对压力时的从容。"
+      },
+      {
+        "source_id": "recent-src-relaxed-bili-album25",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "乐评作者借「松弛感」描述作品实际听感与气质。"
+      },
+      {
+        "source_id": "recent-src-relaxed-bili-sound25",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "评测现文用该词描述调音延续的声音风格。"
       }
     ],
-    "notes": "没有把2024榜单当首创证据。 用于评价作品气质的扩展义待补具体用例。"
+    "notes": "家居题名、专辑评论和耳机声音评测是不同的用法；家庭出行帖见界面新闻作者转述。"
   },
   {
     "id": "recent-little-expert",
@@ -3260,12 +3301,12 @@
     ],
     "category": "life",
     "era": "2021-2026",
-    "meaning": "形容谨慎、畏缩或不想被关注的姿态，通常用于自嘲，不等于盗窃。",
+    "meaning": "形容动作或举止小心、想避开注意的样子，常用于自嘲，也可戏称动物姿态、装扮或舞步。",
     "origin": {
-      "summary": "2024网络语境将“偷”借作状态描写。",
+      "summary": "2024年5月14日澎湃署名评论用「偷感很重」写动作和生活姿态，并把KPOP粉丝圈写作一条可能线索。中新网5月20日刊载的《扬子晚报》文章并列用来形容人、动物和装扮的例子。B站一则标6月9日投稿的日常稿，作者现简介用「偷感很重」调侃公共场合拍摄；另一则标6月28日投稿的稿件现题则用它形容小猫。12月12日《语言文字周报》名单列「偷感（很重）」。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -3287,13 +3328,40 @@
       {
         "source_id": "recent-src-slang24-language",
         "claims": [
-          "meaning",
-          "date"
+          "meaning"
         ],
-        "note": "正文对本词有专门释义段落；只支持该有限含义和报道节点，不证明B站首用。"
+        "note": "保留《语言文字周报》对「偷感（很重）」的榜项记录。"
+      },
+      {
+        "source_id": "recent-src-stealth-paper-may24",
+        "claims": [
+          "meaning"
+        ],
+        "note": "评论作者以可能性叙述舞步传播线索。"
+      },
+      {
+        "source_id": "recent-src-stealth-cns-may24",
+        "claims": [
+          "meaning"
+        ],
+        "note": "报道并列日常举止、装扮和猫咪等对象。"
+      },
+      {
+        "source_id": "recent-src-stealth-bili-vlog-jun24",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "作者现简介以此短语形容自己在公共场合拍摄。"
+      },
+      {
+        "source_id": "recent-src-stealth-bili-jun24",
+        "claims": [
+          "meaning"
+        ],
+        "note": "B站另一稿件现题用它形容小猫。"
       }
     ],
-    "notes": "状态隐喻不能用于事实指控。"
+    "notes": "猫咪用例来自稿件现题；拍摄时的自嘲来自另一稿件现简介。舞步相关线索见评论作者的推测。"
   },
   {
     "id": "recent-guaranteed",

@@ -269,9 +269,9 @@
 | 228 | 躺平 | `recent-lying-flat` | 2021-2026 / life | 部分核实 | origin | 同期评论转述网络讨论，榜单解读另记暂时调整；B站两篇专栏分别用于团队自称和虚构人物。 |
 | 229 | 班味 | `recent-office-vibe` | 2021-2026 / life | 部分核实 | origin | 穿搭题名和赛场出游专栏使用「去班味」，两个年度榜各用「班味」与「班味儿」。 |
 | 230 | 雪糕刺客 | `recent-price-assassin` | 2021-2026 / life | 部分核实 | origin | 新华社电头与纸版刊日分列；「雪糕刺客」和「XX刺客」各有年度榜出处。B站一条来源为制作者的现题，另一条是回顾段落。 |
-| 231 | 松弛感 | `recent-relaxed-vibe` | 2021-2026 / life | 部分核实 | meaning、origin、platform_usage | 没有把2024榜单当首创证据。 用于评价作品气质的扩展义待补具体用例。 |
+| 231 | 松弛感 | `recent-relaxed-vibe` | 2021-2026 / life | 部分核实 | origin | 家居题名、专辑评论和耳机声音评测是不同的用法；家庭出行帖见界面新闻作者转述。 |
 | 232 | 社交牛逼症 | `recent-social-bold` | 2021-2026 / life | 部分核实 | meaning、origin、platform_usage | 来源明确列出不同溯源说法，故不写精确首创时间。 |
-| 233 | 偷感很重 | `recent-stealth-vibe` | 2021-2026 / life | 部分核实 | origin、platform_usage | 状态隐喻不能用于事实指控。 |
+| 233 | 偷感很重 | `recent-stealth-vibe` | 2021-2026 / life | 部分核实 | origin、platform_usage | 猫咪用例来自稿件现题；拍摄时的自嘲来自另一稿件现简介。舞步相关线索见评论作者的推测。 |
 | 234 | 大冤种 | `recent-yuan-zhong` | 2021-2026 / life | 部分核实 | platform_usage | 方言存在早于2022，未定首次网络使用时间。 |
 | 235 | 专是专本是本 | `recent-26-zhuanben` | 2021-2026 / music | 部分核实 | platform_usage | 2026年8月27日已有站内投稿使用该句；9月28日为后续说唱传播节点。更早的词句形成与原始创作者仍未核实。 |
 | 236 | 从从容容，游刃有余 | `recent-composed-or-rushed` | 2021-2026 / music | 部分核实 | meaning、origin、platform_usage | 未核原质询日期；歌曲改编与原发言分别归属。 |
