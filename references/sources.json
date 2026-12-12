@@ -1056,17 +1056,6 @@
     "limitations": "只核摘要；不将犯罪经历当生活方式推荐。"
   },
   {
-    "id": "mid-src-dame",
-    "title": "Dame Da Ne / Baka Mitai",
-    "url": "https://knowyourmeme.com/memes/dame-da-ne-baka-mitai",
-    "publisher": "Know Your Meme",
-    "source_type": "community",
-    "access_level": "full",
-    "checked_at": "2026-10-23",
-    "supports": "如龙卡拉OK歌曲与2020年图片对口型模因。",
-    "limitations": "社区考据中的最早例子可后续修订；无 B站首发证明。"
-  },
-  {
     "id": "mid-src-dame-bili",
     "title": "银灰深情演唱Dame Da Ne",
     "url": "https://www.bilibili.com/video/BV1x54y1i7rr/",
@@ -11240,5 +11229,82 @@
     "supports": "B站公开索引题名含“黑人抬棺”和“古风改编”；简介列《Astronomia》及改编署名，页面标2020年4月23日投稿。",
     "limitations": "采用站方索引所见的题名、说明与稿件日期；改编署名是作者现时自述，不把所见标题或简介当作投稿当日逐字内容。",
     "checked_at": "2026-12-12"
+  },
+  {
+    "id": "mid-src-dame-joysound-2012",
+    "title": "『龍が如く５ 夢、叶えし者』のカラオケ楽曲をJOYSOUNDで独占先行配信！限定アイテムがもれなく当たるコラボキャンペーンもスタート！",
+    "url": "https://prtimes.jp/main/html/rd/p/000000092.000004747.html",
+    "publisher": "エクシング（JOYSOUND）／PR TIMES",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "エクシング2012年10月24日发布的JOYSOUND公告列六首当天开始先行配信的《如龙5》卡拉OK曲；《ばかみたい》列在角色冴岛大河名下。",
+    "limitations": "10月24日是公告与所述卡拉OK先行配信日，12月6日为公告中游戏预定日期。公告未给首次创作、录音或2020模因首发日期。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "mid-src-dame-sega-game5",
+    "title": "龍が如く５　夢、叶えし者",
+    "url": "https://www.sega.jp/game/detail/ryu-ga-gotoku-five/",
+    "publisher": "SEGA",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "世嘉产品页登记《龍が如く５　夢、叶えし者》的PS3版发行日为2012年12月6日。",
+    "limitations": "该日只指登记的PS3游戏发行，不是先行卡拉OK配信、其他平台版或模因首发。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "mid-src-dame-denfami-localization-2021",
+    "title": "「シノギ」を英語で言うと何？ 主人公の春日一番の名前はローカライズすると“ナンバーワン”？ 『龍が如く』欧米版ローカライズプロデューサーに日本文化、極道世界をどう翻訳したのかを聞いてみた",
+    "url": "https://news.denfaminicogamer.jp/interview/210428a",
+    "publisher": "電ファミニコゲーマー",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2021年4月28日访谈中，编辑回顾歌曲于2020年7月成为网络模因，在脚注把海外用名Dame Da Ne归于《ばかみたい》唱词。受访的本地化制作人另说当时正录制英语歌词。",
+    "limitations": "2020年7月和英文俗名属采访编辑的叙述，本地化录音属受访者回顾。两者不确定首个对口型投稿、完整传播路线或作品使用授权。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "mid-src-different-apple-song",
+    "title": "我們不一樣",
+    "url": "https://music.apple.com/us/song/%E6%88%91%E5%80%91%E4%B8%8D%E4%B8%80%E6%A8%A3/1751844978",
+    "publisher": "Apple Music",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "美国站曲目页列大壯及2017年6月6日；从曲目页链接进入的同名单曲包另标2023年5月1日。",
+    "limitations": "2017是页面的曲目日期，2023是所链接两轨产品的不同目录日期；不据任何一页断定全球首发或音频授权，也不引用歌词。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "mid-src-different-ifeng-annual18",
+    "title": "年度特刊：跳槽、撕X与人设——2017直播风云•主播篇",
+    "url": "https://itech.ifeng.com/c/8wcp27eyw4X",
+    "publisher": "Today今日网红／凤凰科技",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2018年1月4日转载页的第7节‘单曲’记大壮演唱的《我们不一样》2017年6月6日正式发布，并署高进填词作曲。",
+    "limitations": "1月4日是刊载回顾的日期，6月6日是报道记载的歌曲发行日，不是反差用语、首次改编或某站首发日期。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "mid-src-different-hardcandy-2017",
+    "title": "《我们不一样》到底怎么火的？直播造星“有啥不一样”",
+    "url": "https://www.ikanchai.com/article/20171230/188123.shtml",
+    "publisher": "娱乐硬糖（李春晖）／砍柴网",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2017年12月30日文章用歌名和‘有啥不一样’的一问一答说明搞笑反转，并记高进为大壮制作该曲。",
+    "limitations": "只据报道说明配合歌名的反转用法和曲作者关联，不将接续问句当正式歌名或原曲歌词，也不据报道裁定首用或次数。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "mid-src-different-bili-cover-2018",
+    "title": "〖天官赐福+花怜〗《青鬼的控诉》by刷牙 青鬼戚容不改名姓活的多真实啊！魏无羡蓝忘机倾情出镜只为爆灯！P2高能！",
+    "url": "https://www.bilibili.com/video/av20654389/",
+    "publisher": "哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-12",
+    "supports": "页面标2018年3月11日，作者现简介把《青鬼的控诉》称作填词翻唱，列选曲《我们不一样》、作曲高进、原唱大壮。",
+    "limitations": "采用作者现有简介和稿件发布时间，不把现文确定为发表当天的字句，不采用改填歌词、配乐音轨或该稿再利用许可。"
   }
 ]
