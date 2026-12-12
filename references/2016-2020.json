@@ -7524,12 +7524,12 @@
     ],
     "category": "live",
     "era": "2016-2020",
-    "meaning": "源于大司马游戏直播中边操作边解说的节奏化语句，用来表现回身反击、走位或带喜感的操作演示。",
+    "meaning": "游戏语境里用来形容回身反击，也可戏谑复述大司马边操作边解说的节奏。可见“回首掏”和“回手掏”两种写法。",
     "origin": {
-      "summary": "大司马直播话语经短视频剪辑和配乐传播；2018年9月已有B站相关剪辑。",
-      "date": "2018",
-      "precision": "year",
-      "bilibili_role": "amplifier"
+      "summary": "既有B站剪辑登记标2018年9月30日投稿，题名写“回首掏”。2019年5月5日17173文章在大司马一节的小标题写“回手掏”，正文写“回首掏”；同年11月1日IT之家把该句归于大司马的《英雄联盟》直播解说。页面标2025年1月28日的B站个人笔记现文亦用“回首掏”列举作品素材。",
+      "date": null,
+      "precision": "unknown",
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -7552,23 +7552,39 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "extra-src-dasima-ithome",
-        "claims": [
-          "meaning",
-          "origin"
-        ],
-        "note": "2019年报道说明直播来源。"
-      },
-      {
         "source_id": "extra-src-turnback-bili",
         "claims": [
           "platform_usage",
           "date"
         ],
-        "note": "2018年站内剪辑记录。"
+        "note": "沿用既有剪辑题名和投稿标日。投稿标注不是原直播日，也不表明题名何时写入。"
+      },
+      {
+        "source_id": "extra-src-dasima-17173-2019",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "小标题的“回手”和正文的“回首”并存；不是两场直播的识别证据。"
+      },
+      {
+        "source_id": "extra-src-dasima-ithome",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "2019年报道把这一说法归于《英雄联盟》直播中的操作解说；原场次和原始记录未定位。"
+      },
+      {
+        "source_id": "extra-src-turnback-bili-note-2025",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "B站作者的现行辨认笔记直接使用词形；所列视频位置不是原直播或弹幕时间。"
       }
     ],
-    "notes": "2018是已核传播节点，不是原直播唯一发生年；不同版本有回首／回手、鬼刀等转写差异。",
+    "notes": "剪辑题名、媒体转述和站内作者现文分别支持播放页用字、两种转写与当代引用。原直播音轨、完整上下句和确切场次未定位。",
     "tags": [
       "走位走位",
       "鬼刀一开看不见"

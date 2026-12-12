@@ -2482,7 +2482,7 @@
     "source_type": "primary",
     "access_level": "metadata",
     "checked_at": "2026-10-23",
-    "supports": "2018-09-30已有对应B站剪辑标题。",
+    "supports": "既有登记记载稿件投稿日为2018-09-30，所登记题名含“回首掏”。",
     "limitations": "未播放，不把剪辑上传日当原直播发生日；标题仅作定位。"
   },
   {
@@ -10733,6 +10733,28 @@
     "access_level": "full",
     "supports": "B站页面标2019年9月11日；作者专栏现文以“难受啊马飞”举例说明卢本伟被人熟知的短句。",
     "limitations": "只取作者现文列出的短式；不是作者亲历的原直播、原音、弹幕或关于人物的独立事实认定。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "extra-src-dasima-17173-2019",
+    "title": "哪家主播造梗能力最强？（原标题节录）",
+    "url": "https://news.17173.com/content/05052019/112245705_all.shtml",
+    "publisher": "17173",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "17173页面标2019年5月5日；大司马一节的小标题写“回手掏”，正文举例写“回首掏”。",
+    "limitations": "只取同一篇稿件两处的实际用字和其中的主播归属，不把两种写法校订成原直播唯一台词，也不用来判断首发平台或时间。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "extra-src-turnback-bili-note-2025",
+    "title": "你不是挺鬼畜的吗？〖2025拜年纪单品〗",
+    "url": "https://www.bilibili.com/opus/1027530617312510005",
+    "publisher": "哔哩哔哩／王小桃今天吃什么",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "B站页面标2025年1月28日；作者的个人素材辨认笔记现文以“大司马回首掏”命名一处素材。",
+    "limitations": "只取个人笔记的现文和页面日期，所列视频位置不代表弹幕时间、最初录制时间或官方节目原话。",
     "checked_at": "2026-12-11"
   }
 ]
