@@ -13330,5 +13330,49 @@
     "supports": "站方索引给出稿件所标2026年9月23日，题名为「闪身步游戏大升级！」。",
     "limitations": "只用索引题名和日期，不运行游戏、浏览视频或确认改编模式、首发及发布当日题名。",
     "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-attention-bili-school-jun23",
+    "title": "“每个学生时代 总有那么一俩个显眼包”",
+    "url": "https://www.bilibili.com/list/423218637?bvid=BV1uM4y1Y7Ku&oid=912082002",
+    "publisher": "哔哩哔哩·稿件元数据",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "站方列表索引给出2023年6月9日所标稿件，现题以「显眼包」指学生时代的人。",
+    "limitations": "只用所示题名与稿件日期，不确认标题写入、稿件内容、站内首见或说话人性格。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-attention-bili-museum-jul23",
+    "title": "假如“博物馆显眼包”会动（合集）",
+    "url": "https://www.bilibili.com/video/BV1Ex4y1o7SF/",
+    "publisher": "哔哩哔哩·稿件元数据",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "站方索引给出2023年7月10日所标稿件，现题写「博物馆显眼包」。",
+    "limitations": "只取现题和所标稿件日；合集条目可能另有创建日期，不观看动画或转载展品图，不声称上传当天已用现题。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-hypd-2023-media-neologisms-cp",
+    "title": "快讯 | “汉语盘点2023”之年度中国媒体十大新词语发布",
+    "url": "https://www.cp.com.cn/Content/2023/12-16/1533251131.html",
+    "publisher": "商务印书馆",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "2023年12月16日主办方官网公布年度中国媒体十大新词语，列「显眼包」并在第八条解释其由爱出风头者拓展为有个性、能活跃气氛的人或事物。",
+    "limitations": "本页是媒体新词语分榜，不是其他编辑部的流行语榜；只证该年分类和公开释义，不证诞生或站内首发。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-hypd-2023-annual-results-cp",
+    "title": "快讯 | “汉语盘点2023”年度字词揭晓",
+    "url": "https://www.cp.com.cn/Content/2024/01-02/1642250518.html",
+    "publisher": "商务印书馆",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "商务印书馆2024年1月2日官网回顾2023年12月20日总揭晓仪式，分列12月12日发布的年度十大网络用语与12月16日发布的年度十大新词语，两表均列「显眼包」。",
+    "limitations": "回顾网页日期、仪式和分榜发布日分别记录，只证明2023年度传播；不以该榜认定首创及站内首见。",
+    "checked_at": "2026-12-04"
   }
 ]
