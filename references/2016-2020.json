@@ -823,16 +823,17 @@
     "aliases": [],
     "category": "guichu",
     "era": "2016-2020",
-    "meaning": "某个关键动作、声音或细节加入后，让片段突然变得有趣、有辨识度，观众借此称赞二创效果。",
+    "meaning": "普通说法比喻给建筑、角色或作品增添生气。在弹幕和二创评论里，也可用来称赞某个动作、声音或出人意料的细节，让本来平淡的片段变得有趣或容易辨认。",
     "origin": {
-      "summary": "2019年度B站弹幕名单收录；首创与更早演变未核。",
+      "summary": "《时代周报》经新浪刊载的文章在2010年9月30日已用“注入灵魂”比喻建筑设计。页面标2019年3月29日的B站bigfun专栏，在作者评述段用它评价游戏配音。标2019年8月22日投稿的B站空耳翻唱现题也用这句话。IT之家2019年12月4日报道它列入B站年度十大弹幕；12月5日，Lens与娱乐硬糖分别以反套路的小动作和反差场景解释这种用法。标2020年4月29日投稿的B站立绘动画演示，现题也用这个词来形容动画给立绘增加的表现力。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
-        "二创使用原声"
+        "评价配音或动画表现",
+        "调侃有反差的二创细节"
       ],
       "example": "最后补进那个提示音，注入灵魂。",
       "avoid": [
@@ -845,23 +846,59 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "mid-src-annual19",
+        "source_id": "mid-src-soul-injection-sina-buildings-2010",
         "claims": [
-          "platform_usage",
-          "date"
+          "meaning"
         ],
-        "note": "正文列出词名；具体语义为本库按通行语境编写，榜单不直接详释。"
+        "note": "早期一般比喻用于建筑设计；刊日不确立弹幕义或该词首见。"
       },
       {
-        "source_id": "mid-src-2019-danmu-lens",
+        "source_id": "mid-src-soul-injection-bili-unheard-2019",
         "claims": [
           "meaning",
           "platform_usage"
         ],
-        "note": "正文解释一个动作或话语使视频变得有趣的效果。"
+        "note": "站内作者以配音为例写普通比喻，不把后附工作室答复算作同一发言。"
+      },
+      {
+        "source_id": "mid-src-soul-injection-bili-cover-2019",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "空耳翻唱的作者现题与稿件日期分别登记，简介只说明该稿的创作背景。"
+      },
+      {
+        "source_id": "mid-src-annual19",
+        "claims": [
+          "date"
+        ],
+        "note": "IT之家报道的2019年B站年度榜列本词；旁列的单项次数和榜首属于AWSL。"
+      },
+      {
+        "source_id": "mid-src-2019-danmu-lens",
+        "claims": [
+          "meaning"
+        ],
+        "note": "作者解释反套路的小细节怎样改变观看效果，不把他的举例当原始弹幕。"
+      },
+      {
+        "source_id": "mid-src-main-start-yuying-2019",
+        "claims": [
+          "meaning"
+        ],
+        "note": "文章作者举反差场景解释本词，与同文另记的“正片开始”读音用例分开。"
+      },
+      {
+        "source_id": "mid-src-soul-injection-bili-animation-2020",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "立绘动画功能演示的现题是作者用语，不代表一条实际弹幕。"
       }
     ],
-    "notes": "2019年弹幕正文解释关键细节改变观看效果的用法；最早命名与不同视频中的具体关键元素仍需分别核对。"
+    "notes": "普通比喻、作者的站内题文和年度弹幕传播各有来源。榜单只证明当年入选，稿件日期不等于题名或简介写入时间；这类材料尚不能确定弹幕义首见或具体的跨平台传播链。"
   },
   {
     "id": "mid-main-start",

@@ -8025,9 +8025,9 @@
     "publisher": "娱乐硬糖／新浪科技",
     "source_type": "secondary",
     "access_level": "full",
-    "supports": "2019年12月5日的文章记有一位视频作者发现粉丝在他读音出错时，借“正片开始”来调侃。",
-    "limitations": "仅采用文章所记的一种戏谑场景；未定位对应视频、弹幕记录或发送时间。",
-    "checked_at": "2026-12-04"
+    "supports": "2019年12月5日的文章记有一位视频作者发现粉丝在他读音出错时，借“正片开始”来调侃。同文另举吃播、美妆和游戏的反差场景，说明观众用“注入灵魂”评价突出细节的语境。",
+    "limitations": "“正片开始”：仅采用文章所记的一种戏谑场景；未定位对应视频、弹幕记录或发送时间。“注入灵魂”：采用文章作者的举例，不当作可定位的原始弹幕、发送时间或单项次数。",
+    "checked_at": "2026-12-11"
   },
   {
     "id": "mid-src-main-start-bili-gallery-2023",
@@ -10194,6 +10194,50 @@
     "access_level": "full",
     "supports": "B站《战魂铭人》账号的春节预告页标2021年1月9日，作者在现正文道具介绍里使用“我大意了，没有闪”。",
     "limitations": "该短句是预告作者的道具介绍文案，不是游戏角色对白、实际音轨或原视频自述。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-soul-injection-sina-buildings-2010",
+    "title": "方圆地产，向东方思考",
+    "url": "https://finance.sina.cn/sa/2010-09-30/detail-ikftssan9029802.d.html?vt=4",
+    "publisher": "时代周报／新浪财经",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "新浪所载《时代周报》页面标2010年9月30日，文章以文化设计给普通钢筋水泥“注入灵魂”来比喻建筑表达。",
+    "limitations": "只取文中的普通比喻，页面日期属于文章刊载，与弹幕用法、短语首见和实际楼盘品质无关。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-soul-injection-bili-unheard-2019",
+    "title": "独·具匠心 |《Unheard 疑案追声》的台前与幕后",
+    "url": "https://www.bilibili.com/opus/236187982554158999",
+    "publisher": "哔哩哔哩／bigfun毕方",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "B站bigfun毕方账号页面标2019年3月29日；现正文的作者段用“注入灵魂”评价中英文配音让《Unheard 疑案追声》的角色鲜活。",
+    "limitations": "采用现正文的作者评述，与后附NEXT Studios工作室问答分开。页面日期不能确定词形写入或弹幕首次发送。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-soul-injection-bili-cover-2019",
+    "title": "空耳翻唱《闹太套》注入灵魂！魔鬼们开工拉！中文也照样空耳！",
+    "url": "https://www.bilibili.com/video/av64802195/",
+    "publisher": "哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "B站稿件页标2019年8月22日投稿，现题将“注入灵魂”用于一份空耳翻唱；现简介说明作者的空耳创作。",
+    "limitations": "仅采用现题、现简介和标注投稿日，不将它们当成原弹幕文字、音轨或词形写入时刻。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-soul-injection-bili-animation-2020",
+    "title": "注入灵魂！给立绘添加实时的动画效果，galgame制作器最重要的一步完成",
+    "url": "https://www.bilibili.com/video/av837884761/",
+    "publisher": "哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "B站稿件页标2020年4月29日投稿，现题以“注入灵魂”形容给立绘添加动画，现简介把稿件说明为功能演示。",
+    "limitations": "仅采用现题、现简介和标注投稿日，题名中的短语不是一条原始弹幕，也不能凭稿件日期确定题名写入。",
     "checked_at": "2026-12-11"
   }
 ]
