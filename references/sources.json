@@ -11614,5 +11614,38 @@
     "supports": "页面标2026年10月13日；所示微博主帖以“红果体”称一批台词反复的AI微短剧。",
     "limitations": "只取主帖文字所用的体裁称呼及页面日期，不采同页关联帖子、统计或命名者判断。",
     "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-26-feidudu-bili-aug15",
+    "title": "胆子真是肥嘟嘟的",
+    "url": "https://www.bilibili.com/video/BV1Kpgg6eEzJ/",
+    "publisher": "哔哩哔哩投稿索引",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "公开索引显示稿件标2026年8月15日12:57:25，稿件现题为‘胆子真是肥嘟嘟的’，未带‘你的’。",
+    "limitations": "只登记现索引的题名与稿件日期，不据此推断原对话、标签、账号身份、音视频或标题首次落笔。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-26-feidudu-bili-dubbing-aug19",
+    "title": "《你的胆子真是肥嘟嘟的》抽象配音来了！",
+    "url": "https://www.bilibili.com/video/BV1Ki876qEGJ/",
+    "publisher": "哔哩哔哩投稿索引",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "公开索引显示2026年8月19日17:10:04的投稿，现题含完整称呼并把稿件写成‘抽象配音’。",
+    "limitations": "题名为作者自己的标示，不核音轨、参与者身份、原语言或是否为最早配音。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-26-feidudu-vista-oct30",
+    "title": "骑手终于能安心等红灯，打工人叫好「路上安全比外卖晚一会重要多了」",
+    "url": "https://m.pedaily.cn/news/571138",
+    "publisher": "Vista氢商业／投资界",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "投资界页面标2026年10月30日；刊载的Vista氢商业文章借“你的胆子真是肥嘟嘟的”调侃骑行相关的话题。",
+    "limitations": "采用作者当下写出的句子和刊载时间，不据此还原订单或验证所涉骑行制度、数据与品牌主张。",
+    "checked_at": "2026-12-12"
   }
 ]
