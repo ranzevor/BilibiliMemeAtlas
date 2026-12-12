@@ -1216,9 +1216,9 @@
     "publisher": "游戏陀螺 / 新浪游戏",
     "source_type": "secondary",
     "access_level": "full",
-    "checked_at": "2026-10-23",
-    "supports": "2020大司马下饭、金牌厨师及第五层语录；B站将直播语录和失误改编的传播记录。",
-    "limitations": "人物生平、人格判断和负面评价不作为梗定义；不证明普通词语的唯一首创。"
+    "checked_at": "2026-12-11",
+    "supports": "2020大司马下饭、金牌厨师及第五层语录；B站将直播语录和失误改编的传播记录。 同文2020年4月8日刊载的新浪游戏正文开头转引“这波啊，这波是肉蛋葱鸡”。",
+    "limitations": "人物生平、人格判断和负面评价不作为梗定义；不证明普通词语的唯一首创。 转引文字不作为原直播、原音或站内原始文字。"
   },
   {
     "id": "mid-src-layer-cow",
@@ -10876,6 +10876,61 @@
     "access_level": "full",
     "supports": "页面标2024年12月31日，作者现文以“针不戳”赞叹广州生态观察。",
     "limitations": "只取作者局部用词与语境，不收录具体采集定位、个人信息、图片或弹幕；页面日期不标该词历史首用。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-meat-egg-3dm-2020",
+    "title": "肉蛋葱鸡梗来源含义介绍",
+    "url": "https://shouyou.3dmgame.com/gl/176301.html",
+    "publisher": "3DM手游网",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "3DM手游网2020年3月13日的文章把“肉蛋葱鸡”解释为《英雄联盟》酒桶技能“肉弹冲击”的谐写，转述主播游戏失误，并记B站后续二创用法。",
+    "limitations": "只取技能词和谐写的区分、报道所述语境及传播；不认定网友首创、原直播、原音、逐条弹幕或所估播放量。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-meat-egg-bili-title-2019",
+    "title": "大司马万恶之源出处：这波啊！这波是肉蛋葱鸡！",
+    "url": "https://www.bilibili.com/video/BV1XJ41167j1/",
+    "publisher": "哔哩哔哩用户投稿",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "B站公开索引所见题名用完整菜名“肉蛋葱鸡”标记大司马剪辑。",
+    "limitations": "只采用索引题名；其中自称“出处”仅是题名，不作为原直播、音轨、原录播稿件、原始日期或最早用法的证据。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-meat-egg-xiaomi-preview-2020",
+    "title": "《新笑傲江湖》新版“名厨争霸”上线用厨艺也能争夺江湖",
+    "url": "https://game.xiaomi.com/viewpoint/1101455804_1592880686905_16",
+    "publisher": "重庆互动／小米游戏中心",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "标2020年6月23日的游戏活动预告写大司马将在《新笑傲江湖》美食直播中烹饪名为“肉蛋葱鸡”的菜。",
+    "limitations": "只取活动文案中的节目安排与菜名。不从预告推实况、节目时间码、原技能名或此前直播的首用。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-meat-egg-sohu-food-2020",
+    "title": "新笑傲江湖：大司马名菜“肉蛋葱鸡”一览，画面太美不敢看",
+    "url": "https://www.sohu.com/a/406579876_100000892",
+    "publisher": "红尘君style／搜狐",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "搜狐页面标2020年7月9日，作者在回顾《新笑傲江湖》厨艺节目时把现场菜品写作“肉蛋葱鸡”，同篇回述游戏语境时也写过“肉弹葱鸡”。",
+    "limitations": "只用赛后文章中对菜名和字形的转述，和6月预告分开；不确定节目素材的精确播出时点、原音或哪一转写最早。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-meat-egg-riot-e-13-22",
+    "title": "13.22版本更新公告",
+    "url": "https://www.leagueoflegends.com/zh-tw/news/game-updates/patch-13-22-notes/",
+    "publisher": "Riot Games《英雄聯盟》繁体官网",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "《英雄聯盟》繁体地区官网2023年13.22版本公告在古拉格斯条下写E技能“肉彈衝擊”。",
+    "limitations": "只取该地区与版本公告的正式技能名称，不用它校订旧版国服文本、大司马原直播语句、迷因造词或菜名。",
     "checked_at": "2026-12-11"
   }
 ]
