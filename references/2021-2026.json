@@ -2598,12 +2598,12 @@
     ],
     "category": "game",
     "era": "2021-2026",
-    "meaning": "从游戏控制术语借来，形容内容吸引力强，让人暂时挪不开注意。",
+    "meaning": "用游戏中的「硬控」作比喻，说某段内容或画面太吸引人，让人一时移不开视线或停不下来；秒、分钟等是夸张时长。游戏里则指让玩家暂时不能控制角色的效果。",
     "origin": {
-      "summary": "游戏术语跨到观看体验，2024进入年度流行语。",
+      "summary": "2012年7月7日17173原创《英雄联盟》攻略已把眩晕、击飞等写作「硬控」，和「软控」相分。B站索引所见、标2024年3月31日投稿的标题是「硬控我14秒」；4月11日南周有梗的公开释义说明“硬控我×秒/分钟”已用于表达被内容吸引。12月2日《咬文嚼字》年度十大流行语收录的是词头「硬控」。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -2623,16 +2623,35 @@
     "evidence_status": "partial",
     "evidence": [
       {
+        "source_id": "recent-src-hard-control-lol-jul12",
+        "claims": [
+          "meaning"
+        ],
+        "note": "这是2012游戏语境的直接文字实例，不给比喻句另定年代。"
+      },
+      {
+        "source_id": "recent-src-hard-control-bili-mar24",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "站内标题索引给出具体时长写法，全文证据仍缺。"
+      },
+      {
+        "source_id": "recent-src-hard-control-nanfang-apr24",
+        "claims": [
+          "meaning"
+        ],
+        "note": "4月11日公开节录已区分动作效果和非游戏观看比喻，未把它当全文。"
+      },
+      {
         "source_id": "recent-src-slang24",
         "claims": [
-          "meaning",
-          "origin",
-          "date"
+          "meaning"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "新华社报道《咬文嚼字》年度流行语及网络比喻语境，入选词头是「硬控」而非整句，也不代表术语起点。"
       }
     ],
-    "notes": "跨圈流行不等于游戏术语始于2024。"
+    "notes": "2012是游戏术语的已见文字记录，2024的解释、题名与榜单是比喻用法的不同材料；稿件投稿日不等于标题写入日。未定位比喻句式的首条文字或可直接复核的早期站内正文。"
   },
   {
     "id": "recent-shuilingling",
@@ -2959,12 +2978,12 @@
     ],
     "category": "game",
     "era": "2021-2026",
-    "meaning": "“保证、肯定”的短答；可扩成“包XX的”，也能用于反讽失败。",
+    "meaning": "以「包的」作简短肯定答复，表示自己很有把握；在「包××的」里可填入预期行为或结果，如「包赢的」。填入负面结果时，也可变成调侃或反讽。",
     "origin": {
-      "summary": "方言与游戏评论相互推动，2024被年度语言报道记录。",
+      "summary": "2024年12月12日《语言文字周报》将「包××的/包的」列入年度十大网络流行语，同日澎湃正文分别解释省略式、肯定式和反讽式。2025年5月30日的语言研究区分保证义与包裹义，并列有标为2024年的社交平台答语。页面标2026年5月20日的B站评论文章在现文用「包赢的」转述过于自信的回应。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -2986,14 +3005,26 @@
       {
         "source_id": "recent-src-slang24-language",
         "claims": [
-          "meaning",
-          "origin",
-          "date"
+          "meaning"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "2024年12月12日同日报道《语言文字周报》榜项「包××的/包的」，解释保证、带主观把握的简答和负向填词的调侃；其提及的游戏评论未附可定位原帖。"
+      },
+      {
+        "source_id": "recent-src-guaranteed-journal-may25",
+        "claims": [
+          "meaning"
+        ],
+        "note": "独立研究说明结构与保证义，并将论文发布日期和所标语料日分开。"
+      },
+      {
+        "source_id": "recent-src-guaranteed-bili-bbj-may26",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "作者原文转述时用「包赢的」，词面和语用可读，转述并非实际对话原件。"
       }
     ],
-    "notes": "报道的“某博主评论区”未能独立定位，不认定首创者。"
+    "notes": "年度名单、研究所采语料和B站评论是分别可核的材料。报道与研究都提到游戏和方言语境；首个评论或直播原件、具体方言传播路径与站内扩散时间待考。"
   },
   {
     "id": "recent-gold-content",
