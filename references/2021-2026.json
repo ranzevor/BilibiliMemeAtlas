@@ -4392,12 +4392,12 @@
     ],
     "category": "life",
     "era": "2021-2026",
-    "meaning": "把自己叫作“老己”，用朋友式口吻温和地关怀自己。",
+    "meaning": "把自己像朋友一样叫作「老己」，再用「爱你」或「明天见」和自己打招呼，以打趣、鼓励或感谢的口吻表达关心自己。",
     "origin": {
-      "summary": "2025年末相关报道和B站标题已有记录。",
+      "summary": "B站一则标2025年12月3日投稿的稿件，索引现题写有逗号的「爱你，老己」。12月25日，上海市青少年研究中心与澎湃研究所发布的年度青年十大热词录有无逗号式。12月26日中国青年网刊载评论，将句型和对游戏台词的换词联系起来，以日常小事举例。12月29日的澎湃评论另谈B站年度弹幕「致敬」。另一则B站稿件标12月31日投稿，作者现简介把「爱你老己」用作年末自我鼓励。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -4418,21 +4418,47 @@
       {
         "source_id": "recent-src-love-self",
         "claims": [
-          "meaning",
-          "origin",
-          "date"
+          "meaning"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "署名评论分别讨论年末流行语与B站年度弹幕所指。"
       },
       {
         "source_id": "recent-src-love-self-bili",
         "claims": [
+          "meaning"
+        ],
+        "note": "年末稿件现题用词表达自我鼓励。"
+      },
+      {
+        "source_id": "recent-src-love-self-bili-dec03",
+        "claims": [
+          "meaning"
+        ],
+        "note": "带逗号的站内索引现题。"
+      },
+      {
+        "source_id": "recent-src-youth-2025-annual-thepaper",
+        "claims": [
+          "meaning"
+        ],
+        "note": "两机构联合发布的青年热词名单录无逗号式。"
+      },
+      {
+        "source_id": "recent-src-love-self-youth-dec26",
+        "claims": [
+          "meaning"
+        ],
+        "note": "评论将词的形式与游戏台词的宾语替换联系。"
+      },
+      {
+        "source_id": "recent-src-love-self-bili-year-diary",
+        "claims": [
           "platform_usage"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "年末稿件的现简介用于自我鼓励。"
       }
     ],
-    "notes": "没有确定首创记录；年度流行词不构成心理治疗建议。完成小事或奖励自己的例句是原创用法示范，不表示来源提供了使用频率统计。"
+    "notes": "逗号式见稿件现题，无逗号式见青年热词名单及年末日记现简介。游戏台词的联系见中国青年网刊载评论。"
   },
   {
     "id": "recent-so-what",
