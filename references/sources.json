@@ -997,8 +997,8 @@
     "source_type": "secondary",
     "access_level": "full",
     "checked_at": "2026-12-11",
-    "supports": "2020 年词语解释：凡尔赛、内卷、你品你细品、爷青结。2020年12月16日报道记载“年轻人不讲武德，耗子尾汁”作为一个候选在《语言文字周报》海选呼声较高，但未进入该年度十大网络流行语。",
-    "limitations": "报道中的评价是评选方观点；不作为知识库收录禁令，亦不复制其未经必要核验的个案。"
+    "supports": "2020 年词语解释：凡尔赛、内卷、你品你细品、爷青结。2020年12月16日报道记载“年轻人不讲武德，耗子尾汁”作为一个候选在《语言文字周报》海选呼声较高，但未进入该年度十大网络流行语。 同榜将“打工人”独立列入，并以“凡尔赛/凡尔赛文学”并列简称和完整词形，分别释义。",
+    "limitations": "报道中的评价是评选方观点；不作为知识库收录禁令，亦不复制其未经必要核验的个案。 两个榜项仅支持语言用法和年度传播；原视频、词形首用及传入B站的路径另证。"
   },
   {
     "id": "mid-src-2017-official",
@@ -10434,8 +10434,8 @@
     "publisher": "澎湃新闻",
     "source_type": "secondary",
     "access_level": "full",
-    "supports": "澎湃新闻报道《咬文嚼字》于2020年12月4日公布年度十大流行语；“内卷”为入选项，该节另举对高度投入者使用“卷王”的例子。",
-    "limitations": "采用报道列出的榜项及语言用例，不拿其中提到的照片、学生或热搜来认定词语首创，也与《语言文字周报》的评选分开。",
+    "supports": "澎湃新闻报道《咬文嚼字》于2020年12月4日公布年度十大流行语；“内卷”为入选项，该节另举对高度投入者使用“卷王”的例子。名单包括“凡尔赛文学”与“打工人”。“打工人”释例还转述一位未具名网友9月22日发布带“早安，打工人”的自拍短片。",
+    "limitations": "采用报道列出的榜项及语言用例，不拿其中提到的照片、学生或热搜来认定词语首创，也与《语言文字周报》的评选分开。释例未指明短视频发布平台，不认定它与其他报道转引的同日视频为同一稿件。",
     "checked_at": "2026-12-11"
   },
   {
@@ -10557,6 +10557,94 @@
     "access_level": "full",
     "supports": "B站页面标2022年9月14日；作者现文在“目标倒推法”一节用“先定一个小目标”说明从涨粉目标反推每天应完成的任务。",
     "limitations": "只取作者现文的站内用字和使用语境，不采用其中的数字作为实际数据或平台承诺，页面日期不是词句写入时点、站内初用或弹幕时间。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-versailles-shueisha-1972",
+    "title": "50年の時を経ても色あせない、集英社の文化遺産『ベルサイユのばら』",
+    "url": "https://www.shueisha.co.jp/pickup/10362/",
+    "publisher": "集英社",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "集英社的出版回顾记池田理代子所著《凡尔赛玫瑰》1972年4月开始在《周刊玛格丽特》连载。",
+    "limitations": "只采用作者、原作题名和连载信息；漫画连载日期不用于确定汉语网络词的出现，也不收录漫画图像或台词。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-versailles-nfzm-summer-2020",
+    "title": "“凡尔赛文学”：关于身份与财富的想象",
+    "url": "https://www.infzm.com/contents/188831?source=124&source_1=195904",
+    "publisher": "南方周末",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "《南方周末》采访网页标2020年8月2日，注明7月30日纸刊首发；文中小奶球把命名灵感联系到《凡尔赛玫瑰》，并以明贬实褒、自问自答等说明其写法。",
+    "limitations": "只取报道的文字和受访者的自述范围；纸刊、网页日期分别记录，均不确定小组原帖、唯一首创者或最早用字。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-versailles-bili-calligraphy-2020",
+    "title": "谁才是真正的凡尔赛书法大师？",
+    "url": "https://www.bilibili.com/opus/459556844928697645",
+    "publisher": "哔哩哔哩专栏／大凝没事练练字",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "页面标2020年11月20日；作者现文称怀素《自叙帖》为“凡尔赛文学”大作，以当时网络词调侃古代书法文字。",
+    "limitations": "只取站内作者现文和被借用的语境，页面日期不是词句写入时间；这一说法不是唐代用词、古文原句或站内弹幕。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-workers-zhang-aisixiang-2008",
+    "title": "遮蔽与突显：“农民工”在大众传媒中的位置",
+    "url": "https://www.aisixiang.com/data/9778.html",
+    "publisher": "爱思想／张慧瑜",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "爱思想页面标2008年7月11日更新，张慧瑜的文章现文在讨论《打工族》期刊时列出含“打工人”的栏目题名及刊物宣传语。",
+    "limitations": "只取作者文字列出的报刊用字；页面更新不是栏目首刊时间，不用来确定具体纸刊期号、口号首用或2020年网络句式。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-workers-phoenix-interview-2009",
+    "title": "《中国式民工》：打工者的民工调查报告",
+    "url": "https://news.ifeng.com/opinion/phjd/200912/1225_1905_1488005_2.shtml",
+    "publisher": "凤凰卫视／凤凰网",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "凤凰网页标2009年12月25日，凤凰卫视《社会能见度》的文字问答中，嘉宾已有以“打工人”指外出务工者的用法。",
+    "limitations": "只取采访页刊载的文字与劳工称呼；页面日期不等于实际录制时间，不采用原音、个人生计细节或2020年流行句式归因。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-workers-gt-sina-2020",
+    "title": "“凡尔赛文学”“打工人”火出中国了 为什么？",
+    "url": "https://finance.sina.com.cn/chanjing/cyxw/2020-11-20/doc-iiznezxs2762483.shtml",
+    "publisher": "环球网／新浪财经",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "新浪财经2020年11月20日刊载的环球网报道将带“早安，打工人”的一条2020年9月22日短视频归于抽象带篮子在抖音发布。",
+    "limitations": "9月22日是报道所记视频日期；只取记者归属的短式与传播记录，不核该稿原视频、真实身份、其他同日片段或全网初用。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-workers-bjnews-2020",
+    "title": "“早安，打工人”，是自嘲也是宽慰",
+    "url": "https://www.bjnews.com.cn/detail/160376739315502.html",
+    "publisher": "新京报",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2020年10月27日新京报记者王青写到9月末B站个人专区陆续出现以“早安，打工人”为主题的短片，并讨论这个称谓用于工作自嘲和宽慰。",
+    "limitations": "只取报道所述的时段、站内系列和语用解释，不把记者归因当已定位的B站首发稿件、观众弹幕或统计。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-workers-bili-welens-2021",
+    "title": "“大辞职”浪潮来临，今天你想辞职了吗？",
+    "url": "https://www.bilibili.com/opus/554209712154598742",
+    "publisher": "哔哩哔哩专栏／WeLens",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "页面标2021年8月2日，站内专栏现文以“打工人”概称讨论工作压力、辞职和生活转变的人群。",
+    "limitations": "只取站内作者对工作情绪的文字表述。不采用文中调查数字，也不作为原视频、弹幕、2020年短句使用时间或站内首用。",
     "checked_at": "2026-12-11"
   }
 ]
