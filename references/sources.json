@@ -11394,5 +11394,49 @@
     "checked_at": "2026-12-12",
     "supports": "B站个人专栏标2018年11月18日，作者在现文引述其歌曲歌词，用到skr作为反讽。",
     "limitations": "只采用专题文字中的该词和引用语境，不收录段落原词、实际音轨、书写时刻或文章涉及的个人评价。"
+  },
+  {
+    "id": "mid-src-singing-awe-douban-2014",
+    "title": "おさむらいさんせれくしょん Vol.40mP",
+    "url": "https://music.douban.com/subject/25804186/",
+    "publisher": "豆瓣音乐公开短评",
+    "source_type": "community",
+    "access_level": "full",
+    "supports": "专辑公开短评里，有一条2014年7月21日的听众评价以“开口跪”表达赞赏。",
+    "limitations": "只取短评的日期和用语，不收评论者姓名、专辑发行日期或词形首用判断。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "mid-src-singing-awe-sina-2016",
+    "title": "全方位分析07快男王晰《歌手4》夺冠内幕",
+    "url": "https://ent.sina.cn/music/zongyi/2016-02-20/detail-ifxprucu3035896.d.html",
+    "publisher": "新浪娱乐",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2016年2月20日报道回顾2月19日播出的《我是歌手》第四季节目，以“开口跪”转述网上对王晰演唱的反响。",
+    "limitations": "日期是报道页面日期；正文同时记载对演唱有不同评价，不据此断言全体观众一致或该节目创造了这个词。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "mid-src-singing-awe-dzwww-2019",
+    "title": "《没想到吧》李诞“开口跪”唱错歌词",
+    "url": "https://ent.dzwww.com/tt/201901/t20190118_18308251.htm",
+    "publisher": "中国网娱乐／大众网",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "大众网2019年1月18日刊载的中国网娱乐预告，在标题和正文用“开口跪”写李诞唱错歌词、引人发笑的演唱桥段。",
+    "limitations": "1月18日是转载页面日期；节目播出安排与实际播出、节目音轨分别看待，只取预告用语。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "mid-src-singing-awe-bili-2015",
+    "title": "〖听歌向〗那些年我们听过的开口跪系列~第四期",
+    "url": "https://www.bilibili.com/video/BV1Ls411D74S/",
+    "publisher": "哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-12",
+    "supports": "B站公开索引所见题名以“开口跪”称一组歌曲，稿件标2015年4月11日投稿。",
+    "limitations": "只取所见索引题名和稿件日期；标题和分期的文字不一定在投稿当天写入，不能用于确认音轨、原弹幕或站内首用。"
   }
 ]
