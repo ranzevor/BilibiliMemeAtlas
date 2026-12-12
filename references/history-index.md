@@ -19,8 +19,8 @@
 | 2013 | 0 | 本索引条件未命中；需继续研究，不表示不存在材料 |
 | 2014 | 1 | 张全蛋（early-zhang-quandan） |
 | 2015 | 3 | Duang（early-duang）；Are you OK（early-are-you-ok）；普通DISCO（early-ordinary-disco）；反向Q（extra-reverse-q） |
-| 2016 | 2 | 感觉身体被掏空（mid-body-empty）；4396（extra-4396） |
-| 2017 | 2 | 不要停下来啊（mid-dont-stop）；你有freestyle吗（mid-freestyle）；大碗宽面（mid-big-bowl） |
+| 2016 | 1 | 4396（extra-4396） |
+| 2017 | 2 | 不要停下来啊（mid-dont-stop）；你有freestyle吗（mid-freestyle） |
 | 2018 | 3 | 念诗之王（mid-nianshi-king）；skr（mid-skr）；这只竹鼠中暑了（mid-heatstroke） |
 | 2019 | 3 | 律师函警告（mid-lawyer-letter）；猛男版新宝岛（mid-new-treasure-island）；影流之主（mid-shadow-lord） |
 | 2020 | 4 | 后浪（mid-next-wave）；歪嘴龙王（mid-dragon-king）；芜湖起飞（mid-wuhu）；Dame Da Ne（mid-dame-dane） |
@@ -190,10 +190,10 @@
 | 149 | 肉蛋葱鸡 | `mid-meat-egg` | 2016-2020 / live | 部分核实 | origin、platform_usage | 官方技能名、网友谐写、剪辑题名和游戏节目采用的菜名各有范围；原直播、词形首用和站内直接正文未定位。 |
 | 150 | 针不戳 | `mid-needle` | 2016-2020 / live | 部分核实 | origin | 用词、榜项和站内独立例子各自登记。名次与全站年度弹幕量分开，本词原视频日期和最早借用仍待定位。 |
 | 151 | 17张牌你能秒我？ | `mid-seventeen-cards` | 2016-2020 / live | 部分核实 | origin | 同期报道、站方索引、英语改编的回述和B站作者跨作品借用分别登记。直播日、完整英译和早期首用未定位。 |
-| 152 | 阿珍爱上了阿强 | `mid-azhen-aqiang` | 2016-2020 / music | 部分核实 | 无 | 原歌发行和动画具体集数未核。 |
+| 152 | 阿珍爱上了阿强 | `mid-azhen-aqiang` | 2016-2020 / music | 部分核实 | 无 | 发行目录、创作者和导演说明、该刊对剧集的报道以及站内现文是不同证据。未核最早演出、动画准确时码或社群首用。 |
 | 153 | 战歌起 | `mid-battle-song` | 2016-2020 / music | 部分核实 | origin | 2018年正文记录《孤独的美食家》等非战斗语境；具体音乐和作品应分别辨认，最早造词记录未核。 |
-| 154 | 大碗宽面 | `mid-big-bowl` | 2016-2020 / music | 部分核实 | platform_usage | B站参与传播的具体原稿需另核。 |
-| 155 | 感觉身体被掏空 | `mid-body-empty` | 2016-2020 / music | 部分核实 | platform_usage | B站原投稿未独立核验。 |
+| 154 | 大碗宽面 | `mid-big-bowl` | 2016-2020 / music | 部分核实 | 无 | 即兴片段、伴奏及其二创、2019年单曲和后来演唱应分开。作品出版与节目报道日期不作为短句第一次写出或原片上传的证明。 |
+| 155 | 感觉身体被掏空 | `mid-body-empty` | 2016-2020 / music | 部分核实 | origin | 广告转述、创作者说见到短句的时间、数字目录、稿件索引与站内作者现文分别登记。原广告、短句首次使用及站内原音仍待定位。 |
 | 156 | 打call | `mid-call` | 2016-2020 / music | 部分核实 | platform_usage | 发布方正文说明演出应援和泛化支持义；最早演出文化记录、中文转用和B站早期用例仍需补充。 |
 | 157 | 网抑云 | `mid-cloud-sad` | 2016-2020 / music | 部分核实 | origin | 起源日期未核验。 |
 | 158 | 黑人抬棺 | `mid-coffin-dance` | 2016-2020 / music | 部分核实 | meaning、origin | 尚缺B站原始代表视频。 |

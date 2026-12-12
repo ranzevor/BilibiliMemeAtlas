@@ -10932,5 +10932,148 @@
     "supports": "《英雄聯盟》繁体地区官网2023年13.22版本公告在古拉格斯条下写E技能“肉彈衝擊”。",
     "limitations": "只取该地区与版本公告的正式技能名称，不用它校订旧版国服文本、大司马原直播语句、迷因造词或菜名。",
     "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-azhen-qobuz-album-2016",
+    "title": "梦幻丽莎发廊",
+    "url": "https://www.qobuz.com/gb-en/album/-/i7od248rct0eb",
+    "publisher": "Qobuz／摩登天空",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "Qobuz专辑目录给五条人的《梦幻丽莎发廊》发行日2016年12月12日，第11轨为《阿珍爱上了阿强》，录音版权行标示北京摩登天空文化发展有限公司。",
+    "limitations": "只取该版本的目录、曲目号、日期和版权标示，不采用音频、歌词、封面、首次现场演出或其他版本的发行时间。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-azhen-modernsky-2018",
+    "title": "阿珍爱上了阿强（原标题节录）",
+    "url": "https://www.sohu.com/a/232282197_622291",
+    "publisher": "摩登天空modernsky／搜狐",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "2018年5月21日摩登天空发布采访，仁科说明选用常见街坊称呼写情歌的思路，何小疯说明选曲配出感情场面的喜感；编辑引子记第三、第四集已使用本曲，末段另预告第八集。",
+    "limitations": "创作和选曲意图来自受访者。第三和第四集来自厂牌编辑引子，第八集是上线预告；不把这些话当完整配乐表、实际播出时间码或歌词许可。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-azhen-bili-essay-2021",
+    "title": "国漫推荐：“我们每个人都有想守护的东西”——《刺客伍六七》",
+    "url": "https://www.bilibili.com/opus/596535313487679387",
+    "publisher": "哔哩哔哩专栏／动漫小KUN",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "B站页面标2021年11月24日；现文配乐段写出《阿珍爱上了阿强》并用曲名介绍《刺客伍六七》配乐看点。",
+    "limitations": "只采用页面现有配乐文字，不把文中插图、嵌入视频、特定时码或每集使用情况当作已核材料。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-big-bowl-sina-show-2017",
+    "title": "魔性洗脑！吴亦凡开心扯面大秀方言版freestyle",
+    "url": "https://ent.sina.com.cn/tv/zy/2017-06-28/doc-ifyhmtcf2986806.shtml",
+    "publisher": "新浪娱乐",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "新浪娱乐2017年6月28日的《七十二层奇楼》预告记吴亦凡在西安扯面店即兴说唱，所记句子以面和碗的形状为题。",
+    "limitations": "只取预告文字及其所述表演。刊日不是当期节目播出日、录制日、逐字校订、B站首发或2019年歌曲发行日。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-big-bowl-bili-beat-2018",
+    "title": "吴亦凡最新trap曲《大碗宽面》",
+    "url": "https://www.bilibili.com/video/BV12s411w7wp/",
+    "publisher": "哔哩哔哩用户投稿",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "公开索引所列B站稿件现题写《大碗宽面》，现简介标称音频来自DiESi。",
+    "limitations": "只取索引题名与署名自述，不以投稿者把作品称为‘最新trap曲’区分官方发行、确认音轨、原始授权或题名写入时间。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-big-bowl-universal-2019",
+    "title": "吴记面馆今天开张营业，大碗宽面吃起来",
+    "url": "https://www.sohu.com/a/309305000_534569",
+    "publisher": "环球音乐国语部／搜狐",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "环球音乐国语部2019年4月19日在搜狐刊载新单曲上线公告，并将其灵感联系到两年前的面馆即兴表演。",
+    "limitations": "只采用唱片方的发行说明与创作灵感，不照录歌词、宣传评价、其他商业条款、音频或封面。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-big-bowl-diesi-2020",
+    "title": "专访 | DiESi：我没靠《大碗宽面》赚1分钱",
+    "url": "https://k.sina.cn/article_2004482285_7779f8ed02700niu2.html",
+    "publisher": "新音乐产业观察／新浪看点",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "2020年5月8日刊载的专访区分DiESi 2017年制作的伴奏前身、次年被B站用户搬运并作为鬼畜配乐的回顾，以及吴亦凡后来发行的同名单曲。",
+    "limitations": "只取作品及署名的区分和已归属的回顾；不据其认定某条原稿、伴奏的许可范围、原音、合同或个人收入。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-big-bowl-bili-essay-2020",
+    "title": "bilibili2019“最美的夜”跨年晚会食用指南",
+    "url": "https://www.bilibili.com/opus/363226015590374918",
+    "publisher": "哔哩哔哩专栏／夏日简简",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "页面标2020年3月5日；作者现文用《大碗宽面》记述和评价2019跨年晚会的一项演唱。",
+    "limitations": "只取个人专栏的曲名和评论，不作为节目单官方认证、演唱原音、节目准确时间码或2018伴奏的版本证据。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-body-empty-yicai-2016",
+    "title": "《感觉身体被掏空》，一首事先张扬的“爆款”神曲",
+    "url": "https://m.yicai.com/news/5056210.html",
+    "publisher": "第一财经",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "第一财经2016年8月4日报道同名合唱作品7月27日发布，引述金承志称当年5月曾在朋友圈见到此语并获得创作灵感。",
+    "limitations": "5月为受访者所述看到短句的月份，7月27日为作品发布节点；不确定朋友圈原帖、首用、广告播出、首次演唱，不取歌词和传播计数。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-body-empty-line-release-2016",
+    "title": "感觉身体被掏空",
+    "url": "https://music-tw.line.me/album/5548641",
+    "publisher": "LINE MUSIC",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "LINE MUSIC目录页标2016年7月27日，列上海彩虹室内合唱团演唱、金承志词曲并指挥。",
+    "limitations": "仅收录本数字目录的日期和署名，不据此认定首演或原广告，不采用歌词、录音、封面或其他版本。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-body-empty-paper-ad-2017",
+    "title": "汇仁肾宝一年销售8亿片：单片成本不到两毛，广告费超6亿",
+    "url": "https://m.thepaper.cn/newsDetail_forward_1682592",
+    "publisher": "澎湃新闻",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2017年5月11日澎湃新闻报道电视广告时转引含“感觉身体被掏空”的文案。",
+    "limitations": "只取报道文字的短语和广告语境，不采用医疗功效、广告全文、财务细节、播放原件或首播日期。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-body-empty-bili-chorus-2016",
+    "title": "感觉身体被掏空by彩虹室内合唱团",
+    "url": "https://www.bilibili.com/video/BV1fs411k7Kj/",
+    "publisher": "哔哩哔哩用户投稿",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "B站公开索引所见同名合唱稿题名含完整短句，页面标2016年7月27日投稿。",
+    "limitations": "只取索引题名和投稿标记，不认定该页为最早视频、上传账号权属、演唱时间或词句写入日期，不采用音轨或弹幕。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-body-empty-bili-musicnews-2020",
+    "title": "先声周报 | 花费8亿美元收购播客产品后，Spotify正考虑播客付费",
+    "url": "https://www.bilibili.com/opus/458267259528100132",
+    "publisher": "哔哩哔哩专栏／音乐先声_",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "页面标2020年11月16日；作者周报现文把《感觉身体被掏空》列作彩虹合唱团相关作品。",
+    "limitations": "只取该页对歌曲的现文称呼，不依据其他商业消息认定许可、原录音、节目或B站首发。",
+    "checked_at": "2026-12-11"
   }
 ]
