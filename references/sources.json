@@ -1194,9 +1194,9 @@
     "publisher": "观察者网官方账号 / 新浪",
     "source_type": "secondary",
     "access_level": "full",
-    "checked_at": "2026-10-23",
-    "supports": "17张牌、给阿姨倒一杯卡布奇诺的斗地主情境；2019年12月B站英语改编传播。",
-    "limitations": "只采可核游戏片段与模因解释；不采无关个人争议定性。"
+    "checked_at": "2026-12-11",
+    "supports": "新浪看点上观察者网2020年1月20日的报道并列斗地主中的招呼队友短句和17张牌反问，另回顾该牌局题材的课堂英语同传视频于2019年12月见于B站、后来再在虎扑传播。",
+    "limitations": "只取报道中的中文牌局叙述与改编记录。报道举出的英语例句不提供两条目标短句的逐字英译；2019年12月不作为原直播日，不采用个人争议或未核的录音首发。"
   },
   {
     "id": "mid-src-cards-bili",
@@ -10755,6 +10755,61 @@
     "access_level": "full",
     "supports": "B站页面标2025年1月28日；作者的个人素材辨认笔记现文以“大司马回首掏”命名一处素材。",
     "limitations": "只取个人笔记的现文和页面日期，所列视频位置不代表弹幕时间、最初录制时间或官方节目原话。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-cappuccino-sohu-2017",
+    "title": "55开关注破1000W！只因一杯卡布奇诺？",
+    "url": "https://mt.sohu.com/game/d20170802/161590158_482785.shtml",
+    "publisher": "搜狐游戏",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "搜狐一篇检索标2017年8月的文章正文转述斗地主中“给阿姨倒一杯卡布奇诺”的说法，并记对方一次出完17张牌导致反转。",
+    "limitations": "正文取文字短式和牌局反差；月份取同页检索登记，不以路径或索引时刻定具体刊日。未核直播日期、视频、原句顺序和游戏记录，不采关注或播放规模。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-seventeen-cards-sohu-2017",
+    "title": "LOL主播五五开作死要吃电脑屏幕，结果被地主一次出完17张牌！",
+    "url": "https://www.sohu.com/a/160052502_634138",
+    "publisher": "英雄联盟掌游宝／搜狐",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "搜狐页面标2017年7月26日，文章转述卢本伟的“17张牌，你能秒我？”及其后地主一次出完17张牌。",
+    "limitations": "只取同期文字转述及结果，不收录其他句子、原游戏录像或个人争议；报道日期不是直播发生或说出短句的准确日期。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-cappuccino-bili-cards-2018",
+    "title": "欢乐斗地主无解天牌第一期",
+    "url": "https://www.bilibili.com/opus/190030647624638144",
+    "publisher": "哔哩哔哩专栏／骅骅_Official",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "B站页面标2018年11月25日；作者谈棋牌游戏时把“给阿姨倒一杯卡布奇诺”写在指认一段牌局的括号说明中，另讨论能否一次出完17张牌。",
+    "limitations": "只取作者现文。关于一次出完17张牌的讨论不等于已写出完整反问，括号里的“出处”也不确认所指牌局的原始音轨或时间。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-cappuccino-bili-coffee-2020",
+    "title": "随时随地都可以喝上Espresso，omnicup mini pro便携咖啡机抢先体验！",
+    "url": "https://www.bilibili.com/opus/406365878290713331",
+    "publisher": "哔哩哔哩专栏／coupezhu",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "B站页面标2020年6月30日；页面内嵌的旧咖啡评测标题将“给阿姨倒一杯卡布奇诺”用在实际咖啡话题中。",
+    "limitations": "词句来自内嵌评测的登记题名，不是当前作者写的段落标题；只取可见题名，不用本页日期确定嵌入稿的题名写入、发布、内容或原直播。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-seventeen-cards-bili-other-2022",
+    "title": "17张牌你能秒我？萌宠大冒险虚空刷牌流教学",
+    "url": "https://www.bilibili.com/opus/721827167620562952",
+    "publisher": "哔哩哔哩专栏／Stardiver",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "B站页面标编辑于2022年10月30日；作者现题以“17张牌你能秒我？”引出《萌宠大冒险》的刷牌教学。",
+    "limitations": "只采用现题和实际攻略语境。其页面编辑标记不是首发日、题名写入时点、原斗地主玩法或直播时间。",
     "checked_at": "2026-12-11"
   }
 ]
