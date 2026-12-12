@@ -2728,17 +2728,6 @@
     "limitations": "对画师创作链使用报道归因；官方无拟人形象不等于可判定全部民间创作的权利归属。"
   },
   {
-    "id": "recent-src-26-bluefish-bili",
-    "title": "蓝色大肥鱼梗介绍",
-    "url": "https://www.bilibili.com/video/BV1RxYM6AEB7/",
-    "publisher": "哔哩哔哩投稿者",
-    "source_type": "primary",
-    "access_level": "metadata",
-    "checked_at": "2026-10-29",
-    "supports": "2026年9月10日B站蓝色大肥鱼解说相关投稿元数据。",
-    "limitations": "仅核到公开索引标题，未核画师原始创作。"
-  },
-  {
     "id": "recent-src-26-fish-ai-report",
     "title": "DeepSeek大肥鱼攻占B站评论区，AI开始自己上网冲浪了",
     "url": "https://tech.ifeng.com/c/8xSXpkNB7YG",
@@ -11470,6 +11459,28 @@
     "access_level": "full",
     "supports": "中新网2021年2月11日转载的罗翔口述，正文注明原刊为2021年2月8日《中国新闻周刊》第984期。罗翔区分为便于讲述案情而虚构的“张三”和粉丝给这一角色的称呼“法外狂徒”。",
     "limitations": "只取口述对虚构角色和粉丝称呼的区分；刊期不是访谈发生日，也不给角色创作、口号首说或口述中提到的案件定时。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-26-bluefish-17173-202608",
+    "title": "因为偷懒摸鱼又嘴馋，DeepSeek被娘化成爱吃白饭的蓝色大肥鱼",
+    "url": "https://news.17173.com/content/08212026/094421441.shtml",
+    "publisher": "17173",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2026年8月21日文章在题名和正文以‘蓝色大肥鱼’称鲸鱼娘，将爱吃白饭写为同人设定，并转述识图回应的昵称说法。",
+    "limitations": "日期只标该报道；文本未提供可独立定位的原始识图输入及聊天记录，不从报道确定昵称或同人角色的创造首日。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-26-bluefish-bili-fan-20260901",
+    "title": "你怎么知道我钓到了蓝色大肥鱼？",
+    "url": "https://www.bilibili.com/video/BV1Pgt36VEeg/",
+    "publisher": "哔哩哔哩投稿索引",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "B站站方索引显示稿件标2026年9月1日，所见题名为“你怎么知道我钓到了蓝色大肥鱼？”。现简介自述基于上善无形原角色开展二创，并列CC BY-NC-SA 4.0与非商业使用。",
+    "limitations": "作者只对该稿件作上述表述。采用站方索引题名、投稿日及简介声明，不采第三方图像，不据此认定原作、标志或其他改编的授权。",
     "checked_at": "2026-12-12"
   }
 ]
