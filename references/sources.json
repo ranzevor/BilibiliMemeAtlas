@@ -1457,21 +1457,10 @@
     "url": "https://www.jiemian.com/article/7334457.html",
     "publisher": "界面新闻·毒眸",
     "source_type": "secondary",
-    "access_level": "snippet",
-    "checked_at": "2026-10-23",
-    "supports": "2013快乐男声片段；2022你是我的神翻红",
-    "limitations": "不把片段解释为当事人的私人关系。"
-  },
-  {
-    "id": "recent-src-pan",
-    "title": "对话魔性走红的南京小伙潘周聃：我并不“跩”，不介意网友“玩梗”",
-    "url": "https://jiangsu.sina.com.cn/news/general/2022-05-25/detail-imizmscu3244883.shtml",
-    "publisher": "新浪江苏·扬子晚报紫牛新闻",
-    "source_type": "secondary",
-    "access_level": "snippet",
-    "checked_at": "2026-10-23",
-    "supports": "最强大脑侧身起立片段；本人解释；2022模仿潮",
-    "limitations": "报道可说明动作背景，不应从剪辑评价人格。"
+    "access_level": "full",
+    "supports": "2022年4月14日毒眸署名文章记述2013《快乐男声》拉票片段再次流传，讨论转载与仿演推动传播。",
+    "limitations": "只采2022再流行的文字报道；作者对传播路线的分析不作为首发帖、站内平台作用、准确触发日或私人关系的证明。",
+    "checked_at": "2026-12-04"
   },
   {
     "id": "recent-src-pickle",
@@ -12647,6 +12636,83 @@
     "access_level": "full",
     "supports": "页面标2021年12月25日；作者评《少女歌剧》剧场版最后一次表演时在正文用“我看不懂，但我大受震撼.jpg”。",
     "limitations": "只采作者现文对另一部作品的评语；“.jpg”在这段是正文中的文字，不复录或认定它为一张附图。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-pan-lifeweek-jun23",
+    "title": "当学霸被“顶流”砸中：有请，潘周聃",
+    "url": "https://www.lifeweek.com.cn/h5/article/detail.do?artId=207294",
+    "publisher": "三联生活周刊·中读",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "2023年6月4日刊载的原报道在「迟到两年的流量」一节回顾2020年参加江苏卫视《最强大脑》录制、2022年抖音模仿，记述潘周聃所述座位紧密、不侧身会撞到旁人的起身背景，并举非人物体的转弯用法。",
+    "limitations": "2020是报道所记参演录制的年份，2023年6月4日是该网页标日；不据回访还原节目完整台词或认定当事人的性格，不采图片、片段、统计或无关个人经历。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-pan-yzwb-may22",
+    "title": "紫牛新闻对话“魔性起身”走红的南京小伙潘周聃：我不“跩”，也不介意网友“玩梗”",
+    "url": "https://doss.xhby.net/zpaper/yzwb/pc/att/202205/25/0efe37e3-ca1d-4be2-aa94-5868e490e725.pdf#page=1",
+    "publisher": "扬子晚报·紫牛新闻",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "2022年5月25日A3版采访写主持人说完「有请潘周聃」后选手侧身起立，公开记述当事人谈动作并非刻意，并记载「万物皆可潘周聃」也被用来类比突然转弯。",
+    "limitations": "报纸刊日不等于节目录制或播出日；只概述短语、动作和传播语境，不复制版面、人物图片、影音或无关个人经历。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-pan-jstv-season7",
+    "title": "最强大脑（荔枝网视频节目目录，第8页）",
+    "url": "https://v.jstv.com/zqdn/list_8.shtml",
+    "publisher": "江苏广播电视总台·荔枝网",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "官网目录列「最强大脑第七季 20200515 高清完整视频」，目录该条显示2020年5月18日。",
+    "limitations": "目录日期与条目题名内的日期分列；只核公开目录文字，不据此定位选手出场在该期或节目对白。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-my-god-nandu-sep13",
+    "title": "快男V神海清单膝跪地示爱欧豪：你是我的神",
+    "url": "https://hebei.sina.com.cn/ts/fashion/2013-09-22/15262197.html",
+    "publisher": "新浪唐山·南都网",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "新浪2013年9月22日转载的南都网报道明确写9月20日晚2013《快乐男声》决出三强，并引用海清对欧豪说「你是我的神」的场面。",
+    "limitations": "9月22日是转载页面所记刊日；9月20日是报道记载的节目直播日期，不是句式首次出现。只采记者文字，不引入演员私人关系、原影音或节目逐字稿。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-my-god-ttxb-sep13",
+    "title": "海清向“偶像”欧豪跪地示爱：你是我的神",
+    "url": "https://www.chinanews.com/yl/2013/09-23/5311587.shtml",
+    "publisher": "中国新闻网·天天新报",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "中新网2013年9月23日转载《天天新报》现场报道，记者明示到场，在花絮记下该句、单膝跪地及拉票动作。",
+    "limitations": "所采为记者的节目记录，不另用该转载页日期充当现场日期，也不摘取照片、完整台词或对个人关系的推断。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-my-god-digitaling-2022",
+    "title": "2022上半年网络热词TOP30，苦味和笑点交杂！",
+    "url": "https://www.digitaling.com/articles/809465.html",
+    "publisher": "数英",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "数英2022上半年热词文章第17项以「你是我的神」为条目，并把复数式用在感谢整理素材的网友。",
+    "limitations": "只采作者写下的感谢式用法；文章中的榜单顺序不作首创或平台统计，作者所拟的舞台台词不作节目原声。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-my-god-bili-col-feb23",
+    "title": "九转大肠火了，老综艺流下时代的眼泪",
+    "url": "https://www.bilibili.com/opus/763282531278651412",
+    "publisher": "哔哩哔哩·三川汇文化科技",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "页面标2023年2月16日，署名评论的「新潮复古」小节以「欧豪，你是我的神」回述2022年的综艺热梗。",
+    "limitations": "只采专栏现文的称呼与短句并列形式，不视为2013台词的逐字版或首次在B站使用，也不依作者的概述确定主要传播渠道。",
     "checked_at": "2026-12-04"
   }
 ]
