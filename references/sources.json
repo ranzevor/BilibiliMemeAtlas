@@ -13374,5 +13374,93 @@
     "supports": "商务印书馆2024年1月2日官网回顾2023年12月20日总揭晓仪式，分列12月12日发布的年度十大网络用语与12月16日发布的年度十大新词语，两表均列「显眼包」。",
     "limitations": "回顾网页日期、仪式和分榜发布日分别记录，只证明2023年度传播；不以该榜认定首创及站内首见。",
     "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-chongqing-bili-apr26",
+    "title": "今天不讲课了，去体验一下重庆落地签！",
+    "url": "https://www.bilibili.com/video/BV1i5drBJEE6/",
+    "publisher": "哔哩哔哩·稿件元数据",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "站方索引中所标稿件日期为2026年4月20日，现题直接写「重庆落地签」。",
+    "limitations": "题名与稿件所标发布日期分别记录，不核原视频具体行为、首发或题名首次写入。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-chongqing-newrank-may26",
+    "title": "超3.8亿播放，198元起拍，“机车落地签”成重庆新特产",
+    "url": "https://www.newrank.cn/article/detail/34409",
+    "publisher": "新榜",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2026年5月21日署名发布的文章把「重庆落地签」解释为机车约拍戏称，并转引一条标4月20日的配文使用该词。",
+    "limitations": "只采用词、入城比喻和报道内日期区分；不采价目、播放量、道路动作、点位或具体经营建议。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-chongqing-bili-wenlv-jul26",
+    "title": "外国游客迷上重庆“落地签”？",
+    "url": "https://www.bilibili.com/opus/1223051573179973634",
+    "publisher": "哔哩哔哩·闻旅专栏",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "页面标2026年7月9日，闻旅在首节现文以「重庆『落地签』」称机车约拍，并明确区分民间戏称与实际签证。",
+    "limitations": "只采用作者现文的用词和政策概念区分，不依据该文提供出入境、交通、经营、费用和拍摄指引，不转载图片。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-chongqing-cqnews-exhibit-sep26",
+    "title": "骑张雪机车，拍“重庆落地签”！第48届世赛重庆展馆这个打卡点火了",
+    "url": "https://www.cqnews.net/web/content_1552731955816906752.html",
+    "publisher": "第1眼TV·华龙网",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2026年9月24日正文以「重庆落地签」形容第48届世界技能大赛重庆展馆内与陈列机车的合影。",
+    "limitations": "只证另一类展馆题名的报道，不采商业宣传、数量、产品参数或骑行指引。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-city-bili-jun24",
+    "title": "终于懂“City不City”啥意思了！爆红外国博主亲自解释：非常城市化 非常刺激 非常开心",
+    "url": "https://www.bilibili.com/video/BV1XZ421M79d/",
+    "publisher": "哔哩哔哩·稿件元数据",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "站方索引中的题名含「City不City」及数种解释，稿件标2024年6月30日。",
+    "limitations": "仅用于题名和所标稿件发布日；不核播音、原始旅行视频、采访片段逐字或标题写入日。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-city-mfa-jul04-24",
+    "title": "2024年7月4日外交部发言人毛宁主持例行记者会",
+    "url": "https://www.mfa.gov.cn/wjdt_674879/fyrbt_674889/202407/t20240704_11448247.shtml",
+    "publisher": "中华人民共和国外交部",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "2024年7月4日记者会官网文字记录：澎湃新闻记者问及「city不city啊」及「好city啊」等词的流行，发言人回答旅行话题。",
+    "limitations": "只采记者提问中的用语；不将这些词归为发言人提出、外交部判定来源或当前出入境政策。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-city-bili-photo-jul24",
+    "title": "这些城市图片，city不city啊？",
+    "url": "https://www.bilibili.com/opus/952877986907947016",
+    "publisher": "哔哩哔哩·卓特视觉视频素材专栏",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "页面标2024年7月11日，卓特视觉在题名实际使用「city不city啊」，正文用「最city」为城市素材作问句。",
+    "limitations": "只采题名和作者现文的语法用法，不转载图片或素材；页面所标日期不是所有正文历次写入的记录。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-city-cnr-jul24",
+    "title": "144小时免签：如何掀起China Travel旋风",
+    "url": "https://news.cnr.cn/native/gd/kx/20240714/t20240714_526793447.shtml",
+    "publisher": "央广网·中国新闻周刊",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2024年7月14日刊载《中国新闻周刊》采访报道；受访博主将灵感写作 citywalk 及混用英文的说话方式，回忆6月旅行中的拍摄建议。",
+    "limitations": "只记录有归属的构句灵感与月份回忆，不当作实际首次上传、原音逐字或当下政策。",
+    "checked_at": "2026-12-04"
   }
 ]
