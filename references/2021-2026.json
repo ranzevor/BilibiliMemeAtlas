@@ -1968,16 +1968,17 @@
     "term": "主打一个XX",
     "aliases": [
       "主打一个陪伴",
-      "主打的就是一个"
+      "主打的就是一个",
+      "主打一个××"
     ],
     "category": "community",
     "era": "2021-2026",
-    "meaning": "把某个特点作为自我介绍式重点，常配反差和自嘲。",
+    "meaning": "用“主打一个”加可替换的特征、行为或心态，刻意把它说成重点。既可突出长处，也可在表现和期待落差较大时自嘲。",
     "origin": {
-      "summary": "2023“主打一个陪伴”等句式流行，后可替换各种特征。",
+      "summary": "B站选集中的直播回放现题写“主打一个陪伴”，题名标出2023年4月22日的场次。6月17日《汉语世界》刊文列出学习、上班、游戏和淄博烧烤里的多种填法，也记录“主打的就是一个”变体。B站一篇页面标编辑于8月7日的游戏作者专栏在现题写“强化主打一个陪伴”，正文讨论装备强化的技巧。12月12日“汉语盘点2023”年度十大网络用语收录“主打一个××”，主办方将它解释为强调人或物的特点。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -1995,16 +1996,37 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "recent-src-mainly",
+        "source_id": "recent-src-mainly-bili-apr22",
         "claims": [
           "meaning",
-          "origin",
-          "date"
+          "platform_usage"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "选集所列稿件的现题精确写法；保留题名场次和稿件日期的区别。"
+      },
+      {
+        "source_id": "recent-src-mainly",
+        "claims": [
+          "meaning"
+        ],
+        "note": "原文列举多个可替换成分及变体，可区分自嘲、真诚肯定和单纯突出特点。"
+      },
+      {
+        "source_id": "recent-src-mainly-bili-aug07",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "专栏现题借该句评价装备强化，正文介绍技巧；页面编辑标记不作标题写入或句式首用证据。"
+      },
+      {
+        "source_id": "recent-src-2023-hypd-commerce-network",
+        "claims": [
+          "meaning"
+        ],
+        "note": "名单使用乘号占位的书写形式；发布日是年榜的时间，不是句式的出现时间。"
       }
     ],
-    "notes": "句式早期使用未精确定位。"
+    "notes": "早期B站回放只用其题名与场次标识，专栏给出直接的站内书面用法；尚未定位句式首发或传入B站的记录。"
   },
   {
     "id": "recent-gears-of-fate",
@@ -3250,16 +3272,18 @@
     "aliases": [
       "预制回复",
       "预制人生",
-      "预制人"
+      "预制人",
+      "预制××",
+      "预制朋友圈"
     ],
     "category": "community",
     "era": "2021-2026",
-    "meaning": "把“预制菜”比喻移到内容、生活或反应上，批评套路化和缺少新鲜感。",
+    "meaning": "把“预先制作”用于本来不按生产流程处理的内容和生活。说“预制朋友圈”可只是指提前准备、择时发出；用“预制内容”或“预制人生”则常带有对批量复制、按模板生活的调侃或批评。",
     "origin": {
-      "summary": "2025年度流行语资料收录“预制XX”扩展结构。",
+      "summary": "B站一条索引标2023年10月16日投稿的稿件，现题把“预制菜”和“预制人生”并列。2024年9月25日华龙网转载《潇湘晨报》的报道已用“预制朋友圈”指先准备素材、分批发布；12月25日《三联生活周刊》又在婚礼和社交语境区分主动安排与套用固定流程。2025年2月27日光明网评论用“预制人生”批评按标准套用的生活。中新网同年12月2日报道《咬文嚼字》年度名单纳入“预制××”；12月11日平顶山学院转载的编辑部说明举“预制人”“预制内容”为例。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -3282,16 +3306,50 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "recent-src-slang25",
+        "source_id": "recent-src-prefab-bili-life-oct23",
         "claims": [
           "meaning",
-          "origin",
-          "date"
+          "platform_usage"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "稿件所列投稿日和现索引同题，不能给这句用语本身定日。"
+      },
+      {
+        "source_id": "recent-src-prefab-cqnews-friends-2024",
+        "claims": [
+          "meaning"
+        ],
+        "note": "提前备好素材并分批发出的实际语境，区别于按模板批量生产内容。"
+      },
+      {
+        "source_id": "recent-src-prefab-lifeweek-dec24",
+        "claims": [
+          "meaning"
+        ],
+        "note": "作者现文直接支持有时为方便而不是一概讽刺。"
+      },
+      {
+        "source_id": "recent-src-prefab-gmw-life-feb25",
+        "claims": [
+          "meaning"
+        ],
+        "note": "作者的批评性用法，与提前安排的中性形式并列。"
+      },
+      {
+        "source_id": "recent-src-2025-ywzj-awards-pds",
+        "claims": [
+          "meaning"
+        ],
+        "note": "榜单以乘号写占位项，编辑部用两个不同对象说明其比喻化用法。"
+      },
+      {
+        "source_id": "recent-src-prefab-2025-ywzj-announcement-cns",
+        "claims": [
+          "meaning"
+        ],
+        "note": "同期报道支持年度名单所列词形和公布时间，非模板首创。"
       }
     ],
-    "notes": "“预制人”容易直接贬低他人，识别时可解释，默认不用于称呼真人。"
+    "notes": "食品用语和生活比喻是两个语境；提前准备并不必然带贬义。站内出处限于已见题名及投稿索引，首次使用和直接原帖尚待定位。"
   },
   {
     "id": "recent-composed-or-rushed",
