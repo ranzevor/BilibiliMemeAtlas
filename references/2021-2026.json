@@ -395,12 +395,12 @@
     "aliases": [],
     "category": "community",
     "era": "2021-2026",
-    "meaning": "加强“绝了”的语气，表达很棒、非常好的赞美。",
+    "meaning": "加重“绝了”的语气，常用于夸人、作品或体验特别好；如果前后是在抱怨，也能反过来表示事情很糟、让人无语。",
     "origin": {
-      "summary": "粉丝加油与社交表达中流行，2021被年度网络用语资料收录。",
+      "summary": "B站索引所见一则2021年6月26日投稿的美食稿件在题名用“绝绝子”夸点心。《辽沈晚报》7月17日刊文区分赞许与反讽，并回顾《创造营2020》有关的热搜。12月6日发布的“汉语盘点2021”年度十大网络用语收录该词，商务印书馆12月8日的正文以粉丝给选手加油为例。同为12月8日公布的《咬文嚼字》年度十大流行语未收此词。12月9日，《新周刊》作者在人人都是产品经理刊发的文章对照夸点心和嫌周一来得太快的例子；页面标12月11日的B站个人专栏在现正文用它夸画风。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -419,15 +419,54 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "recent-src-slang21",
+        "source_id": "recent-src-jue-bili-food-jun21",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "作者现题在食物介绍里用该词表示赞许，日期属于稿件。"
+      },
+      {
+        "source_id": "recent-src-jue-liaoshen-jul21",
         "claims": [
           "meaning",
           "date"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "同期电子报解释正反两类语气，并另述节目热搜，不拿节目年份当造词日。"
+      },
+      {
+        "source_id": "mid-src-hanyp-annual2021-net-cp",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "商务印书馆正文记12月6日年度网络用语收录该词，以粉丝给选手加油为例。"
+      },
+      {
+        "source_id": "recent-src-jue-ywzj-exclusion21",
+        "claims": [
+          "date"
+        ],
+        "note": "新闻晨报稿记录《咬文嚼字》这份年度流行语名单和该词未入选，不影响另一榜单。"
+      },
+      {
+        "source_id": "recent-src-jue-newweekly-dec21",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "《新周刊》文章以正向夸点心和不满才到周一作语气对照。"
+      },
+      {
+        "source_id": "recent-src-jue-bili-art-dec21",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "B站作者在现正文里用该词称赞画风，不依赖配图或读者评论。"
       }
     ],
-    "notes": "未确认B站传播起点；反讽义需由当前语境支持。 反讽为可能的语用解释，尚需具体用例，不纳入当前已核释义。"
+    "notes": "赞美和反讽需要分别看上下文。热搜是报纸的回顾，两个年度榜单是不同的评选；都不能定位首次使用。"
   },
   {
     "id": "recent-lying-flat",
@@ -482,12 +521,12 @@
     ],
     "category": "community",
     "era": "2021-2026",
-    "meaning": "实际损失不大，但场面让人难堪；常用于轻度失败或被反差衬托。",
+    "meaning": "把实际损害不大和面子上很难堪并列，常用来调侃尴尬的落差，也可用来表达对某种做法的不满。",
     "origin": {
-      "summary": "2021流行语资料以夹菜视频中的冷落场面解释其传播。",
+      "summary": "2021年1月20日，新浪号作者在题名用“伤害不大，侮辱性极强”评一则摊位广告；3DM 1月24日的文章也使用这一短式，并转述公交让座故事。B站一则标7月3日投稿的游戏稿件，站方索引现题使用完整词形。“汉语盘点2021”12月6日公布的年度十大网络用语收录完整词形；商务印书馆12月8日刊文以同桌吃饭有人被冷落的场面解释其语义。标编辑于2025年11月2日的B站个人专栏在分析动画人物被冷落时，转列“伤害性不大，侮辱性极强”的写法。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -506,15 +545,47 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "recent-src-shock21",
+        "source_id": "recent-src-low-damage-sina-2021-jan20",
         "claims": [
           "meaning",
-          "origin"
+          "date"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "题名的短式是作者用于评价的写法，不是摊位广告原字。"
+      },
+      {
+        "source_id": "recent-src-low-damage-3dm-2021-jan24",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "文章用短式题名、分别讨论多种日常用法，公交故事是作者的溯源叙述。"
+      },
+      {
+        "source_id": "recent-src-low-damage-bili-2021-hunter",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "B站索引现题写完整词形作为游戏调侃，所标日期是投稿时间。"
+      },
+      {
+        "source_id": "mid-src-hanyp-annual2021-net-cp",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "年度名单列完整词形；同桌夹菜是发布方文章所举的难堪场景，不是可定位的首评。"
+      },
+      {
+        "source_id": "recent-src-low-damage-bili-2025-fanren",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "作者在标为“弹幕”的引语处列出“不大”变体。这是专栏里的转载文字，不是原始弹幕。"
       }
     ],
-    "notes": "未找到最初评论原件，不据二手叙述给首创者定名。"
+    "notes": "公交让座与同桌夹菜是两份来源各自讲述的例子。文章、题名和专栏所列引语分别见证不同写法，不能代替最初评论。"
   },
   {
     "id": "recent-greatly-shocked",
