@@ -1578,10 +1578,10 @@
     "url": "https://zjnews.zjol.com.cn/zjxc/202307/t20230729_26034091.shtml?v=1.0",
     "publisher": "浙江宣传",
     "source_type": "secondary",
-    "access_level": "snippet",
-    "checked_at": "2026-10-23",
-    "supports": "2023命运齿轮模板；回看转折时刻的语境",
-    "limitations": "评论文字的价值判断不作为词条必须采用的立场。"
+    "access_level": "full",
+    "supports": "2023命运齿轮模板；回看转折时刻的语境。浙江宣传2023年7月29日刊文以「命运的齿轮正在悄悄转动」为题，正文用完整句解释回看普通瞬间与后来转变的叙事。",
+    "limitations": "评论文字的价值判断不作为词条必须采用的立场。",
+    "checked_at": "2026-12-04"
   },
   {
     "id": "recent-src-far-ahead",
@@ -13461,6 +13461,94 @@
     "access_level": "full",
     "supports": "2024年7月14日刊载《中国新闻周刊》采访报道；受访博主将灵感写作 citywalk 及混用英文的说话方式，回忆6月旅行中的拍摄建议。",
     "limitations": "只记录有归属的构句灵感与月份回忆，不当作实际首次上传、原音逐字或当下政策。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-gears-pedagogy-vol3",
+    "title": "《永别了，武器》中战争对人类的影响的探究",
+    "url": "https://www.2winpub.com/static/uploads/journalArticle/xdjyysj0311099.pdf#page=2",
+    "publisher": "《现代教育与实践》",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "论文页眉标2021年第3卷第11期；第2页第3.2.2节，作者用「命运的齿轮开始转动」叙述人物关系的走向。",
+    "limitations": "所引句是论文作者的情节叙述；2021年为论文明示卷期。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-gears-bili-explainer-jul23",
+    "title": "命运的齿轮开始转动是什么梗〖梗指南〗",
+    "url": "https://www.bilibili.com/video/BV1Cm4y1771M/",
+    "publisher": "哔哩哔哩·稿件元数据",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "站方索引给出稿件标为2023年7月19日，现题用完整语句。",
+    "limitations": "所据是当前索引题名和稿件标注。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-gears-bili-owlpost-aug23",
+    "title": "猫邮杯海选入围名单公布",
+    "url": "https://www.bilibili.com/opus/830007772913336353",
+    "publisher": "哔哩哔哩·猫邮杯活动动态",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "站内公开动态标2023年8月15日，活动作者在公布海选入围的现文中用「选手们命运的齿轮开始转动」。",
+    "limitations": "所据为活动作者公布海选入围时使用的短句。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-gears-ccnu-annual23",
+    "title": "“汉语盘点2023”揭晓 我校参与并发布2023年度十大网络用语",
+    "url": "https://news.ccnu.edu.cn/info/1002/4612.htm",
+    "publisher": "华中师范大学·华大在线",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "华中师大2023年12月23日刊文，记载12月20日的揭晓仪式，并将「命运的齿轮开始转动」列在年度十大网络用语中。",
+    "limitations": "12月20日为揭晓仪式日期，12月23日是校方报道发布日期。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-high-quality-bili-jul21",
+    "title": "人类高质量男性求偶视频",
+    "url": "https://www.bilibili.com/video/BV1po4y1C7Pa/",
+    "publisher": "哔哩哔哩·稿件元数据",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "站方索引中的稿件标2021年7月4日，题名为「人类高质量男性求偶视频」。",
+    "limitations": "来源为当前索引题名及稿件日期。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-high-quality-dt-aug21",
+    "title": "为什么说人类高质量男性走红是一场反权威狂欢？",
+    "url": "https://www.thepaper.cn/newsDetail_forward_13815235",
+    "publisher": "澎湃号·DT财经刊载",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "澎湃号2021年8月1日刊载DT财经署名文章，区分公开求偶视频的自称与当时出现的评论、模仿和套写。",
+    "limitations": "公开表演中使用的自称及改编情况由DT财经报道归述。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-high-quality-bili-call-aug21",
+    "title": "“Tell Me”人类高质量二创活动开启！快来参加吧！",
+    "url": "https://www.bilibili.com/list/477676711?bvid=BV1Eq4y1S7fv&oid=589846127",
+    "publisher": "哔哩哔哩·稿件元数据",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "田一名sir的站方列表标2021年8月13日投稿，现题把「人类高质量」用于二创活动，当前话题写「人类高质量XX二创活动」。",
+    "limitations": "当前列表题名、话题和稿件日期。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-high-quality-bili-rock-aug21",
+    "title": "人 类 高 质 量 摇 滚",
+    "url": "https://www.bilibili.com/video/BV1zh411i7yX/",
+    "publisher": "哔哩哔哩·稿件元数据",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "站方索引所示稿件标2021年8月19日，现题用间隔的「人 类 高 质 量 摇 滚」替换后段。",
+    "limitations": "所据为现题的间隔写法及稿件日期。",
     "checked_at": "2026-12-04"
   }
 ]
