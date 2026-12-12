@@ -2364,12 +2364,12 @@
     ],
     "category": "life",
     "era": "2016-2020",
-    "meaning": "把文玩反复摩挲的动作义扩展为处理、研究、调侃或拿下某个对象。",
+    "meaning": "文玩中的“盘”指反复摩挲、把玩。相声把能盘的对象夸张地扩大到各种东西；流通中的“盘他／盘它”也可用于玩笑地说要动手处理或研究某个对象。",
     "origin": {
-      "summary": "相声《文玩》相关表演带动该句传播，2019梗盘点明确记载。",
+      "summary": "2018年9月15日中新网预告《相声有新人》第六期并介绍文玩情节，次日新浪看点的赛后评论也记述孟鹤堂、周九良的这段表演；澎湃号2020年回顾将节目中的相声记为《文玩》。2019年3月28日中新网采访页文字用“盘它”，另载孟鹤堂谈创作思路。山东电视影视频道2019年12月24日报道以“盘他”回顾《文玩》，并称另一节目《有话好好说》把它改为“杠他”。B站创作中心标记编辑于2020年1月1日的回顾文章以“盘它”号召回顾站内创作片段。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -2387,16 +2387,60 @@
     "evidence_status": "partial",
     "evidence": [
       {
+        "source_id": "mid-src-pan-chinanews-preview-2018",
+        "claims": [
+          "date"
+        ],
+        "note": "预告提供第六期排期和文玩题材，未给目标短句。"
+      },
+      {
+        "source_id": "mid-src-pan-sina-review-2018",
+        "claims": [
+          "date"
+        ],
+        "note": "次日的评论记述已播表演的文玩情节，页面日期属于评论。"
+      },
+      {
+        "source_id": "mid-src-pan-thepaper-retro-2020",
+        "claims": [
+          "meaning"
+        ],
+        "note": "后来的作者回顾明确写作《文玩》并以“盘它”转写短句，非原节目字幕。"
+      },
+      {
+        "source_id": "mid-src-pan-chinanews-interview-2019",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "采访文字所写“盘它”与受访者对创作思路的说明分开。"
+      },
+      {
+        "source_id": "mid-src-pan-iqilu-spring-retro-2019",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "“盘他”是稿件回顾《文玩》的用字；变为“杠他”对应2019年山东春晚的另一节目。"
+      },
+      {
+        "source_id": "mid-src-pan-bili-vlog-2020",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "站内文章现题用“盘它”号召回顾创作片段，用法已不指摩挲文玩。"
+      },
+      {
         "source_id": "mid-src-memes19",
         "claims": [
           "meaning",
-          "origin",
-          "platform_usage"
+          "date"
         ],
-        "note": "盘他段落。"
+        "note": "新浪看点2020年1月11日盘点以“盘他”解释流行用法及所关联相声，保留为后见转述。"
       }
     ],
-    "notes": "表演准确首播日期未核。"
+    "notes": "节目预告、赛后转述及后续演出各有独立日期；资料采取各自的“他／它”写法。2018年演出的原始字幕、确切时间及词形传入B站的路径未定位。"
   },
   {
     "id": "mid-cracked",
@@ -2573,12 +2617,12 @@
     ],
     "category": "life",
     "era": "2016-2020",
-    "meaning": "常用于振奋、加油或赞叹；具体含义受人物与视频语境影响。",
+    "meaning": "用来给自己或别人打气，也可表示赞叹、叫好。有时写成“奥力给”。",
     "origin": {
-      "summary": "冬泳怪鸽的鼓励视频经多平台与B站二创广泛传播；2019梗盘点收录。",
+      "summary": "界面新闻2019年11月29日刊载的ACGx报道把2016年快手用法列为一种较早说法，并将2019年5月朝阳冬泳怪鸽的鼓劲短视频与其后B站鬼畜二创联系起来。B站创作中心回顾文现题用“奥利给”形容精彩时刻，页面标记编辑于2020年1月1日；标2020年7月23日的站内个人专栏现文转述其鼓劲用法。新浪看点所报道的“奥力给”提名最多、IT之家报道的2019年B站鬼畜区同列前三，以及商务印书馆2020年12月4日发布说明的年度十大网络用语入选，分别对应用户提名、分区盘点与年度语言活动。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -2596,23 +2640,60 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "mid-src-memes19",
+        "source_id": "mid-src-oli-jiemian-2019",
         "claims": [
           "meaning",
-          "platform_usage",
           "date"
         ],
-        "note": "2019用户提名及鼓励语境。"
+        "note": "2016年为报道转述的一种说法，2019年5月为报道记载的视频节点，均非已定位的原音或首创。"
+      },
+      {
+        "source_id": "mid-src-pan-bili-vlog-2020",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "创作中心文章的现题直接用词形容2019年的高光时刻；2020年1月1日为页面编辑标记。"
+      },
+      {
+        "source_id": "mid-src-oli-bili-author-2020",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "作者现文转述鼓劲语录，是可定位的站内写法；不作原视频、原音或流量证据。"
+      },
+      {
+        "source_id": "mid-src-memes19",
+        "claims": [
+          "date"
+        ],
+        "note": "新浪看点2020年1月11日页面称“奥力给”在2019年12月7日至15日用户提名阶段获最多提名；不是最终冠军或弹幕发送量。"
+      },
+      {
+        "source_id": "mid-src-chicken-beauty-ithome2019wrap",
+        "claims": [
+          "date"
+        ],
+        "note": "IT之家报道2019年B站鬼畜区盘点把本词与“鸡你太美”、AWSL同列前三，不据此排单项名次或计数。"
+      },
+      {
+        "source_id": "mid-src-2020-language-cp",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "商务印书馆页面和正文均记2020年12月4日；“奥利给”列年度十大网络用语，解读列举赞美、鼓劲等用法。"
       },
       {
         "source_id": "mid-src-cross20",
         "claims": [
-          "origin"
+          "meaning"
         ],
-        "note": "文章记载跨平台转传。"
+        "note": "界面新闻刊载的文章回顾站外短视频和宣传用法，和B站作者现文分开。"
       }
     ],
-    "notes": "证实的是传播者与代表视频，不证明词语由其首次创造。"
+    "notes": "短视频、站内改编、现文与各套年度记录分别归属。提名数量、鬼畜区同列前三与国家年度入选分别反映不同范围的传播。"
   },
   {
     "id": "mid-hesitation",
