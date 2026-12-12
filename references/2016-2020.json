@@ -7769,12 +7769,12 @@
     ],
     "category": "live",
     "era": "2016-2020",
-    "meaning": "表面上认为这次交换收益尚可，也常反讽失败后努力找补；接大司马语境时后者尤其常见。",
+    "meaning": "可以实说这一轮交换没有吃亏，也可以在失误后故意说成有赚头来找补或自嘲；离开对局后，也能表示某个结果挺值。",
     "origin": {
-      "summary": "大司马直播中的代表性口头禅，经观众模仿传播；2018年文章已成组介绍。普通“不亏”的表达当然更早。",
+      "summary": "2015年10月新浪游戏的电竞报道已在模拟观众话语中用“这波不亏”赞同稿件所谈的嘉宾安排。2016年2月28日的LPL赛况文字用它评价开局未完成击杀但换出闪现的收益。2017年12月22日搜狐作者转述大司马在操作失误后仍这样评价；2018年游戏日报回顾用语，搜狐另一稿记观众以“求求你亏一波吧”相接。页面标2018年5月27日的B站番剧专栏现文用它庆祝人物回归。2021年行业文章还转引加强式“这波啊，这波不亏”。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -7796,24 +7796,70 @@
     "evidence_status": "partial",
     "evidence": [
       {
+        "source_id": "extra-src-no-loss-sina-wca-2015",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "稿件用模拟观众话语赞同所谈嘉宾安排，不是嘉宾实际到场或可定位的观众原帖。"
+      },
+      {
+        "source_id": "extra-src-no-loss-lpl-2016",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "战报作者认为换出闪现有收益，是正向判断，不是主播失误后的找补。"
+      },
+      {
+        "source_id": "extra-src-no-loss-sohu-game-2017",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "媒体评论转述失误后的找补，与赛况文字中正向评判并存。"
+      },
+      {
+        "source_id": "extra-src-no-loss-yxrb-2018",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "2018回顾以2017为盘点范围，列大司马的直播说法。"
+      },
+      {
         "source_id": "extra-src-no-loss-2018",
         "claims": [
           "meaning",
-          "origin",
           "date"
         ],
-        "note": "2018年口头禅解释。"
+        "note": "社区作者记述主播找补及观众接句，不当成原始弹幕或原直播。"
+      },
+      {
+        "source_id": "extra-src-no-loss-bili-review-2018",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "B站作者现文以它评价人物回归，和游戏转述区分。"
+      },
+      {
+        "source_id": "extra-src-no-loss-woshipm-2021",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "署归的大司马短式有‘这波啊’开头，并被用作他事评论。"
       },
       {
         "source_id": "extra-src-dasima-industry",
         "claims": [
-          "meaning",
-          "origin"
+          "meaning"
         ],
-        "note": "后续媒体回顾跨圈传播。"
+        "note": "沿用报道摘要中的主播词汇传播背景，不据摘要补平台首用。"
       }
     ],
-    "notes": "未核唯一首句与B站最早用例，date保持未知。",
+    "notes": "赛况中评估资源收益、失误后反讽找补、番剧文章中表示值，分别有据。首创者和首句时间未定位。",
     "tags": [
       "马不亏",
       "马永赚"
