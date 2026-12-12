@@ -1541,12 +1541,12 @@
     ],
     "category": "life",
     "era": "2021-2026",
-    "meaning": "在食品制作视频语境中，调侃看似天然的食品靠复杂加工或配方做出的说法。",
+    "meaning": "在2022年的食品讨论中，用来调侃成品外观和加工配方之间的反差，常与「海克斯科技」并说。游戏相关稿件也把「科技与狠活」用来调侃出人意料的技术做法。",
     "origin": {
-      "summary": "2022食品制作短视频中的口头语，与“海克斯科技”说法合流。",
+      "summary": "2016年7月19日游民星空刊载的《英雄联盟》整理稿用「海克斯科技战利品库」称游戏系统。B站一则标2022年9月23日投稿的食品稿，索引现题并写「科技与狠活」与「海克斯科技」；央视网10月27日正文记载食品评论中有两种叫法，转述的制作演示用的是「科技与狠活」。另一则B站稿件标10月12日投稿，现题把「科技与狠活」用于《我的世界》的红石内容。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -1569,14 +1569,40 @@
       {
         "source_id": "recent-src-hextech",
         "claims": [
-          "meaning",
-          "origin",
-          "date"
+          "meaning"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "新京报的既有记录指向2022年的食品制作视频语境。"
+      },
+      {
+        "source_id": "recent-src-hextech-gamersky-2016",
+        "claims": [
+          "meaning"
+        ],
+        "note": "2016年整理稿中的游戏战利品系统名。"
+      },
+      {
+        "source_id": "recent-src-hextech-bili-food-sep22",
+        "claims": [
+          "meaning"
+        ],
+        "note": "食品释梗稿把两种说法并列在题名。"
+      },
+      {
+        "source_id": "recent-src-hextech-cctv-oct22",
+        "claims": [
+          "meaning"
+        ],
+        "note": "报道在食品评论段并列两种叫法，转述制作演示时引「科技与狠活」。"
+      },
+      {
+        "source_id": "recent-src-hextech-bili-mc-oct22",
+        "claims": [
+          "meaning"
+        ],
+        "note": "红石主题的列表现题将词形借到游戏技术。"
       }
     ],
-    "notes": "海克斯科技原有《英雄联盟》设定义；本条聚焦2022食品语境。 泛指技术操作的扩展用法待补实际用例。"
+    "notes": "游戏整理稿写系统名称，央视网记录食品评论语汇，红石稿现题把短语借给游戏技术。"
   },
   {
     "id": "recent-muyu",
