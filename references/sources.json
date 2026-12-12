@@ -1598,12 +1598,12 @@
     "id": "recent-src-start-genshin",
     "title": "游戏这一年：近500万人围观！“原神启动”火到国外？2023年的游戏梗，哪些你还不知道？",
     "url": "https://news.17173.com/content/01012024/000013873_all.shtml",
-    "publisher": "17173",
+    "publisher": "17173·正惊游戏",
     "source_type": "secondary",
-    "access_level": "snippet",
-    "checked_at": "2026-10-23",
-    "supports": "2023原神启动的口号和玩家再使用",
-    "limitations": "不保留文章对玩家外貌的刻板评价；首发原视频未完整核验。"
+    "access_level": "full",
+    "supports": "2024年1月1日发文回顾2023年的「原神，启动！」，记述玩家用于开场应答，并举替换成其他游戏名的句式；文章把早期流行片段归给门矢士。",
+    "limitations": "只采报道所归属的片段和模板，不视为原视频、首发物证或播放数统计，不保留外貌及玩家刻板评价。",
+    "checked_at": "2026-12-04"
   },
   {
     "id": "recent-src-start-genshin-bili",
@@ -12900,6 +12900,72 @@
     "access_level": "metadata",
     "supports": "站方搜索索引现题用短式「无甲沙鹰」，标2024年10月31日投稿，稿件归入「畅玩CS2日常分享」。",
     "limitations": "只核索引所示题名、分区活动与投稿日，不读影音、核定赛果或断言完整戏语当日写入。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-start-genshin-dancihu-may23",
+    "title": "原神启动是什么意思",
+    "url": "https://www.dancihu.com/liuxingyu/y2211.html",
+    "publisher": "单词乎",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2023年5月22日现页以「原神启动」作标题，文章把流行片段归给门矢士（门酱），把短句解释为玩家调侃。",
+    "limitations": "该日期只属于这篇释义；作者归属是所见报道，不是被引原视频的直接定位。不复录配图、外貌描述或玩家刻板评价。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-start-genshin-bili-sr-aug23",
+    "title": "〖崩坏星穹铁道〗原神～启动！",
+    "url": "https://www.bilibili.com/video/BV1YV4y1v7hq/",
+    "publisher": "哔哩哔哩",
+    "source_type": "community",
+    "access_level": "metadata",
+    "supports": "站方索引题名并置「崩坏星穹铁道」和「原神～启动！」，标2023年8月13日投稿。",
+    "limitations": "只采题名与所标投稿日，不核画面、音轨、标题写入日或素材许可，不由题名判定该作实际内容。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-start-genshin-fes-aug24",
+    "title": "原神FES大伟哥泪洒舞台 全场高呼“原神启动!”",
+    "url": "https://www.gamersky.com/news/202408/1802575.shtml",
+    "publisher": "游民星空",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "2024年8月16日游民星空原报道记其记者到《原神》FES第二日现场，并记台下玩家呼喊「原神启动」。",
+    "limitations": "只采文字报道的现场用法，不将粉丝发声当作发行商首创、再发布指令或全员逐字清单；不复用现场画面、视频。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-buy-yezi-aug21",
+    "title": "既见未来为何不拜？黑神话：悟空新预告，B站播放量一小时破百万",
+    "url": "https://www.sohu.com/a/484608399_121143647",
+    "publisher": "叶子猪游戏网（搜狐号署名）",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2021年8月20日署名报道写游戏科学当日发布新实机测试，并在描述片尾时引「既见未来，为何不拜」。",
+    "limitations": "采署名报道对演示发布与片末短句的记述。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-buy-bili-mix-aug21",
+    "title": "既见未来，为何不拜~~~buy！",
+    "url": "https://www.bilibili.com/video/BV1Rf4y1P74q/",
+    "publisher": "哔哩哔哩",
+    "source_type": "community",
+    "access_level": "metadata",
+    "supports": "站方索引所示2021年8月22日稿件题名在「拜」之后续写 buy，片页上传日期与题目分开记录。",
+    "limitations": "只核索引题名文字和所标投稿日，不据拼法确认画面、声音、编辑或第一条改写。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-buy-hangzhou-aug24",
+    "title": "游戏场景深度取材中国名山大川千年古刹",
+    "url": "https://hznews.hangzhou.com.cn/jingji/content/2024-08/20/content_8776064_0.htm",
+    "publisher": "杭州网",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2024年8月20日稿用「既见未来，出了就buy」描述巡礼作者支持游戏的方式；另段记游戏迷把原句的「拜」戏写为 buy。",
+    "limitations": "前一式见于记者的叙述，后一式是报道所记的玩家谐音。",
     "checked_at": "2026-12-04"
   }
 ]

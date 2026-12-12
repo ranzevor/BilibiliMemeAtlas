@@ -2423,12 +2423,12 @@
     ],
     "category": "game",
     "era": "2021-2026",
-    "meaning": "以夸张仪式感宣布开始玩游戏，也可替换成其他事情的启动口号。",
+    "meaning": "用作带仪式感的《原神》游戏开场口号；「××，启动」也可填入其他游戏名或活动。",
     "origin": {
-      "summary": "2023口播片段被二创，随后被部分玩家重新采用。",
+      "summary": "2023年5月的「原神启动」释梗文章将流行片段归于创作者门矢士（门酱），一条B站稿件的索引现题自称「原版本人」，稿件标注为5月4日；另一条稿件的索引现题把叫法和《崩坏：星穹铁道》并列，稿件标注为8月13日。2024年1月1日正惊游戏年度回顾写玩家把游戏名换入「××，启动」；8月16日游民星空的现场报道另记《原神》FES台下粉丝呼喊「原神启动」。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -2453,21 +2453,40 @@
       {
         "source_id": "recent-src-start-genshin",
         "claims": [
-          "meaning",
-          "origin"
+          "meaning"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "报道的归属与作者谈到的现场应答、替换形式分列；不升级为原件。"
       },
       {
         "source_id": "recent-src-start-genshin-bili",
         "claims": [
-          "platform_usage",
-          "date"
+          "meaning"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "索引所标2023年5月4日是稿件日期；「原版本人」是题名自称，与确定首发或同一作者不同。"
+      },
+      {
+        "source_id": "recent-src-start-genshin-dancihu-may23",
+        "claims": [
+          "meaning"
+        ],
+        "note": "能核的是5月文字释义和署名归属说法，不能核原发布行为。"
+      },
+      {
+        "source_id": "recent-src-start-genshin-bili-sr-aug23",
+        "claims": [
+          "meaning"
+        ],
+        "note": "可检索的另一游戏语境题名，和所谓原版来源分开。"
+      },
+      {
+        "source_id": "recent-src-start-genshin-fes-aug24",
+        "claims": [
+          "meaning"
+        ],
+        "note": "线下正向互动的在场报道，区别于早期短视频和B站索引。"
       }
     ],
-    "notes": "站内“原版本人”标题未完成身份核验，不能单凭标题判断首发。"
+    "notes": "早期报道的创作者归属有署名来源，但再投稿题名本身不能核定首发、同一账号或原声。原短视频发布时间、最早站内正文与平台在传播中的作用待考；现场口号是后续用法。"
   },
   {
     "id": "recent-subject-three",
@@ -4564,12 +4583,12 @@
     ],
     "category": "game",
     "era": "2021-2026",
-    "meaning": "用“拜”与英语buy谐音，把黑神话宣传片台词改成想购买或支持作品的玩笑。",
+    "meaning": "把《黑神话：悟空》演示所引的「既见未来，为何不拜」中的「拜」换成读音相近的英语 buy，戏称看了演示就想买、或号召支持游戏。二创也可能借「未来」关联人名或别的作品。",
     "origin": {
-      "summary": "2021《黑神话：悟空》宣传片台词经玩家改写，B站已有对应解释视频。",
+      "summary": "2021年8月20日叶子猪在报道当日《黑神话：悟空》实机演示时，引述片末一句「既见未来，为何不拜」。B站标2021年8月22日的稿件现题把「拜」和 buy 并列，9月8日所标释梗稿题名用 buy。2021年机核作者文用购买义解读谐音；2024年8月20日杭州原报道谈游戏场景时，分别用「既见未来，出了就buy」描述巡礼作者支持游戏的方式，并记录游戏迷把「拜」戏写为 buy。",
       "date": "2021",
       "precision": "year",
-      "bilibili_role": "adaptation"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -4589,23 +4608,44 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "recent-src-game-memes21",
+        "source_id": "recent-src-buy-yezi-aug21",
         "claims": [
-          "meaning",
           "origin",
           "date"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "同日新闻记演示与所引的片末拜字句。"
+      },
+      {
+        "source_id": "recent-src-game-memes21",
+        "claims": [
+          "meaning",
+          "origin"
+        ],
+        "note": "同期作者文以购买义解释改写，并区分原片拜字；不采对角色、剧情的猜测。"
       },
       {
         "source_id": "recent-src-buy-bili",
         "claims": [
-          "platform_usage"
+          "meaning"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "既有B站索引释梗稿标2021年9月8日，词形见其题名；不以稿件投稿日确定题名编辑或起点。"
+      },
+      {
+        "source_id": "recent-src-buy-bili-mix-aug21",
+        "claims": [
+          "meaning"
+        ],
+        "note": "是一处可定位的并列字形，正文与改编内容未验证。"
+      },
+      {
+        "source_id": "recent-src-buy-hangzhou-aug24",
+        "claims": [
+          "meaning"
+        ],
+        "note": "记者以「既见未来，出了就buy」描述巡礼作者的支持方式；另段记玩家谐音。"
       }
     ],
-    "notes": "原片台词与购买谐音分层解释；不采当时文章对未发布剧情的猜测。"
+    "notes": "2021对应演示发布与当年的文字再创作，不是拜/Buy通用双关或特定剪辑的首创年份。展陈报道、标题索引与原片对白逐字转录不同。片末短句见叶子猪报道，站内写法见对应稿件现题。"
   },
   {
     "id": "recent-guangzhi-save",
