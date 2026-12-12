@@ -263,7 +263,7 @@
 | 222 | 命运的齿轮开始转动 | `recent-gears-of-fate` | 2021-2026 / life | 部分核实 | origin | 论文作者用它写人物关系的转折，猫邮杯活动作者用它宣布入围。7月释梗稿另据索引题名。 |
 | 223 | 科技与狠活 | `recent-hextech` | 2021-2026 / life | 部分核实 | origin、platform_usage | 游戏整理稿写系统名称，央视网记录食品评论语汇，红石稿现题把短语借给游戏技术。 |
 | 224 | 人类高质量男性 | `recent-high-quality-human` | 2021-2026 / life | 部分核实 | origin、platform_usage | 报道记录公开自我介绍的用语；B站稿件以二创活动及摇滚为对象，后者采用逐字间隔写法。 |
-| 225 | 小孩哥/小孩姐 | `recent-little-expert` | 2021-2026 / life | 部分核实 | origin、platform_usage | 需补B站原始使用样本；不声称2024才首次出现。 |
+| 225 | 小孩哥/小孩姐 | `recent-little-expert` | 2021-2026 / life | 部分核实 | origin | 央视新闻用于儿童劳动体验；站内品牌正文解释为认可，动画稿现题则借它称虚构角色。 |
 | 226 | 爱你老己 | `recent-love-self` | 2021-2026 / life | 部分核实 | meaning、origin、platform_usage | 没有确定首创记录；年度流行词不构成心理治疗建议。完成小事或奖励自己的例句是原创用法示范，不表示来源提供了使用频率统计。 |
 | 227 | 丝瓜汤 | `recent-luffa-soup` | 2021-2026 / life | 部分核实 | platform_usage | 已读报道的对话机制；最早投稿与逐字台词未独立核验。 |
 | 228 | 躺平 | `recent-lying-flat` | 2021-2026 / life | 部分核实 | origin、platform_usage | 资料支持流行阶段与一般语义；具体作者状态不可由一个词推断。 |
