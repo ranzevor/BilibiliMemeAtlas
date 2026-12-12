@@ -2490,12 +2490,12 @@
     ],
     "category": "community",
     "era": "2021-2026",
-    "meaning": "用虚构神职夸某人在某方面突出，也可夸张自嘲。",
+    "meaning": "把一个人擅长的事或特点填入“古希腊掌管××的神”，像给对方安排一个夸张的神职，可以是赞叹，也可拿并不想引以为豪的习惯自嘲。",
     "origin": {
-      "summary": "以古希腊神职为比喻的填空句式，2024报道已记录其用法；神话分工不等于该网络句式的造词链。",
+      "summary": "B站合集中的解说稿标2024年1月6日，中文索引现题把“XX”保留为空位；标3月29日的另一稿件则在现题填入“调色”。4月20日《没理想编辑部》播客用“古希腊掌管纠结的神”作自嘲。5月30日，南周有梗正文解释这套说法可用来夸人擅长某事。文汇报经中国作家网刊载的12月16日报道记：《语言文字周报》12月12日公布的“十大网络流行语”收录这个句式，与同日发布的“汉语盘点”十大网络用语是不同榜单。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -2514,16 +2514,46 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "recent-src-slang24-sixth",
+        "source_id": "recent-src-greek-god-bili-guide-jan06",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "合集所选稿件的页面日期和站方中文索引题名支持一个有空位的例子。"
+      },
+      {
+        "source_id": "recent-src-greek-god-bili-color-mar29-2024",
         "claims": [
           "meaning",
-          "origin",
+          "platform_usage"
+        ],
+        "note": "作者现题用“调色”填空，和解释句式的稿件分开。"
+      },
+      {
+        "source_id": "recent-src-greek-god-podcast-apr20",
+        "claims": [
+          "meaning",
           "date"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "播客标题填“纠结”自称，目录日期不代表用语首用。"
+      },
+      {
+        "source_id": "recent-src-greek-god-nfnews-may30",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "南周有梗解释填空夸人擅长某事，并举日常活动；不引用该文追溯的未定位原帖。"
+      },
+      {
+        "source_id": "recent-src-2024-language-weekly-wenhui",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "文汇报明确把句式列在《语言文字周报》的十大网络流行语；12月12日是榜单公布，转载页12月16日。"
       }
     ],
-    "notes": "没有可确证的唯一原帖。"
+    "notes": "日常夸人、自嘲和讲解梗的题名各有用途。报道提到的早期科普帖没有可定位原帖；节目及投稿时间不核词形首次出现。"
   },
   {
     "id": "recent-stealth-vibe",
@@ -2623,12 +2653,12 @@
     ],
     "category": "community",
     "era": "2021-2026",
-    "meaning": "形容某人或事物的价值随着时间推移逐渐显现、提升，也可用于后来出现的新情况使过去的选择、成绩或作品显得更有价值。",
+    "meaning": "说人、事或作品的价值随时间显得更清楚；遇到新情况或有了比较之后，也可说当初的成绩、选择或作品显得更有分量。这里的“含金量”是评价，不指材料中的金含量。",
     "origin": {
-      "summary": "国家语言资源监测与研究中心2024年度十大网络用语收录该表达，发布说明以中国游举例。",
+      "summary": "B站一则标2023年11月24日投稿的围棋稿件，现题用“含金量还在上升”作评价。新浪网2024年11月3日刊载的《今晚报》文章以影视翻拍后重看旧版解释这个说法。12月12日，国家语言资源监测与研究中心发布的“汉语盘点”年度十大网络用语收录全句；华中师范大学中心页面标次日刊载，并以“中国游”为例。页面标2025年1月1日的一篇B站个人艺评专栏，现题又用这句话评价演员。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -2648,28 +2678,46 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "recent-src-gold",
+        "source_id": "recent-src-gold-bili-go-nov24-2023",
         "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "围棋稿件所见题名借该句评价人物；稿件日期不代表题名落笔时间。"
+      },
+      {
+        "source_id": "recent-src-gold-jinwan-sina-nov03-2024",
+        "claims": [
+          "meaning",
           "date"
         ],
-        "note": "中国作家网转载年度榜单信息，仅支持2024年榜单收录节点，不支持首创日期。"
+        "note": "撰稿人用重评旧版影视的例子解释语义；11月3日是新浪刊载页面日期。"
       },
       {
         "source_id": "recent-src-gold-ccnu",
         "claims": [
-          "meaning"
+          "meaning",
+          "date"
         ],
-        "note": "国家语言资源监测与研究中心官方释义说明句式及价值随时间显现、提升的含义，并以中国游举例。"
+        "note": "该中心页面2024年12月13日刊载，记12月12日发布“汉语盘点”年度十大网络用语；释义举“中国游”。"
       },
       {
         "source_id": "recent-src-gold-bili",
         "claims": [
           "platform_usage"
         ],
-        "note": "公开接口中的当前标题使用该句式，投稿日期为2024年12月16日。标题用语出现时间待考证。"
+        "note": "既有登记仅证2024年12月16日投稿的所见演技题名，不据此确定题名何时写入。"
+      },
+      {
+        "source_id": "recent-src-gold-bili-artist-column-jan01-2025",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "个人专栏现题借全句作演员评价，正文讨论其表演与音乐等作品，并非站方评选。"
       }
     ],
-    "notes": "官方释义和当前投稿标题支持通用语义及站内使用。首创来源、最早站内用例和该标题用语的出现时间待考证。"
+    "notes": "围棋与表演是不同语境的例子，标题里的价值判断属于作者。年度名单、平台页面日期和词句写入时间不可互换。"
   },
   {
     "id": "recent-hongwen",
