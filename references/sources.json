@@ -1490,10 +1490,10 @@
     "url": "https://m.ali213.net/news/gl2208/897255.html",
     "publisher": "游侠手游",
     "source_type": "secondary",
-    "access_level": "snippet",
-    "checked_at": "2026-10-23",
-    "supports": "假扮粉丝的反串语境；露出马脚的谐音替换",
-    "limitations": "不复制页面成串辱骂，不由措辞直接判定真人身份。"
+    "access_level": "full",
+    "supports": "正文把短句与蔡徐坤的二创反串相联，说明以「鸡脚」替换惯用语「马脚」表达露馅，亦可调侃同圈玩梗者。",
+    "limitations": "只采释义和字词替换，不抄页面的谐音辱骂长例，不以该句判定任何真人身份或引来成因结论。",
+    "checked_at": "2026-12-04"
   },
   {
     "id": "recent-src-black-fan-bili",
@@ -1523,10 +1523,10 @@
     "url": "https://www.douyu.com/cms/detail/new_list/18336.shtml",
     "publisher": "斗鱼",
     "source_type": "primary",
-    "access_level": "snippet",
-    "checked_at": "2026-10-23",
-    "supports": "2021肌肉金轮与大司马的关联；肌肉不是本人真实身体",
-    "limitations": "活动文案可确认梗已存在，未确认首次AI换脸投稿。"
+    "access_level": "full",
+    "supports": "页面标2021年6月24日，预告6月26日节目；正文用「肌肉金轮」介绍特邀嘉宾大司马，并写明肌肉不是真的。",
+    "limitations": "6月24日是文字预告的刊载日，6月26日是预告中的活动安排；文案不核定该合成作品的首发时间、制作者、素材或权利。",
+    "checked_at": "2026-12-04"
   },
   {
     "id": "recent-src-hachimi",
@@ -13065,6 +13065,39 @@
     "access_level": "full",
     "supports": "2026年10月10日刊载的封面新闻报道把《黄仁勋世界巡演》描述为取材《Jam》表演的AI舞台改编，并举多人名套用「XXX世界巡演」标题的情况。",
     "limitations": "只采用记者对虚构作品和题名模板的叙述；不据此还原真实行程、身份与许可、引用影音画面、估算播放量或复述生成方法。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-black-fan-bbj-aug22",
+    "title": "寂寞难耐的深夜，多少人又一次点开了蔡徐坤的鬼畜视频",
+    "url": "https://www.bohaishibei.com/post/76750/",
+    "publisher": "博海拾贝·BB姬转载",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "转载页标2022年8月25日，BB姬作者在开头举带「又」的变体，正文另用「小黑子露出了鸡脚」读解一段带反转的二创。",
+    "limitations": "举例和理解来自该段作者文字，不是游戏原聊天、剪辑原件或真实身份确认；不采个人信息、播放量、粉群归责或图片。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-black-fan-bili-nov23",
+    "title": "桂乃芬直播间弹幕翻译",
+    "url": "https://www.bilibili.com/opus/860160380346826768",
+    "publisher": "哔哩哔哩·个人专栏",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "页面标2023年11月4日，个人作者在游戏内虚构直播界面的文字释读中，正文写「小黑子露出鸡脚了」。",
+    "limitations": "只采作者的现行文字用例；文章自述有推测，不把这一句当游戏官方精确翻译、任何真人弹幕、首帖或发送时间，不保存截图和账号数据。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-jinlun-bili-compare-may21",
+    "title": "〖肌肉金轮〗全部原版对比！",
+    "url": "https://www.bilibili.com/video/BV1u64y1k7Bj/",
+    "publisher": "哔哩哔哩·稿件元数据",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "站方索引标2021年5月27日，所示题名含「肌肉金轮」；简介另写一个标作「原版视频」的稿件编号。",
+    "limitations": "仅限题名、所标稿件日期及当前简介引用关系；不连带核定被引用作品是首发、署名或所有素材的权利，也不收录原样人像。",
     "checked_at": "2026-12-04"
   }
 ]
