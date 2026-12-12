@@ -2773,12 +2773,12 @@
     ],
     "category": "life",
     "era": "2016-2020",
-    "meaning": "对投入持续增加而增益有限的同场竞争作概括；日常也被泛化成过度加码。",
+    "meaning": "学术语境中的“内卷化”可讨论既有形态的内部细化，也可分析增加劳动投入却降低单位报酬的情形。日常说“内卷”，常指在资源、名额或回报有限时互相加码的竞争，可以简称“卷”；“卷王”调侃在竞争中投入特别多的人。",
     "origin": {
-      "summary": "学术用语在2020年网络语境中扩散，B站讨论属于跨平台流行的一部分。",
+      "summary": "印第安纳大学馆藏目录所列的1936年文集收有戈登威泽题名含英文 involution 的文章；格尔茨《Agricultural Involution》的出版社书目记1963年版权，涉及印度尼西亚农业。《开放时代》2020年第4期黄宗智的文章用农业案例解释劳动投入增加而单位报酬下降，回顾1986及1992年的相关著作。澎湃新闻2020年10月22日的专访讨论日常竞争语境。B站标2020年12月4日投稿的幼儿园教育稿件现简介也用了本词；当月《咬文嚼字》与《语言文字周报》各有评选收录。此后，页面标2022年3月21日的B站茶饮文章和标11月16日的考研文章，现正文各以它形容实际竞争。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -2796,22 +2796,84 @@
     "evidence_status": "partial",
     "evidence": [
       {
+        "source_id": "mid-src-involution-iu-goldenweiser-1936",
+        "claims": [
+          "date"
+        ],
+        "note": "文集目录载有英文题名和出版年份，属于学术前史。"
+      },
+      {
+        "source_id": "mid-src-involution-geertz-jstor-1963",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "版权栏、书名和简介提供农业案例的书目定位，与中文网语不同。"
+      },
+      {
+        "source_id": "mid-src-involution-huang-2020",
+        "claims": [
+          "meaning"
+        ],
+        "note": "原刊2020年文章提供单位劳动报酬递减的学术解释；1986、1992为作者回顾。"
+      },
+      {
+        "source_id": "mid-src-involution-xiang-2020",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "受访者解释当年日常竞争与退出困难，采访与学术源流分别取证。"
+      },
+      {
+        "source_id": "mid-src-involution-bili-kindergarten-2020",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "幼儿园竞争焦虑是站内现简介的作者观点，投稿日不表示简介写入时刻。"
+      },
+      {
+        "source_id": "mid-src-yaowen-annual2020-thepaper",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "12月4日《咬文嚼字》榜单列有“内卷”，释例另见衍生称呼“卷王”。"
+      },
+      {
         "source_id": "mid-src-words20",
         "claims": [
           "meaning",
           "date"
         ],
-        "note": "正文有2020流行语义。"
+        "note": "12月16日《语言文字周报》独立公布年度十大网络流行语，正文也解释简式“卷”。"
       },
       {
         "source_id": "mid-src-cross20",
         "claims": [
+          "date"
+        ],
+        "note": "后见文章将“内卷”纳入其2020年热词回顾样本，不据样本归类认定B站首用或流入路径。"
+      },
+      {
+        "source_id": "mid-src-involution-bili-tea-2022",
+        "claims": [
+          "meaning",
           "platform_usage"
         ],
-        "note": "纳入跨平台年度梗讨论。"
+        "note": "B站作者现正文把词用在茶饮品牌降价竞争中。"
+      },
+      {
+        "source_id": "mid-src-involution-bili-exam-2022",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "B站作者现文把词用在考研竞争中；文章页标与后文统计区间不同。"
       }
     ],
-    "notes": "不把学术首创与流行语传播混同，B站最早实例未核。"
+    "notes": "学术书目、作者回顾、年度榜与站内实际用词分别登记。幼儿园稿件只取现题、现简介和投稿标注，茶饮和考研用例见作者现正文。中文网络用法的首见和传入B站的路径仍待定位。"
   },
   {
     "id": "mid-versailles",
