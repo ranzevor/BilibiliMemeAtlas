@@ -2500,12 +2500,12 @@
     "id": "extra-src-no-loss-2018",
     "title": "抬杠吗：芜湖大司马的五大梗你都知道吗",
     "url": "https://www.sohu.com/a/296704457_120099902",
-    "publisher": "搜狐用户春风剑在手",
+    "publisher": "春风剑在手／搜狐",
     "source_type": "community",
     "access_level": "full",
-    "checked_at": "2026-10-23",
-    "supports": "2018年文章解释这波不亏常在游戏劣势后被用于找理由。",
-    "limitations": "根线程已读取正文；用户文章对频率、技术与人物争议含夸张评价，均不作为事实；未核最早直播。"
+    "checked_at": "2026-12-11",
+    "supports": "页面标2018年11月10日；搜狐作者转述大司马在《英雄联盟》直播中用“这波不亏”解释失误，并记其观众以“求求你亏一波吧”相接。",
+    "limitations": "只取作者对主播用语和观众接句的转述，不据此确认每场出现的频率、原始弹幕条目、人物评价或首播场次。"
   },
   {
     "id": "extra-src-dasima-industry",
@@ -10645,6 +10645,72 @@
     "access_level": "full",
     "supports": "页面标2021年8月2日，站内专栏现文以“打工人”概称讨论工作压力、辞职和生活转变的人群。",
     "limitations": "只取站内作者对工作情绪的文字表述。不采用文中调查数字，也不作为原视频、弹幕、2020年短句使用时间或站内首用。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "extra-src-no-loss-sina-wca-2015",
+    "title": "乌贼刘盯上WCA 网友纷纷表示我良辰服了",
+    "url": "https://games.sina.com.cn/n/2015-10-21/1723874380.shtml",
+    "publisher": "新浪游戏",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "2015年10月21日新浪游戏稿件用模拟的中国观众口吻写出“这波不亏”，赞同稿件所谈的嘉宾安排。",
+    "limitations": "标题仅写WCA，正文讨论WCA2016推介会，文内另有模拟的观众话语提到WCA2015；2015年10月21日是页面刊载日。只采用作者模拟话语，不作为嘉宾实际到场、观众发帖、直播原音或词语起源的证据。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "extra-src-no-loss-lpl-2016",
+    "title": "LPL春季赛第5周：EPA vs OMG比赛回顾",
+    "url": "https://lol.17173.com/news/02282016/203411150_2.shtml",
+    "publisher": "腾讯视频与太平洋游戏网／17173",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "17173页面标2016年2月28日；EPA对OMG第二场战报写开局中路突袭未得击杀但逼出闪现，以“这波不亏”评价该资源得失。",
+    "limitations": "只取战报作者的文字判语，不作实况解说原音、比分推演、首次使用或某位直播者的口头禅。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "extra-src-no-loss-sohu-game-2017",
+    "title": "LOL五五开凉了，大司马笑笑蛇哥张大仙谁将成为斗鱼一哥？",
+    "url": "https://www.sohu.com/a/212040358_100088172",
+    "publisher": "搜狐号／吃西瓜看左传",
+    "source_type": "community",
+    "access_level": "full",
+    "supports": "搜狐页面标2017年12月22日；作者介绍斗鱼主播大司马时，转述他游戏操作失误后说“这波不亏”。",
+    "limitations": "只取文章记述的失误后找补语境，不认定这句由其首创，不采用个人评价、操作频率或未经定位的原直播。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "extra-src-no-loss-yxrb-2018",
+    "title": "盘点2017年度直播圈的那些梗：“疼痒天下”是最大赢家？",
+    "url": "https://news.yxrb.net/liebao/2018/0216/48206.html",
+    "publisher": "游戏日报",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "游戏日报2018年2月16日回顾2017年直播圈，把包含“这波不亏”的说法列为大司马直播口头禅。",
+    "limitations": "2017年是盘点范围，2018年是稿件日期，两者均不是已知的原直播场次或首句时间；不收录其他实况及争议。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "extra-src-no-loss-bili-review-2018",
+    "title": "《命运石之门zero》主线剧情终于开启，牧濑红莉栖回归上线！",
+    "url": "https://www.bilibili.com/opus/122487545249972278",
+    "publisher": "哔哩哔哩专栏／夜漫笔记",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "B站页面标2018年5月27日；作者现文在牧濑红莉栖回归一节用“这波不亏”表达对剧情转折的欣喜。",
+    "limitations": "只取站内作者对剧情的写法，不当成动画人物对白、弹幕发送、留言或原文首次写入日。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "extra-src-no-loss-woshipm-2021",
+    "title": "6亿网友围观“肌肉金轮”，大司马这波亏不亏？",
+    "url": "https://www.woshipm.com/it/4882011.html",
+    "publisher": "人人都是产品经理",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2021年7月17日的行业文章末段以“这波啊，这波不亏”转引大司马说法，再用于评论本篇讨论的传播现象。",
+    "limitations": "只取引语的加强形式和评论用法；标题数字说的是另一个传播现象，不是“这波不亏”的播放量、弹幕量或首用记录。",
     "checked_at": "2026-12-11"
   }
 ]
