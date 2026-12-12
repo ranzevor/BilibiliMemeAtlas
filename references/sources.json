@@ -1008,19 +1008,8 @@
     "source_type": "primary",
     "access_level": "full",
     "checked_at": "2026-10-31",
-    "supports": "发布方正文公布2017年度网络用语，并解释打call的演出应援及支持义、扎心了老铁的称呼与诉苦语气、还有这种操作的游戏和跨圈用法，以及皮皮虾我们走的表达演变。",
+    "supports": "发布方正文公布2017年度网络用语，并解释打call的演出应援及支持义、扎心了老铁的称呼与诉苦语气、还有这种操作的游戏和跨圈用法，以及皮皮虾我们走的表达演变。正文也列出“你有freestyle吗？”并解释即兴表演。",
     "limitations": "年度榜单与解释不等于B站专门传播记录，也不证明每个表达的唯一首创者；原始帖子、直播与更早演出记录需分别核对。"
-  },
-  {
-    "id": "mid-src-2018-words",
-    "title": "2018年十大网络用语发布：锦鲤、杠精、skr上榜",
-    "url": "https://edu.people.com.cn/n1/2018/1220/c1006-30477481.html",
-    "publisher": "人民网教育",
-    "source_type": "secondary",
-    "access_level": "snippet",
-    "checked_at": "2026-10-23",
-    "supports": "2018 名单中锦鲤、杠精、佛系、确认过眼神、皮一下等。",
-    "limitations": "只核摘要；不是 B站名单。"
   },
   {
     "id": "mid-src-noodles",
@@ -3276,17 +3265,6 @@
     "checked_at": "2026-10-31",
     "supports": "正文区分开口即惊艳的赞叹、唱声出乎意料的调侃和声线反差，条目将出处列为不明。",
     "limitations": "采用实际读取的镜像释义，不以镜像更新时间确定词源，不转述针对具体人物外貌或唱功的贬损评价。"
-  },
-  {
-    "id": "mid-src-skr-2018-definition",
-    "title": "汉语盘点：2018年十大网络用语发布",
-    "url": "https://xz.chsi.com.cn/xz/zyts/201812/20181221/1748790435.html",
-    "publisher": "学信网（转新华网／教育部网站）",
-    "source_type": "secondary",
-    "access_level": "full",
-    "checked_at": "2026-10-31",
-    "supports": "转载的年度用语说明解释skr原为轮胎摩擦拟声，2018年综艺传播中被用于表示认可、佩服和赞扬。",
-    "limitations": "年度解释不证明英语拟声词始于2018年；没有建立B站首用或所有中文谐音变体的传播链。"
   },
   {
     "id": "recent-src-gold-bili",
@@ -11306,5 +11284,115 @@
     "checked_at": "2026-12-12",
     "supports": "页面标2018年3月11日，作者现简介把《青鬼的控诉》称作填词翻唱，列选曲《我们不一样》、作曲高进、原唱大壮。",
     "limitations": "采用作者现有简介和稿件发布时间，不把现文确定为发表当天的字句，不采用改填歌词、配乐音轨或该稿再利用许可。"
+  },
+  {
+    "id": "mid-src-freestyle-iq-episode-one-2017",
+    "title": "中国有嘻哈 2017-06-24 吴亦凡潘玮柏嘻哈首战 张震岳热狗铁面淘汰大咖",
+    "url": "https://www.iq.com/play/%E4%B8%AD%E5%9B%BD%E6%9C%89%E5%98%BB%E5%93%88-2017-6-24-19rr7454c8?lang=zh_cn",
+    "publisher": "爱奇艺 iQIYI",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "节目页面标首期2017年6月24日，节目描述写6月24日起每周六晚播出。",
+    "limitations": "只据节目页面的日期与概要，不采节目播放、字幕、现场录制时刻或逐字提问。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "mid-src-freestyle-rhino-jiemian-2017",
+    "title": "《中国有嘻哈》首播质疑好评并存，至少不是节目组自嗨",
+    "url": "https://www.jiemian.com/article/1426839.html",
+    "publisher": "犀牛娱乐／界面新闻",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2017年6月27日文章记6月24日晚首期上线，转引“可以给我一段freestyle吗？”和“有freestyle吗？”，并描述相关段子和表情包。",
+    "limitations": "6月24日为报道指明的首期上线日，6月27日为文章日期，转引是同期写法之一，不校定所有版本或原始字幕。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "mid-src-freestyle-bili-minion-2019",
+    "title": "世界上最简陋工作室？小黄人 你有freestyle吗？",
+    "url": "https://www.bilibili.com/video/av47771790/",
+    "publisher": "哔哩哔哩稿件页",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "稿件标2019年3月30日投稿，平台页所见现题在“小黄人”之后使用“你有freestyle吗？”。",
+    "limitations": "使用现题名与稿件日期两个元数据字段，不从稿件时间给标题措辞定年或推断实际音画、弹幕和最早站内改编。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "mid-src-skr-dictionarycom",
+    "title": "skrrt | Slang",
+    "url": "https://www.dictionary.com/culture/slang/skrrt",
+    "publisher": "Dictionary.com",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "俚语词条用 skrrt 说明轮胎尖响，亦记说唱中常用于兴奋语气的插声。",
+    "limitations": "限于词条对相关英语写法的释义，不依据该页给英语前史、中文借入或多种拼法确定同一首用日期。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "mid-src-skr-apple-kodak",
+    "title": "Skrt - Single",
+    "url": "https://music.apple.com/us/album/skrt-single/1081218403",
+    "publisher": "Apple Music",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "美国站该版单曲页记表演者 Kodak Black、曲名 Skrt、目录日期2014年12月25日，并另标℗ 2016。",
+    "limitations": "2014是选定目录页显示日期，℗ 2016是录音版权字段；只验证题名所见的相关词形，不核歌词、最早发行、最早英语用法或授权。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "mid-src-skr-sina-premiere-2018",
+    "title": "《中国新说唱》今晚开播 主打词skr未播先热",
+    "url": "https://ent.sina.com.cn/tv/zy/2018-07-14/doc-ihfhfwmv2589444.shtml",
+    "publisher": "新浪娱乐",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2018年7月14日新浪娱乐刊载当晚开播的预告。正文回顾此前发布会上节目制作人使用skr及相应表情包，并将它与前一年的freestyle问法分开。",
+    "limitations": "7月14日为页面所示报道日和所列首播安排，不是发布会的确定日期；文章不是原始录音或精确词源证据，不采阅读量与扩散量。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "mid-src-skr-bili-food-2018",
+    "title": "〖人生一串〗广州最神秘烧烤摊！夜里10点开在别人店里？烧肠头香skr人！",
+    "url": "https://www.bilibili.com/video/BV13s411P7az/",
+    "publisher": "哔哩哔哩投稿索引",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "平台公开检索结果登记2018年7月29日20:00:11的稿件，并显示题名末句含‘香skr人’。",
+    "limitations": "只登记所见索引题名和稿件日期，不据此核词形写入时间、音轨、弹幕或首次站内使用。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "mid-src-skr-commerce-annual2018",
+    "title": "“汉语盘点2018”：年度十大网络用语发布",
+    "url": "https://www.cp.com.cn/Content/2018/12-24/1249005102.html",
+    "publisher": "商务印书馆",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "商务印书馆网站2018年12月24日刊载“汉语盘点2018”年度十大网络用语，正文记12月19日发布，列skr并解释拟声及表示佩服、赞扬的用法。",
+    "limitations": "12月24日是刊载日期，12月19日是报道所述榜单公布日期，二者都不用于断定原词或站内表述的首次产生。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "mid-src-freestyle-scol-2017",
+    "title": "吴亦凡的“freestyle”火了！这是什么梗？(图）",
+    "url": "https://www.chinanews.com/yl/2017/06-28/8263122.shtml",
+    "publisher": "四川在线／中新网",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-12",
+    "supports": "2017年6月28日转载页记6月24日起《中国有嘻哈》上线，文章转引带“你”的完整问法，以及较短和较长的其他问法。",
+    "limitations": "6月28日是中新网所标转载日；转引只定位媒体所写问句，不用于校订节目原声、字幕、录制或词语最早使用。"
+  },
+  {
+    "id": "mid-src-skr-bili-irony-2018",
+    "title": "外国人用中文diss吴亦凡（标题节录）",
+    "url": "https://www.bilibili.com/opus/187682872471597570",
+    "publisher": "Scor奥熙／哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-12",
+    "supports": "B站个人专栏标2018年11月18日，作者在现文引述其歌曲歌词，用到skr作为反讽。",
+    "limitations": "只采用专题文字中的该词和引用语境，不收录段落原词、实际音轨、书写时刻或文章涉及的个人评价。"
   }
 ]

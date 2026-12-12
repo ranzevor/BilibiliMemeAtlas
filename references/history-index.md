@@ -20,8 +20,8 @@
 | 2014 | 1 | 张全蛋（early-zhang-quandan） |
 | 2015 | 3 | Duang（early-duang）；Are you OK（early-are-you-ok）；普通DISCO（early-ordinary-disco）；反向Q（extra-reverse-q） |
 | 2016 | 1 | 4396（extra-4396） |
-| 2017 | 2 | 不要停下来啊（mid-dont-stop）；你有freestyle吗（mid-freestyle） |
-| 2018 | 3 | 念诗之王（mid-nianshi-king）；skr（mid-skr）；这只竹鼠中暑了（mid-heatstroke） |
+| 2017 | 1 | 不要停下来啊（mid-dont-stop） |
+| 2018 | 2 | 念诗之王（mid-nianshi-king）；这只竹鼠中暑了（mid-heatstroke） |
 | 2019 | 3 | 律师函警告（mid-lawyer-letter）；猛男版新宝岛（mid-new-treasure-island）；影流之主（mid-shadow-lord） |
 | 2020 | 3 | 后浪（mid-next-wave）；歪嘴龙王（mid-dragon-king）；芜湖起飞（mid-wuhu） |
 | 2021 | 2 | 既见未来，为何不Buy（recent-why-not-buy）；为什么不ban猛犸（recent-ban-magnus） |
@@ -199,9 +199,9 @@
 | 158 | 黑人抬棺 | `mid-coffin-dance` | 2016-2020 / music | 部分核实 | origin、platform_usage | 加纳的葬礼表演、报道影像、原曲和混音、后来的网络配画是不同对象。2020年是报道和站内稿件所见的传播时段；首条合成短片与B站传播链路仍需原始证据。 |
 | 159 | Dame Da Ne | `mid-dame-dane` | 2016-2020 / music | 部分核实 | 无 | 2012年指先行配信和原游戏发行；桐生在《如龙0》中的版本是另一材料。2020年7月是采访编辑回顾的走红时段，不是原歌发行日或已定位的首个对口型二创。 |
 | 160 | 我们不一样 | `mid-different-song` | 2016-2020 / music | 部分核实 | origin、platform_usage | 单曲目录和发行报道给出原歌曲日期；新闻里的反转接话与B站作者登记的全明星剪辑、填词翻唱各有语境。现题和现简介不为这个网络用法或站内改编标定最早时间。 |
-| 161 | 你有freestyle吗 | `mid-freestyle` | 2016-2020 / music | 部分核实 | platform_usage | B站最早改编未核。 |
+| 161 | 你有freestyle吗 | `mid-freestyle` | 2016-2020 / music | 部分核实 | platform_usage | 节目页记录首期上线日期；同期文章转引几种不同问法，年度榜单和站内标题各自记录其后流传的写法。 |
 | 162 | 开口跪 | `mid-singing-awe` | 2016-2020 / music | 部分核实 | origin | 社区正文解释正向赞叹与反差调侃；最早出处和各场景的使用链仍不明，不能仅凭词语判定对声音的评价方向。 |
-| 163 | skr | `mid-skr` | 2016-2020 / music | 部分核实 | platform_usage | 2018年年度解释支持拟声与中文赞叹用法；英语前史、中文谐音变体和B站最早使用仍未核，不以入榜年当作词语诞生年。 |
+| 163 | skr | `mid-skr` | 2016-2020 / music | 部分核实 | origin | 英语作品题名、中文综艺报道、站内题名谐写及专栏引语是不同载体。“汉语盘点2018”的年度网络用语不是B站榜单。 |
 | 164 | 法外狂徒张三 | `mid-criminal-zhang` | 2016-2020 / tech | 部分核实 | meaning、origin、platform_usage | 来源读取范围为2020-03-10报道的检索摘要，正文不可访问。 |
 | 165 | 蓝色大肥鱼 | `recent-26-bluefish` | 2021-2026 / acg | 部分核实 | 无 | 不同创作者的形象、许可、优先权仍有争论；不得仅凭报道将全部衍生作品归属于同一作者。 |
 | 166 | 最棒的小羊 | `recent-best-lamb` | 2021-2026 / acg | 部分核实 | meaning、origin、platform_usage | 未核验最早配图文案和B站传播起点。 |

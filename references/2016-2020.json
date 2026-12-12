@@ -6464,12 +6464,12 @@
     ],
     "category": "music",
     "era": "2016-2020",
-    "meaning": "在综艺模仿语境中指要求即兴说唱；音乐讨论中的原词含义更广。",
+    "meaning": "说唱比赛中请选手即兴来一段的问法。借这个节目梗接话时，也可以开玩笑地请人当场表演。单说 freestyle 在音乐和其他表演里另有更广用法。",
     "origin": {
-      "summary": "2017综艺相关提问被二创传播，2019报道回顾其热梗化。",
-      "date": "2017",
-      "precision": "year",
-      "bilibili_role": "imported"
+      "summary": "爱奇艺节目页标《中国有嘻哈》首期为2017年6月24日。6月27日犀牛娱乐报道转述“可以给我一段freestyle吗？”等提问；中新网6月28日刊载的四川在线文章还转引了完整的“你有freestyle吗？”。同年12月，商务印书馆刊载的“汉语盘点2017”年度十大网络用语收录带问号的全句。B站一则页面标2019年3月30日的稿件把这句问话放在“小黄人”现题里。",
+      "date": null,
+      "precision": "unknown",
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -6487,16 +6487,54 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "mid-src-noodles",
+        "source_id": "mid-src-freestyle-iq-episode-one-2017",
         "claims": [
-          "meaning",
-          "origin",
           "date"
         ],
-        "note": "文章回顾2017综艺梗。"
+        "note": "片目定位6月24日的首期节目，不是节目逐字对白。"
+      },
+      {
+        "source_id": "mid-src-freestyle-rhino-jiemian-2017",
+        "claims": [
+          "date",
+          "origin",
+          "meaning"
+        ],
+        "note": "6月27日文章回顾6月24日上线，转引节目中的较长问法和其他写法。"
+      },
+      {
+        "source_id": "mid-src-freestyle-scol-2017",
+        "claims": [
+          "date",
+          "origin",
+          "meaning"
+        ],
+        "note": "中新网6月28日刊载四川在线稿，正文转引完整问句、短式和较长问法。"
+      },
+      {
+        "source_id": "mid-src-2017-publisher",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "商务印书馆12月的“汉语盘点2017”以带问号的全句列入年度十大网络用语，正文解释即兴表演。"
+      },
+      {
+        "source_id": "mid-src-noodles",
+        "claims": [
+          "meaning"
+        ],
+        "note": "2019年英文回顾将这个问法和当年的综艺传播联系；以同期来源支持中文原字形。"
+      },
+      {
+        "source_id": "mid-src-freestyle-bili-minion-2019",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "B站原稿现题在“小黄人”之后使用全句；日期属于页面所列投稿。"
       }
     ],
-    "notes": "B站最早改编未核。"
+    "notes": "节目页记录首期上线日期；同期文章转引几种不同问法，年度榜单和站内标题各自记录其后流传的写法。"
   },
   {
     "id": "mid-skr",
@@ -6504,12 +6542,12 @@
     "aliases": [],
     "category": "music",
     "era": "2016-2020",
-    "meaning": "说唱等语境中的拟声表达，在中文综艺和网络中也被用来表示认可、佩服或赞扬；拟声义和衍生赞叹义需区分。",
+    "meaning": "英语说唱中 skrrt 等写法可模拟轮胎尖响，也用作加强语气的插声。中文网语 skr 可表示佩服、赞同，也能借音写成“香skr人”等夸张说法，或结合上下文作反讽。",
     "origin": {
-      "summary": "2018综艺语境推动其中文模因传播；拟声词本身早于此。",
-      "date": "2018",
-      "precision": "year",
-      "bilibili_role": "imported"
+      "summary": "Apple Music的Kodak Black《Skrt》单曲页标2014年12月25日，Dictionary.com另记相关英语拼法的拟声和插声用法。新浪娱乐2018年7月14日在《中国新说唱》开播前写到节目此前的发布会及网络表情包里的skr。B站美食稿件标7月29日投稿，索引所见题名里写“香skr人”；标11月18日的B站专栏在现文中引述歌词的反讽用法。商务印书馆12月24日刊载的“汉语盘点2018”年度十大网络用语收录skr，并解释表示赞扬的用法。",
+      "date": null,
+      "precision": "unknown",
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -6527,31 +6565,60 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "mid-src-noodles",
+        "source_id": "mid-src-skr-dictionarycom",
         "claims": [
-          "origin",
-          "date"
+          "meaning"
         ],
-        "note": "2018传播回顾。"
+        "note": "英文词条解释 skrrt 的轮胎拟声和说唱插声，不同于从中文综艺归纳赞叹。"
       },
       {
-        "source_id": "mid-src-2018-words",
+        "source_id": "mid-src-skr-apple-kodak",
         "claims": [
           "date"
         ],
-        "note": "2018名单列名。"
+        "note": "单曲目录给出较早的相近拼法Skrt及日期，不证明节目借用这首歌。"
       },
       {
-        "source_id": "mid-src-skr-2018-definition",
+        "source_id": "mid-src-skr-sina-premiere-2018",
         "claims": [
           "meaning",
-          "origin",
           "date"
         ],
-        "note": "年度说明解释轮胎摩擦拟声及2018年综艺带动的赞叹用法，不证明最早造词。"
+        "note": "7月14日的开播预告报道此前发布会与表情包的用词，不给此前发布会或词形定首日。"
+      },
+      {
+        "source_id": "mid-src-skr-bili-food-2018",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "美食稿件索引题名使用“香skr人”作夸张形容；发布日期不等于该题名的写入时间。"
+      },
+      {
+        "source_id": "mid-src-skr-bili-irony-2018",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "B站个人专栏现文引用作品中的反讽歌词，证该词在其站内文字中被引用。"
+      },
+      {
+        "source_id": "mid-src-skr-commerce-annual2018",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "商务印书馆报道记12月19日发布年度十大网络用语；本词入选，释文解释表示赞同、赞扬。"
+      },
+      {
+        "source_id": "mid-src-noodles",
+        "claims": [
+          "meaning"
+        ],
+        "note": "2019年英文回顾将skr的中文传播连到后一季节目，区别于2017的问句。"
       }
     ],
-    "notes": "2018年年度解释支持拟声与中文赞叹用法；英语前史、中文谐音变体和B站最早使用仍未核，不以入榜年当作词语诞生年。"
+    "notes": "英语作品题名、中文综艺报道、站内题名谐写及专栏引语是不同载体。“汉语盘点2018”的年度网络用语不是B站榜单。"
   },
   {
     "id": "mid-big-bowl",
