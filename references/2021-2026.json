@@ -2220,12 +2220,12 @@
     "aliases": [],
     "category": "life",
     "era": "2021-2026",
-    "meaning": "在人群里特别突出、爱表现或活跃气氛的人；可亲昵，也可批评抢风头。",
+    "meaning": "对特别惹眼、爱表现的人或事物的称呼。语气可以是嫌人抢风头，也可以是夸张、亲昵地说谁有个性、能活跃气氛；网络上还用来称抢眼的展品。",
     "origin": {
-      "summary": "方言色彩称呼在2023社交媒体广泛流行。",
+      "summary": "B站两条分别标注2023年6月9日、7月10日投稿的稿件，索引现题分别以「显眼包」称学生时代的人、以「博物馆显眼包」称对象。国家语言资源监测与研究中心分别在12月12日、12月16日发布年度十大网络用语和年度中国媒体十大新词语，两榜均列「显眼包」。商务印书馆2024年1月2日回顾12月20日总揭晓仪式并列两榜；其12月16日新词语解读另区分原有的爱出风头与后来的有个性、能活跃气氛的人或事物。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -2248,17 +2248,45 @@
         "claims": [
           "meaning"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "营销观察举褒贬差异，保留旧共享范围。"
       },
       {
         "source_id": "recent-src-slang23",
         "claims": [
-          "date"
+          "meaning"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "既有报道索引为另一个名为「十大网络流行语」的传播参照，不并入「汉语盘点」两榜。"
+      },
+      {
+        "source_id": "recent-src-attention-bili-school-jun23",
+        "claims": [
+          "meaning"
+        ],
+        "note": "含本人或他人的具体人群题名，和物件例区分。"
+      },
+      {
+        "source_id": "recent-src-attention-bili-museum-jul23",
+        "claims": [
+          "meaning"
+        ],
+        "note": "展示从人到夺目的对象的题名用法。"
+      },
+      {
+        "source_id": "recent-src-hypd-2023-media-neologisms-cp",
+        "claims": [
+          "meaning"
+        ],
+        "note": "按发布栏目和完整词形可核对。"
+      },
+      {
+        "source_id": "recent-src-hypd-2023-annual-results-cp",
+        "claims": [
+          "meaning"
+        ],
+        "note": "2024年1月2日回顾记两项分榜分别于12月12日、12月16日发布，12月20日为总揭晓仪式。"
       }
     ],
-    "notes": "媒体对平台首创有不同简化说法，不采用唯一首创结论。"
+    "notes": "社交稿件题名与主办方语词分类分别提供当时的用例和年度传播记录；不据此把地方口语定在某一地区，或把榜单日期当造词和站内首发日期。"
   },
   {
     "id": "recent-mainly-one",

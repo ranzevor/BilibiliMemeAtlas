@@ -257,7 +257,7 @@
 | 216 | 狗熊哆嗦毛 | `recent-26-gouxiong` | 2021-2026 / life | 部分核实 | platform_usage | 2006年是舞种入名录，2001年是报道对教学录像的追溯，2018年涉及另一段教学视频的上传；不混作舞步名称的创制、教材出版或站内首发。站内例子为稿件题名。 |
 | 217 | 黄毛理论 | `recent-26-huangmao` | 2021-2026 / life | 部分核实 | origin、platform_usage | 索引现题记录对谈的介绍方式；索引节录记录改写作者所用两种词形，10月11日是页面的编辑标记。 |
 | 218 | 闪身步 | `recent-26-shanshenbu` | 2021-2026 / life | 部分核实 | platform_usage | 2006是舞种名录，2018指被报道的早期网络分享，9月站内用例仅限所示稿件题名。教材录制年份、最新词形写入和站内最早再创作仍分别待考。 |
-| 219 | 显眼包 | `recent-attention-grabber` | 2021-2026 / life | 部分核实 | origin、platform_usage | 媒体对平台首创有不同简化说法，不采用唯一首创结论。 |
+| 219 | 显眼包 | `recent-attention-grabber` | 2021-2026 / life | 部分核实 | origin、platform_usage | 社交稿件题名与主办方语词分类分别提供当时的用例和年度传播记录；不据此把地方口语定在某一地区，或把榜单日期当造词和站内首发日期。 |
 | 220 | 重庆落地签 | `recent-chongqing-visa` | 2021-2026 / life | 部分核实 | meaning、origin、platform_usage | 直接页面打开超时，仅核到可读索引；首创时间未知。 |
 | 221 | city不city | `recent-city` | 2021-2026 / life | 部分核实 | platform_usage | 流行义与英语city的通常词性不同；B站起点未核验。 |
 | 222 | 命运的齿轮开始转动 | `recent-gears-of-fate` | 2021-2026 / life | 部分核实 | meaning、origin、platform_usage | 相似成句早已见于文艺作品，首创不可由2023流行倒推。 |
