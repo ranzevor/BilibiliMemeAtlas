@@ -2519,28 +2519,6 @@
     "limitations": "不将大司马人物整体在B站传播误作每句都已核定站内首发；统计数据和当时平台经营判断不纳入词条。"
   },
   {
-    "id": "extra-src-lbw-wikiquote",
-    "title": "卢本伟",
-    "url": "https://zh.wikiquote.org/wiki/%E5%8D%A2%E6%9C%AC%E4%BC%9F",
-    "publisher": "维基语录",
-    "source_type": "community",
-    "access_level": "snippet",
-    "checked_at": "2026-10-23",
-    "supports": "社区语录收录伞兵一号卢本伟准备就绪。",
-    "limitations": "只证明常见归属和文字形式，不能证明该句首次直播日期或具体游戏。"
-  },
-  {
-    "id": "extra-src-lbw-thepaper",
-    "title": "卢老爷去世两年了",
-    "url": "https://m.thepaper.cn/newsDetail_forward_10470642",
-    "publisher": "澎湃号转载商业人物",
-    "source_type": "secondary",
-    "access_level": "snippet",
-    "checked_at": "2026-10-23",
-    "supports": "2020年回顾提及伞兵一号称谓、卢本伟从游戏直播到B站鬼畜的传播。",
-    "limitations": "标题“去世”是账号/直播消失的修辞，不是当事人死亡事实；不采用未经原始公告核实的处罚细节。"
-  },
-  {
     "id": "extra-src-mafei-report",
     "title": "马飞飞9月19日恢复直播 斗鱼：难受啊马飞",
     "url": "https://www.gamersky.com/news/201809/1101554.shtml",
@@ -2550,17 +2528,6 @@
     "checked_at": "2026-10-23",
     "supports": "2018年报道斗鱼官方复用难受啊马飞这一口头禅，及两人的直播同事关系。",
     "limitations": "只核2018年历史报道，不作为现在仍直播或当前关系的证明；不是原始造句录像。"
-  },
-  {
-    "id": "extra-src-mafei-origin",
-    "title": "卢本伟的真爱原来是马飞飞？加上UU这三角关系可真复杂",
-    "url": "https://news.yxrb.net/liebao/2018/0726/80698.html",
-    "publisher": "游戏日报",
-    "source_type": "secondary",
-    "access_level": "snippet",
-    "checked_at": "2026-10-23",
-    "supports": "2018年文章明确难受啊马飞是卢本伟直播常用语并被粉丝模仿。",
-    "limitations": "仅采用语句归属和传播，不采标题中的恋爱关系揣测或其他私人关系猜测。"
   },
   {
     "id": "recent-src-26-dance-interview",
@@ -10711,6 +10678,61 @@
     "access_level": "full",
     "supports": "2021年7月17日的行业文章末段以“这波啊，这波不亏”转引大司马说法，再用于评论本篇讨论的传播现象。",
     "limitations": "只取引语的加强形式和评论用法；标题数字说的是另一个传播现象，不是“这波不亏”的播放量、弹幕量或首用记录。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "extra-src-paratrooper-sohu-callouts-2019",
+    "title": "曾经说卢本伟不复出他不直播，如今伞兵三号复播，而伞兵一号呢？",
+    "url": "https://www.sohu.com/a/337790192_120099888",
+    "publisher": "踏破仙阙／搜狐",
+    "source_type": "community",
+    "access_level": "full",
+    "supports": "搜狐页面标2019年8月31日，作者回顾游戏中的编号口号，分别把一号、二号、三号对应卢本伟、马飞飞、大官人，文字含完整一号句。",
+    "limitations": "是作者对游戏口号的转述，不是原直播、音轨、开局时刻或确定游戏版本的材料；不取有关主播复出及其他个人争议的推测。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "extra-src-paratrooper-bili-loop-2020",
+    "title": "卢本伟 伞兵一号卢本伟准备就绪10分钟循环版",
+    "url": "https://www.bilibili.com/video/BV1LE41157cm/",
+    "publisher": "哔哩哔哩用户投稿／慕瞰mukan",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "B站页面标2020年3月13日，投稿者现题包含完整句并将作品标为循环版。",
+    "limitations": "只取稿件题名、投稿者署名和页面标注的投稿日期；题名中的循环说明不校验音轨长度、实际游戏、原直播场次或题名写入日期。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "extra-src-paratrooper-xiaomi-2020",
+    "title": "游点意思Vol.9：当卢本伟在B站“复活”",
+    "url": "https://game.xiaomi.com/viewpoint/1270322523_1586848496730_16",
+    "publisher": "游戏海贼王／小米游戏中心",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "作者2020年4月14日所发文章把完整一号句列为回顾卢本伟相关站内二创时的一个例子。",
+    "limitations": "只取作者列出的短语和二创语境；页面标题的“复活”在文中指相关搜索和投稿，不是重新直播；原始场次、逐条弹幕及综合投稿量不归本句。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "extra-src-sad-mafei-sina-2017",
+    "title": "卢本伟洛杉矶打美服欢乐多！（原标题节录）",
+    "url": "https://k.sina.cn/article_3188133445_be070e450010024bt.html",
+    "publisher": "电竞男友力／新浪看点",
+    "source_type": "community",
+    "access_level": "full",
+    "supports": "页面标2017年10月19日；作者转述卢本伟打美服时，甚至在团战取胜后用短式“难受啊，马飞”喊话。",
+    "limitations": "只取报道中的短式和胜后反差语境，不采用原标题中的个人关系推测；刊日不是原直播发送日期，不确认完整长式、原声或首用。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "extra-src-sad-mafei-bili-commentary-2019",
+    "title": "LOL：……仓鼠发视频道歉……（原标题节录）",
+    "url": "https://www.bilibili.com/opus/297871035841964901",
+    "publisher": "哔哩哔哩专栏／An妮游戏说",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "B站页面标2019年9月11日；作者专栏现文以“难受啊马飞”举例说明卢本伟被人熟知的短句。",
+    "limitations": "只取作者现文列出的短式；不是作者亲历的原直播、原音、弹幕或关于人物的独立事实认定。",
     "checked_at": "2026-12-11"
   }
 ]
