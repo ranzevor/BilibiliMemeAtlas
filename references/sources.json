@@ -12230,5 +12230,38 @@
     "supports": "作者在B站品牌动态现正文用“那咋了”接在分享自家键盘一语之后，页面明确标编辑于2025年5月2日。",
     "limitations": "只采轻松反问语境和编辑标记，不转述参与、兑奖或产品承诺，不据此推断原发布日。",
     "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-tier-bili-pvz-sep25",
+    "title": "《植物大战僵尸2》从夯到拉排名来啦！",
+    "url": "https://www.bilibili.com/video/BV1G6ahzuEv3/",
+    "publisher": "哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "站方索引显示该稿现题用“从夯到拉”给《植物大战僵尸2》相关内容排名，并标2025年9月5日投稿。",
+    "limitations": "仅采索引所见题名与所标投稿日期；不确定具体评价对象、视频内容、题名写入日期或起源。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-tier-digitaling-jan26",
+    "title": "锐评「2025年度营销事件」，从夯到拉",
+    "url": "https://www.digitaling.com/articles/1451904.html",
+    "publisher": "数英",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "页面标2026年1月16日，作者把完整句式用于总结2025年度品牌营销活动，并在开篇称这是非官方评级。",
+    "limitations": "文章日期和被盘点年份不同；只记主观评级用法，不复录名单、品牌评语与插图。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-tier-hzdaily-jul26",
+    "title": "给你一个大大的“夯”！",
+    "url": "https://hzdaily.hangzhou.com.cn/dskb/2026/07/21/article_detail_2_20260721A091.html",
+    "publisher": "都市快报",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2026年7月21日的报道记述常见次序“夯、顶级、人上人、NPC、拉”，同节以“拉完了”表示较强的差评。",
+    "limitations": "报道记录当时的用法和受访者所举等级，不确证该网络义出自古籍或某一平台，也不是最先使用的记录。",
+    "checked_at": "2026-12-04"
   }
 ]
