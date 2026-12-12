@@ -2212,14 +2212,14 @@
   },
   {
     "id": "recent-src-ning-bili",
-    "title": "【S14世界赛】：“对宁谈墙”是什么梗？",
+    "title": "〖S14世界赛〗：“对宁谈墙”是什么梗？（原标题节录）",
     "url": "https://www.bilibili.com/video/BV1TL1wY6Eyn/",
     "publisher": "B站视频发布者",
     "source_type": "community",
-    "access_level": "snippet",
-    "checked_at": "2026-10-23",
-    "supports": "2024S14期间B站对该争议的解释视频",
-    "limitations": "标题含主观措辞，词条不采评价，不认定完整事件经过。"
+    "access_level": "metadata",
+    "supports": "站方索引展示现题以“对宁谈墙”指S14解说争议，标2024年10月24日投稿。",
+    "limitations": "只据索引题名和所标投稿日期，不采完整标题中的评价，也不据此核对内容、原话、弹幕或题名写入时刻。",
+    "checked_at": "2026-12-04"
   },
   {
     "id": "extra-src-udn-inmu",
@@ -12482,6 +12482,50 @@
     "access_level": "full",
     "supports": "页面报道《咬文嚼字》编辑部12月8日公布的十大流行语并列全榜；主编说明“YYDS”在专家讨论前被编辑部划掉。",
     "limitations": "只区分这一评选，不推为所有榜单均未收录，也不用于判定词的诞生或用法。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-ning-bili-qinghai-dec24",
+    "title": "曾经风靡短视频的“青海摇”，靠着一场魔幻招聘又一次红遍了互联网",
+    "url": "https://www.bilibili.com/opus/1012484097030750211",
+    "publisher": "哔哩哔哩（BB姬Studio）",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "页面标2024年12月19日，夜間瀨玻璃署名正文借“对宁谈墙”与青海摇活动中的态度作对比。",
+    "limitations": "引用范围为作者正文的比较用例；页标是专栏日期，比赛记录和争议用语另见同期材料。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-ning-ithome-worlds24",
+    "title": "T1 世界赛 BO5 对 LPL 不败金身继续，TES 止步《英雄联盟》S14 八强",
+    "url": "https://www.ithome.com/0/803/607.htm",
+    "publisher": "IT之家",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2024年10月19日报道具体四分之一决赛中T1以3比0战胜TES。",
+    "limitations": "仅用于核对比赛时间、轮次与比分；正文不为关键词出现或直播发言定日。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-ning-gamersky-oct22",
+    "title": "王多多喊话Ning：把我当年赞美你的诗词背一遍",
+    "url": "https://www.gamersky.com/news/202410/1833051.shtml",
+    "publisher": "游民星空",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2024年10月22日新闻将完整“对宁谈墙”作为玩家仿成语的说法，并联到赛后围绕城墙比喻的争论。",
+    "limitations": "只用作者报道的词形和事件联系，不采仿辞条中的人物贬损、真实成语认定或动画截图。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-ning-sohu-oct22",
+    "title": "不是，英雄联盟有城墙这个英雄吗——王多多“对宁弹墙”诞生了新的圣经",
+    "url": "https://www.sohu.com/a/819192530_121124835",
+    "publisher": "搜狐号·粉红游戏酱",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2024年10月22日页面标题用“对宁弹墙”，正文用“对宁谈墙”评论双方各说各话。",
+    "limitations": "只记报道作者现文两种写法和语境，不将图中转录、评论截图或作者立场作原始语料。",
     "checked_at": "2026-12-04"
   }
 ]
