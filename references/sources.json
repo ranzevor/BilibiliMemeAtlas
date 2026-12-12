@@ -1089,28 +1089,6 @@
     "limitations": "YouTube正文仅返回页面外壳；未观看，不能声称已核全部画面。"
   },
   {
-    "id": "mid-src-coffin-kym",
-    "title": "Coffin Dance / Dancing Pallbearers",
-    "url": "https://knowyourmeme.com/memes/coffin-dance-dancing-pallbearers",
-    "publisher": "Know Your Meme",
-    "source_type": "community",
-    "access_level": "snippet",
-    "checked_at": "2026-10-23",
-    "supports": "2015/2017报道素材和2020配乐二创传播区分。",
-    "limitations": "仅核摘要，不将BBC报道当作该习俗起源。"
-  },
-  {
-    "id": "mid-src-digital20",
-    "title": "2020上半年网络热词大全",
-    "url": "https://www.digitaling.com/articles/283667.html",
-    "publisher": "数英",
-    "source_type": "secondary",
-    "access_level": "full",
-    "checked_at": "2026-10-23",
-    "supports": "抬棺舞二创的传播与B站讨论背景。",
-    "limitations": "首次获得正文相应段落，后续请求403；不采其中价格或文化概括。"
-  },
-  {
     "id": "mid-src-bird",
     "title": "小鸟伏特加 雷霆嘎巴 无情哈了哨 官方合作曲",
     "url": "https://www.bilibili.com/video/BV1je411W79k/",
@@ -11195,6 +11173,72 @@
     "access_level": "full",
     "supports": "B站个人专栏页面标2021年1月4日；作者自编回顾第十节标题写“网抑云”，现文举“到点了”的连用方式。",
     "limitations": "取个人作者现文和网页时间，非B站官方评选，也不以其评论判断听众的心理状态。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "mid-src-coffin-guardian-2020",
+    "title": "'Why should you cry?' Ghana's dancing pallbearers find new fame during Covid-19",
+    "url": "https://www.theguardian.com/world/2020/may/14/why-should-you-cry-ghanas-dancing-pallbearers-find-new-fame-during-covid-19",
+    "publisher": "Helen Sullivan／The Guardian",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "2020年5月14日（UTC；美东夏令时为5月13日21:00）发表的报道采访加纳抬棺团队负责人，区分为家庭提供的送别表演、记者回顾的2017年BBC报道和后来配乐剪辑。",
+    "limitations": "采用受访者说明的服务范围和报道列出的时间层次，不保存私人葬礼细节、图像或以某一团队代表加纳全部葬礼。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "mid-src-coffin-vice-2020",
+    "title": "How This Duo Got Caught Up in the Morbid Meme of the Year",
+    "url": "https://www.vice.com/en/article/how-this-duo-got-caught-up-in-the-morbid-meme-of-the-year/",
+    "publisher": "VICE",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "2020年5月9日刊载的采访区分Tony Igy的原曲、Vicetone在2014年制作的混音，以及混音被用于后来的抬棺舞剪辑。",
+    "limitations": "只采用创作者访谈所述版本和音乐制作时序；原曲首发、各平台目录时间和首个配画短片另需核对。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "mid-src-coffin-apple-astronomia",
+    "title": "Astronomia - Single",
+    "url": "https://music.apple.com/us/album/astronomia-single/1274299861",
+    "publisher": "Apple Music／B1 Recordings",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "Apple Music美区单曲页列Vicetone与Tony Igy、目录日期2016年9月16日及℗ 2020 B1 Recordings。",
+    "limitations": "单曲目录的日期与录音版权标记归属该发行页面，并非原曲首次上传、混音制作或剪辑配画的日期。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "mid-src-coffin-paper-2020",
+    "title": "「黑人抬棺」到底是什么？",
+    "url": "https://www.thepaper.cn/newsDetail_forward_7000752",
+    "publisher": "石叶young／游戏研究社（澎湃号刊载）",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "澎湃号2020年4月15日刊载的游戏研究社文章，描述加纳抬棺影像与《Astronomia》配乐组成反转短片，并报道相关内容已在B站出现。",
+    "limitations": "采用报道的剪辑结构、配乐归属和对B站传播的记述；不录入真实伤害案例、播放数据、葬礼影像或首创判断。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "mid-src-coffin-bili-mix-2020",
+    "title": "专业团队黑哥抬棺专属BGM《Astronomia》的扒带混音",
+    "url": "https://www.bilibili.com/video/BV1pt4y1U7S3/",
+    "publisher": "哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "站方公开索引所见题名把‘抬棺’、‘Astronomia’与‘扒带混音’相连；稿件标2020年4月9日投稿。",
+    "limitations": "限站方索引题名、稿件日期；题名为作者命名，不据此核定具体音轨、授权或标题写入日。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "mid-src-coffin-bili-arranged-2020",
+    "title": "〖黑人抬棺〗古风改编",
+    "url": "https://www.bilibili.com/video/BV16T4y1g7Bg/",
+    "publisher": "哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "B站公开索引题名含“黑人抬棺”和“古风改编”；简介列《Astronomia》及改编署名，页面标2020年4月23日投稿。",
+    "limitations": "采用站方索引所见的题名、说明与稿件日期；改编署名是作者现时自述，不把所见标题或简介当作投稿当日逐字内容。",
     "checked_at": "2026-12-12"
   }
 ]

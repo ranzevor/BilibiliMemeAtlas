@@ -5423,12 +5423,12 @@
     ],
     "category": "music",
     "era": "2016-2020",
-    "meaning": "葬礼抬棺舞影像与电子音乐被重新组合，常作为虚构失败或危险即将发生的反转结尾。",
+    "meaning": "中文网络剪辑用到加纳一些家庭委托专业团队以舞蹈送别亲人的影像，常把它与《Astronomia》的混音拼接在虚构失手等场景后，做成反转结尾。",
     "origin": {
-      "summary": "加纳专业团队早已提供葬礼服务；旧报道素材在2020被全球模因再使用。",
-      "date": "2020",
-      "precision": "year",
-      "bilibili_role": "imported"
+      "summary": "BBC News Africa于2017年报道加纳的专业抬棺团队。《卫报》2020年5月14日（UTC）发表的访谈回顾这则报道，并把葬礼服务和后来的配乐剪辑分开。VICE同年5月9日发表对Vicetone成员的采访，区分其2014年制作的《Astronomia》混音与后来的配画；Apple Music单曲页另标2016年9月16日。游戏研究社文章在澎湃号刊载于2020年4月15日，记录这一反转剪辑及其在B站的传播；B站两条稿件的索引所见标题分别写“扒带混音”和“古风改编”，稿件标注4月9日和4月23日投稿。",
+      "date": null,
+      "precision": "unknown",
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -5451,28 +5451,57 @@
       {
         "source_id": "mid-src-coffin-bbc",
         "claims": [
-          "date",
-          "origin"
+          "date"
         ],
-        "note": "2017 BBC报道元数据。"
+        "note": "既有登记定位2017年BBC News Africa的报道元数据，作为旧纪录的线索，不代表已核对现场或混音剪辑。"
       },
       {
-        "source_id": "mid-src-coffin-kym",
+        "source_id": "mid-src-coffin-guardian-2020",
         "claims": [
-          "origin",
+          "meaning",
+          "date"
+        ],
+        "note": "《卫报》访谈里的专业葬礼服务与记者回顾的后续剪辑是不同事实。"
+      },
+      {
+        "source_id": "mid-src-coffin-vice-2020",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "采访区分原曲、2014年混音及网上后来配画；受访者没有给出首个合成稿。"
+      },
+      {
+        "source_id": "mid-src-coffin-apple-astronomia",
+        "claims": [
           "meaning"
         ],
-        "note": "摘要区分早期素材与2020配乐传播。"
+        "note": "音乐目录用于识别单曲署名与目录日期，不代表首个混音上传日期。"
       },
       {
-        "source_id": "mid-src-digital20",
+        "source_id": "mid-src-coffin-paper-2020",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "是游戏研究社作者对短片结构和B站传播的同期文字报道，不是平台原始视频清单。"
+      },
+      {
+        "source_id": "mid-src-coffin-bili-mix-2020",
         "claims": [
           "platform_usage"
         ],
-        "note": "2020中文网络热词文章相应段落。"
+        "note": "站方索引题名把抬棺舞相关称呼和《Astronomia》扒带混音相连；只取题名现状与稿件日期。"
+      },
+      {
+        "source_id": "mid-src-coffin-bili-arranged-2020",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "站方索引现题用全词称一件古风改编，简介另有曲名和改编署名；不是实际音轨记录。"
       }
     ],
-    "notes": "尚缺B站原始代表视频。"
+    "notes": "加纳的葬礼表演、报道影像、原曲和混音、后来的网络配画是不同对象。2020年是报道和站内稿件所见的传播时段；首条合成短片与B站传播链路仍需原始证据。"
   },
   {
     "id": "mid-little-bird-vodka",
