@@ -2804,12 +2804,12 @@
     ],
     "category": "life",
     "era": "2016-2020",
-    "meaning": "以共同劳动者身份自嘲工作压力，也表达彼此打气。",
+    "meaning": "原可指外出谋生的务工者；2020年前后流行的网络用法把不同职业的人叫作“打工人”，用于自嘲工作压力或相互打气。",
     "origin": {
-      "summary": "2020年带篮子等创作者的视频推动土味励志句式传播；词本身不是那时新造。",
+      "summary": "标2008年7月11日更新的张慧瑜文章现文记《打工族》期刊栏目和宣传语已有“打工人”；凤凰卫视2009年12月25日刊载的采访文字中，嘉宾也用这个词指务工者。2020年11月环球网报道把9月22日的一个“早安，打工人”短片归作抖音发布；12月4日《咬文嚼字》释例也把一则短片记为9月22日，但转述措辞不同、未标平台。10月27日新京报另记9月末已有B站相关系列。12月4日《咬文嚼字》、12月16日《语言文字周报》各把“打工人”列入年度榜；2021年B站作者现文用它谈职场情绪。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -2827,23 +2827,71 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "mid-src-cross20",
+        "source_id": "mid-src-workers-zhang-aisixiang-2008",
         "claims": [
-          "origin",
-          "platform_usage",
+          "meaning",
           "date"
         ],
-        "note": "正文有2020年9月B站主题视频记录。"
+        "note": "文章现文记纸刊用语；2008年是网页更新标记，不是栏目创设或宣传语首刊时间。"
+      },
+      {
+        "source_id": "mid-src-workers-phoenix-interview-2009",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "2009年标日的采访文字已用普通称谓，不自此确定2020年问候句的用法。"
+      },
+      {
+        "source_id": "mid-src-workers-gt-sina-2020",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "9月22日的时间和抖音归属来自报道，非原短片读回。"
+      },
+      {
+        "source_id": "mid-src-workers-bjnews-2020",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "记者记述9月末B站有主题短片，是传播报道，不是取自原稿页或弹幕库。"
+      },
+      {
+        "source_id": "mid-src-workers-bili-welens-2021",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "2021年站内作者现文沿用此词称呼讨论工作与辞职的人群。"
+      },
+      {
+        "source_id": "mid-src-yaowen-annual2020-thepaper",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "12月4日列入《咬文嚼字》榜，编辑释例对9月22日短片的转述与环球网不同，两篇文字未能确认是否对应同一原稿。"
       },
       {
         "source_id": "mid-src-words20",
         "claims": [
-          "meaning"
+          "meaning",
+          "date"
         ],
-        "note": "正文解释劳动者身份用法。"
+        "note": "12月16日《语言文字周报》另列本词，解读区分原来务工义与流行的自嘲、相互打气。"
+      },
+      {
+        "source_id": "mid-src-cross20",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "开菠萝财经回顾站内短片和鼓劲式自嘲，和站内原始文本证据分开。"
       }
     ],
-    "notes": "不认定首次使用者；区分普通名词和2020流行句式。"
+    "notes": "普通称谓早于2020年的问候句潮流。同期报道、编辑所列视频文字和站内现文各有范围，短式首次使用及平台传播路径未定位。"
   },
   {
     "id": "mid-involution",
@@ -2967,10 +3015,10 @@
     "era": "2016-2020",
     "meaning": "表面抱怨或谦虚，实际展示优势的表达方式；也有故意仿写的笑话。",
     "origin": {
-      "summary": "2020年广泛流行，词义借用浮华贵族生活意象形成；具体首创链未核全。",
+      "summary": "集英社出版回顾记池田理代子《凡尔赛玫瑰》1972年开始连载。2020年7月30日纸刊首发、8月2日见于《南方周末》网页的采访中，小奶球将表达的命名灵感归于该漫画，说明明贬实褒等用法。B站2020年11月20日标日的作者专栏现文借“凡尔赛文学”调侃怀素《自叙帖》。12月4日《咬文嚼字》榜项写“凡尔赛文学”，12月16日《语言文字周报》榜项写“凡尔赛/凡尔赛文学”。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -2988,22 +3036,52 @@
     "evidence_status": "partial",
     "evidence": [
       {
+        "source_id": "mid-src-versailles-shueisha-1972",
+        "claims": [
+          "date"
+        ],
+        "note": "1972年所指是漫画的连载起始，不是汉语网络用法。"
+      },
+      {
+        "source_id": "mid-src-versailles-nfzm-summer-2020",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "受访者说明命名灵感和写法；纸刊与网页的时间各自归属，未确定最早用字。"
+      },
+      {
+        "source_id": "mid-src-versailles-bili-calligraphy-2020",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "B站作者把当代流行表达借用于古代书法作品，区别于古文原句。"
+      },
+      {
+        "source_id": "mid-src-yaowen-annual2020-thepaper",
+        "claims": [
+          "date"
+        ],
+        "note": "12月4日《咬文嚼字》年度十大流行语名单列完整词形。"
+      },
+      {
         "source_id": "mid-src-words20",
         "claims": [
           "meaning",
           "date"
         ],
-        "note": "凡尔赛段落。"
+        "note": "12月16日《语言文字周报》榜项并列简称和完整词形，解读区分炫耀与调侃。"
       },
       {
         "source_id": "mid-src-cross20",
         "claims": [
-          "platform_usage"
+          "date"
         ],
-        "note": "2020跨平台榜单讨论。"
+        "note": "开菠萝财经回顾将该词纳入2020年的网络热词样本，非B站首用或传播链证据。"
       }
     ],
-    "notes": "漫画名关联为报道解释，不能证明独家创造者。"
+    "notes": "漫画作品史、受访者的命名解释、站内作者的借用与两项年度榜分别登记。完整词形的首用及进入B站的路径仍待定位。"
   },
   {
     "id": "mid-next-wave",
