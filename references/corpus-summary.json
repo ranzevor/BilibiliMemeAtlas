@@ -10,7 +10,7 @@
     "version": "0.1.8",
     "knowledge_cutoff": "2026-12-12",
     "entries": 303,
-    "sources": 1036,
+    "sources": 1040,
     "by_evidence": {
       "partial": 248,
       "verified": 55
@@ -34,8 +34,8 @@
       "vtuber": 7
     },
     "source_access": {
-      "full": 759,
-      "metadata": 175,
+      "full": 762,
+      "metadata": 176,
       "snippet": 102
     },
     "coverage": "按年代与分区组织的收录集；未建立全站历史梗总量，不计算全量覆盖率"

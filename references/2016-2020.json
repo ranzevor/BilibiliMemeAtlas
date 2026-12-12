@@ -1248,12 +1248,12 @@
     "aliases": [],
     "category": "music",
     "era": "2016-2020",
-    "meaning": "一开口说话或唱歌就让人惊讶，常赞叹唱功或音色，也可调侃唱声不理想或声线反差，褒贬要看语境。",
+    "meaning": "听到对方刚开口就很惊讶，可以用来赞叹歌声、配音或声线，也可调侃唱错或与预期不同的声音，褒贬要看语境。",
     "origin": {
-      "summary": "2018年度B站弹幕名单收录；不是该年首创的证明。",
+      "summary": "豆瓣一则专辑短评标2014年7月21日，以“开口跪”表达赞赏。B站有一则标2015年4月11日投稿的听歌合集，站方索引所见题名含“开口跪”。新浪娱乐2016年2月20日用这个词转述《我是歌手》第四季王晰演出的网上反响。IT之家2018年12月27日的报道将它列入B站当年十大弹幕；2019年1月18日，中国网娱乐经大众网刊载的《没想到吧》预告也用它写一段唱错歌词的喜剧演出。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -1271,22 +1271,53 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "mid-src-annual18",
+        "source_id": "mid-src-singing-awe-douban-2014",
         "claims": [
-          "platform_usage",
+          "meaning",
           "date"
         ],
-        "note": "正文列名，语义未逐词展开。"
+        "note": "专辑页的一则带日期短评直接表达喜欢；不是专辑发行日或最早词例。"
+      },
+      {
+        "source_id": "mid-src-singing-awe-bili-2015",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "站方索引所见听歌合集题名含“开口跪”，稿件标2015年4月11日；仅此元数据，非弹幕或音轨。"
+      },
+      {
+        "source_id": "mid-src-singing-awe-sina-2016",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "署日2月20日的新浪报道用该词转述一段歌声的正向反响，并涉及该期演出日期。"
+      },
+      {
+        "source_id": "mid-src-annual18",
+        "claims": [
+          "date"
+        ],
+        "note": "IT之家报道列词形入2018年十大弹幕，其中477065次属“真实”，不是“开口跪”的词频。"
+      },
+      {
+        "source_id": "mid-src-singing-awe-dzwww-2019",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "节目预告以同一个词调侃带唱错歌词情节的喜剧演出，不是节目实际播出或原声的查证。"
       },
       {
         "source_id": "mid-src-singing-awe-meaning",
         "claims": [
           "meaning"
         ],
-        "note": "正文区分好听、调侃及角色声线反差，不把开口跪一律解释为称赞。"
+        "note": "社区词条分开赞叹、调侃和声线反差；释义本身不确定用语出处。"
       }
     ],
-    "notes": "社区正文解释正向赞叹与反差调侃；最早出处和各场景的使用链仍不明，不能仅凭词语判定对声音的评价方向。"
+    "notes": "短评、站方索引与媒体报道各自定位不同的观看语境。年度名单没有注明本词的词频，也不能据榜单判断这三个字在某一条弹幕里是赞叹还是调侃。"
   },
   {
     "id": "mid-battle-song",
