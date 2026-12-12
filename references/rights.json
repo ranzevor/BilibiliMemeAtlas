@@ -677,13 +677,6 @@
       "relicensed_by_project": false
     },
     {
-      "source_id": "mid-src-2018-words",
-      "external_rights": "retained-by-respective-rightsholders",
-      "project_use": "source-metadata-and-project-authored-claim-support",
-      "bundled_full_work": false,
-      "relicensed_by_project": false
-    },
-    {
       "source_id": "mid-src-noodles",
       "external_rights": "retained-by-respective-rightsholders",
       "project_use": "source-metadata-and-project-authored-claim-support",
@@ -2113,13 +2106,6 @@
     },
     {
       "source_id": "mid-src-singing-awe-meaning",
-      "external_rights": "retained-by-respective-rightsholders",
-      "project_use": "source-metadata-and-project-authored-claim-support",
-      "bundled_full_work": false,
-      "relicensed_by_project": false
-    },
-    {
-      "source_id": "mid-src-skr-2018-definition",
       "external_rights": "retained-by-respective-rightsholders",
       "project_use": "source-metadata-and-project-authored-claim-support",
       "bundled_full_work": false,
@@ -7223,6 +7209,76 @@
     },
     {
       "source_id": "mid-src-different-bili-cover-2018",
+      "external_rights": "retained-by-respective-rightsholders",
+      "project_use": "source-metadata-and-project-authored-claim-support",
+      "bundled_full_work": false,
+      "relicensed_by_project": false
+    },
+    {
+      "source_id": "mid-src-freestyle-iq-episode-one-2017",
+      "external_rights": "retained-by-respective-rightsholders",
+      "project_use": "source-metadata-and-project-authored-claim-support",
+      "bundled_full_work": false,
+      "relicensed_by_project": false
+    },
+    {
+      "source_id": "mid-src-freestyle-rhino-jiemian-2017",
+      "external_rights": "retained-by-respective-rightsholders",
+      "project_use": "source-metadata-and-project-authored-claim-support",
+      "bundled_full_work": false,
+      "relicensed_by_project": false
+    },
+    {
+      "source_id": "mid-src-freestyle-bili-minion-2019",
+      "external_rights": "retained-by-respective-rightsholders",
+      "project_use": "source-metadata-and-project-authored-claim-support",
+      "bundled_full_work": false,
+      "relicensed_by_project": false
+    },
+    {
+      "source_id": "mid-src-skr-dictionarycom",
+      "external_rights": "retained-by-respective-rightsholders",
+      "project_use": "source-metadata-and-project-authored-claim-support",
+      "bundled_full_work": false,
+      "relicensed_by_project": false
+    },
+    {
+      "source_id": "mid-src-skr-apple-kodak",
+      "external_rights": "retained-by-respective-rightsholders",
+      "project_use": "source-metadata-and-project-authored-claim-support",
+      "bundled_full_work": false,
+      "relicensed_by_project": false
+    },
+    {
+      "source_id": "mid-src-skr-sina-premiere-2018",
+      "external_rights": "retained-by-respective-rightsholders",
+      "project_use": "source-metadata-and-project-authored-claim-support",
+      "bundled_full_work": false,
+      "relicensed_by_project": false
+    },
+    {
+      "source_id": "mid-src-skr-bili-food-2018",
+      "external_rights": "retained-by-respective-rightsholders",
+      "project_use": "source-metadata-and-project-authored-claim-support",
+      "bundled_full_work": false,
+      "relicensed_by_project": false
+    },
+    {
+      "source_id": "mid-src-skr-commerce-annual2018",
+      "external_rights": "retained-by-respective-rightsholders",
+      "project_use": "source-metadata-and-project-authored-claim-support",
+      "bundled_full_work": false,
+      "relicensed_by_project": false
+    },
+    {
+      "source_id": "mid-src-freestyle-scol-2017",
+      "external_rights": "retained-by-respective-rightsholders",
+      "project_use": "source-metadata-and-project-authored-claim-support",
+      "bundled_full_work": false,
+      "relicensed_by_project": false
+    },
+    {
+      "source_id": "mid-src-skr-bili-irony-2018",
       "external_rights": "retained-by-respective-rightsholders",
       "project_use": "source-metadata-and-project-authored-claim-support",
       "bundled_full_work": false,
