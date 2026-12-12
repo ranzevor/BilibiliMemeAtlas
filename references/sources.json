@@ -12087,5 +12087,16 @@
     "supports": "B站BB姬Studio专栏页面标2024年11月18日，星彡P署名的现正文称能替用户表达情绪的插画表情包是“精神嘴替”。",
     "limitations": "只用现正文的表达用法，不取插画、评论原件或社会流行程度；页面日期不能确定词句写入或词语首用。",
     "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-real-person-bili-jan26",
+    "title": "续集来了，还说我是真人？不是AI？AI超写实Vlog视频制作",
+    "url": "https://www.bilibili.com/video/BV1p96jBQERL/",
+    "publisher": "哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "站方索引所见一条稿件题名以“我是真人？”和“不是AI？”并列设问，索引标2026年1月28日投稿。",
+    "limitations": "只据索引题名和所标投稿日；不据此确认音视频内容、创作方法、入题时间或与晚会弹幕有传播联系。",
+    "checked_at": "2026-12-12"
   }
 ]
