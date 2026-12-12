@@ -10349,5 +10349,93 @@
     "supports": "B站个人专栏页标2020年10月18日，现正文借‘洪荒之力’形容《赛尔号》角色觉醒时的力量。",
     "limitations": "只采用个人专栏作者现文中的虚构叙述，不当作《赛尔号》原作台词或实际弹幕。",
     "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-involution-iu-goldenweiser-1936",
+    "title": "Essays in anthropology: presented to A. L. Kroeber in celebration of his sixtieth birthday, June 11, 1936",
+    "url": "https://iucat.iu.edu/iub/3194171",
+    "publisher": "印第安纳大学图书馆",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "馆藏目录载该文集为加州大学出版社1936年出版，并在目录中列A. A. Goldenweiser题名内有involution的文章。",
+    "limitations": "这里只核目录、出版年份和署名；题名中的6月11日属于文集纪念题名，不充作论文刊日，目录不证明最早使用或现代中文义。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-involution-geertz-jstor-1963",
+    "title": "Agricultural Involution: The Processes of Ecological Change in Indonesia",
+    "url": "https://www.jstor.org/stable/jj.8501191",
+    "publisher": "加州大学出版社／JSTOR书目",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "JSTOR出版社书目显示Clifford Geertz的书名含Agricultural Involution，版权栏记1963年，简介说到印度尼西亚的集约稻作与社会结构。",
+    "limitations": "只采用书名、版权栏和简介，不引用全书，不以版本或版权日期来确定中文术语及网络用法的起点。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-involution-huang-2020",
+    "title": "小农经济理论与“内卷化”及“去内卷化”",
+    "url": "https://www.opentimes.cn/html/Abstract/20677.html",
+    "publisher": "开放时代杂志社",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "《开放时代》2020年第4期黄宗智文章在农业案例中解释“内卷化”，用追加劳动投入与单位劳动报酬递减区分投入增加和生产率提高。文中回顾1986及1992年著作。",
+    "limitations": "采用2020年作者对其研究的阐述；1986、1992为文中回顾的著作年份，不作这些原文的逐字依据，也不确定中文首用或网络传播路线。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-involution-xiang-2020",
+    "title": "专访｜人类学家项飙谈内卷：一种不允许失败和退出的竞争",
+    "url": "https://www.thepaper.cn/newsDetail_forward_9648585",
+    "publisher": "澎湃新闻",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "澎湃新闻2020年10月22日报道的专访介绍当年日常竞争语境；受访者项飙另谈竞争者认为自己难以退出。",
+    "limitations": "只采用采访的当代解释；受访者或记者的词源回顾不确立首创，也不把访谈时间当作特定网络用语的写入时间。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-involution-bili-kindergarten-2020",
+    "title": "幼儿园都开始内卷了？怎样才能摆脱内卷的宿命？",
+    "url": "https://www.bilibili.com/video/av843047146/",
+    "publisher": "哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "B站稿件页标2020年12月4日投稿，现题及现简介用“内卷”讨论家长向儿童传递竞争焦虑。",
+    "limitations": "采用现题、现简介和稿件标注日期；观点属于作者文案，稿件日期不等于文字写入时刻，不记为弹幕、原音或首用。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-involution-bili-tea-2022",
+    "title": "喜茶、奈雪的茶双双降价，奶茶业走向内卷",
+    "url": "https://www.bilibili.com/opus/640015668370997273",
+    "publisher": "东文科技观察／哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "B站专栏页面标2022年3月21日，作者在现题和现正文用“内卷”形容新式茶饮品牌的降价竞争。",
+    "limitations": "采用作者当前文章的用词及价格竞争语境，不作业内数据、实际价格或原始弹幕的证据。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-involution-bili-exam-2022",
+    "title": "上财19-21年考研数据披露：成功上岸的关键在“报考”！",
+    "url": "https://www.bilibili.com/opus/729055614741774355",
+    "publisher": "志愿填报找勋哥／哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "B站专栏页面标2022年11月16日，作者在现正文开头用“内卷”描述考研竞争；标题和后段另提2019—2021年报考数据。",
+    "limitations": "只用作者的竞争语境，2019—2021为文中统计区间，非文章页标、用词首次出现或站内弹幕日期；不采具体考试数据。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-yaowen-annual2020-thepaper",
+    "title": "《咬文嚼字》发布今年十大流行语：逆行者、后浪、内卷等入选",
+    "url": "https://www.thepaper.cn/newsDetail_forward_10264885",
+    "publisher": "澎湃新闻",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "澎湃新闻报道《咬文嚼字》于2020年12月4日公布年度十大流行语；“内卷”为入选项，该节另举对高度投入者使用“卷王”的例子。",
+    "limitations": "采用报道列出的榜项及语言用例，不拿其中提到的照片、学生或热搜来认定词语首创，也与《语言文字周报》的评选分开。",
+    "checked_at": "2026-12-11"
   }
 ]
