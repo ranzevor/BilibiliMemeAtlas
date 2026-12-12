@@ -2596,17 +2596,6 @@
     "limitations": "涉及AI短剧群体传播，不支持某一部视频唯一首创或现实食品安全结论。"
   },
   {
-    "id": "recent-src-26-bushaoxin-bili",
-    "title": "吃了不烧心是什么梗？先把规矩立住！",
-    "url": "https://www.bilibili.com/video/BV1S6am6AEmM/",
-    "publisher": "网梗指南",
-    "source_type": "primary",
-    "access_level": "metadata",
-    "checked_at": "2026-10-29",
-    "supports": "2026年10月2日B站关于不烧心、规矩台词的主题解说投稿。",
-    "limitations": "只核公开标题、日期和标签，不声称实际观看视频。"
-  },
-  {
     "id": "recent-src-26-bushaoxin-dict",
     "title": "不烧心：网络梗出处与用法",
     "url": "https://www.ssmys.com/%E4%B8%8D%E7%83%A7%E5%BF%83/",
@@ -2630,14 +2619,14 @@
   },
   {
     "id": "recent-src-26-hongguoti-bili",
-    "title": "规矩体与吃了不烧心相关B站二创",
+    "title": "《规矩不能坏》《吃了不烧心》《先把规矩立住，路才能越走越宽》（题名节录）",
     "url": "https://www.bilibili.com/video/BV13zHb6RE3S/",
     "publisher": "哔哩哔哩投稿者",
     "source_type": "primary",
     "access_level": "metadata",
-    "checked_at": "2026-10-29",
-    "supports": "2026年10月B站组合多条AI短剧固定口头表达的视频元数据。",
-    "limitations": "公开标题或描述可作扩散线索，不支持逐字台词核查。"
+    "checked_at": "2026-12-12",
+    "supports": "2026年10月3日B站稿件所见公开索引题名并列多条说法，其中有“规矩不能坏”和“吃了不烧心”。",
+    "limitations": "核的是站方索引现题和稿件日期，不核对白、音轨或生成方式。题名中的套话组合不是用词“红果体”的直接见证。"
   },
   {
     "id": "recent-src-26-boji-dict",
@@ -11570,5 +11559,60 @@
     "checked_at": "2026-12-12",
     "supports": "B站公开索引显示一根华仔的稿件现题为《陕北曼波说书》，标2024年8月29日投稿。",
     "limitations": "限索引所见作者、题名和稿件日期，不核音轨、歌词、首次上传或跨平台顺序。"
+  },
+  {
+    "id": "recent-src-26-bushaoxin-qiyi-oct15",
+    "title": "当代快评｜凡事多走心，才能“不烧心”",
+    "url": "https://m.12371.gov.cn/content/2026-10/15/content_516777.html",
+    "publisher": "七一客户端／七一网",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "2026年10月15日评论从AI短剧情节归纳‘吃了不烧心’，并明确造出‘看了不烧心’和‘用了不烧心’来区分作品、产品服务。",
+    "limitations": "评论提供同一语式的非餐饮用法，不是食品卫生、产品功效或首创身份的证据。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-26-hongguoti-guiyang-oct06",
+    "title": "贵州这个服务区，火了！",
+    "url": "https://finance.sina.com.cn/wm/2026-10-06/doc-iniuiexc5407531.shtml",
+    "publisher": "贵阳日报／新浪财经转载",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2026年10月6日转载页的报道把贵州红果服务区与短剧平台名称区分，记盘州文旅推出《红果VS红果》并用短剧套话作地方美食推介。",
+    "limitations": "只据报道记录文旅借用，不验证宣传片原画与逐字台词，不据此断言由该服务区创立此语体或现实食品质量。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-26-hongguoti-tmt-oct24",
+    "title": "6大AI、30个剧本实测：claude才是“烧心体”的亲妈？",
+    "url": "https://www.tmtpost.com/8179761.html",
+    "publisher": "娱乐资本论／钛媒体",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2026年10月24日娱乐资本论刊载稿正文用“烧心体”“规矩体”称相关套式，并举改写至作业、汇报等场景的用法。",
+    "limitations": "只采可定位的称谓与仿写语境。作者后来的模型实验不证明网络剧本最早由哪个模型、平台或作者生产。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-26-bushaoxin-hongguo-bili-soy-sep30",
+    "title": "第二弹｜这豆浆喝了不烧心。《规矩不能坏》、《吃了不烧心》（题名节录）",
+    "url": "https://www.bilibili.com/video/BV1xkao6QEqg/",
+    "publisher": "哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "B站公开索引标2026年9月30日投稿，题名写“这豆浆喝了不烧心”，并并列“规矩不能坏”和“吃了不烧心”。",
+    "limitations": "采用索引题名和投稿日期。这些字句不等于视频原台词、平台流派名称、制作署名或现实食品品质。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-26-hongguoti-weibo-20261013",
+    "title": "烧心梗怎么火起来的？（帖首节录）",
+    "url": "https://www.sina.cn/news/detail/5353512575435557.html",
+    "publisher": "峨山县委宣传部官方微博（新浪新闻呈现）",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "页面标2026年10月13日；所示微博主帖以“红果体”称一批台词反复的AI微短剧。",
+    "limitations": "只取主帖文字所用的体裁称呼及页面日期，不采同页关联帖子、统计或命名者判断。",
+    "checked_at": "2026-12-12"
   }
 ]

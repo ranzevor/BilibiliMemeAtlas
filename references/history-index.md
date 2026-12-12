@@ -206,9 +206,9 @@
 | 165 | 蓝色大肥鱼 | `recent-26-bluefish` | 2021-2026 / acg | 部分核实 | platform_usage | 官方标志、民间角色与账号头像是不同对象。识图回应是媒体的转述；单一稿件的简介声明也不代替其他角色版本的独立署名、权属或许可。 |
 | 166 | 最棒的小羊 | `recent-best-lamb` | 2021-2026 / acg | 部分核实 | origin、platform_usage | 原动画、网络文案和投稿所写的音乐关联分别记录。文章日期与稿件时间不用于确定原动画对白、音轨、配图来源或网络文案的最先出现。 |
 | 167 | 曼波 | `recent-mambo` | 2021-2026 / acg | 部分核实 | platform_usage | 角色档案、玩家留言、站内稿件题名和媒体的剧情归因是不同记录。章次来自盘点作者，投稿日期不等于题名写入、游戏音轨或最早配用时间。 |
-| 168 | 吃了不烧心 | `recent-26-bushaoxin` | 2021-2026 / community | 部分核实 | platform_usage | AI短剧属于多作品共用模板，尚无可证实的最早视频或唯一原作者。 |
+| 168 | 吃了不烧心 | `recent-26-bushaoxin` | 2021-2026 / community | 部分核实 | platform_usage | 短剧里的夸赞和现实食品质量并不相同。稿件时间与现题分别记录；共同句式不等于同一原作、作者或转载链。 |
 | 169 | 你的胆子真是肥嘟嘟的 | `recent-26-feidudu` | 2021-2026 / community | 部分核实 | platform_usage | 8月已经走红，收录的是9月仍活跃的跨圈传播；原截图真伪与首创者未核实。 |
-| 170 | 红果体 | `recent-26-hongguoti` | 2021-2026 / community | 部分核实 | platform_usage | 同类作品较多，尚无可核实的统一首创作者或单一原片。 |
+| 170 | 红果体 | `recent-26-hongguoti` | 2021-2026 / community | 部分核实 | origin、platform_usage | “红果体”是对一类作品和仿写的称呼，不等于一句固定台词，也不涵盖红果短剧平台上的全部作品。站内题名只显示所用套话，不能给流派命名、某个模型、人或作品定首创。 |
 | 171 | 算了嘛警官 | `recent-26-suanle` | 2021-2026 / community | 部分核实 | meaning、origin、platform_usage | 原节目准确期次、原片版权与本轮跨平台传播先后未确证。 |
 | 172 | 蚌埠住了 | `recent-bengbu` | 2021-2026 / community | 部分核实 | meaning、origin、platform_usage | 已找到2021使用记录；存在多个网络溯源版本，不认定唯一首创。 |
 | 173 | 你CPU我 | `recent-cpu` | 2021-2026 / community | 部分核实 | platform_usage | 谐音模板不改变CPU等技术缩写的正式定义。 |
