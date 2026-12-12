@@ -256,7 +256,7 @@
 | 215 | 大水理论 | `recent-26-dashui` | 2021-2026 / life | 部分核实 | origin、platform_usage | 9月30日是受访者所述自己的发稿时间，10月5日是报道所记抖音话题；B站索引现题、投稿标注和媒体评论各属对应材料。 |
 | 216 | 狗熊哆嗦毛 | `recent-26-gouxiong` | 2021-2026 / life | 部分核实 | platform_usage | 2006年是舞种入名录，2001年是报道对教学录像的追溯，2018年涉及另一段教学视频的上传；不混作舞步名称的创制、教材出版或站内首发。站内例子为稿件题名。 |
 | 217 | 黄毛理论 | `recent-26-huangmao` | 2021-2026 / life | 部分核实 | origin、platform_usage | 索引现题记录对谈的介绍方式；索引节录记录改写作者所用两种词形，10月11日是页面的编辑标记。 |
-| 218 | 闪身步 | `recent-26-shanshenbu` | 2021-2026 / life | 部分核实 | platform_usage | 教材录制和2018年网络上传是不同节点；B站最早二创及单一爆发源未核实。 |
+| 218 | 闪身步 | `recent-26-shanshenbu` | 2021-2026 / life | 部分核实 | platform_usage | 2006是舞种名录，2018指被报道的早期网络分享，9月站内用例仅限所示稿件题名。教材录制年份、最新词形写入和站内最早再创作仍分别待考。 |
 | 219 | 显眼包 | `recent-attention-grabber` | 2021-2026 / life | 部分核实 | origin、platform_usage | 媒体对平台首创有不同简化说法，不采用唯一首创结论。 |
 | 220 | 重庆落地签 | `recent-chongqing-visa` | 2021-2026 / life | 部分核实 | meaning、origin、platform_usage | 直接页面打开超时，仅核到可读索引；首创时间未知。 |
 | 221 | city不city | `recent-city` | 2021-2026 / life | 部分核实 | platform_usage | 流行义与英语city的通常词性不同；B站起点未核验。 |

@@ -13297,5 +13297,38 @@
     "supports": "站方索引标2026年10月1日，所见题名以「(绝区零)版」使用该舞步名称。",
     "limitations": "仅采当下题名和所标稿件日期，不等于核对动作、游戏原素材或属于官方内容。",
     "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-shanshen-ihchina-archive",
+    "title": "花鼓灯（蚌埠花鼓灯）",
+    "url": "https://www.ihchina.cn/ccr_detail/12887/",
+    "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "名录项目页列安徽省蚌埠市的花鼓灯为2006年第一批国家级项目，并区分花鼓灯的地方风格。",
+    "limitations": "只用舞种项目及名录年份，不认定某支教材动作在此页出现、为某一地域版本或在2006年定名。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-shanshen-ifeng-upload",
+    "title": "闪身步爆红背后：视频上传者称有反差感，非遗传承人关注二创",
+    "url": "https://i.ifeng.com/c/8whdtYIEIK7",
+    "publisher": "凤凰网刊载报道",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "凤凰网大风号「城市速递」刊载的文章记录9月24日采访，段修野自述2018年4月15日上传过《安徽花鼓灯舞蹈（基础）训练教材》，并另引示范者与传承人的说明。",
+    "limitations": "这是媒体确认范围中的回溯节点，不据此录入教材拍摄日、独立证明全网最早，或转载讲解影像。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-shanshen-bili-game-sep26",
+    "title": "闪身步游戏大升级！",
+    "url": "https://www.bilibili.com/video/BV1M9hs6wEBK/",
+    "publisher": "哔哩哔哩·稿件元数据",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "站方索引给出稿件所标2026年9月23日，题名为「闪身步游戏大升级！」。",
+    "limitations": "只用索引题名和日期，不运行游戏、浏览视频或确认改编模式、首发及发布当日题名。",
+    "checked_at": "2026-12-04"
   }
 ]
