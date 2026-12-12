@@ -1646,7 +1646,7 @@
     "source_type": "secondary",
     "access_level": "full",
     "checked_at": "2026-10-24",
-    "supports": "city不city；水灵灵地；硬控的2024网络用法 明确解释“小孩哥/姐”为在某方面表现出过人才能的孩子。",
+    "supports": "city不city；水灵灵地；硬控的2024网络用法 明确解释“小孩哥/姐”为在某方面表现出过人才能的孩子。新华社12月2日同篇报道列《咬文嚼字》流行语榜项「班味」，解释这一说法所指的工作压力并记「去除班味」的用法。",
     "limitations": "全国流行词报道，不是B站独有或首发证明。"
   },
   {
@@ -13704,5 +13704,82 @@
     "supports": "2025年9月17日刊载的评论把词联系到一人分饰母子的短剧，描述不顾拒绝的重复劝说，并举工作场景套用。",
     "limitations": "资料为作者转述的短剧情节及所举职场用例。",
     "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-office-bili-style-may24",
+    "title": "高智感去班味？Office Siren职场海妖风解读！",
+    "url": "https://www.bilibili.com/video/BV1VT421X7Rc/",
+    "publisher": "哔哩哔哩·稿件元数据",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "站方索引所示现题在穿搭讨论中使用「去班味」，稿件标2024年5月9日。",
+    "limitations": "所据为穿搭稿索引现题与稿件标注。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-office-bili-village-jun24",
+    "title": "打工人去班味胜地，两个字“村超”",
+    "url": "https://www.bilibili.com/opus/942729035012636672",
+    "publisher": "哔哩哔哩·贵州村超官方账号",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "页面标2024年6月14日，贵州村超官方账号题用「去班味」，现正文说「班味太浓郁」并联系休闲、旅行和活动。",
+    "limitations": "所据为现题及正文中的体育文旅语境。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-office-zj-aug24",
+    "title": "浙江宣传 | 该散散“班味”了",
+    "url": "https://zjnews.zjol.com.cn/zjxc/202408/t20240804_30446076.shtml",
+    "publisher": "浙江宣传",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2024年8月4日文字将「班味」释为上班留下的疲惫与工作痕迹，称其并非天然是贬义。",
+    "limitations": "采用文章对工作痕迹及相关表达的语言观察。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-hanyp-2024-network-cp",
+    "title": "汉语盘点：2024年度十大网络用语发布",
+    "url": "https://www.cp.com.cn/Content/2024/12-17/1502526588.html",
+    "publisher": "商务印书馆",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "官网页头与正文均标2024年12月12日，公布的年度十大网络用语列「班味儿」。",
+    "limitations": "商务官网所载榜项使用儿化式「班味儿」。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-flat-nanfang-xinhua-may21",
+    "title": "“躺平”可耻，哪来的正义感？",
+    "url": "https://www.xinhuanet.com/comments/2021-05/20/c_1127467232.htm",
+    "publisher": "南方日报·新华网刊载",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-12",
+    "supports": "新华网标2021年5月20日，刊载《南方日报》署名评论。该文将网上热传的《躺平即是正义》作为讨论对象。",
+    "limitations": "所据为同期评论所引文章题名与讨论。"
+  },
+  {
+    "id": "recent-src-flat-bili-comic-jun21",
+    "title": "《碧蓝航线漫画集Breaking!!》第二卷 08话",
+    "url": "https://www.bilibili.com/opus/541979792785783299",
+    "publisher": "哔哩哔哩·作者专栏",
+    "source_type": "community",
+    "access_level": "full",
+    "checked_at": "2026-12-12",
+    "supports": "标2021年6月30日的专栏现文把生活、工作压力和虚构的指挥官「开始躺平」连写。",
+    "limitations": "所据是专栏作者描写虚构人物的现文。"
+  },
+  {
+    "id": "recent-src-flat-bili-tech-jun21",
+    "title": "或许是5000元最强笔记本 RedmiBookPro15锐龙版评测",
+    "url": "https://www.bilibili.com/opus/535075654334951275",
+    "publisher": "哔哩哔哩·溢图科技",
+    "source_type": "community",
+    "access_level": "full",
+    "checked_at": "2026-12-12",
+    "supports": "标2021年6月11日，评测末尾的团队自我介绍用「几个不想躺平的老炮儿」。",
+    "limitations": "所据为页末团队自称的现文。"
   }
 ]

@@ -511,12 +511,12 @@
     ],
     "category": "life",
     "era": "2021-2026",
-    "meaning": "以减少竞争投入或暂时放下压力表达疲惫和自我调整；具体程度随语境变化。",
+    "meaning": "用身体放平比喻减少竞争投入或暂时放下压力，可以说一种选择，也可以自嘲休息。",
     "origin": {
-      "summary": "2021网络广泛讨论的词，不等于所有使用者永久放弃目标。",
+      "summary": "2021年5月20日新华网刊载的《南方日报》署名评论，回顾网上热传的《躺平即是正义》。B站两篇分别标6月11日和6月30日的专栏现文，一篇用「不想躺平」介绍评测团队，一篇把「开始躺平」用于虚构指挥官。商务印书馆12月8日的网页记载，国家语言资源监测与研究中心于12月6日发布年度十大网络用语，榜单收录「躺平」并释及暂时放下压力的用法。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -539,13 +539,40 @@
       {
         "source_id": "recent-src-shock21",
         "claims": [
-          "meaning",
-          "date"
+          "meaning"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "沿用对网络流行阶段的概述。"
+      },
+      {
+        "source_id": "recent-src-flat-nanfang-xinhua-may21",
+        "claims": [
+          "meaning"
+        ],
+        "note": "同期《南方日报》评论所述的网络讨论。"
+      },
+      {
+        "source_id": "recent-src-flat-bili-comic-jun21",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "作者现文用「开始躺平」描写虚构人物。"
+      },
+      {
+        "source_id": "recent-src-flat-bili-tech-jun21",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "评测页末以「不想躺平」介绍团队。"
+      },
+      {
+        "source_id": "mid-src-hanyp-annual2021-net-cp",
+        "claims": [
+          "meaning"
+        ],
+        "note": "商务印书馆12月8日刊文记12月6日年度十大网络用语收录「躺平」；释义涉及面对压力时放弃和暂时调整。"
       }
     ],
-    "notes": "资料支持流行阶段与一般语义；具体作者状态不可由一个词推断。"
+    "notes": "同期评论转述网络讨论，榜单解读另记暂时调整；B站两篇专栏分别用于团队自称和虚构人物。"
   },
   {
     "id": "recent-low-damage",
@@ -2942,12 +2969,12 @@
     ],
     "category": "life",
     "era": "2021-2026",
-    "meaning": "工作疲惫、拘谨和职业惯性在生活中的外显，自嘲意味较强。",
+    "meaning": "把工作后带到下班生活里的疲惫、拘谨或习惯调侃成一股「味儿」。「去班味」把放松或摆脱工作惯性说成散掉这股味道。",
     "origin": {
-      "summary": "职场经验讨论推动这一比喻流行，2024进入多个词语榜单。",
+      "summary": "B站一则穿搭稿标2024年5月9日投稿，索引现题写「去班味」；标6月14日的贵州村超官方账号文章，现题用「去班味」，正文以「班味太浓郁」连接看球和出游。浙江宣传8月4日刊文解释工作留下的疲惫和痕迹。《咬文嚼字》12月2日流行语榜列「班味」，商务印书馆所载12月12日年度十大网络用语列儿化式「班味儿」。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -2970,14 +2997,47 @@
       {
         "source_id": "recent-src-slang24-sixth",
         "claims": [
-          "meaning",
-          "origin",
-          "date"
+          "meaning"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "既有跨平台语汇报道。"
+      },
+      {
+        "source_id": "recent-src-slang24",
+        "claims": [
+          "meaning"
+        ],
+        "note": "新华社报道所载《咬文嚼字》榜项写「班味」。"
+      },
+      {
+        "source_id": "recent-src-office-bili-style-may24",
+        "claims": [
+          "meaning"
+        ],
+        "note": "穿搭稿索引现题用「去班味」。"
+      },
+      {
+        "source_id": "recent-src-office-bili-village-jun24",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "作者以「班味太浓郁」连接看球和出游。"
+      },
+      {
+        "source_id": "recent-src-office-zj-aug24",
+        "claims": [
+          "meaning"
+        ],
+        "note": "文章描述上班留下的痕迹并讨论缓解。"
+      },
+      {
+        "source_id": "recent-src-hanyp-2024-network-cp",
+        "claims": [
+          "meaning"
+        ],
+        "note": "12月12日年度十大网络用语榜项写「班味儿」。"
       }
     ],
-    "notes": "未核验B站最早使用记录。"
+    "notes": "穿搭题名和赛场出游专栏使用「去班味」，两个年度榜各用「班味」与「班味儿」。"
   },
   {
     "id": "recent-relaxed-vibe",
