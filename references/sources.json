@@ -11130,5 +11130,71 @@
     "supports": "页面标2018年4月16日，个人专栏现文用“打Call”介绍听众在现场随歌词喊声、复唱或回应的做法。",
     "limitations": "只取页面时间和作者现文，不把所举演出场次定为中文用语日期，也不从文字确定现场原声。",
     "checked_at": "2026-12-12"
+  },
+  {
+    "id": "mid-src-cloud-sad-cyol-2020",
+    "title": "与其群嘲“网抑云”，不如缓解“共情疲劳”",
+    "url": "https://zqb.cyol.com/html/2020-07/07/nw.D110000zgqnb_20200707_3-10.htm",
+    "publisher": "中国青年报",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "《中国青年报》2020年7月7日第10版评论写出“网抑云”，讨论它所指向的音乐应用评论区里的伤感表达。",
+    "limitations": "作为纸报中的书面用例；不把作者的心理分析当作对发言者的实际判断。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "mid-src-cloud-sad-wanplus-2020",
+    "title": "[加友夜话] 你平时用哪个平台听歌？",
+    "url": "https://wanplus.cn/article/304420.html",
+    "publisher": "玩加社区",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "2020年7月13日的听歌平台讨论主帖直接说网易云音乐被戏称为‘网抑云’。",
+    "limitations": "采用听歌话题主帖的公开文字和页面时间，不采回复，也不据此确定该词首用。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "mid-src-cloud-sad-cnmo-2020",
+    "title": "到点了我该网抑云了！为什么大家用网易云音乐宣泄",
+    "url": "https://m.cnmo.com/news/689363.html",
+    "publisher": "梁桂海／CNMO",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "2020年7月31日原文说明‘网抑云’是对音乐软件的别称，现文举‘到点了’连用的姿态和‘网抑云音乐’写法。",
+    "limitations": "取作者实际使用的华语写法和句式，不采其对个人状态、曲风影响或传入路线的推测。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "mid-src-cloud-sad-sina-response-2020",
+    "title": "网易云音乐回应“网抑云”：鼓励真实表达治理虚假内容",
+    "url": "https://tech.sina.com.cn/i/2020-08-03/doc-iivhuipn6601885.shtml",
+    "publisher": "新浪科技",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2020年8月3日新浪科技记网易云音乐回应‘网抑云’并推出‘云村评论治愈计划’，区分鼓励真实表达与治理编造内容。",
+    "limitations": "记录记者所报的推出计划和拟议治理方向；报道没有核定措施效果或词形首用时间。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "mid-src-cloud-sad-bjnews-2020",
+    "title": "“网抑云阴乐”成梗之后，年轻人还有矫情的权利吗？",
+    "url": "https://m.bjnews.com.cn/detail/159711674015141.html",
+    "publisher": "新京报",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "2020年8月11日，文章标题和正文写出“网抑云阴乐”；正文说明是借“网易云音乐”谐音的网络表达。",
+    "limitations": "采用该报所见的词形和语境，不收录文中图像、个人故事或评论内容。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "mid-src-cloud-sad-bili-review-2021",
+    "title": "2020年十大热词新鲜出炉，你对哪一个感触最深？",
+    "url": "https://www.bilibili.com/opus/476269786750511739",
+    "publisher": "哔哩哔哩专栏",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "B站个人专栏页面标2021年1月4日；作者自编回顾第十节标题写“网抑云”，现文举“到点了”的连用方式。",
+    "limitations": "取个人作者现文和网页时间，非B站官方评选，也不以其评论判断听众的心理状态。",
+    "checked_at": "2026-12-12"
   }
 ]

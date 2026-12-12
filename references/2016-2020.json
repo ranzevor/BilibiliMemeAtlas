@@ -4441,15 +4441,18 @@
   {
     "id": "mid-cloud-sad",
     "term": "网抑云",
-    "aliases": [],
+    "aliases": [
+      "网抑云音乐",
+      "网抑云阴乐"
+    ],
     "category": "music",
     "era": "2016-2020",
-    "meaning": "调侃音乐评论区和深夜伤感文案的固定表达；有时转成对真实痛苦的不当嘲讽。",
+    "meaning": "“网易云音乐”的谐音说法，用来调侃歌曲评论区的伤感文案，也有人沿用“到点了”的句式自嘲深夜听歌时的低落心情。",
     "origin": {
-      "summary": "2020音乐平台与游戏圈共同传播的谐音梗，后被多平台使用。",
+      "summary": "《中国青年报》2020年7月7日的评论已经使用“网抑云”。7月13日，玩加社区的听歌平台讨论主帖用这个别称指网易云音乐；7月31日，CNMO记录“到点了”的连用和“网抑云音乐”的写法。新浪科技8月3日报道网易云音乐推出“云村评论治愈计划”；新京报8月11日另用长式“网抑云阴乐”。页面标2021年1月4日的B站个人专栏把“网抑云”写成一节标题，现文列举“到点了”的模板。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -4469,22 +4472,55 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "mid-src-game20",
+        "source_id": "mid-src-cloud-sad-cyol-2020",
         "claims": [
           "meaning",
           "date"
         ],
-        "note": "网抑云段落。"
+        "note": "纸报评论使用该词谈歌曲评论里的伤感表达，日期对应刊期。"
       },
       {
-        "source_id": "mid-src-cross20",
+        "source_id": "mid-src-cloud-sad-wanplus-2020",
         "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "论坛主帖直接以该词称网易云音乐，日期属于主帖。"
+      },
+      {
+        "source_id": "mid-src-cloud-sad-cnmo-2020",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "作者现文用短式、长式“网抑云音乐”及“到点了”句式；后者仍是关联标签。"
+      },
+      {
+        "source_id": "mid-src-cloud-sad-sina-response-2020",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "报道记录当时网易云音乐推出评论区计划；日期属于报道和报道所述的平台回应。"
+      },
+      {
+        "source_id": "mid-src-cloud-sad-bjnews-2020",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "报道标题及现文直接使用“网抑云阴乐”，对应流通的长式。"
+      },
+      {
+        "source_id": "mid-src-cloud-sad-bili-review-2021",
+        "claims": [
+          "meaning",
           "platform_usage"
         ],
-        "note": "跨平台年度梗讨论。"
+        "note": "个人专栏标题下的第十节使用“网抑云”，现文写出“到点了”的句式；不是站方年榜。"
       }
     ],
-    "notes": "起源日期未核验。",
+    "notes": "报刊与论坛的日期标明这些词形已经出现的时间；平台回应是后续事件。“网抑云”也可带有对他人表达的嘲讽，词形和常见句式并不说明他人的实际感受。",
     "tags": [
       "到点了"
     ]
