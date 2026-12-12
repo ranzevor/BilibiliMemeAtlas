@@ -4848,12 +4848,12 @@
     ],
     "category": "community",
     "era": "2021-2026",
-    "meaning": "《谭谈交通》片段中反复回避出示驾照的口头语；“有驾照—请出示—算了嘛”的对话循环被截取为求饶、装糊涂和流程图表情梗。",
+    "meaning": "借被反复追问时不愿继续答的姿态，用“算了嘛，警官”开玩笑地求放过，也可以自嘲对话问了一圈又回到原处。有人把这种循环画成流程示意。",
     "origin": {
-      "summary": "素材来自早年的《谭谈交通》节目；2026年9月至10月在短视频平台与B站被重新剪辑传播，不属于当年新拍摄的节目。",
+      "summary": "抖音一则标2026年9月26日发布的稿件，公开索引题名写“算了嘛警官”并标《谭谈交通》相关标签；B站旧登记另有同年9月的再传播稿件。梗吧词典把流传的循环问答归于《谭谈交通》，并举日常的玩笑式求放过。另一位抖音作者在索引所见文案中把这类循环用作状态机示意；标10月5日投稿的B站稿件则把短句放进“万界修理铺”的现题。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -4875,19 +4875,41 @@
       {
         "source_id": "recent-src-26-tantan-discussion",
         "claims": [
-          "meaning"
+          "meaning",
+          "date"
         ],
-        "note": "公开短视频评论摘要记录有驾照却拒绝出示的典型循环。"
+        "note": "站方索引给出再传播稿的词形和节目相关标签，不使用原片字幕或具体案情。"
       },
       {
         "source_id": "recent-src-26-tantan-bili",
         "claims": [
           "platform_usage"
         ],
-        "note": "9月B站可检索到同台词再传播片段。"
+        "note": "复用旧登记所载的9月B站再传播索引，不给节目定首播。"
+      },
+      {
+        "source_id": "recent-src-26-suanle-geng8",
+        "claims": [
+          "meaning"
+        ],
+        "note": "网络词典把循环问法和日常求放过分开，节目关联是二手归述。"
+      },
+      {
+        "source_id": "recent-src-26-suanle-douyin-state",
+        "claims": [
+          "meaning"
+        ],
+        "note": "作者在抖音公开文案索引里用对答循环说明状态机，并非提供原节目记录。"
+      },
+      {
+        "source_id": "recent-src-26-suanle-bili-repair-oct05",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "B站稿件把短句用于后来的“万界修理铺”题名；写在标题的活动标签不证实际生成过程。"
       }
     ],
-    "notes": "原节目准确期次、原片版权与本轮跨平台传播先后未确证。"
+    "notes": "节目关联是后来的文字归因和稿件标签，并非原片的期次、原声或授权记录。各稿件时间只用来定位再传播，不能给现场问答与首创定日。"
   },
   {
     "id": "recent-26-feidudu",
