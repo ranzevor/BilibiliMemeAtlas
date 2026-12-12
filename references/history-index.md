@@ -23,7 +23,7 @@
 | 2017 | 2 | 不要停下来啊（mid-dont-stop）；你有freestyle吗（mid-freestyle）；大碗宽面（mid-big-bowl） |
 | 2018 | 3 | 念诗之王（mid-nianshi-king）；skr（mid-skr）；这只竹鼠中暑了（mid-heatstroke） |
 | 2019 | 3 | 律师函警告（mid-lawyer-letter）；猛男版新宝岛（mid-new-treasure-island）；影流之主（mid-shadow-lord） |
-| 2020 | 4 | 后浪（mid-next-wave）；歪嘴龙王（mid-dragon-king）；芜湖起飞（mid-wuhu）；肉蛋葱鸡（mid-meat-egg） |
+| 2020 | 4 | 后浪（mid-next-wave）；歪嘴龙王（mid-dragon-king）；芜湖起飞（mid-wuhu）；Dame Da Ne（mid-dame-dane） |
 | 2021 | 2 | 既见未来，为何不Buy（recent-why-not-buy）；为什么不ban猛犸（recent-ban-magnus） |
 | 2022 | 0 | 本索引条件未命中；需继续研究，不表示不存在材料 |
 | 2023 | 0 | 本索引条件未命中；需继续研究，不表示不存在材料 |
@@ -187,7 +187,7 @@
 | 146 | 回首掏 | `extra-turnback` | 2016-2020 / live | 部分核实 | origin | 剪辑题名、媒体转述和站内作者现文分别支持播放页用字、两种转写与当代引用。原直播音轨、完整上下句和确切场次未定位。 |
 | 147 | 给阿姨倒一杯卡布奇诺 | `mid-cappuccino` | 2016-2020 / live | 部分核实 | origin | 同场说法和后来的英译改编按媒体叙述登记；独立核到的是不同作者的站内文字和题名。原直播日期、具体语序及整段英译未定位。 |
 | 148 | 就这？ | `mid-just-this` | 2016-2020 / live | 部分核实 | origin | 斗鱼榜列项、全站总量和报道估算分别登记；站内作者现文用来证明期待落差的表达。本词首次用法及平台流传链未定位。 |
-| 149 | 肉蛋葱鸡 | `mid-meat-egg` | 2016-2020 / live | 部分核实 | 无 | 有报道关联B站二创，原始录播的具体首发仍未核。 |
+| 149 | 肉蛋葱鸡 | `mid-meat-egg` | 2016-2020 / live | 部分核实 | origin、platform_usage | 官方技能名、网友谐写、剪辑题名和游戏节目采用的菜名各有范围；原直播、词形首用和站内直接正文未定位。 |
 | 150 | 针不戳 | `mid-needle` | 2016-2020 / live | 部分核实 | origin | 用词、榜项和站内独立例子各自登记。名次与全站年度弹幕量分开，本词原视频日期和最早借用仍待定位。 |
 | 151 | 17张牌你能秒我？ | `mid-seventeen-cards` | 2016-2020 / live | 部分核实 | origin | 同期报道、站方索引、英语改编的回述和B站作者跨作品借用分别登记。直播日、完整英译和早期首用未定位。 |
 | 152 | 阿珍爱上了阿强 | `mid-azhen-aqiang` | 2016-2020 / music | 部分核实 | 无 | 原歌发行和动画具体集数未核。 |
