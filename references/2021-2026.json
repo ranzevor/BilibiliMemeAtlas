@@ -353,9 +353,9 @@
     ],
     "category": "esports",
     "era": "2021-2026",
-    "meaning": "“永远的神”的拼音首字母缩写，用于强烈夸赞。",
+    "meaning": "“永远的神”或“永远滴神”的拼音首字母缩写，写作YYDS或yyds，给人或事物表示夸张的赞赏。用在竞技高光、作品评价或对运动员的喝彩里，表达的是个人态度而不是实际排名。",
     "origin": {
-      "summary": "2021年度全国网络用语资料记录其夸赞用法；游戏或粉丝圈的具体起源链尚待核。",
+      "summary": "一篇标2021年3月1日编辑的B站排行文章在第17项的作者短评用小写yyds；8月4日浙江在线转载的人民日报客户端稿也把yyds用在致敬奥运老将的标题里。2021年12月6日国家语言资源监测与研究中心发布的十大网络用语列“YYDS”，12月10日《语言文字周报》的十大网络流行语另列“yyds（永远的神）”，12月8日《咬文嚼字》自己的十大流行语未收。",
       "date": null,
       "precision": "unknown",
       "bilibili_role": "uncertain"
@@ -379,15 +379,50 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "recent-src-slang21",
+        "source_id": "recent-src-yyds-bili-table-mar21",
         "claims": [
           "meaning",
-          "date"
+          "platform_usage"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "短评是专栏行文，不是被评稿件中的发言、标题或弹幕。"
+      },
+      {
+        "source_id": "recent-src-yyds-zjol-olympic-aug21",
+        "claims": [
+          "meaning"
+        ],
+        "note": "非电竞的同期正面赞赏用例，不以报道热度推算全网频率。"
+      },
+      {
+        "source_id": "mid-src-hanyp-annual2021-net-cp",
+        "claims": [
+          "meaning"
+        ],
+        "note": "国家语言资源监测与研究中心年度榜大写词形；12月8日官网文记录的发布日为12月6日。"
+      },
+      {
+        "source_id": "recent-src-yyds-thepaper-langweek-dec21",
+        "claims": [
+          "meaning"
+        ],
+        "note": "和全国年度网络用语及该年《咬文嚼字》流行语分开，电竞叙述按报道署归。"
+      },
+      {
+        "source_id": "recent-src-yyds-bjd-jiaowen-dec21",
+        "claims": [
+          "meaning"
+        ],
+        "note": "本年《咬文嚼字》不收的依据，与另两榜收录并不冲突。"
+      },
+      {
+        "source_id": "recent-src-slang21",
+        "claims": [
+          "meaning"
+        ],
+        "note": "中国大学生在线12月7日刊载的北京日报报道，在国家语言资源监测与研究中心公布的年度网络用语中列出大写“YYDS”。"
       }
     ],
-    "notes": "来源支持2021全国传播；电竞首创者及B站首条使用未在本分片核验。 反讽用法、游戏/粉丝起源与B站放大作用没有由当前单一榜单直接建立。"
+    "notes": "《语言文字周报》释义把说法与电竞主播称赞选手、粉丝沿用联系；相关词条“永远滴神”收的是完整说法。缩写的编辑日期、传统媒体刊日和三项评选各有独立凭据，首条电竞录播、首位缩写使用者与跨平台流向另考。"
   },
   {
     "id": "recent-juejuezi",
@@ -888,12 +923,12 @@
     ],
     "category": "esports",
     "era": "2021-2026",
-    "meaning": "表示失败、没机会或事情结束，语气通常是自嘲。",
+    "meaning": "游戏聊天里说“寄了”是觉得这局要输、没救了；也可用来调侃任务失败或某项功能不好用。它和GG在认输语境里的含义相近，但GG是Good Game的缩写，也可礼貌地向对手表示打得不错。",
     "origin": {
-      "summary": "由GG的读音与游戏结束语境演变；2021已有网络释义。",
+      "summary": "Blizzard的《星际争霸II》礼仪说明把gg列为败方礼貌承认失利的表达。2021年2月22日闽南网转载的游侠手游释梗已经将“寄了”与GG的失败义相联系，并将口语用法归于当时的直播讨论。B站2022年2月8日所标的电竞文章用“明年寄了”调侃赛季前景；另一篇标7月23日编辑的手柄文章用“寄了”写无线适配受限，指的不是对局。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -912,22 +947,44 @@
     "evidence_status": "partial",
     "evidence": [
       {
+        "source_id": "recent-src-ji-blizzard-good-sport",
+        "claims": [
+          "meaning"
+        ],
+        "note": "对照GG本身的礼仪用法，不能把所有GG都释作失败。"
+      },
+      {
         "source_id": "recent-src-ji",
         "claims": [
-          "meaning",
-          "origin"
+          "meaning"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "可定位的同期释梗正文；只采释义、与GG的关联及报道所归语境，不认证独占造词者。"
       },
       {
         "source_id": "recent-src-ji-bili",
         "claims": [
           "platform_usage"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "既有索引登记同站解释“寄”和GG的投稿主题，不据此确认画面或声音中的用词。"
+      },
+      {
+        "source_id": "recent-src-ji-bili-lpl-feb22",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "站内作者正文使用失败义；篇内所引改说与作者句子分开。"
+      },
+      {
+        "source_id": "recent-src-ji-bili-controller-jul22",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "区别胜负以外的B站文本用法。"
       }
     ],
-    "notes": "不确认某主播独占首创；GG本身也可表示赛后礼貌。"
+    "notes": "既有站内释梗索引只记录稿件主题；两篇可定位正文显示电竞与一般失败用法。报道的主播归因不是首次直播原记录，礼貌用的GG也不等同于失败义。"
   },
   {
     "id": "recent-shuanq",

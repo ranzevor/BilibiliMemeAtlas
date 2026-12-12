@@ -1358,10 +1358,10 @@
     "url": "https://www.mnw.cn/keji/internet/2365361.html",
     "publisher": "闽南网",
     "source_type": "secondary",
-    "access_level": "snippet",
-    "checked_at": "2026-10-23",
-    "supports": "寄与GG的谐音关系；失败结束的语义",
-    "limitations": "未取得主播首次说法，不确证个人首创。"
+    "access_level": "full",
+    "supports": "2021年2月22日转载页的正文把“寄了”与GG的游戏认输语境联系，另记载当时关于主播使用方式的说法。",
+    "limitations": "刊日是闽南网转载页面所标日期；文章没有给出可定位首条直播，主播归因不证明个人首创。",
+    "checked_at": "2026-12-04"
   },
   {
     "id": "recent-src-ji-bili",
@@ -12405,6 +12405,83 @@
     "access_level": "full",
     "supports": "B站文章页面标2024年12月29日，作者回顾做模型时漆面受损，用“给我整红温了”自述受挫。",
     "limitations": "取作者现文中的引申用法和页面所标日期；模型制作月份不等于用语写入月份，不采附图。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-ji-blizzard-good-sport",
+    "title": "Be a good sport!",
+    "url": "https://news.blizzard.com/en-gb/article/9990074/be-a-good-sport",
+    "publisher": "Blizzard Entertainment",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "《星际争霸II》礼仪说明解释gg为Good Game，记败方可在离开比赛前礼貌承认失利。",
+    "limitations": "只说明游戏社区礼仪和英文字母用法，不涉及中文“寄了”的词源、专有赛事投降规则或起始时间。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-ji-bili-lpl-feb22",
+    "title": "LPL热梗排名：“明年寄了，那就开摆”！这个梗都排不到第一名",
+    "url": "https://www.bilibili.com/opus/624900342661769062",
+    "publisher": "哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "页面标2022年2月8日，专栏标题和小标题用“明年寄了”，正文用它调侃电竞队伍的成绩和前景。",
+    "limitations": "只据原页现文和所标日期；不确认读者转述的原比赛言论、原帖或造梗时间。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-ji-bili-controller-jul22",
+    "title": "PS4（DS4）手柄连接Windows电脑",
+    "url": "https://www.bilibili.com/opus/593264743139876043",
+    "publisher": "哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "页面标2022年7月23日编辑，作者用“寄了”形容某平台的手柄无线适配不顺。",
+    "limitations": "只用当前正文中非对局的说法及页上编辑标记，不将个案当成现行硬件兼容数据或词语首见。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-yyds-bili-table-mar21",
+    "title": "B站视频播放量排行榜Top30（2021年2月）",
+    "url": "https://www.bilibili.com/opus/486260735379827939",
+    "publisher": "哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "页面标2021年3月1日编辑；第17项下以“评：”起头的作者短评使用小写yyds表示赞赏。",
+    "limitations": "只用站内当前正文短评与编辑日；榜的统计窗口、所列旧稿件的投稿日期和短评写入日期并不等同。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-yyds-zjol-olympic-aug21",
+    "title": "奥运老将，也是yyds！",
+    "url": "https://china.zjol.com.cn/202108/t20210804_22906873.shtml",
+    "publisher": "浙江在线（转载人民日报客户端）",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2021年8月4日页面标题以小写yyds向奥运老将致敬，正文介绍参赛表现及坚持。",
+    "limitations": "只据转载标题用例和页面刊日，不从该文推测体育语境中的首用或节目直播内容。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-yyds-thepaper-langweek-dec21",
+    "title": "《语言文字周报》年度热词榜：立足语言本身，yyds可以选",
+    "url": "https://www.thepaper.cn/newsDetail_forward_15782003",
+    "publisher": "澎湃新闻",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2021年12月10日报道将小写“yyds（永远的神）”列入《语言文字周报》十大网络流行语；附释义归述电竞主播赞扬Uzi、粉丝沿用，并释作赞许人或物。",
+    "limitations": "此处记录该年榜的类别、示形、释义与归因，不是原直播、粉丝原帖或首个字母用例。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-yyds-bjd-jiaowen-dec21",
+    "title": "2021年度十大流行语为何不选“YYDS”和“绝绝子”",
+    "url": "https://xinwen.bjd.com.cn/content/s61b057cae4b04441fdd851fb.html",
+    "publisher": "北京日报客户端",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "页面报道《咬文嚼字》编辑部12月8日公布的十大流行语并列全榜；主编说明“YYDS”在专家讨论前被编辑部划掉。",
+    "limitations": "只区分这一评选，不推为所有榜单均未收录，也不用于判定词的诞生或用法。",
     "checked_at": "2026-12-04"
   }
 ]
