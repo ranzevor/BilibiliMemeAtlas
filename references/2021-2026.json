@@ -1232,16 +1232,17 @@
     "term": "一种很新的XX",
     "aliases": [
       "一种很新的东西",
-      "一种很新的玩法"
+      "一种很新的玩法",
+      "一种很新的××"
     ],
     "category": "community",
     "era": "2021-2026",
-    "meaning": "用表面中性的“新”表达惊奇、困惑或轻度吐槽，需读反差。",
+    "meaning": "把“很新”放进可替换的说法里，既可以借与常规的反差表示惊讶、困惑或委婉吐槽，也可以直接肯定做法新颖。前后的动作和对象可换，如“玩一种很新的东西”“剪一种很新的东西”，褒贬须由上下文判断。",
     "origin": {
-      "summary": "2022音乐评论语境中的句式扩展为可替换模板。",
+      "summary": "TapTap《香肠派对》讨论区的一则页面标2022年9月3日，现题用“你在玩一种很新的东西”。B站一条标11月4日编辑的图文以“尝试剪一种很新的东西”点评《明日方舟》剪辑。11月17日澎湃号的一篇乐评用这一句式称赞专辑的创作与表达；12月8日《语言文字周报》将“一种很新的XX”列入年度十大网络流行语，榜单释义将早期用法归于短视频音乐评论语境。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -1259,16 +1260,43 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "recent-src-slang22b",
+        "source_id": "recent-src-very-new-taptap-sep22",
+        "claims": [
+          "meaning"
+        ],
+        "note": "可定位的游戏讨论区题名，不是音乐原评论。"
+      },
+      {
+        "source_id": "recent-src-very-new-bili-ark-nov22",
         "claims": [
           "meaning",
-          "origin",
-          "date"
+          "platform_usage"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "题头重复于图文正文，图文本身还有剪辑点评；不把配图或视频中的话算入。"
+      },
+      {
+        "source_id": "recent-src-very-new-thepaper-music-nov22",
+        "claims": [
+          "meaning"
+        ],
+        "note": "以同期明确赞赏的实文与年度解读所谈委婉批评相区分。"
+      },
+      {
+        "source_id": "recent-src-slang22",
+        "claims": [
+          "meaning"
+        ],
+        "note": "当年榜单分类、两种写法、两种语气有原文；叙述音乐评论区不带可定位的原作者、帖子或首发日期。"
+      },
+      {
+        "source_id": "recent-src-slang22b",
+        "claims": [
+          "meaning"
+        ],
+        "note": "既有成都商报材料补年度用法，非原评论或日期依据。"
       }
     ],
-    "notes": "来源为年度语义归纳，没有唯一原评论。"
+    "notes": "论坛页面、站内图文与同期乐评各有可定位文字。年度解读提供音乐评论语境的说法；首位评论者、首条原评及跨平台流向需要另有材料。榜单题头写“XX”，释义小标题写“××”。"
   },
   {
     "id": "recent-lao-liu",
@@ -4883,12 +4911,12 @@
     ],
     "category": "community",
     "era": "2021-2026",
-    "meaning": "借“谢”表达无语、厌烦或被折腾到的感受，通常不是真心致谢。",
+    "meaning": "网络用法借看似感谢的“谢”表达无奈、厌烦或反讽，也可以用来自嘲。是否真心致谢要看上下文；这种语气后来与“栓Q”的反讽用法合流，但两个表达各有来路。",
     "origin": {
-      "summary": "2022年语言年度报道把它归于微博用语，明确与旅游英语视频中的“栓Q”有不同来源；两者后来合流成“我真的栓Q”。",
+      "summary": "B站一条页面标2022年6月30日的专栏现文，用“我真的会谢”自嘲找笔盖的乌龙。9月14日《人民日报海外版》把完整短句举为带反讽的吐槽。12月8日《语言文字周报》年度十大网络流行语把两种表达合在“栓Q（我真的会谢）”一项；澎湃所载榜单释义分别把前者联系到旅行英语视频、把后者归于微博用语，并记两者合流成“我真的栓Q”。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -4909,16 +4937,29 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "recent-src-slang22",
+        "source_id": "recent-src-will-thank-bili-jun22",
         "claims": [
           "meaning",
-          "origin",
-          "date"
+          "platform_usage"
         ],
-        "note": "“栓Q”词群段落分别解释微博表达“我真的会谢”、旅游英语视频“栓Q”和二者合流；没有给首发账号及B站早期用例。"
+        "note": "站内原作者正文句用作对自己一时糊涂的吐槽，不是引用媒体释义。"
+      },
+      {
+        "source_id": "recent-src-will-thank-rmrbhwb-sep22",
+        "claims": [
+          "meaning"
+        ],
+        "note": "同期从语气解释完整短句，独立于后来的年度评选。"
+      },
+      {
+        "source_id": "recent-src-slang22",
+        "claims": [
+          "meaning"
+        ],
+        "note": "12月9日澎湃新闻报道载12月8日公布的结果，名单将两种表达同列，附录另把“听我说谢谢你”归在同一组；三种表达分别关联旅游英语视频、微博吐槽与儿歌，释义还记载前两词后来合流的写法。"
       }
     ],
-    "notes": "释义和不同源关系有全文报道；尚缺原微博与B站最早用例，2022是报道锚点，不当成确定造词年。"
+    "notes": "专栏与报刊的日期分别对应现文页面所标日期和刊日；共列榜单说明当年流行时的联系。微博用语说法出自同期榜单释义，首条原帖与可独立定位的最初用例另需原始记录。"
   },
   {
     "id": "extra-hmm-scream",

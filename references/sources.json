@@ -1381,9 +1381,9 @@
     "publisher": "澎湃新闻",
     "source_type": "secondary",
     "access_level": "full",
-    "checked_at": "2026-10-23",
-    "supports": "栓Q语义与口音来源；CPU代PUA的口误；退退退动作视频；大冤种方言义；并明确“我真的会谢”源于另一微博用语，后与栓Q合流",
-    "limitations": "年度流行榜不是首发记录；不照搬其社会评价。"
+    "supports": "栓Q语义与口音来源；CPU代PUA的口误；退退退动作视频；大冤种方言义；并明确“我真的会谢”源于另一微博用语，后与栓Q合流。另记载2022年12月8日“十大网络流行语”列“一种很新的XX”（释义小标题为“一种很新的××”），并介绍委婉批评和强调新变化两种读法。12月9日的报道刊载12月8日的榜单结果。名单中的“栓Q（我真的会谢）”与“一种很新的XX”各占一项；附录把栓Q、我真的会谢和听我说谢谢你归在同组，分别交代旅游英语视频、微博吐槽与儿歌用法。PUA及四个转写缩写也同列一项。",
+    "limitations": "年度流行榜不是首发记录；不照搬其社会评价。",
+    "checked_at": "2026-12-04"
   },
   {
     "id": "recent-src-slang22b",
@@ -12262,6 +12262,61 @@
     "access_level": "full",
     "supports": "2026年7月21日的报道记述常见次序“夯、顶级、人上人、NPC、拉”，同节以“拉完了”表示较强的差评。",
     "limitations": "报道记录当时的用法和受访者所举等级，不确证该网络义出自古籍或某一平台，也不是最先使用的记录。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-very-new-taptap-sep22",
+    "title": "你在玩一种很新的东西",
+    "url": "https://www.taptap.cn/moment/315202274471186409",
+    "publisher": "TapTap 香肠派对论坛",
+    "source_type": "community",
+    "access_level": "metadata",
+    "supports": "论坛网页标2022年9月3日、分类“综合”，当前标题为“你在玩一种很新的东西”。",
+    "limitations": "仅取页面文字、分类和所标日期；不据此判断视频内容、题名写入时刻或该句首用。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-very-new-bili-ark-nov22",
+    "title": "〖明日方舟〗尝试剪一种很新的东西",
+    "url": "https://www.bilibili.com/read/cv19514975/",
+    "publisher": "哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "页面标2022年11月4日编辑，图文题头及正文首行均写“尝试剪一种很新的东西”，正文还用“剪的也很新”点评剪辑。",
+    "limitations": "只据作者当前图文文字及所标编辑日；不据此判断所关联视频内容、原视频题名、短语写入时间或首用。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-very-new-thepaper-music-nov22",
+    "title": "汪苏泷的新专辑，在玩一种很新的东西",
+    "url": "https://m.thepaper.cn/newsDetail_forward_20756380",
+    "publisher": "澎湃号·湃客",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "2022年11月17日乐评在标题和文章中使用“在玩一种很新的东西”，正文明确肯定专辑创作方式和主题的新颖。",
+    "limitations": "文章证明作者的一次正面音乐评价，不是短视频评论区的首用记录；不提取歌词或图片。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-will-thank-bili-jun22",
+    "title": "关于我在专栏写日记这件事",
+    "url": "https://www.bilibili.com/opus/677383893962194982",
+    "publisher": "哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "B站专栏页面标2022年6月30日，作者在找笔盖的叙述末尾以完整短句自嘲。",
+    "limitations": "仅用现文所见短句、语气及页面日期；不采个人身份、图像、评论，不据此推定用语写入或首次传播时间。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-will-thank-rmrbhwb-sep22",
+    "title": "让网络语言健康发展（云中漫笔）",
+    "url": "https://finance.people.com.cn/n1/2022/0914/c1004-32525358.html",
+    "publisher": "人民网（人民日报海外版）",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "2022年9月14日《人民日报海外版》评论将“我真的会谢”解释为不是致谢而是带反讽的吐槽。",
+    "limitations": "只记作者所举用例及反讽释义，不把评论的评价推广为人群或平台统计，也不把刊日作词源日期。",
     "checked_at": "2026-12-04"
   }
 ]
