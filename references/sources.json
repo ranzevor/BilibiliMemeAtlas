@@ -1851,12 +1851,12 @@
     "id": "recent-src-maodie",
     "title": "九阳豆浆卖爆了 但哈基米的泼天富贵可能快结束了",
     "url": "https://finance.sina.cn/tech/2025-11-19/detail-infxvyar4309594.d.html",
-    "publisher": "新浪科技",
+    "publisher": "新浪科技·快科技刊载",
     "source_type": "secondary",
-    "access_level": "snippet",
-    "checked_at": "2026-10-23",
-    "supports": "2025圆头橘猫耄耋与哈基米传播",
-    "limitations": "不采纳未证实猫咪生死和饲养者动机。"
+    "access_level": "full",
+    "supports": "页面标2025年11月19日和快科技署名；现文以名为「耄耋」的圆头橘猫形象引出哈基米话题。",
+    "limitations": "只采称呼、形象及文章的并置语境，不用来核实动物经历或个人指控，也不采商家业绩或媒体中图片。",
+    "checked_at": "2026-12-04"
   },
   {
     "id": "recent-src-maodie-community",
@@ -13131,6 +13131,50 @@
     "access_level": "metadata",
     "supports": "用户虚构作品现题按「规则怪谈笑传之踩踩背」替换前段；作品信息写页面创建于2025年7月28日。",
     "limitations": "只采现题和所标页面创建日，不绑定题名最初写入时刻或最早使用，也不转载创作正文、角色台词或图像。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-maodie-bili-jan25",
+    "title": "〖梗知识〗圆头耄耋",
+    "url": "https://www.bilibili.com/video/BV1re6UYLEz5/",
+    "publisher": "哔哩哔哩·稿件元数据",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "站方索引所示题名为「〖梗知识〗圆头耄耋」，所标稿件日期为2025年1月3日。",
+    "limitations": "仅取索引当下题名与稿件所标发布日；不能确定标题写入日、原视频内容、弹幕、首帖或动物相关事件。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-maodie-5d-apr25",
+    "title": "5D调查关于「圆头耄耋」的释义（报道节录定位）",
+    "url": "https://finance.sina.com.cn/chanjing/wddc/2025-04-11/doc-inesusvv8336666.shtml",
+    "publisher": "新浪财经·5D调查",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2025年4月11日的文字报道专段说明「圆头耄耋」是「圆头猫爹」的谐音。",
+    "limitations": "仅采同一语段的词形和谐音解释，不采用其他议题的指控、动物经历、个人身份或图像，也不把报道日当作构词日。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-maodie-moe-dict",
+    "title": "教育部《重编国语辞典修订本》：耄耋",
+    "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=29444&q=1&word=%E8%80%84",
+    "publisher": "教育部《重编国语辞典修订本》",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "辞典条目列读音 mào dié，并释为年纪很大的人。",
+    "limitations": "只用于普通词义对照，不证明网络用法、猫咪经历或出现年份；不转载古籍例句。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-maodie-thepaper-jan26",
+    "title": "“哈基米”音乐流行：年轻人愈发依赖微小、即时、可控的乐趣",
+    "url": "https://www.thepaper.cn/newsDetail_forward_32095297",
+    "publisher": "澎湃新闻·思想市场",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2026年1月1日刊载文章把「圆头耄耋」哈气表情包解释为情绪表达，并讨论它和哈基米音视频二创形象的交叠。",
+    "limitations": "仅采作者论述的文化用法，不作动物遭遇、个人行为或原始素材权利的核证；不收录图片。",
     "checked_at": "2026-12-04"
   }
 ]

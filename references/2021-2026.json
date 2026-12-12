@@ -4133,12 +4133,12 @@
     ],
     "category": "guichu",
     "era": "2021-2026",
-    "meaning": "以圆头橘猫形象和“哈气”等反应构成的梗家族；“耄耋”在此不按高龄老人义理解。",
+    "meaning": "「圆头猫爹」借读音写成「圆头耄耋」，也简称「耄耋」。在猫咪网络二创中可指圆头橘猫形象及哈气表情，和普通词语「耄耋」指高龄老人的用法不同。",
     "origin": {
-      "summary": "2025猫咪二创与哈基米音乐语境有传播记录，形象来源细节存在社区争议。",
+      "summary": "B站一条释梗稿标注2025年1月3日投稿，索引现题含「圆头耄耋」。4月11日新浪财经刊载的5D调查释义将其解释为「圆头猫爹」的谐音。11月19日新浪刊载的快科技文章把圆头橘猫形象与哈基米的传播相联系；2026年1月1日的澎湃文化文章讨论两套网络用语在哈气表情上的交叠。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -4164,21 +4164,47 @@
       {
         "source_id": "recent-src-maodie",
         "claims": [
-          "meaning",
-          "origin",
-          "date"
+          "meaning"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "商业传播叙述表明2025年形象已被文章借用，不证明其来自哈基米音乐。"
       },
       {
         "source_id": "recent-src-maodie-community",
         "claims": [
-          "origin"
+          "meaning"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "既有社区文字索引只提供猫咪形象和用语线索，不据其确认经历或首发。"
+      },
+      {
+        "source_id": "recent-src-maodie-bili-jan25",
+        "claims": [
+          "meaning"
+        ],
+        "note": "可定位的站内题名，不是对站内原视频内容的核验。"
+      },
+      {
+        "source_id": "recent-src-maodie-5d-apr25",
+        "claims": [
+          "meaning"
+        ],
+        "note": "供谐音解释，不继承该报道对其他新闻事项的判断。"
+      },
+      {
+        "source_id": "recent-src-maodie-moe-dict",
+        "claims": [
+          "meaning"
+        ],
+        "note": "普通词义与互联网衍生义分属不同语境。"
+      },
+      {
+        "source_id": "recent-src-maodie-thepaper-jan26",
+        "claims": [
+          "meaning"
+        ],
+        "note": "后出的文化分析，不能回填猫咪素材上传、表情包初次制作或最早站内传播日期。"
       }
     ],
-    "notes": "原视频及连续饲养记录未核；不收录血腥素材、群聊入口或推测性死因。"
+    "notes": "上述是题名、字词解释和传播记录。猫咪形象的原始上传、首次使用和可核验的传播路线仍待考；非猫咪语境的「耄耋」保留普通词义。"
   },
   {
     "id": "recent-love-self",
