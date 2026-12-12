@@ -4167,12 +4167,12 @@
     ],
     "category": "music",
     "era": "2021-2026",
-    "meaning": "把理想中的从容与现实中的匆忙对照，用来调侃做事状态。",
+    "meaning": "把想象中从容熟练的状态与现实中的仓促狼狈摆在一起，常用来调侃赶工、临场失措或计划赶不上变化。",
     "origin": {
-      "summary": "王世坚旧质询片段经歌曲改编，在2025再次广泛传播。",
+      "summary": "台北市政府2017年6月12日新闻稿记当天市议会总质询涉及世大运场馆；民视2025年11月21日报道将这组对照归于王世坚2017年在世大运期间的质询，NOWnews 2026年7月18日回顾时写为6月12日。Apple Music目录把《没出息》的加长版、正式完整版、最终版分别标为2025年10月9日、21日、27日。B站王搏账号10月11日标注的稿件现题另称加长版；另一则标10月15日投稿的二创稿，现简介把对照用在不同年龄情境。12月25日，两家发布方的青年十大热词名单列无标点短式。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -4197,21 +4197,82 @@
       {
         "source_id": "recent-src-song25",
         "claims": [
-          "meaning",
-          "origin",
-          "date"
+          "meaning"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "旧媒体资料归述质询片段改编后的传播。"
       },
       {
         "source_id": "recent-src-slang25",
         "claims": [
-          "date"
+          "meaning"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "旧年度报道作为流行记录。"
+      },
+      {
+        "source_id": "recent-src-composed-taipei-2017",
+        "claims": [
+          "meaning"
+        ],
+        "note": "市府同日新闻稿记录总质询与世大运场馆议题。"
+      },
+      {
+        "source_id": "recent-src-composed-ftv-2025",
+        "claims": [
+          "meaning"
+        ],
+        "note": "民视报道把两段对照短句归于2017年世大运质询。"
+      },
+      {
+        "source_id": "recent-src-composed-nownews-2026",
+        "claims": [
+          "meaning"
+        ],
+        "note": "后来的报道把该发言归至2017年6月12日。"
+      },
+      {
+        "source_id": "recent-src-composed-apple-extended25",
+        "claims": [
+          "meaning"
+        ],
+        "note": "Apple Music目录的加长版发行日期为2025年10月9日。"
+      },
+      {
+        "source_id": "recent-src-composed-apple-complete25",
+        "claims": [
+          "meaning"
+        ],
+        "note": "Apple Music目录的正式完整版发行日期为2025年10月21日。"
+      },
+      {
+        "source_id": "recent-src-composed-apple-final25",
+        "claims": [
+          "meaning"
+        ],
+        "note": "Apple Music目录的最终版发行日期为2025年10月27日。"
+      },
+      {
+        "source_id": "recent-src-composed-bili-wang-extended25",
+        "claims": [
+          "meaning"
+        ],
+        "note": "账号稿件现题写加长版、现简介另提完整版。"
+      },
+      {
+        "source_id": "recent-src-composed-bili-oct25",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "二创稿件现简介将两个状态用于不同年龄情境。"
+      },
+      {
+        "source_id": "recent-src-youth-2025-annual-thepaper",
+        "claims": [
+          "meaning"
+        ],
+        "note": "12月25日同一榜单收录无标点短式，刊文用理想从容和现实忙乱解释语意。"
       }
     ],
-    "notes": "未核原质询日期；歌曲改编与原发言分别归属。",
+    "notes": "市府原稿记录议题，词句由后来媒体回顾；曲目目录日期、B站稿件标注及青年热词评选分别归属。",
     "tags": [
       "没出息"
     ]
@@ -6241,12 +6302,12 @@
     ],
     "category": "music",
     "era": "2021-2026",
-    "meaning": "把“专科”“本科”“专升本”循环押韵对照的废话说唱句式，以一本正经的优越口吻反讽学历鄙视链和升本后划清身份的姿态。",
+    "meaning": "把「专科」「本科」「专升本」反复对照，模仿故作优越的说话口吻，常用来反讽学历划分；也被编进废话说唱。",
     "origin": {
-      "summary": "“专是专本是本”在2026年8月27日B站视频标题中已出现；上饒天選之子9月28日的废话说唱是本轮可核实的再加工传播节点，不是这句话在B站的首次出现。",
+      "summary": "B站一则标2026年8月27日投稿的《英雄联盟》比赛稿，索引现题用「专是专本是本」。另一则标9月28日投稿的稿件，现题把这句接上「而我专升本」，并有说唱标签。11月11日新榜刊载对「上饶天选之子」的采访，记其使用购得的伴奏，并为《升本后醒来》创作主旋律、设计节奏和撰写歌词。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -6266,31 +6327,35 @@
     "evidence_status": "partial",
     "evidence": [
       {
+        "source_id": "recent-src-26-zhuan-aug27",
+        "claims": [
+          "meaning"
+        ],
+        "note": "比赛稿索引现题写短形，另有稿件标注。"
+      },
+      {
         "source_id": "recent-src-26-zhuan-rap-bili",
         "claims": [
-          "platform_usage",
-          "date"
+          "meaning"
         ],
-        "note": "B站原作者投稿的标题、日期、废话说唱标签。"
+        "note": "站内稿件现题接「而我专升本」，并以说唱为标签。"
       },
       {
         "source_id": "recent-src-26-zhuan-rap-dict",
         "claims": [
-          "meaning",
-          "origin"
+          "meaning"
         ],
-        "note": "全文解释对仗句法及学历反讽语义。"
+        "note": "通俗解释记录对学历词语并置的反讽读法。"
       },
       {
-        "source_id": "recent-src-26-zhuan-aug27",
+        "source_id": "recent-src-zhuan-newrank-interview26",
         "claims": [
-          "platform_usage",
-          "date"
+          "meaning"
         ],
-        "note": "8月27日B站投稿标题先于9月28日说唱，限定本轮时间线及首创归因。"
+        "note": "新榜采访写创作者购得伴奏，自作主旋律、节奏设计和歌词文本。"
       }
     ],
-    "notes": "2026年8月27日已有站内投稿使用该句；9月28日为后续说唱传播节点。更早的词句形成与原始创作者仍未核实。"
+    "notes": "两条站内稿件的标注与现题分别著录。新榜采访谈《升本后醒来》的歌曲创作，音乐作品和所用句式各有证据。"
   },
   {
     "id": "recent-26-suanle",

@@ -273,8 +273,8 @@
 | 232 | 社交牛逼症 | `recent-social-bold` | 2021-2026 / life | 部分核实 | origin | 8月和10月两则舞蹈稿提供现题用法，9月的综艺推荐提供站内作者现文。7月评论节点来自媒体转述。 |
 | 233 | 偷感很重 | `recent-stealth-vibe` | 2021-2026 / life | 部分核实 | origin、platform_usage | 猫咪用例来自稿件现题；拍摄时的自嘲来自另一稿件现简介。舞步相关线索见评论作者的推测。 |
 | 234 | 大冤种 | `recent-yuan-zhong` | 2021-2026 / life | 部分核实 | origin | 年度榜释义分别记方言旧义和网络引申；站内三个例子来自释义稿现简介、培训稿现题和游戏攻略作者现文。 |
-| 235 | 专是专本是本 | `recent-26-zhuanben` | 2021-2026 / music | 部分核实 | platform_usage | 2026年8月27日已有站内投稿使用该句；9月28日为后续说唱传播节点。更早的词句形成与原始创作者仍未核实。 |
-| 236 | 从从容容，游刃有余 | `recent-composed-or-rushed` | 2021-2026 / music | 部分核实 | meaning、origin、platform_usage | 未核原质询日期；歌曲改编与原发言分别归属。 |
+| 235 | 专是专本是本 | `recent-26-zhuanben` | 2021-2026 / music | 部分核实 | origin、platform_usage | 两条站内稿件的标注与现题分别著录。新榜采访谈《升本后醒来》的歌曲创作，音乐作品和所用句式各有证据。 |
+| 236 | 从从容容，游刃有余 | `recent-composed-or-rushed` | 2021-2026 / music | 部分核实 | origin、platform_usage | 市府原稿记录议题，词句由后来媒体回顾；曲目目录日期、B站稿件标注及青年热词评选分别归属。 |
 | 237 | 挖呀挖呀挖 | `recent-dig-dig` | 2021-2026 / music | 部分核实 | meaning、origin、platform_usage | 该来源主要确认年度流行；词曲原始作者与最早传播待单独核验。 |
 | 238 | 外星小绿猫 | `recent-green-alien-cat` | 2021-2026 / music | 部分核实 | meaning、origin、platform_usage | 该投稿的发布时间、作者评论中的制作署名和舞蹈署名分别登记。评论添加日期、绿色外星猫形象的首创者、首次出现日期及更早传播链未知。 |
 | 239 | 什么是快乐星球 | `recent-happy-planet` | 2021-2026 / music | 部分核实 | meaning、origin、platform_usage | 拍摄、剧集上线与2021翻红是不同时间节点。 |
