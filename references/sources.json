@@ -1875,9 +1875,9 @@
     "url": "https://www.thepaper.cn/newsDetail_forward_32273972?commTag=true",
     "publisher": "澎湃新闻",
     "source_type": "secondary",
-    "access_level": "snippet",
-    "checked_at": "2026-10-23",
-    "supports": "2025爱你老己的自我关怀用法；与致敬的语义区别",
+    "access_level": "full",
+    "checked_at": "2026-12-12",
+    "supports": "2025爱你老己的自我关怀用法；与致敬的语义区别。2025年12月29日的澎湃署名评论分别讨论「爱你老己」和所报道的B站年度弹幕「致敬」。",
     "limitations": "评论释义不支持唯一造词者。"
   },
   {
@@ -13627,5 +13627,49 @@
     "supports": "页面标2024年9月2日；品牌专栏开头现文并写「小孩哥」「小孩姐」，说是认可显出的本领，不是嘲讽。",
     "limitations": "所据为文章开头对两个称呼表达认可的解释。",
     "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-love-self-bili-dec03",
+    "title": "爱你，老己╥﹏╥",
+    "url": "https://www.bilibili.com/video/BV1hWSeBBEdq/",
+    "publisher": "哔哩哔哩·稿件元数据",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "站方索引所示题名「爱你，老己╥﹏╥」含逗号，稿件标2025年12月3日。",
+    "limitations": "所据为索引现题及稿件标注。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-youth-2025-annual-thepaper",
+    "title": "聚焦青年文化，2025年度“青年十大热词”发布",
+    "url": "https://www.thepaper.cn/newsDetail_forward_32247971",
+    "publisher": "上海市青少年研究中心·澎湃研究所",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "联合发布方2025年12月25日公告在「2025年度青年十大热词」列「爱你老己」。",
+    "limitations": "所据为两家发布方、榜名与上榜词形。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-love-self-youth-dec26",
+    "title": "爱你老己：带着稳固的自我走向广阔世界",
+    "url": "https://pinglun.youth.cn/youthtopics/202512/t20251226_16430780.htm",
+    "publisher": "中国青年网·中国青年报",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2025年12月26日刊载评论记载把一条游戏台词宾语换为自我，并用日常小事解释称呼自己、和自己对话的用法。",
+    "limitations": "台词改写关系采用评论作者的归因。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-love-self-bili-year-diary",
+    "title": "2025过，2026见。",
+    "url": "https://www.bilibili.com/video/BV1SQiTBtEvm/",
+    "publisher": "哔哩哔哩·稿件元数据",
+    "source_type": "community",
+    "access_level": "metadata",
+    "checked_at": "2026-12-12",
+    "supports": "站方索引所列稿件标2025年12月31日，现题为「2025过，2026见。」，当前简介以「加油老己」和「爱你老己」为自己写年末祝福。",
+    "limitations": "所据为稿件标注、索引现题和作者当前简介。"
   }
 ]

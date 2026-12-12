@@ -264,7 +264,7 @@
 | 223 | 科技与狠活 | `recent-hextech` | 2021-2026 / life | 部分核实 | origin、platform_usage | 游戏整理稿写系统名称，央视网记录食品评论语汇，红石稿现题把短语借给游戏技术。 |
 | 224 | 人类高质量男性 | `recent-high-quality-human` | 2021-2026 / life | 部分核实 | origin、platform_usage | 报道记录公开自我介绍的用语；B站稿件以二创活动及摇滚为对象，后者采用逐字间隔写法。 |
 | 225 | 小孩哥/小孩姐 | `recent-little-expert` | 2021-2026 / life | 部分核实 | origin | 央视新闻用于儿童劳动体验；站内品牌正文解释为认可，动画稿现题则借它称虚构角色。 |
-| 226 | 爱你老己 | `recent-love-self` | 2021-2026 / life | 部分核实 | meaning、origin、platform_usage | 没有确定首创记录；年度流行词不构成心理治疗建议。完成小事或奖励自己的例句是原创用法示范，不表示来源提供了使用频率统计。 |
+| 226 | 爱你老己 | `recent-love-self` | 2021-2026 / life | 部分核实 | origin、platform_usage | 逗号式见稿件现题，无逗号式见青年热词名单及年末日记现简介。游戏台词的联系见中国青年网刊载评论。 |
 | 227 | 丝瓜汤 | `recent-luffa-soup` | 2021-2026 / life | 部分核实 | platform_usage | 已读报道的对话机制；最早投稿与逐字台词未独立核验。 |
 | 228 | 躺平 | `recent-lying-flat` | 2021-2026 / life | 部分核实 | origin、platform_usage | 资料支持流行阶段与一般语义；具体作者状态不可由一个词推断。 |
 | 229 | 班味 | `recent-office-vibe` | 2021-2026 / life | 部分核实 | meaning、origin、platform_usage | 未核验B站最早使用记录。 |
