@@ -4949,12 +4949,12 @@
     ],
     "category": "community",
     "era": "2021-2026",
-    "meaning": "AI摆摊餐饮短剧中对坚持好原料的摊主的夸赞台词；脱离餐饮后泛指让人安心、品质靠谱的体验，也可反称“烧心”讽刺翻车。",
+    "meaning": "借AI餐饮短剧里顾客夸摊主用心的口气，打趣说食物、作品或服务让人放心；反过来说“烧心”则可吐槽体验不佳。",
     "origin": {
-      "summary": "2026年秋多部模板化AI餐饮短剧反复出现这类对白，经跨平台二创传到B站；不属于某一部确定唯一首作。",
+      "summary": "B站站方索引所见的两则稿件现题都同时写“吃了不烧心”和“规矩不能坏”，分别标2026年9月30日和10月3日投稿。10月15日七一网快评在正文把句式换成“看了不烧心”和“用了不烧心”，用来谈作品与服务。10月16日中新社文章叙述多部AI餐饮短剧的重复场景，也记录这句对质量和诚信的引申。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -4976,29 +4976,45 @@
     "evidence_status": "partial",
     "evidence": [
       {
+        "source_id": "recent-src-26-bushaoxin-hongguo-bili-soy-sep30",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "站内索引现题同时写这句和其他口头套话，稿件日期另记。"
+      },
+      {
+        "source_id": "recent-src-26-hongguoti-bili",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "既有B站稿件所见标题采用完整词形，与一组套话一起排列。"
+      },
+      {
+        "source_id": "recent-src-26-bushaoxin-qiyi-oct15",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "评论者在作品和服务的语境造出“看了”与“用了”变体。"
+      },
+      {
         "source_id": "recent-src-26-bushaoxin-chinanews",
         "claims": [
           "meaning",
+          "date",
           "origin"
         ],
-        "note": "中新社报道反复出现的良心摊主情节及跨平台泛化语义。"
+        "note": "媒体将该用语放在反复出现的AI餐饮短剧剧情内，不把多部模板短剧情节当成一部原始作品。"
       },
       {
         "source_id": "recent-src-26-bushaoxin-dict",
         "claims": [
           "meaning"
         ],
-        "note": "全文说明“烧心”正反向玩梗。"
-      },
-      {
-        "source_id": "recent-src-26-bushaoxin-bili",
-        "claims": [
-          "platform_usage"
-        ],
-        "note": "2026年10月B站相关解说视频索引。"
+        "note": "已有正文记录反向“烧心”在调侃中的用法。"
       }
     ],
-    "notes": "AI短剧属于多作品共用模板，尚无可证实的最早视频或唯一原作者。"
+    "notes": "短剧里的夸赞和现实食品质量并不相同。稿件时间与现题分别记录；共同句式不等于同一原作、作者或转载链。"
   },
   {
     "id": "recent-26-hongguoti",
@@ -5009,12 +5025,12 @@
     ],
     "category": "community",
     "era": "2021-2026",
-    "meaning": "对一类AI短剧的套路化叙事和台词节奏的称呼：摊主坚守规矩、廉价竞争、对手翻车、顾客回头；网友模仿这套句式改写各种事件。",
+    "meaning": "指一类AI餐饮创业短剧的固定对白和反转套路：守规矩的摊主遇到低价竞争，后来对手出岔子、老顾客回头。也用来称仿写这一套语气与剧情；“吃了不烧心”只是常见套话之一。",
     "origin": {
-      "summary": "2026年国庆前后AI餐饮创业短剧密集扩散，被网友统称红果体或规矩体；与单句“不烧心”有重叠但不是同义词。",
+      "summary": "B站索引所见的2026年9月30日与10月3日两则现题都并列“规矩不能坏”和“吃了不烧心”，显示的是套话组合。10月6日，新浪财经转载《贵阳日报》的报道，记盘州文旅借同名的“红果”做宣传。10月13日页面所标的峨山县委宣传部官方微博正文用“红果体”指同类AI短剧；10月24日钛媒体刊载的娱乐资本论正文则写“烧心体”“规矩体”，并记录在作业、汇报等场景中的模仿。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -5036,29 +5052,59 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "recent-src-26-hongguoti-dict",
+        "source_id": "recent-src-26-bushaoxin-hongguo-bili-soy-sep30",
+        "claims": [
+          "meaning"
+        ],
+        "note": "稿件现题组合可举为固定话术例；题名没有写“红果体”。"
+      },
+      {
+        "source_id": "recent-src-26-hongguoti-bili",
+        "claims": [
+          "meaning"
+        ],
+        "note": "既有B站稿件标题同样是一组短剧套话，用于区分话术和流派名称。"
+      },
+      {
+        "source_id": "recent-src-26-hongguoti-guiyang-oct06",
         "claims": [
           "meaning",
-          "origin"
+          "date"
         ],
-        "note": "全文解释固定剧情序列和红果体、规矩体的用法。"
+        "note": "报道的是盘州文旅借用同名和短剧套话，不是名称起源。"
+      },
+      {
+        "source_id": "recent-src-26-hongguoti-weibo-20261013",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "公开文字用全称指这种AI短剧；没有给出命名者或首创稿件。"
+      },
+      {
+        "source_id": "recent-src-26-hongguoti-tmt-oct24",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "正文用“烧心体”和“规矩体”说明同类仿写，不据记者后做的实验认定最早脚本的模型或作者。"
+      },
+      {
+        "source_id": "recent-src-26-hongguoti-dict",
+        "claims": [
+          "meaning"
+        ],
+        "note": "释义按一类叙事和重复对白说明，区分流派和单句。"
       },
       {
         "source_id": "recent-src-26-bushaoxin-chinanews",
         "claims": [
           "meaning"
         ],
-        "note": "媒体独立报道短剧中的反复对白模板。"
-      },
-      {
-        "source_id": "recent-src-26-hongguoti-bili",
-        "claims": [
-          "platform_usage"
-        ],
-        "note": "B站有同类台词组合二创的公开视频元数据。"
+        "note": "共享原报道列出多部作品的近似套话，不是已核的短剧脚本原件。"
       }
     ],
-    "notes": "同类作品较多，尚无可核实的统一首创作者或单一原片。"
+    "notes": "“红果体”是对一类作品和仿写的称呼，不等于一句固定台词，也不涵盖红果短剧平台上的全部作品。站内题名只显示所用套话，不能给流派命名、某个模型、人或作品定首创。"
   },
   {
     "id": "recent-26-boji",
