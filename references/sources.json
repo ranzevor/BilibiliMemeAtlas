@@ -13033,5 +13033,16 @@
     "supports": "App Store中国区《原神》开发者现行简介以自研开放世界冒险RPG描述游戏，与社区仿介绍段形式相近，未见「你说得对，但是」引子。",
     "limitations": "仅比较现行商店介绍的文字结构；不是旧官网原件，不能给片段复制路径或首次拼接日期定论。不收录游戏简介正文。",
     "checked_at": "2026-12-04"
+  },
+  {
+    "id": "extra-src-bili-hmm-duckov-title",
+    "title": "“难道塔玩家玩这个不是简简单单？”哼哼哼啊啊啊啊啊啊！〖逃离鸭科夫〗实况〖土豆猫〗",
+    "url": "https://www.bilibili.com/video/BV1CFyUBXE1j/",
+    "publisher": "哔哩哔哩·《逃离鸭科夫》实况投稿",
+    "source_type": "community",
+    "access_level": "metadata",
+    "supports": "站方索引给出当前稿件题名，问句之后以叠写的「哼」「啊」作夸张反应。",
+    "limitations": "采用结果中该实况的索引现题，音源归因由另列社区文章记述。",
+    "checked_at": "2026-12-12"
   }
 ]
