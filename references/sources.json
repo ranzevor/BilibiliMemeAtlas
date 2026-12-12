@@ -1001,17 +1001,6 @@
     "limitations": "报道中的评价是评选方观点；不作为知识库收录禁令，亦不复制其未经必要核验的个案。 两个榜项仅支持语言用法和年度传播；原视频、词形首用及传入B站的路径另证。"
   },
   {
-    "id": "mid-src-2017-official",
-    "title": "汉语盘点：十大网络用语发布",
-    "url": "https://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/201712/t20171219_321948.html",
-    "publisher": "中华人民共和国教育部",
-    "source_type": "primary",
-    "access_level": "snippet",
-    "checked_at": "2026-10-23",
-    "supports": "2017 官方网络用语名单中打call、皮皮虾、扎心等。",
-    "limitations": "直开超时；只证实榜单名称，不能冒充 B站专门流行榜。"
-  },
-  {
     "id": "mid-src-2017-publisher",
     "title": "汉语盘点2017之年度十大网络用语发布",
     "url": "https://www.cp.com.cn/Content/2017/12-19/0813461065.html",
@@ -11075,5 +11064,71 @@
     "supports": "页面标2020年11月16日；作者周报现文把《感觉身体被掏空》列作彩虹合唱团相关作品。",
     "limitations": "只取该页对歌曲的现文称呼，不依据其他商业消息认定许可、原录音、节目或B站首发。",
     "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-battle-song-newrank-2020",
+    "title": "一条视频成本2万？“大祥哥”果然是最舍得花钱的吃播博主",
+    "url": "https://www.newrank.cn/article/detail/13581",
+    "publisher": "小埋／新榜",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2020年3月6日报道说明大祥哥的视频配乐《美味》是为视频另作、向《孤独的美食家》致敬的曲子，并转述观众在音乐响起时使用“战歌起”。",
+    "limitations": "报道提供曲名与观众用语的转述；这不是日剧原声记录，也没有给出可单独核对的弹幕和发送时刻。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "mid-src-battle-song-bili-tv-2020",
+    "title": "云视听小电视五一大放送！海量限免畅看大屏",
+    "url": "https://www.bilibili.com/opus/382800530906162481",
+    "publisher": "云视听小电视-TV／哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "页面标注编辑于2020年4月28日。电视端《孤独的美食家》限免介绍下的小标题使用“战歌起”。",
+    "limitations": "只取所见编辑标记和专栏现文；并非逐字弹幕、剧中音轨、实际播放或词句写入时刻的记录。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "mid-src-battle-song-zhoudao-2020",
+    "title": "爷青回！西游、仙剑、漫威英雄齐聚B站跨年“最美的夜”",
+    "url": "https://static.zhoudaosh.com/files/cnews/2020/20201231/5CAF0BD8F836DEA2119623EA13174CCED700A5DB7B85A5D01ECE5AF592E89928/17.html",
+    "publisher": "王琛／周到上海",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2020年12月31日报道以《战歌起》称哔哩哔哩“最美的夜”晚会的开场表演。",
+    "limitations": "采用报道中的节目称谓，不据此把开场认作一首同名曲目，也不从报道还原表演的完整音乐。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "mid-src-call-yaowen-paper-2017",
+    "title": "2017年度十大流行语 ，为不忘初心和砥砺奋进打call",
+    "url": "https://www.thepaper.cn/newsDetail_forward_1902311",
+    "publisher": "澎湃新闻",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2017年12月12日刊载《咬文嚼字》年度十大流行语。“打call”一项解释现场互动和泛化的支持、赞同。",
+    "limitations": "这份年度流行语与“汉语盘点2017”年度十大网络用语是两项评选；释文未定位中文词形的最早用例。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "mid-src-call-yoshimura-2017",
+    "title": "オタ芸モーションの誇張表現に関する研究",
+    "url": "https://gamescience.jp/2016/Paper/Yoshimura_2016.pdf#page=10",
+    "publisher": "吉村基／东京工科大学",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "封面标2017年3月的毕业论文，第10个PDF页面回顾20世纪70至80年代跟随歌曲齐声应援的“コール”。",
+    "limitations": "采用论文对日本偶像应援的回顾，不将该年代当作中文写法的形成或传入时间。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "mid-src-call-bili-live-column-2018",
+    "title": "《V家Live：萌新葱粉应援基本总结》",
+    "url": "https://www.bilibili.com/opus/107275578542793853",
+    "publisher": "愛してるミクさん／哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "页面标2018年4月16日，个人专栏现文用“打Call”介绍听众在现场随歌词喊声、复唱或回应的做法。",
+    "limitations": "只取页面时间和作者现文，不把所举演出场次定为中文用语日期，也不从文字确定现场原声。",
+    "checked_at": "2026-12-12"
   }
 ]
