@@ -6120,9 +6120,9 @@
     ],
     "category": "life",
     "era": "2021-2026",
-    "meaning": "以精瘦、肌肉有线条的体型为原点，把身材偏好夸张上升为自信乃至人生答案的抽象“理论”，常用于调侃成功学式说辞。",
+    "meaning": "把线条明显、肌肉量不过大的体型偏好称为「理论」，有人借它宣扬身材、自信和人际关系的联系，也有网友模仿这种把一个偏好讲成万能答案的口气。",
     "origin": {
-      "summary": "可核的本轮节点是邵艾伦Alan于2026年8月29日在B站发布的薄肌话题视频；普通形容词“薄肌”并非因此新造。",
+      "summary": "B站列表标邵艾伦Alan一条稿件2026年8月29日投稿，其索引题名写「薄肌」；另两条标注8月31日和9月7日投稿的稿件，索引现题分别写「论《薄肌理论》」和作者想亲自验证这一说法。新浪10月17日刊载的光明日报评论并列薄肌、大水和黄毛；10月25日刊载的中国青年报客户端稿把薄肌、大水和大睡作为日常偏好加上「理论」的例子。",
       "date": null,
       "precision": "unknown",
       "bilibili_role": "amplifier"
@@ -6150,28 +6150,47 @@
       {
         "source_id": "recent-src-26-boji-dict",
         "claims": [
-          "meaning",
-          "origin",
-          "date"
+          "meaning"
         ],
-        "note": "全文记述8月29日站内传播视频和“薄肌万能答案”的戏仿语义。"
+        "note": "二手释义记录8月29日传播线索，不能据它判首创日。"
       },
       {
         "source_id": "recent-src-26-lifestyle-theories-report",
         "claims": [
           "meaning"
         ],
-        "note": "光明日报正文分析薄肌及其他理论式玩梗。"
+        "note": "文化评论解释身材偏好说法如何被包装为「理论」。"
       },
       {
         "source_id": "recent-src-26-boji-bili",
         "claims": [
-          "platform_usage"
+          "meaning"
         ],
-        "note": "原传播视频可核公开列表链接，未读取视频实录。"
+        "note": "8月29日是列表所登稿件节点；题名写薄肌，未带完整词形。"
+      },
+      {
+        "source_id": "recent-src-boji-bili-shape-aug26",
+        "claims": [
+          "meaning"
+        ],
+        "note": "和更早仅见普通短词的列表项区分，说明完整词形在另一题名中可定位。"
+      },
+      {
+        "source_id": "recent-src-boji-bili-reply-sep26",
+        "claims": [
+          "meaning"
+        ],
+        "note": "题名直接呈现一种接话方式，不是实验结果。"
+      },
+      {
+        "source_id": "recent-src-2026-youth-theory-oct25",
+        "claims": [
+          "meaning"
+        ],
+        "note": "与更早单篇题名相区分，此处说明后来的概括语境。"
       }
     ],
-    "notes": "8月29日为本轮可核节点而非薄肌概念起源，作者完整论述及更早模仿链未逐项核读。"
+    "notes": "列表与索引可见不同题名，评论文章提供语言用法。普通词「薄肌」同完整梗名不是一回事；提出者更早完整发言及首个完整词形仍待考。"
   },
   {
     "id": "recent-26-dashui",
@@ -6182,12 +6201,12 @@
     ],
     "category": "life",
     "era": "2021-2026",
-    "meaning": "用随身拎大瓶白水、少喝甜饮料的举动配“强者喝大水”式口号，将普通习惯夸成身份态度、生活哲学的玩笑。",
+    "meaning": "把随身带一大瓶白水包装成生活姿态，用「弱者喝饮料，强者喝大水」把日常消费选择说成身份对照；也有人借同一句话自嘲，或者反过来调侃这种二分。",
     "origin": {
-      "summary": "2026年10月上旬该形式先见于抖音话题并扩散到B站，与薄肌等XX理论组成同类模板；不能以其名义推断科学饮水量。",
+      "summary": "封面新闻2026年10月23日采访中，推广者自述9月30日第一次发布自己的相关视频；羊城晚报10月8日报道的10月5日抖音话题是另一传播节点。B站两条分别标注10月11日和12日投稿的稿件，索引现题分别用「进入大水时代」和「喝大水理论」；标注10月21日的对谈稿索引并列大水与薄肌。10月17日光明日报评论并列薄肌、大水和黄毛，10月25日新浪刊载的中国青年报客户端稿另把薄肌、大水和大睡并列。封面新闻还记有受访者反对按口号分强弱及评论区自嘲。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -6197,8 +6216,7 @@
       ],
       "example": "写完两百行代码开始研究大水理论，我先去倒一杯。",
       "avoid": [
-        "一次性大量灌水并非保健建议",
-        "不要用喝水习惯给人划分高低"
+        "把饮品选择当作身份高低"
       ]
     },
     "lifecycle": "volatile",
@@ -6212,27 +6230,54 @@
       {
         "source_id": "recent-src-26-dashui-report",
         "claims": [
-          "meaning",
-          "origin"
+          "meaning"
         ],
-        "note": "羊城晚报全文说明10月5日抖音话题与“弱者/强者”叙事。"
+        "note": "10月8日报道10月5日抖音话题节点，不是最初上传时间。"
       },
       {
         "source_id": "recent-src-26-lifestyle-theories-report",
         "claims": [
           "meaning"
         ],
-        "note": "光明日报全文将其列入XX理论玩梗现象。"
+        "note": "同系列口号的传播语境。"
       },
       {
         "source_id": "recent-src-26-theories-bili",
         "claims": [
-          "platform_usage"
+          "meaning"
         ],
-        "note": "B站已有薄肌、大水理论联合讨论投稿元数据。"
+        "note": "10月21日站内讨论稿的标题和简介索引，不替代对谈文字或实际说话。"
+      },
+      {
+        "source_id": "recent-src-dashui-cover-interview-oct26",
+        "claims": [
+          "meaning"
+        ],
+        "note": "既有更早日子只是受访者自述；后出的采访并非原视频归档。"
+      },
+      {
+        "source_id": "recent-src-dashui-bili-era-oct26",
+        "claims": [
+          "meaning"
+        ],
+        "note": "短式题名独立见于站内元数据。"
+      },
+      {
+        "source_id": "recent-src-dashui-bili-opinion-oct26",
+        "claims": [
+          "meaning"
+        ],
+        "note": "用词加有「喝」，与另条「大水时代」题名不是同一条。"
+      },
+      {
+        "source_id": "recent-src-2026-youth-theory-oct25",
+        "claims": [
+          "meaning"
+        ],
+        "note": "中国青年报客户端稿用大水与薄肌、大睡举例，说明「理论」作为日常口号和二创标签。"
       }
     ],
-    "notes": "抖音节点不等于B站首次出现时间；饮水具体健康适用条件不属于梗史事实。"
+    "notes": "9月30日是受访者所述自己的发稿时间，10月5日是报道所记抖音话题；B站索引现题、投稿标注和媒体评论各属对应材料。"
   },
   {
     "id": "recent-26-huangmao",
@@ -6242,12 +6287,12 @@
     ],
     "category": "life",
     "era": "2021-2026",
-    "meaning": "并非真的建议染黄发，而是借“黄毛”刻板反差强调敢做决定、不端着、减少内耗的抽象生活“理论”，常与薄肌、大水理论并列。",
+    "meaning": "借「黄毛」的刻板形象给敢决定、少端着、少内耗的心态起一个夸张名字。对谈和转述中也会写「黄毛思维」；这里说的是行动态度，并非发色分类。",
     "origin": {
-      "summary": "2026年10月与其他XX理论共同传播；光明日报文章说明其概念和反讽式命名，B站同月讨论该话题。",
+      "summary": "一条B站对谈稿标注2026年10月9日投稿，索引现题并列薄肌理论与黄毛理论。另一篇文章的页面索引带10月11日编辑标记，所见改写段落分别采用「黄毛理论」和「黄毛思维」。10月17日新浪刊载的光明日报评论把黄毛理论解释为一种以反差命名的心态，并列薄肌、大水。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -6272,20 +6317,26 @@
       {
         "source_id": "recent-src-26-lifestyle-theories-report",
         "claims": [
-          "meaning",
-          "origin"
+          "meaning"
         ],
-        "note": "全文解释其并非染发而是某种心态式表达，属于XX理论家族。"
+        "note": "评论解释反差命名及与薄肌、大水并行，不作命名首创证据。"
       },
       {
         "source_id": "recent-src-26-huangmao-bili",
         "claims": [
+          "meaning"
+        ],
+        "note": "10月9日所标稿件的现行索引题名写全词，未把稿件日期、题名写入和原话混为一事。"
+      },
+      {
+        "source_id": "recent-src-huangmao-bili-essay-oct26",
+        "claims": [
           "platform_usage"
         ],
-        "note": "10月B站长谈标题提及黄毛理论。"
+        "note": "所见为改写作者的站内文字节录和编辑标记。"
       }
     ],
-    "notes": "发起人及最早传播节点未核实；B站材料只核标题。"
+    "notes": "索引现题记录对谈的介绍方式；索引节录记录改写作者所用两种词形，10月11日是页面的编辑标记。"
   },
   {
     "id": "recent-26-bluefish",

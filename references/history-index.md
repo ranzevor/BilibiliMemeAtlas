@@ -252,10 +252,10 @@
 | 211 | XX笑传之CCB | `recent-ccb-template` | 2021-2026 / guichu | 部分核实 | origin、platform_usage | 2024年是游民文章回顾范围；2025年可定位的是题名、作者成文与页面创建记录。2023年日期来自再作说明，不用这些节点填定首发、首位作者或站内首条用法。 |
 | 212 | 圆头耄耋 | `recent-maodie` | 2021-2026 / guichu | 部分核实 | origin、platform_usage | 上述是题名、字词解释和传播记录。猫咪形象的原始上传、首次使用和可核验的传播路线仍待考；非猫咪语境的「耄耋」保留普通词义。 |
 | 213 | 肌肉金轮 | `recent-muscle-jinlun` | 2021-2026 / guichu | 部分核实 | origin、platform_usage | 站内可定位的是对比稿题名和现行简介；斗鱼活动预告和报道分别提供正式接梗与跨平台传播记录。原作首次发布和素材授权链仍待考。 |
-| 214 | 薄肌理论 | `recent-26-boji` | 2021-2026 / life | 部分核实 | platform_usage | 8月29日为本轮可核节点而非薄肌概念起源，作者完整论述及更早模仿链未逐项核读。 |
-| 215 | 大水理论 | `recent-26-dashui` | 2021-2026 / life | 部分核实 | platform_usage | 抖音节点不等于B站首次出现时间；饮水具体健康适用条件不属于梗史事实。 |
+| 214 | 薄肌理论 | `recent-26-boji` | 2021-2026 / life | 部分核实 | origin、platform_usage | 列表与索引可见不同题名，评论文章提供语言用法。普通词「薄肌」同完整梗名不是一回事；提出者更早完整发言及首个完整词形仍待考。 |
+| 215 | 大水理论 | `recent-26-dashui` | 2021-2026 / life | 部分核实 | origin、platform_usage | 9月30日是受访者所述自己的发稿时间，10月5日是报道所记抖音话题；B站索引现题、投稿标注和媒体评论各属对应材料。 |
 | 216 | 狗熊哆嗦毛 | `recent-26-gouxiong` | 2021-2026 / life | 部分核实 | platform_usage | 未确认原教材出版年份及B站首次剪辑作者。 |
-| 217 | 黄毛理论 | `recent-26-huangmao` | 2021-2026 / life | 部分核实 | platform_usage | 发起人及最早传播节点未核实；B站材料只核标题。 |
+| 217 | 黄毛理论 | `recent-26-huangmao` | 2021-2026 / life | 部分核实 | origin、platform_usage | 索引现题记录对谈的介绍方式；索引节录记录改写作者所用两种词形，10月11日是页面的编辑标记。 |
 | 218 | 闪身步 | `recent-26-shanshenbu` | 2021-2026 / life | 部分核实 | platform_usage | 教材录制和2018年网络上传是不同节点；B站最早二创及单一爆发源未核实。 |
 | 219 | 显眼包 | `recent-attention-grabber` | 2021-2026 / life | 部分核实 | origin、platform_usage | 媒体对平台首创有不同简化说法，不采用唯一首创结论。 |
 | 220 | 重庆落地签 | `recent-chongqing-visa` | 2021-2026 / life | 部分核实 | meaning、origin、platform_usage | 直接页面打开超时，仅核到可读索引；首创时间未知。 |

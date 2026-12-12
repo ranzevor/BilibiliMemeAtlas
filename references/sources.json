@@ -13176,5 +13176,82 @@
     "supports": "2026年1月1日刊载文章把「圆头耄耋」哈气表情包解释为情绪表达，并讨论它和哈基米音视频二创形象的交叠。",
     "limitations": "仅采作者论述的文化用法，不作动物遭遇、个人行为或原始素材权利的核证；不收录图片。",
     "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-boji-bili-shape-aug26",
+    "title": "论《薄肌理论》",
+    "url": "https://www.bilibili.com/video/BV1zGt869EMp/",
+    "publisher": "哔哩哔哩·稿件元数据",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "站方索引中的题名写「论《薄肌理论》」，稿件标2026年8月31日。",
+    "limitations": "只取所标稿件日和当前题名索引，不确定题名写入、稿件观点、首发、体型或锻炼效果。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-boji-bili-reply-sep26",
+    "title": "我决定用90天，亲自验证邵艾伦Alan的“薄肌理论”",
+    "url": "https://www.bilibili.com/video/BV11HbA6dEqp/",
+    "publisher": "哔哩哔哩·稿件元数据",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "站方索引给出2026年9月7日所标稿件，题名用完整词形并写作者打算亲自验证。",
+    "limitations": "只采题名表达，不证明作者实际执行、节目内容或健康和社交成效。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-2026-youth-theory-oct25",
+    "title": "“万物皆可理论”？生活还得自己做主｜校媒观澜",
+    "url": "https://finance.sina.com.cn/jjxw/2026-10-25/doc-iniwncym9669606.shtml",
+    "publisher": "新浪财经·中国青年报客户端",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2026年10月25日转载文字将薄肌、大水、大睡并列，把日常小事冠为「理论」分析为口号化表达与二创标签。",
+    "limitations": "只采用文章的表述分析，不给任何观点补上医学或锻炼依据；不证明首发及所列标签都有相同传播路径。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-dashui-cover-interview-oct26",
+    "title": "“弱者喝饮料，强者喝大水”刷屏，践行者却说“喝水不分强弱”：大瓶水类目三年占比微增，门店销售无明显增长",
+    "url": "https://k.sina.com.cn/article_1496814565_593793e5020027ey0.html?from=news&subch=onews",
+    "publisher": "新浪新闻·封面新闻",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "封面新闻10月23日报道记载当天访问，推广者自述9月30日首次发自己的相关视频；报道同时记下「全网进入大水时代」话题和受访者不同意强弱对照的说法。",
+    "limitations": "区分记者明示的采访与刊载日期、受访者自报时间和原始发文。只采用词形及用法，不采用量、消费额、私人健康访谈或图片。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-dashui-bili-era-oct26",
+    "title": "进入大水时代",
+    "url": "https://www.bilibili.com/video/BV1VwpE6PEfo/",
+    "publisher": "哔哩哔哩·稿件元数据",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "站方索引中现题写「进入大水时代」，稿件标2026年10月11日。",
+    "limitations": "仅为题名与所标稿件日期，不核定视频言论、首发或同词实际写入日期。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-dashui-bili-opinion-oct26",
+    "title": "〖思忖〗互联网又一朵无趣的浪花——喝大水理论",
+    "url": "https://www.bilibili.com/video/BV1xSpZ6eErA/",
+    "publisher": "哔哩哔哩·稿件元数据",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "站方索引题名写「喝大水理论」，稿件标2026年10月12日。",
+    "limitations": "仅采当前索引上的题名与所标稿件日；题名的评价不替代视频正文、平台起点或医疗建议。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-huangmao-bili-essay-oct26",
+    "title": "邵艾伦×孙宇晨深度对谈 转知乎体文章",
+    "url": "https://www.bilibili.com/opus/1257269384359968772",
+    "publisher": "哔哩哔哩·个人专栏",
+    "source_type": "community",
+    "access_level": "snippet",
+    "supports": "站方页面的可见索引节录有2026年10月11日编辑标记，改写文章的所见段落以「黄毛理论」和「黄毛思维」讨论心态。",
+    "limitations": "采用该页面的署名、编辑标记和可见正文节录；原播客音轨与全文转写属于不同材料。",
+    "checked_at": "2026-12-04"
   }
 ]
