@@ -4880,12 +4880,12 @@
     ],
     "category": "esports",
     "era": "2021-2026",
-    "meaning": "把“对牛弹琴”改写成围绕Ning与王多多“城墙”比喻争议的谐音评价。",
+    "meaning": "仿“对牛弹琴”造出的电竞调侃，指围绕《英雄联盟》解说“城墙”比喻的争论。“宁”扣选手Ning的名字，“墙”扣赛后讨论的比喻，也可用来调侃双方各说各话。",
     "origin": {
-      "summary": "2024英雄联盟世界赛期间的解说与直播争议被观众概括成此词。",
+      "summary": "2024年10月19日《英雄联盟》S14四分之一决赛，T1以3比0战胜TES。10月22日电竞报道把选手Ning与解说王多多围绕“城墙”用法的分歧同“对宁谈墙”联系起来；同日搜狐号文章标题写“对宁弹墙”，正文写“对宁谈墙”。B站索引所见一条释梗稿题名用“对宁谈墙”，稿件标10月24日投稿。另有一篇页标12月19日的BB姬Studio专栏，在讨论青海摇活动时用“对宁谈墙”作对照。",
       "date": "2024",
       "precision": "year",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -4908,23 +4908,52 @@
     "evidence_status": "partial",
     "evidence": [
       {
+        "source_id": "recent-src-ning-ithome-worlds24",
+        "claims": [
+          "date"
+        ],
+        "note": "为2024年赛事时间提供独立锚点，不把比赛日写成该词首发日。"
+      },
+      {
+        "source_id": "recent-src-ning-gamersky-oct22",
+        "claims": [
+          "meaning",
+          "origin"
+        ],
+        "note": "有刊日的同期文字见证，报道转述的发言不当原直播逐字记录。"
+      },
+      {
+        "source_id": "recent-src-ning-sohu-oct22",
+        "claims": [
+          "meaning"
+        ],
+        "note": "同篇原作者标题、正文兼见两种写法，旧别名得同期文字证实。"
+      },
+      {
         "source_id": "recent-src-game-memes24",
         "claims": [
           "meaning",
-          "origin",
-          "date"
+          "origin"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "年末17173回顾将该词与同场解说争议联系；其他话题及评价不在本词证据范围。"
       },
       {
         "source_id": "recent-src-ning-bili",
         "claims": [
           "platform_usage"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "早期B站释梗稿的题名例；仅元数据，原始弹幕及传播规模另考。"
+      },
+      {
+        "source_id": "recent-src-ning-bili-qinghai-dec24",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "夜間瀨玻璃署名正文的比较用例；12月19日为该篇专栏页标，10月24日为另一稿件的投稿标注。"
       }
     ],
-    "notes": "只解释指代与传播，不采盘点文章的站队或人格评价。"
+    "notes": "比赛日期、报道刊日、稿件标注的投稿日分别对应不同对象。同期文字能说明这两个词形及其指代；原始直播、词形最初使用与站内完整实录需其他材料。"
   },
   {
     "id": "recent-wenjing-aunt",
