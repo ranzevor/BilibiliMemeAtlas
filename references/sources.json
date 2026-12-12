@@ -832,7 +832,7 @@
     "source_type": "primary",
     "access_level": "full",
     "checked_at": "2026-12-11",
-    "supports": "2020 直播梗的含义：针不戳、芜湖起飞、痛苦面具、歪比巴卜、肉蛋葱鸡等。 斗鱼页面标2021年1月7日；2020年十大弹幕的第7项合列“歪比歪比／歪比巴卜”，正文联系戴夫拟音和大司马模仿。",
+    "supports": "2020 直播梗的含义：针不戳、芜湖起飞、痛苦面具、歪比巴卜、肉蛋葱鸡等。 斗鱼页面标2021年1月7日；2020年十大弹幕的第7项合列“歪比歪比／歪比巴卜”，正文联系戴夫拟音和大司马模仿。 该官网2020年度榜正文第一项写“就这？”、第二项写“针不戳”。",
     "limitations": "榜单属于斗鱼，不是 B站榜单；站内使用另行注明。"
   },
   {
@@ -853,9 +853,9 @@
     "publisher": "17173 正惊游戏",
     "source_type": "secondary",
     "access_level": "full",
-    "checked_at": "2026-10-23",
-    "supports": "你在教我做事、不会吧、我柜子动了、网抑云和阿巴阿巴的当年使用。",
-    "limitations": "含调侃和未经证实的未成年人健康推测；不采这些推测，也不将作者讽刺当成建议。"
+    "checked_at": "2026-12-11",
+    "supports": "你在教我做事、不会吧、我柜子动了、网抑云和阿巴阿巴的当年使用。 同篇“就这”一节转述炫神在游戏对线时使用重复式“就这？就这？”表达不屑。",
+    "limitations": "含调侃和未经证实的未成年人健康推测；不采这些推测，也不将作者讽刺当成建议。 该段赛季回顾不等于原录播日期或首次使用。"
   },
   {
     "id": "mid-src-cross20",
@@ -10810,6 +10810,72 @@
     "access_level": "full",
     "supports": "B站页面标编辑于2022年10月30日；作者现题以“17张牌你能秒我？”引出《萌宠大冒险》的刷牌教学。",
     "limitations": "只采用现题和实际攻略语境。其页面编辑标记不是首发日、题名写入时点、原斗地主玩法或直播时间。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-douyu20-emotes-sohu",
+    "title": "请查收：2020斗鱼十大弹幕表情包",
+    "url": "https://www.sohu.com/a/443108160_515611",
+    "publisher": "斗鱼直播平台／搜狐",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "署名斗鱼直播平台的搜狐文章标2021年1月7日，按顺序列2020年度第1项“就这”、第2项“针不戳”，文首另写斗鱼2020年全年弹幕109亿条。",
+    "limitations": "仅取斗鱼作者文字中的榜项、顺序与全站概数，不收录表情包图像。109亿是斗鱼站点年度总量，不是任何单项次数或B站数据。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-just-this-paper-2020",
+    "title": "当代网民实录：干啥啥不行，阴阳怪气第一名",
+    "url": "https://www.thepaper.cn/newsDetail_forward_8195501",
+    "publisher": "凤凰WEEKLY／澎湃号·媒体",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "页面标2020年7月8日，凤凰WEEKLY作者设问网上回复时列出重复式“就这？就这？”。",
+    "limitations": "仅用文章直接写出的重复反问和语境，不将其认作原弹幕或常用反问首次出现。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-just-this-bili-anime-2022",
+    "title": "那些曾经值得一看的动漫（2020年番剧盘点）〖补番系列(个人向）",
+    "url": "https://www.bilibili.com/opus/713837806878720065",
+    "publisher": "哔哩哔哩专栏／次元壁的忧伤",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "B站页面标2022年10月6日；作者现文用“结果就这？”写自己对一部动画的期待落差。",
+    "limitations": "2020年是被盘点动画的年份，页面标2022年。只取作者现文语用，不作动画对白、弹幕或词形写入日期。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-just-this-douyu-observation-2021",
+    "title": "斗鱼年度十大弹幕背后，梗文化之下的游戏社区",
+    "url": "https://www.jiemian.com/article/5512909.html",
+    "publisher": "游戏观察／界面新闻·JMedia",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "界面新闻2021年1月7日刊载的游戏观察文章把2020年斗鱼单项“就这？”的发送次数写作4000万次，另以109亿概述平台全年总量。",
+    "limitations": "4000万是该报道给“就这？”的口径，不转给“针不戳”或其他名次；109亿是平台全部弹幕的概数，两个数字均非B站统计或词的起源。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-needle-3dm-2020",
+    "title": "说出“WDNMD”的茄子，印证了新时代“民间艺人”的崛起",
+    "url": "https://www.3dmgame.com/original/3742663.html",
+    "publisher": "贞酒歌／3DM专栏",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "3DM页面标2020年10月29日；作者解释“针不戳”是“真不错”的口音谐写，将其与茄子的出游感叹联系起来，另举站内观众用法与字面“针”的二创。",
+    "limitations": "只用作者对同音、语境和传播的文字描述；未核原出游视频、站内原始弹幕、播出时点、播放统计或最早写法。",
+    "checked_at": "2026-12-11"
+  },
+  {
+    "id": "mid-src-needle-bili-ecology-2024",
+    "title": "一个普通昆虫爱好者的年终总结",
+    "url": "https://www.bilibili.com/opus/1017003824280240137",
+    "publisher": "哔哩哔哩专栏／玩虫小佛",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "页面标2024年12月31日，作者现文以“针不戳”赞叹广州生态观察。",
+    "limitations": "只取作者局部用词与语境，不收录具体采集定位、个人信息、图片或弹幕；页面日期不标该词历史首用。",
     "checked_at": "2026-12-11"
   }
 ]
