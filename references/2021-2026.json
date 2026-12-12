@@ -4661,16 +4661,17 @@
     "term": "载物的音乐盒",
     "aliases": [
       "载物音乐盒",
-      "豆豆音乐盒"
+      "豆豆音乐盒",
+      "载物的专属音乐盒"
     ],
     "category": "esports",
     "era": "2021-2026",
-    "meaning": "CS社区对apEX场上夸张反应的戏称；具体触发场景待原片核验。",
+    "meaning": "在CS观赛语境中，“载物”是ZywOo的昵称；“载物的音乐盒”通常指他的队友apEX做出的夸张反应，比如起身庆祝。",
     "origin": {
-      "summary": "CS电竞报道将apEX与该称呼联系；2023B站已有解释视频的标题记录，尚未核完整动作原片。",
+      "summary": "站方索引所见抖音稿标2023年4月25日，现题用“载物的音乐盒”；B站同名释梗稿所标投稿日是6月18日。Team Vitality于6月22日在巴黎Major战报中把ZywOo与apEX列为同队选手。2025年4月3日兰博电竞将该词列于apEX段落，6月23日虎扑作者写作“载物的专属音乐盒”。另有B站稿件现题倒过来称载物为“音乐盒”，属于题名里的变用。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -4691,23 +4692,49 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "recent-src-musicbox",
+        "source_id": "recent-src-musicbox-douyin-apr23",
         "claims": [
-          "meaning",
-          "origin"
+          "meaning"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "和站内所见的晚些题名分开，不能倒推该词从哪个平台传出。"
       },
       {
         "source_id": "recent-src-musicbox-bili",
         "claims": [
-          "platform_usage",
-          "date"
+          "platform_usage"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "既有站内索引登记2023年6月18日的释梗稿与同名题目；只核稿件文本元数据。"
+      },
+      {
+        "source_id": "recent-src-musicbox-vitality-jun23",
+        "claims": [
+          "meaning"
+        ],
+        "note": "确认两名选手是不同的人、彼时为队友；战报不使用这个比喻。"
+      },
+      {
+        "source_id": "recent-src-musicbox",
+        "claims": [
+          "meaning"
+        ],
+        "note": "2025年4月3日报道将题句用作apEX段的叙述小标题，不证明特定触发或作为动作的原始记录。"
+      },
+      {
+        "source_id": "recent-src-musicbox-hupu-jun25",
+        "claims": [
+          "meaning"
+        ],
+        "note": "直接区分被叫‘音乐盒’的选手与‘载物’，同时提供可查变体。"
+      },
+      {
+        "source_id": "recent-src-musicbox-bili-reverse-mar25",
+        "claims": [
+          "meaning"
+        ],
+        "note": "另一篇B站稿件的当前题名把ZywOo称作“音乐盒”，展示了角色互换的用法。"
       }
     ],
-    "notes": "载物通常指ZywOo，音乐盒在此指apEX的反应；首次解说和完整动作原片尚未核验。 所引文字没有证明动作总由ZywOo得分触发，也没有核验“自动播放”的具体原片。"
+    "notes": "2025年3月7日稿件的现题把ZywOo叫作“音乐盒”，是对常见指代的角色互换。"
   },
   {
     "id": "recent-ccb-template",
