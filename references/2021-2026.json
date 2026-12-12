@@ -2646,12 +2646,12 @@
     ],
     "category": "music",
     "era": "2021-2026",
-    "meaning": "借儿歌节奏描绘重复操作或可爱动作，也被改编为各种劳动场景。",
+    "meaning": "用幼儿手指游戏中重复的短句描写反复动作，并可替换地点和动作，把花园改成工地等劳动场景。",
     "origin": {
-      "summary": "2023幼教唱跳视频带动传播，歌词和教学歌曲本身更早。",
+      "summary": "央广网2023年5月5日报道回查到标2021年3月10日的一条抖音《小小花园》投稿，并分别报道2023年4月的手指游戏表演、部分稿件所用的《听妈妈的话》伴奏和劳动场景的仿写。B站一则标5月2日投稿的挖机稿，索引现题把句式套进工地；另有标5月15日编辑的B站品牌专栏现文，把地点换成展区。2023年12月8日《语言文字周报》十大网络流行语收录完整词形。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -2674,13 +2674,33 @@
       {
         "source_id": "recent-src-slang23",
         "claims": [
-          "meaning",
-          "date"
+          "meaning"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "12月8日《语言文字周报》十大网络流行语名单所录的词形。"
+      },
+      {
+        "source_id": "recent-src-dig-cnr-may23",
+        "claims": [
+          "meaning"
+        ],
+        "note": "区分记者回查的2021稿件标记和2023年传播、配乐及仿写。"
+      },
+      {
+        "source_id": "recent-src-dig-bili-work-may23",
+        "claims": [
+          "meaning"
+        ],
+        "note": "工地劳动场景及词形来自现题。"
+      },
+      {
+        "source_id": "recent-src-dig-bili-expo-may23",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "作者把地点换成展区写逛展感想。"
       }
     ],
-    "notes": "该来源主要确认年度流行；词曲原始作者与最早传播待单独核验。"
+    "notes": "较早稿件日期来自记者回查；工地例见索引现题，展区例见作者正文。表演、伴奏与后来仿写分别归属。"
   },
   {
     "id": "recent-start-genshin",

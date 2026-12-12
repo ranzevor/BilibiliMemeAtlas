@@ -14122,5 +14122,38 @@
     "checked_at": "2026-12-12",
     "supports": "署名账号的稿件标2025年10月11日投稿，现题称《没出息》加长版，现简介另提之后的正式完整版。",
     "limitations": "所据为当前题名、简介与稿件标注。"
+  },
+  {
+    "id": "recent-src-dig-cnr-may23",
+    "title": "“挖呀挖呀挖”火了！原发视频作者遭网暴，当事人回应",
+    "url": "https://news.cnr.cn/dj/20230505/t20230505_526241904.shtml",
+    "publisher": "央广网",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2023年5月5日报道回查一条日期为2021年3月10日的《小小花园》投稿，并区分2023年4月手指游戏表演、既有歌曲伴奏及多种劳动仿写。",
+    "limitations": "2021年稿件日期为记者查页转述，2023年伴奏与表演仅据报道归属。",
+    "checked_at": "2026-12-05"
+  },
+  {
+    "id": "recent-src-dig-bili-work-may23",
+    "title": "工地挖机稿件（题名含「挖呀挖呀挖」）",
+    "url": "https://www.bilibili.com/video/BV1Gc411T7Nw/",
+    "publisher": "哔哩哔哩·稿件元数据",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "B站索引显示标为2023年5月2日的稿件现题把「挖呀挖呀挖」用于工地，看得见具体改写场景。",
+    "limitations": "所据为现题中的工地场景、短词与稿件标注。",
+    "checked_at": "2026-12-05"
+  },
+  {
+    "id": "recent-src-dig-bili-expo-may23",
+    "title": "走，一起逛首钢园，打卡宝德展区，挖“警”彩！",
+    "url": "https://www.bilibili.com/opus/795751358813700101",
+    "publisher": "哔哩哔哩·品牌专栏",
+    "source_type": "community",
+    "access_level": "full",
+    "checked_at": "2026-12-12",
+    "supports": "页面标2023年5月15日编辑，作者用「挖呀挖呀挖」写逛展后感，将地点换成首钢园与展台。",
+    "limitations": "采用作者写展会感想时的现文短句。"
   }
 ]
