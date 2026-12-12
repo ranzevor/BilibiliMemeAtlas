@@ -12098,5 +12098,49 @@
     "supports": "站方索引所见一条稿件题名以“我是真人？”和“不是AI？”并列设问，索引标2026年1月28日投稿。",
     "limitations": "只据索引题名和所标投稿日；不据此确认音视频内容、创作方法、入题时间或与晚会弹幕有传播联系。",
     "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-really-bili-stream-2023",
+    "title": "尊嘟假嘟！？！！！",
+    "url": "https://www.bilibili.com/video/BV1mh411F7jw/",
+    "publisher": "哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "B站公开索引题名出现完整词形；索引简介称稿件所用素材来自2023年5月22日的直播录像。",
+    "limitations": "素材日期由简介自报，不等于稿件投稿日、标题写入时刻、直播里确曾说这句话或原弹幕发送日期。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-really-south-aug23",
+    "title": "最近，谁还没听过“尊嘟假嘟”？",
+    "url": "https://static.nfnews.com/content/202308/22/c8018569.html",
+    "publisher": "南方+·南方新闻网",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2023年8月22日南方网综合报道解释“尊嘟假嘟”是“真的假的”的谐音，可结合颜文字表达轻松疑问，并将宠物语气文案写为一种说法。",
+    "limitations": "采用现文的释义、聊天语境及明确归属的出处说法；未从文章定位微博原帖、原始宠物图片或授权。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-really-douyin-annual23",
+    "title": "心向远方·步履不停：2023抖音年度观察报告",
+    "url": "https://file.digitaling.com/eImg/uimages/20240202/1706853402934638.pdf#page=17",
+    "publisher": "抖音热点、巨量算数联合发布（数英托管）",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "报告印刷第15页的“2023年抖音热点年度热梗”列“尊嘟假嘟”为03；同一列另有“命运的齿轮开始转动”05、“泰裤辣”06、“哈基米”08和“显眼包”09。",
+    "limitations": "采用表列及表下注明的2023年1月1日至12月10日统计区间；排名按上榜热点播放量筛选，不能证明首用、B站排名或全网普及率。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-2024-bili-tlf-networds",
+    "title": "叮咚！请查收2024年度网络热词......",
+    "url": "https://www.bilibili.com/opus/1016686022456508422",
+    "publisher": "哔哩哔哩·吐鲁番网警",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "页面标2024年12月30日，署名吐鲁番网警的B站专栏把“尊嘟假嘟”用作小节热词，现文释为可爱、俏皮的疑问；同一原文也给“显眼包”“city不city”释义。",
+    "limitations": "现文所署来源为公安部网安局。这是站内作者发布的语用解释和自拟文字例句，不是B站年度榜、真实事件或评论与弹幕原件。",
+    "checked_at": "2026-12-04"
   }
 ]

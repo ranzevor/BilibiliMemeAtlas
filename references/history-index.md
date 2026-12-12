@@ -220,7 +220,7 @@
 | 179 | 嘴替 | `recent-mouthpiece` | 2021-2026 / community | 部分核实 | origin | 两项年度活动分别留下推荐与入选记录；构词分析与首次使用是不同问题。B站稿件现题和专栏作者现文分别登记，早期正文、最早用例与传播链仍待定位。 |
 | 180 | 预制XX | `recent-prefabricated` | 2021-2026 / community | 部分核实 | origin、platform_usage | 食品用语和生活比喻是两个语境；提前准备并不必然带贬义。站内出处限于已见题名及投稿索引，首次使用和直接原帖尚待定位。 |
 | 181 | 我是真人 | `recent-real-person` | 2021-2026 / community | 部分核实 | origin | 统计对应一场直播，节目名与弹幕的对应来自同期报道，社区作者解释观众用语。普通字面设问和春晚互动是不同用例；首创来源、跨场次传播与平台所起角色仍待定位。 |
-| 182 | 尊嘟假嘟 | `recent-really` | 2021-2026 / community | 部分核实 | platform_usage | 未取得最早微博原帖；不把宠物图片来源认定为已获授权。 |
+| 182 | 尊嘟假嘟 | `recent-really` | 2021-2026 / community | 部分核实 | origin | 剪辑稿件的索引区分现题与素材直播日期；宠物文案来源是同期报道所述线索。词形首发帖及原配图权属仍需原件。 |
 | 183 | 水灵灵地XX | `recent-shuilingling` | 2021-2026 / community | 部分核实 | platform_usage | 来源只描述偶像视频背景，不给出未经核实的首发日期。 |
 | 184 | 那咋了 | `recent-so-what` | 2021-2026 / community | 部分核实 | platform_usage | 不确定最早平台和作者；普通反问与流行模板应消歧。 |
 | 185 | 从夯到拉 | `recent-tier-list` | 2021-2026 / community | 部分核实 | origin、platform_usage | 五档名称属于常见版本，不代表唯一格式；不认定2025是Tier list概念起点。 |

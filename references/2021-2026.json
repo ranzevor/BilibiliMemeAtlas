@@ -1918,12 +1918,12 @@
     ],
     "category": "community",
     "era": "2021-2026",
-    "meaning": "“真的假的”的可爱化谐音，轻松表达惊讶或怀疑。",
+    "meaning": "把“真的假的”写成俏皮的谐音，表示有点惊讶、好奇或不太相信；聊天中也可以单说“尊嘟”或“假嘟”接话。",
     "origin": {
-      "summary": "2023宠物表情包和社交平台传播，相关报道列出微博来源线索。",
+      "summary": "B站一条剪辑的公开索引以“尊嘟假嘟”作题，简介另标所用直播为2023年5月22日。8月22日南方网综合稿把它释为“真的假的”的谐音，举搭配颜文字的聊天用法，也把模仿宠物说话的文案列为一说。抖音热点与巨量算数的2023年观察报告在年度热梗表列第3位。2024年12月30日B站的吐鲁番网警专栏现文将它用作热词标题并示例说明。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -1942,15 +1942,44 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "recent-src-slang23-commercial",
+        "source_id": "recent-src-really-bili-stream-2023",
         "claims": [
           "meaning",
-          "origin"
+          "platform_usage"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "题名体现夸张疑问语气，2023年5月22日仅作简介所标素材直播日。"
+      },
+      {
+        "source_id": "recent-src-really-south-aug23",
+        "claims": [
+          "meaning"
+        ],
+        "note": "同一字面可以表达疑问、好奇或俏皮惊讶，宠物模仿为报道线索。"
+      },
+      {
+        "source_id": "recent-src-really-douyin-annual23",
+        "claims": [
+          "meaning"
+        ],
+        "note": "区分同页年度‘热梗’列和‘玩法’列；作为抖音传播节点，不作起源佐证。"
+      },
+      {
+        "source_id": "recent-src-2024-bili-tlf-networds",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "完整词形实际出现在站内文字，例句是专栏所举用法。"
+      },
+      {
+        "source_id": "recent-src-slang23-commercial",
+        "claims": [
+          "meaning"
+        ],
+        "note": "同期营销盘点的宠物表情包关联只作传播语境，不把企业归因为已核原帖。"
       }
     ],
-    "notes": "未取得最早微博原帖；不把宠物图片来源认定为已获授权。"
+    "notes": "剪辑稿件的索引区分现题与素材直播日期；宠物文案来源是同期报道所述线索。词形首发帖及原配图权属仍需原件。"
   },
   {
     "id": "recent-attention-grabber",
