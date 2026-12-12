@@ -11809,7 +11809,7 @@
     "publisher": "文汇报（许旸）／中国作家网",
     "source_type": "secondary",
     "access_level": "full",
-    "supports": "2024年12月16日转载页正文称12月12日《语言文字周报》公布年度十大网络流行语，包含‘古希腊掌管××的神’和‘偷感（很重）’；同天另一机构另发十大网络用语。",
+    "supports": "2024年12月16日转载页正文称12月12日《语言文字周报》公布年度十大网络流行语，包含‘古希腊掌管××的神’和‘偷感（很重）’；同天另一机构另发十大网络用语。同一报道还明确列本次《语言文字周报》榜内的“那咋了”“（就这么）水灵灵地××”。",
     "limitations": "仅据报道确定两项榜单各自的类别及列词，不并榜、不当首次使用，也不据其他词条入选推定出处。",
     "checked_at": "2026-12-12"
   },
@@ -12141,6 +12141,94 @@
     "access_level": "full",
     "supports": "页面标2024年12月30日，署名吐鲁番网警的B站专栏把“尊嘟假嘟”用作小节热词，现文释为可爱、俏皮的疑问；同一原文也给“显眼包”“city不city”释义。",
     "limitations": "现文所署来源为公安部网安局。这是站内作者发布的语用解释和自拟文字例句，不是B站年度榜、真实事件或评论与弹幕原件。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-water-bili-cos-jul24",
+    "title": "就这样水灵灵地爆改憔悴女大！崩铁阮·梅cos妆教程",
+    "url": "https://www.bilibili.com/video/BV1Yw4m1Y7F4/",
+    "publisher": "哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "站方索引所列投稿日2024年7月10日，现题写“就这样水灵灵地”，现索引简介写“就这样水灵灵的”介绍同一妆容内容。",
+    "limitations": "只采索引题名、简介和投稿日，不据此确认7月10日已用该措辞、实际画面、原字幕或源于何处。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-water-bili-pet-aug24",
+    "title": "动物观察员的动态：毛孩子放风计划2.0",
+    "url": "https://www.bilibili.com/opus/960553995361845286",
+    "publisher": "哔哩哔哩·动物观察员",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "现正文以“就这么水灵灵地来啦”引出萌宠活动，页面标‘编辑于2024年08月09日’。",
+    "limitations": "只采公开文字和页面所标编辑日，不转述相关账户、海报或奖项，不把编辑时间作发帖或用语写入时间。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-water-ywzj-people-dec24",
+    "title": "“数智化”“city不city”等“水灵灵地”入选2024年度十大流行语",
+    "url": "https://finance.people.com.cn/n1/2024/1202/c1004-40373589.html",
+    "publisher": "人民网",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2024年12月2日稿列《咬文嚼字》十大流行语，榜内写“水灵灵地×××”；其解说分“水灵灵”的日常描写义和网络动作句式，并转述与韩国女歌手展示照片拼贴画相关的来由。",
+    "limitations": "只采报道的短词形与释义；中文句是报道所列转译语境，非经此页核定韩国节目场次、原话语种、首译作者或原字幕。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-naza-douyin-2024-jun09",
+    "title": "那咋了火遍全网！",
+    "url": "https://www.douyin.com/video/7378501406002580736",
+    "publisher": "抖音",
+    "source_type": "primary",
+    "access_level": "snippet",
+    "supports": "抖音公开索引题名含“那咋了火遍全网！”，标2024年6月9日，并列出“那咋了”等话题。",
+    "limitations": "仅采索引题名和时间标记；话题不认作作者确认、原出处、逐字直播或实际覆盖范围。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-naza-douyin-2024-jun30",
+    "title": "那咋了挑战",
+    "url": "https://www.douyin.com/video/7386201651687869711",
+    "publisher": "抖音",
+    "source_type": "primary",
+    "access_level": "snippet",
+    "supports": "抖音公开索引的题名写“那咋了挑战”，页面索引标2024年6月30日。",
+    "limitations": "只用索引题名和时间标记；不使用评论、账号个人信息、原片或直播内容。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-naza-xjtu-2024",
+    "title": "热点透视 | “那咋了”文学背后我们看到了什么",
+    "url": "https://ijcr.xjtu.edu.cn/info/1026/1444.htm",
+    "publisher": "西安交通大学新闻与传播研究所转载明德新声",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2024年10月28日转载正文将2024年传播与抖音博主“鸭鸭米”介绍用法的直播录屏相联系，解读其在面对外部评价时的回应。",
+    "limitations": "发布者说法没有能定位当场原直播或首条录屏的链接和日期；不据文字转述判定首创、平台传入或广泛心理效果。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-naza-gmw-context-dec24",
+    "title": "网络流行语：最强“嘴替”还是语言污染",
+    "url": "https://wap.gmw.cn/2024-12/20/content_37748773.htm",
+    "publisher": "光明网转载《中国青年报》",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2024年12月20日文章把用它减轻对无关评价的自我怀疑，与把短句当挡箭牌结束谈话分开。",
+    "limitations": "采用作者的用法辨析，不转述受访者身份，也不把网络句式当成应对实际损失的建议。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-naza-bili-keyboard-may25",
+    "title": "🎁抽奖｜你的机械键盘向你走来咯！！",
+    "url": "https://www.bilibili.com/opus/1062248852310982659",
+    "publisher": "哔哩哔哩·XINMENG新盟",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "作者在B站品牌动态现正文用“那咋了”接在分享自家键盘一语之后，页面明确标编辑于2025年5月2日。",
+    "limitations": "只采轻松反问语境和编辑标记，不转述参与、兑奖或产品承诺，不据此推断原发布日。",
     "checked_at": "2026-12-04"
   }
 ]
