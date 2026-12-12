@@ -13781,5 +13781,60 @@
     "checked_at": "2026-12-12",
     "supports": "标2021年6月11日，评测末尾的团队自我介绍用「几个不想躺平的老炮儿」。",
     "limitations": "所据为页末团队自称的现文。"
+  },
+  {
+    "id": "recent-src-ice-assassin-bili-may22",
+    "title": "雪糕刺客一出手，我破产了，，，〖商业内幕&牛顿〗",
+    "url": "https://www.bilibili.com/video/BV1tU4y117d5/",
+    "publisher": "哔哩哔哩·稿件元数据",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "站方索引显示2022年5月20日所标稿件的现题直接用「雪糕刺客」。",
+    "limitations": "所据为索引现题及题名标点、稿件标注。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-ice-assassin-xinhua-jun22",
+    "title": "当心花样营销的雪糕掏空你的腰包",
+    "url": "https://static.mm111.net/files/Resource/xplus/mmwb/20220627/mmwb082022-06-27C.pdf#page=1",
+    "publisher": "茂名晚报·新华社稿",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2022年6月27日第08版刊载新华社北京6月26日电，文中称价格大超消费者预期的雪糕被戏称为「雪糕刺客」。",
+    "limitations": "6月26日为新华社电头，6月27日为纸版刊行日。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-ice-assassin-cnr-jul22",
+    "title": "“雪糕刺客”“雪糕护卫”——今夏雪糕市场话题多",
+    "url": "https://news.cnr.cn/rebang/20220721/t20220721_525924177.shtml",
+    "publisher": "央广网·经济日报",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2022年7月21日刊载文章并用「雪糕刺客」和「雪糕护卫」，后者指被网友视作平价选择的雪糕。",
+    "limitations": "只取新闻使用的两种称法及其词义。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-ice-assassin-bili-essay-feb23",
+    "title": "2022年度十大语文差错、流行语发布！",
+    "url": "https://www.bilibili.com/opus/759838848003866672",
+    "publisher": "哔哩哔哩·个人专栏",
+    "source_type": "community",
+    "access_level": "full",
+    "supports": "页面标2023年2月7日，站内个人整理文章的流行语第八项是「雪糕刺客」，正文写碰到超预期价格的比喻。",
+    "limitations": "所据为其回顾栏目与当前文字。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-ice-assassin-bjd-dec22",
+    "title": "2022年十大流行语发布",
+    "url": "https://xinwen.bjd.com.cn/content/s63a968dee4b0450519f6aa46.html",
+    "publisher": "北京日报客户端",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-12",
+    "supports": "北京日报客户端2022年12月26日报道《咬文嚼字》编辑部当日公布年度十大流行语，名单列「雪糕刺客」。",
+    "limitations": "所据为公布日期和完整词形的榜项。"
   }
 ]

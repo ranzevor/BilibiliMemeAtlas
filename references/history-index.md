@@ -268,7 +268,7 @@
 | 227 | 丝瓜汤 | `recent-luffa-soup` | 2021-2026 / life | 部分核实 | origin | 浙江宣传和羊城晚报评论转述家庭短剧，B站动态把它用作调侃，羊城晚报另举职场关系中的套用。 |
 | 228 | 躺平 | `recent-lying-flat` | 2021-2026 / life | 部分核实 | origin | 同期评论转述网络讨论，榜单解读另记暂时调整；B站两篇专栏分别用于团队自称和虚构人物。 |
 | 229 | 班味 | `recent-office-vibe` | 2021-2026 / life | 部分核实 | origin | 穿搭题名和赛场出游专栏使用「去班味」，两个年度榜各用「班味」与「班味儿」。 |
-| 230 | 雪糕刺客 | `recent-price-assassin` | 2021-2026 / life | 部分核实 | platform_usage | 描述价格意外，不替代商品事实核对。 |
+| 230 | 雪糕刺客 | `recent-price-assassin` | 2021-2026 / life | 部分核实 | origin | 新华社电头与纸版刊日分列；「雪糕刺客」和「XX刺客」各有年度榜出处。B站一条来源为制作者的现题，另一条是回顾段落。 |
 | 231 | 松弛感 | `recent-relaxed-vibe` | 2021-2026 / life | 部分核实 | meaning、origin、platform_usage | 没有把2024榜单当首创证据。 用于评价作品气质的扩展义待补具体用例。 |
 | 232 | 社交牛逼症 | `recent-social-bold` | 2021-2026 / life | 部分核实 | meaning、origin、platform_usage | 来源明确列出不同溯源说法，故不写精确首创时间。 |
 | 233 | 偷感很重 | `recent-stealth-vibe` | 2021-2026 / life | 部分核实 | origin、platform_usage | 状态隐喻不能用于事实指控。 |
