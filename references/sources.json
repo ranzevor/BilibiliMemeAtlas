@@ -1700,9 +1700,9 @@
     "publisher": "17173",
     "source_type": "secondary",
     "access_level": "full",
-    "checked_at": "2026-10-23",
-    "supports": "曼波与待兼诗歌剧；和东海帝皇哈基米有不同来源",
-    "limitations": "已读取正文相关段落；该页回顾角色剧情与二创模式，未直接核看游戏原始字幕，不据此确定首条曼波二创。"
+    "checked_at": "2026-12-12",
+    "supports": "17173在2025年2月20日的盘点将“曼波”与待兼诗歌剧个人剧情第七章的哼唱联系，记载网友将Q版大头与循环音声搭配，并将东海帝王的“哈基米”单列。",
+    "limitations": "采用文章对剧情与二创的描述，不等于已经核对游戏原始字幕、音声、画面或最早二创。"
   },
   {
     "id": "recent-src-beans",
@@ -11515,5 +11515,60 @@
     "supports": "2025年10月22日署为原创的校园全文称‘我是最棒的小羊’为‘小羊文学’的核心短语，并以校园日常举例解释自我肯定。",
     "limitations": "采用校园号作者现文总结的网络用语和自我肯定语境，不采个人例子、不依据文章日期判断首用或心理效果。",
     "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-mambo-cygames-character",
+    "title": "マチカネタンホイザ｜ウマ娘 プリティーダービー",
+    "url": "https://umamusume.jp/character/matikanetannhauser?name=matikanetannhauser",
+    "publisher": "Cygames《ウマ娘 プリティーダービー》官方",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "官方角色页文字写マチカネタンホイザ和声优遠野ひかる。",
+    "limitations": "只用官方设定的一般署名，不访问角色音声和图像，不据角色档案确定某章台词或模因首用。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-mambo-umamusume-archive-2022",
+    "title": "〖ウマ娘〗マチカネタンホイザ育成感想スレ",
+    "url": "https://umamusume.net/archives/42425",
+    "publisher": "ウマ娘まとめちゃんねる（玩家讨论归档）",
+    "source_type": "community",
+    "access_level": "full",
+    "supports": "日文玩家讨论归档第43条标2022年3月2日09:54:57，留言在待兼诗歌剧讨论中以含“マンボ”的口号为例。",
+    "limitations": "只取留言编号、页面公开时间与相关词形，不收录账号标识或把留言当游戏字幕。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-mambo-bili-japanese-jun14-2024",
+    "title": "曼波～「日语配音」♡待兼诗歌剧",
+    "url": "https://www.bilibili.com/video/BV1RS411P7J4/",
+    "publisher": "哔哩哔哩投稿索引",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "站方搜索结果显示2024年6月14日23:10:28的稿件，现题名同时列‘曼波’、日语配音和待兼诗歌剧。",
+    "limitations": "题名与稿件日期是可读取的元数据，不从它确认声音、声优实唱、标题出现时刻或站内最早投稿。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-mambo-wuhu-17173-2024",
+    "title": "黑神话「陕北曼波说书」被疯传！曾被低估的《赛马娘》是如何征服全球粉丝的？",
+    "url": "https://news.17173.com/content/09202024/104802701.shtml",
+    "publisher": "敏糸／wuhu动画人空间（17173刊载）",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "17173于2024年9月20日刊载的文章用B站《陕北曼波说书》说明跨作品改编，图注将视频归于一根华仔。",
+    "limitations": "使用报道的作品名和作者归因；不引播放量、播放画面或以此核对原游戏剧情章次。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-mambo-bili-shuoshu-2024",
+    "title": "陕北曼波说书",
+    "url": "https://www.bilibili.com/video/BV1ef421i7mm/",
+    "publisher": "一根华仔／哔哩哔哩",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-12",
+    "supports": "B站公开索引显示一根华仔的稿件现题为《陕北曼波说书》，标2024年8月29日投稿。",
+    "limitations": "限索引所见作者、题名和稿件日期，不核音轨、歌词、首次上传或跨平台顺序。"
   }
 ]
