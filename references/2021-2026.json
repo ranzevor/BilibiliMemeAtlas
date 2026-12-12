@@ -1652,12 +1652,12 @@
     "aliases": [],
     "category": "film",
     "era": "2021-2026",
-    "meaning": "以夸张崇拜表达感谢或赞赏，常配戏剧化姿势。",
+    "meaning": "借夸张的崇拜语气称赞或感谢对方，也用来模仿综艺中的拉票场面；可换入受夸赞的人或改为复数。",
     "origin": {
-      "summary": "海清在2013《快乐男声》为欧豪拉票的片段于2022翻红。",
-      "date": "2013",
-      "precision": "year",
-      "bilibili_role": "amplifier"
+      "summary": "新浪2013年9月22日转载的南都网报道记载，9月20日晚《快乐男声》五进三直播中，海清以「V神」嘉宾身份向参赛者欧豪说「你是我的神」；中新网转载的《天天新报》在场记者也记录这句和公开拉票。2022年4月14日毒眸文章记下旧片段再度传播。数英的2022上半年热词文章用复数式感谢网友，2023年2月16日B站专栏现文则以带称呼的「欧豪，你是我的神」回述这段综艺。",
+      "date": "2013-09-20",
+      "precision": "exact",
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -1676,16 +1676,45 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "recent-src-my-god",
+        "source_id": "recent-src-my-god-nandu-sep13",
         "claims": [
           "meaning",
           "origin",
           "date"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "同期新闻明确给出节目事件日和短语对象，不据刊日或追忆回推。"
+      },
+      {
+        "source_id": "recent-src-my-god-ttxb-sep13",
+        "claims": [
+          "meaning",
+          "origin"
+        ],
+        "note": "在场记者同期记述具体短句与拉票动作。"
+      },
+      {
+        "source_id": "recent-src-my-god",
+        "claims": [
+          "meaning"
+        ],
+        "note": "2022年实际报道再流行，而非2013节目原件或B站原发记录。"
+      },
+      {
+        "source_id": "recent-src-my-god-digitaling-2022",
+        "claims": [
+          "meaning"
+        ],
+        "note": "原文把复数式用于感谢，和同期转录的节目现场分开。"
+      },
+      {
+        "source_id": "recent-src-my-god-bili-col-feb23",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "站内作者正文载有带称呼的形态，未取得具体早期投稿或弹幕。"
       }
     ],
-    "notes": "本条的2021–2026时代标记指翻红阶段，素材本身更早。"
+    "notes": "2013年9月20日指报道所记节目直播，不是普通句式的首创或首条站内发文。2022是片段再传播阶段；后来的常见写法不作为原声逐字稿，早期站内出现时间和平台作用待考。"
   },
   {
     "id": "recent-pan-stand-up",
@@ -1696,12 +1725,12 @@
     ],
     "category": "film",
     "era": "2021-2026",
-    "meaning": "配合侧身、扭头起立，模仿隆重出场或避让狭窄座位的动作。",
+    "meaning": "借「有请潘周聃」和侧身、扭头起立的连贯动作，夸张模仿隆重登场；也把动物扭头或物体转向比作「万物皆可潘周聃」。",
     "origin": {
-      "summary": "《最强大脑》的起身片段于2022成为模仿素材，当事人解释并非故意耍酷。",
-      "date": null,
-      "precision": "unknown",
-      "bilibili_role": "imported"
+      "summary": "《三联生活周刊》回访记载，潘周聃2020年参加江苏卫视《最强大脑》录制，后从选手席起身上台的片段于2022年在抖音被模仿；当事人回忆当时座位紧密，侧身是为了避开旁人。节目官网目录列有第七季20200515完整节目，条目显示日期为2020年5月18日。2022年5月25日《扬子晚报》刊登的当事人采访将起身与主持人介绍词相连，并记录「万物皆可潘周聃」的转弯类模仿。",
+      "date": "2020",
+      "precision": "year",
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -1720,16 +1749,32 @@
     "evidence_status": "partial",
     "evidence": [
       {
-        "source_id": "recent-src-pan",
+        "source_id": "recent-src-pan-lifeweek-jun23",
         "claims": [
           "meaning",
           "origin",
           "date"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "回访问及2020节目经历、侧身的座位背景及2022再流行，年代和动作解释分层。"
+      },
+      {
+        "source_id": "recent-src-pan-yzwb-may22",
+        "claims": [
+          "meaning",
+          "origin",
+          "date"
+        ],
+        "note": "2022年5月25日纸版直接刊第一手采访及记者所记节目转述；两年前是相对年份，不是原视频时间码。"
+      },
+      {
+        "source_id": "recent-src-pan-jstv-season7",
+        "claims": [
+          "date"
+        ],
+        "note": "目录只作2020年第七季节目档案的旁证，不等同于找到该段。"
       }
     ],
-    "notes": "节目原始片段日期未独立核验；2022为再传播阶段。"
+    "notes": "2020是节目素材年份，2022是报道所述的再传播阶段。节目目录只定位第七季档案，不定位该句实际播出的期次、完整原声或录制日；较早的模仿原帖、B站有实际用词的正文及平台作用待考。"
   },
   {
     "id": "recent-digital-pickle",
