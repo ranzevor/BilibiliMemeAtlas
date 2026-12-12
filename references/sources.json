@@ -13253,5 +13253,49 @@
     "supports": "站方页面的可见索引节录有2026年10月11日编辑标记，改写文章的所见段落以「黄毛理论」和「黄毛思维」讨论心态。",
     "limitations": "采用该页面的署名、编辑标记和可见正文节录；原播客音轨与全文转写属于不同材料。",
     "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-gouxiong-ihchina-archive",
+    "title": "秧歌（鼓子秧歌）",
+    "url": "https://www.ihchina.cn/art/detail/id/12814.html",
+    "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "项目页登记山东商河县的鼓子秧歌为2006年第一批国家级项目，类别传统舞蹈。",
+    "limitations": "2006年仅为所列舞种的入名录年，不提供「狗熊哆嗦毛」词形、动作首见、教学录像或网站上传日期。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-gouxiong-xinhuanghe-sep26",
+    "title": "爆火全网的“狗熊哆嗦毛”，到底啥时候录的？",
+    "url": "https://feng.ifeng.com/c/8wqQr12iu8w",
+    "publisher": "凤凰网大风号·新黄河",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "凤凰网大风号2026年9月30日页面署新黄河，文末标来源为好客山东微信公众号；报道把明文军示范的教材录像追溯至2001年，另记《大染坊》谢幕和网络二创。",
+    "limitations": "2001年只按文章转述，不当作已经核对的录像时码、出版记录、舞步源头、原上传或历史初次用词。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-gouxiong-bili-stage-sep26",
+    "title": "大家催的“狗熊哆嗦毛”，我们交作业来了～鼓点起，秧歌扬🌾舞剧《大染坊》谢幕鼓子秧歌，非遗文化也能很上头。",
+    "url": "https://www.bilibili.com/video/BV15wag6eEW7/",
+    "publisher": "哔哩哔哩·稿件元数据",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "站方索引显示2026年9月25日所标稿件，题名用「狗熊哆嗦毛」指《大染坊》谢幕鼓子秧歌。",
+    "limitations": "这里只用现题与所标稿日，不核舞台录像、投稿账号归属、演出首日、素材授权或首用。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-gouxiong-bili-game-oct26",
+    "title": "狗熊哆嗦毛(绝区零)版",
+    "url": "https://www.bilibili.com/video/BV1TSYc6eETR/",
+    "publisher": "哔哩哔哩·稿件元数据",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "站方索引标2026年10月1日，所见题名以「(绝区零)版」使用该舞步名称。",
+    "limitations": "仅采当下题名和所标稿件日期，不等于核对动作、游戏原素材或属于官方内容。",
+    "checked_at": "2026-12-04"
   }
 ]
