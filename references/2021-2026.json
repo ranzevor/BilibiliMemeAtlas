@@ -2674,7 +2674,7 @@
       {
         "source_id": "recent-src-slang23",
         "claims": [
-          "meaning"
+          "date"
         ],
         "note": "12月8日《语言文字周报》十大网络流行语名单所录的词形。"
       },
@@ -2688,7 +2688,7 @@
       {
         "source_id": "recent-src-dig-bili-work-may23",
         "claims": [
-          "meaning"
+          "platform_usage"
         ],
         "note": "工地劳动场景及词形来自现题。"
       },
