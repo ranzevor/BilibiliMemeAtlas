@@ -12780,5 +12780,60 @@
     "supports": "B站页面标2025年11月4日，官方昔涟人物动态正文的虚构署名栏写「监制：银河球棒侠」。",
     "limitations": "只采现行动态的文字署名，不视为实际员工名、首版剧情或B站最早用例；不采配图、抽奖或评论。",
     "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-guaranteed-journal-may25",
+    "title": "网络流行语“包的”现象探析",
+    "url": "https://pdf.hanspub.org/ml_2914877.pdf#page=1",
+    "publisher": "《现代语言学》·Hans Publishers（赵冰林）",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "论文标发布日期2025年5月30日，第二节区分「包」字保证义和包裹义，列「包的」答语及可展开的结构，并转录一例标2024年10月4日的社交语料。",
+    "limitations": "研究者对方言及流通过程的分析不是独立验证的原始评论；所举例的日期只作为论文所标语料时间，未复核首帖。只采论文信息与自主释义，不复载语料段落或不相关账号。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-guaranteed-bili-bbj-may26",
+    "title": "那些对豆包们深信不疑的人，正在被AI集体背刺",
+    "url": "https://www.bilibili.com/opus/1204335372708872196",
+    "publisher": "哔哩哔哩·BB姬Studio",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "页面标2026年5月20日，「来自AI的空头支票」一节的作者叙述中有「包赢的」式自信回应。",
+    "limitations": "只采B站作者现文的用词，不当作AI原始答复或真实保证的存档，不复录案例人物、截图、法律意见或其他议题。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-hard-control-lol-jul12",
+    "title": "分享低端局1400分辅助入门教程",
+    "url": "https://lol.17173.com/content/2012-07-07/20120707111905577_all.shtml",
+    "publisher": "17173英雄联盟专区",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "2012年7月7日17173标原创的《英雄联盟》攻略短句把眩晕等列入「硬控」，与「软控」并列。",
+    "limitations": "只采当时游戏玩家对技能效果的叫法；不是游戏术语首创、发行商正式术语表或完整网络句首次出现。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-hard-control-bili-mar24",
+    "title": "硬控我14秒",
+    "url": "https://www.bilibili.com/video/BV1VH4y1H72T/",
+    "publisher": "哔哩哔哩",
+    "source_type": "community",
+    "access_level": "metadata",
+    "supports": "站方搜索索引显示题名「硬控我14秒」，标2024年3月31日投稿。",
+    "limitations": "只采搜索所见标题及所标投稿日；不能从题名判断片长、写入时刻、稿件内容、原弹幕或作者是首用者。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-hard-control-nanfang-apr24",
+    "title": "“硬控”是什么梗？",
+    "url": "https://static.nfnews.com/content/202404/11/c8774995.html",
+    "publisher": "南方+·南周知道",
+    "source_type": "primary",
+    "access_level": "snippet",
+    "supports": "页面标2024年4月11日，公开可读释义分别解释MOBA角色控制及「××硬控我×秒/分钟」表示内容吸引。",
+    "limitations": "只采公开显示的词条释义，不采订阅提示之后的材料，也不据正文提到的社交平台推定具体首帖。",
+    "checked_at": "2026-12-04"
   }
 ]
