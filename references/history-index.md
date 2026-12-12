@@ -19,7 +19,7 @@
 | 2013 | 0 | 本索引条件未命中；需继续研究，不表示不存在材料 |
 | 2014 | 1 | 张全蛋（early-zhang-quandan） |
 | 2015 | 3 | Duang（early-duang）；Are you OK（early-are-you-ok）；普通DISCO（early-ordinary-disco）；反向Q（extra-reverse-q） |
-| 2016 | 3 | 感觉身体被掏空（mid-body-empty）；先定一个小目标（mid-small-goal）；4396（extra-4396） |
+| 2016 | 2 | 感觉身体被掏空（mid-body-empty）；4396（extra-4396） |
 | 2017 | 2 | 不要停下来啊（mid-dont-stop）；你有freestyle吗（mid-freestyle）；大碗宽面（mid-big-bowl） |
 | 2018 | 3 | 念诗之王（mid-nianshi-king）；skr（mid-skr）；这只竹鼠中暑了（mid-heatstroke） |
 | 2019 | 3 | 律师函警告（mid-lawyer-letter）；猛男版新宝岛（mid-new-treasure-island）；影流之主（mid-shadow-lord） |
@@ -178,7 +178,7 @@
 | 137 | 内卷 | `mid-involution` | 2016-2020 / life | 部分核实 | origin | 学术书目、作者回顾、年度榜与站内实际用词分别登记。幼儿园稿件只取现题、现简介和投稿标注，茶饮和考研用例见作者现正文。中文网络用法的首见和传入B站的路径仍待定位。 |
 | 138 | 奥利给 | `mid-oli` | 2016-2020 / life | 部分核实 | origin | 短视频、站内改编、现文与各套年度记录分别归属。提名数量、鬼畜区同列前三与国家年度入选分别反映不同范围的传播。 |
 | 139 | 盘他 | `mid-pan` | 2016-2020 / life | 部分核实 | origin | 节目预告、赛后转述及后续演出各有独立日期；资料采取各自的“他／它”写法。2018年演出的原始字幕、确切时间及词形传入B站的路径未定位。 |
-| 140 | 先定一个小目标 | `mid-small-goal` | 2016-2020 / life | 部分核实 | platform_usage | B站单独传播链未补。 |
+| 140 | 先定一个小目标 | `mid-small-goal` | 2016-2020 / life | 部分核实 | origin | 首期播出、报道转述的长式、网友造句短式和B站作者现文是不同证据。完整短式的最初记录、原字幕和传入站内的路径未定位。 |
 | 141 | 凡尔赛文学 | `mid-versailles` | 2016-2020 / life | 部分核实 | origin | 漫画名关联为报道解释，不能证明独家创造者。 |
 | 142 | 打工人 | `mid-workers` | 2016-2020 / life | 部分核实 | 无 | 不认定首次使用者；区分普通名词和2020流行句式。 |
 | 143 | 这波不亏 | `extra-no-loss` | 2016-2020 / live | 部分核实 | platform_usage | 未核唯一首句与B站最早用例，date保持未知。 |
