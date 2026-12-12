@@ -13671,5 +13671,38 @@
     "checked_at": "2026-12-12",
     "supports": "站方索引所列稿件标2025年12月31日，现题为「2025过，2026见。」，当前简介以「加油老己」和「爱你老己」为自己写年末祝福。",
     "limitations": "所据为稿件标注、索引现题和作者当前简介。"
+  },
+  {
+    "id": "recent-src-luffa-bili-review-sep25",
+    "title": "盘点近期网络热梗：丝瓜汤、暑假后我的视力",
+    "url": "https://www.bilibili.com/video/BV1UWa8zcE9X/",
+    "publisher": "哔哩哔哩·稿件元数据",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "站方索引中2025年9月5日所标盘点稿题名列「丝瓜汤」。",
+    "limitations": "所据为索引现题及稿件标注。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-luffa-bili-taobao-sep25",
+    "title": "没人能拒绝“丝瓜汤”文学",
+    "url": "https://www.bilibili.com/opus/1110558081856569367",
+    "publisher": "哔哩哔哩·万能的淘宝",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "页面标2025年9月9日，账号「万能的淘宝」的标题用「丝瓜汤」加「文学」，现正文以「家庭服从性测试」调侃家庭沟通与服从。",
+    "limitations": "所据为动态现题与开头关于家庭沟通的文字。",
+    "checked_at": "2026-12-04"
+  },
+  {
+    "id": "recent-src-luffa-ycwb-sep25",
+    "title": "全网狂饮的“丝瓜汤”里，盛着“好好说话”的期待",
+    "url": "https://finance.sina.com.cn/jjxw/2025-09-17/doc-infqtywu0095770.shtml",
+    "publisher": "新浪财经·羊城晚报",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2025年9月17日刊载的评论把词联系到一人分饰母子的短剧，描述不顾拒绝的重复劝说，并举工作场景套用。",
+    "limitations": "资料为作者转述的短剧情节及所举职场用例。",
+    "checked_at": "2026-12-04"
   }
 ]

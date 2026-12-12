@@ -3749,12 +3749,12 @@
     ],
     "category": "life",
     "era": "2021-2026",
-    "meaning": "借反复劝喝汤的短剧，指回应者无视对方明确意愿、以“为你好”压过沟通。",
+    "meaning": "借家庭短剧里反复劝人喝汤的情节，形容对方已经说不愿意，回应者还照自己的想法劝说。后来有人把它称为「丝瓜汤文学」，或把原本的家庭场景换成职场等关系。",
     "origin": {
-      "summary": "2025一人分饰家庭成员的短视频带动“丝瓜汤”反转和改编。",
+      "summary": "B站一则热梗盘点稿标2025年9月5日投稿，索引现题写「丝瓜汤」。B站账号「万能的淘宝」标9月9日的动态现题用「丝瓜汤」接「文学」，开头用「家庭服从性测试」调侃家庭沟通。9月16日浙江宣传和9月17日新浪刊载的羊城晚报评论，都把热梗与一人分饰母子的劝汤短剧相联系；后者另举职场仿写例子。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -3778,21 +3778,40 @@
       {
         "source_id": "recent-src-soup",
         "claims": [
-          "meaning",
-          "origin",
-          "date"
+          "meaning"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "浙江宣传评论转述短剧反复劝汤的对话。"
       },
       {
         "source_id": "recent-src-gomoku",
         "claims": [
+          "meaning"
+        ],
+        "note": "既有转载新闻回顾传播。"
+      },
+      {
+        "source_id": "recent-src-luffa-bili-review-sep25",
+        "claims": [
+          "meaning"
+        ],
+        "note": "稿件标2025年9月5日；取其索引现题。"
+      },
+      {
+        "source_id": "recent-src-luffa-bili-taobao-sep25",
+        "claims": [
           "platform_usage"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "动态作者用「家庭服从性测试」调侃家庭沟通。"
+      },
+      {
+        "source_id": "recent-src-luffa-ycwb-sep25",
+        "claims": [
+          "meaning"
+        ],
+        "note": "羊城晚报评论另举职场关系的套用。"
       }
     ],
-    "notes": "已读报道的对话机制；最早投稿与逐字台词未独立核验。"
+    "notes": "浙江宣传和羊城晚报评论转述家庭短剧，B站动态把它用作调侃，羊城晚报另举职场关系中的套用。"
   },
   {
     "id": "recent-human-vibe",
