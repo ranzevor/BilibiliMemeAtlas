@@ -28,7 +28,7 @@
 | 2022 | 0 | 本索引条件未命中；需继续研究，不表示不存在材料 |
 | 2023 | 0 | 本索引条件未命中；需继续研究，不表示不存在材料 |
 | 2024 | 3 | 广智救我（recent-guangzhi-save）；我来助你（recent-i-will-help）；鸣潮公式（recent-wuwa-formula）；沙威玛之歌（recent-shawarma） |
-| 2025 | 0 | 本索引条件未命中；需继续研究，不表示不存在材料 |
+| 2025 | 1 | 技能五子棋（recent-skill-gomoku） |
 | 2026 | 0 | 本索引条件未命中；需继续研究，不表示不存在材料 |
 
 ## 研究队列
@@ -277,9 +277,9 @@
 | 236 | 从从容容，游刃有余 | `recent-composed-or-rushed` | 2021-2026 / music | 部分核实 | platform_usage | 市府原稿记录议题，词句由后来媒体回顾；曲目目录日期、B站稿件标注及青年热词评选分别归属。 |
 | 237 | 挖呀挖呀挖 | `recent-dig-dig` | 2021-2026 / music | 部分核实 | origin | 较早稿件日期来自记者回查；工地例见索引现题，展区例见作者正文。表演、伴奏与后来仿写分别归属。 |
 | 238 | 外星小绿猫 | `recent-green-alien-cat` | 2021-2026 / music | 部分核实 | meaning、origin、platform_usage | 既有检索摘录里，作者的制作署名限所述共舞。绿色外星猫形象的首创者、形象首见与该评论添加时点是不同事项。 |
-| 239 | 什么是快乐星球 | `recent-happy-planet` | 2021-2026 / music | 部分核实 | meaning、origin、platform_usage | 拍摄、剧集上线与2021翻红是不同时间节点。 |
+| 239 | 什么是快乐星球 | `recent-happy-planet` | 2021-2026 / music | 部分核实 | platform_usage | 12月23日分别是作品页的开播标签及歌单稿件的标注日期；6月25日为周年演讲宣传稿件标注，现简介预告6月26日晚的活动。 |
 | 240 | 哈基米南北绿豆 | `recent-north-south-beans` | 2021-2026 / music | 部分核实 | meaning、origin、platform_usage | 每首改编的旋律、音色与作者应分别标注，不笼统归于同一原曲。 |
-| 241 | 技能五子棋 | `recent-skill-gomoku` | 2021-2026 / music | 部分核实 | meaning、origin、platform_usage | 原表演与AI歌曲的先后和作者链尚未完整核验。 棋盘技能机制和说明口吻待原节目核验；2026回顾不能代替观看2025表演。 |
+| 241 | 技能五子棋 | `recent-skill-gomoku` | 2021-2026 / music | 部分核实 | platform_usage | 首期播出、收尾曲创作、站内游戏稿件和同名音乐目录分别对应当时报道、创作报道、稿件索引和目录。 |
 | 242 | 科目三 | `recent-subject-three` | 2021-2026 / music | 部分核实 | meaning、origin、platform_usage | 保留来源分歧；不以流行程度论断艺术价值。 |
 | 243 | 泰裤辣 | `recent-too-cool` | 2021-2026 / music | 部分核实 | 无 | 二手文章支持传播关联，未核到最早二创。 |
 | 244 | 遥遥领先 | `recent-far-ahead` | 2021-2026 / tech | 部分核实 | meaning、origin、platform_usage | 普通成语更早存在；不以2023作为造词年。 |

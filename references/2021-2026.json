@@ -894,12 +894,12 @@
     ],
     "category": "music",
     "era": "2021-2026",
-    "meaning": "借歌曲提问句引出开心场景或搞笑反差。",
+    "meaning": "用《快乐星球5》插曲的提问句开场，借「快乐星球」引出开心的事物或制造提问与答案的反差。",
     "origin": {
-      "summary": "来自《快乐星球5》的插曲片段，2021经短视频再传播。",
+      "summary": "B站作品资料页将《快乐星球》第五部标为2020年12月23日开播；同日所标的站内个人歌单现选集标签写有「什么是快乐星球」。半岛新闻2021年4月4日采访剧集总监制，报道第5集由马嘉祺所饰的带小帅演唱。界面4月17日刊载的毒眸报道另记2015年杀青、2020年播出以及2021年的翻唱改编；B站6月25日所标的周年演讲稿件现题把问句用作站内活动宣传。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -924,13 +924,41 @@
         "source_id": "recent-src-happy-planet",
         "claims": [
           "meaning",
-          "origin",
+          "origin"
+        ],
+        "note": "该报道解释插曲和流行阶段，不把杀青、开播或翻红年互换。"
+      },
+      {
+        "source_id": "recent-src-happy-planet-bili-catalog20",
+        "claims": [
           "date"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "平台标记的整季开播日期。"
+      },
+      {
+        "source_id": "recent-src-happy-planet-bili-list20",
+        "claims": [
+          "platform_usage",
+          "date"
+        ],
+        "note": "12月23日为稿件标注，现选集标签显示「什么是快乐星球」。"
+      },
+      {
+        "source_id": "recent-src-happy-planet-bandao-apr21",
+        "claims": [
+          "origin"
+        ],
+        "note": "以同期采访和制作参与者陈述补强剧集出处。"
+      },
+      {
+        "source_id": "recent-src-happy-planet-bili-anniversary21",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "稿件标6月25日，现题把提问用于B站十二周年演讲宣传；6月26日晚是简介预告。"
       }
     ],
-    "notes": "拍摄、剧集上线与2021翻红是不同时间节点。"
+    "notes": "12月23日分别是作品页的开播标签及歌单稿件的标注日期；6月25日为周年演讲宣传稿件标注，现简介预告6月26日晚的活动。"
   },
   {
     "id": "recent-diana-dog",
@@ -3800,12 +3828,12 @@
     "aliases": [],
     "category": "music",
     "era": "2021-2026",
-    "meaning": "技能五子棋相关喜剧、AI谱曲与拼贴二创的称呼。",
+    "meaning": "出自把传统五子棋规则改成夸张「技能」的喜剧小品，也用来仿写把普通活动改成荒诞升级版的介绍句式。",
     "origin": {
-      "summary": "2025相关表演、AI歌曲与二创传播，B站播客已有讨论。",
-      "date": null,
-      "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "summary": "《技能五子棋》见于2025年9月26日开播的《喜人奇妙夜》第二季首期，新浪新闻刊载的节目官微文字标同日并发起接歌。南方+12月6日刊载的南方周末报道区分编剧提出概念、表演者发展棋盘包袱，以及张兴朝为小品创作的同名收尾歌。B站9月29日所标自制游戏稿件现题把设定用于游戏；Apple Music目录另列11月19日署名「五子棋」的同名单曲。",
+      "date": "2025-09-26",
+      "precision": "exact",
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -3827,21 +3855,56 @@
       {
         "source_id": "recent-src-gomoku",
         "claims": [
-          "meaning",
-          "origin",
-          "date"
+          "origin"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "2026年回顾提及AI音乐传播，不用于确认2025年表演正文或同名发行。"
       },
       {
         "source_id": "recent-src-gomoku-bili",
         "claims": [
           "platform_usage"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "保留既有站内播客索引作为讨论线索。"
+      },
+      {
+        "source_id": "recent-src-gomoku-show-weibo-sep25",
+        "claims": [
+          "date"
+        ],
+        "note": "新浪新闻刊载的认证官微推广文字标9月26日，与节目当日上线是分别著录的节点。"
+      },
+      {
+        "source_id": "recent-src-gomoku-bjd-sep25",
+        "claims": [
+          "origin",
+          "date"
+        ],
+        "note": "区分9月26日播出与9月27日报道。"
+      },
+      {
+        "source_id": "recent-src-gomoku-nf-dec25",
+        "claims": [
+          "meaning",
+          "origin"
+        ],
+        "note": "区分舞台机制、创作归属与后来的仿写。"
+      },
+      {
+        "source_id": "recent-src-gomoku-bili-game-sep25",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "既有小品题名的跨场景改编可以直接从现题观察。"
+      },
+      {
+        "source_id": "recent-src-gomoku-apple-nov25",
+        "claims": [
+          "date"
+        ],
+        "note": "曲目目录用于识别后来同名发行。"
       }
     ],
-    "notes": "原表演与AI歌曲的先后和作者链尚未完整核验。 棋盘技能机制和说明口吻待原节目核验；2026回顾不能代替观看2025表演。"
+    "notes": "首期播出、收尾曲创作、站内游戏稿件和同名音乐目录分别对应当时报道、创作报道、稿件索引和目录。"
   },
   {
     "id": "recent-tier-list",
