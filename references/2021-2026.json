@@ -2304,12 +2304,12 @@
     ],
     "category": "music",
     "era": "2021-2026",
-    "meaning": "“太酷啦”的谐音，既可夸酷，也常用于模仿夸张自我表达。",
+    "meaning": "用「太酷啦」的空耳写法表示夸张的惊叹、认同或调侃，常在标题或模仿中强化语气。",
     "origin": {
-      "summary": "2023王琳凯演唱会讲话片段被B站等平台二创。",
+      "summary": "播客节目文字记2023深圳AYO音乐节3月11日至12日举行，王琳凯在演出名单中。澎湃号5月30日的作者文章把「泰裤辣」作为该音乐节即兴讲话收尾来转述。站内4月21日所标稿件的现题分写「泰 裤 辣」，现简介用连续写法；4月26日所标的另一稿件现题用「泰酷辣」表达当主持人的惊叹。演出制作方联诚发2024年1月9日的另场纪实也用到这个词。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -2333,13 +2333,48 @@
         "source_id": "recent-src-slang23-commercial",
         "claims": [
           "meaning",
-          "origin",
+          "origin"
+        ],
+        "note": "保留2023年商业文化文章的谐音释义与演出关联。"
+      },
+      {
+        "source_id": "recent-src-too-cool-ayo-podcast23",
+        "claims": [
+          "date"
+        ],
+        "note": "公开节目文字提供活动日期与演出名单。"
+      },
+      {
+        "source_id": "recent-src-too-cool-bili-apr21",
+        "claims": [
           "platform_usage"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "站内鬼畜稿件标4月21日，现题分写「泰 裤 辣」，现简介用连续写法。"
+      },
+      {
+        "source_id": "recent-src-too-cool-bili-apr26",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "稿件标4月26日，现题以「泰酷辣」表达当主持人的惊叹。"
+      },
+      {
+        "source_id": "recent-src-too-cool-thepaper-may23",
+        "claims": [
+          "meaning",
+          "origin"
+        ],
+        "note": "报道中的台上措辞归于澎湃号作者转述。"
+      },
+      {
+        "source_id": "recent-src-too-cool-lcf-jan24",
+        "claims": [
+          "date"
+        ],
+        "note": "1月9日是联诚发纪实刊日，所述2024年1月5日是另一场深圳演出。"
       }
     ],
-    "notes": "二手文章支持传播关联，未核到最早二创。"
+    "notes": "音乐节活动日期、后来报道的现场归属、B站标题的两种写法及次年演出文字各由相应来源支持。"
   },
   {
     "id": "recent-really",
@@ -2629,12 +2664,12 @@
     "aliases": [],
     "category": "tech",
     "era": "2021-2026",
-    "meaning": "模仿产品发布会的强烈领先宣称；既可赞叹，也可反讽。",
+    "meaning": "本指明显领先于其他对象；在科技发布会相关网络语境里常借作热烈夸赞、自我调侃或反讽。",
     "origin": {
-      "summary": "关联余承东发布会口头表达，2023科技话题中广泛传播。",
+      "summary": "国家体育总局网站刊载的2005年2月4日会议发言用「遥遥领先」叙述2004年雅典奥运会的田径比赛。新智元2020年10月30日的同期报道将该词归于当日Mate 40国内发布会上余承东的发言。北京商报2023年9月26日报道另转述网友对2020年发布会用词的回顾。B站4月17日所标2023年稿件的现题仍在科技语境，10月4日所标另一稿件现题把它用于听完音乐的反应。《语言文字周报》12月8日公布的年度十大网络流行语收录该词。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -2657,14 +2692,55 @@
       {
         "source_id": "recent-src-far-ahead",
         "claims": [
+          "meaning"
+        ],
+        "note": "保留2023年科技圈口头语的报道线索。"
+      },
+      {
+        "source_id": "recent-src-slang23",
+        "claims": [
           "meaning",
-          "origin",
           "date"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "同一篇澎湃新闻署名稿记《语言文字周报》12月8日公布该词入选，并说明可用于赞许或微讽。"
+      },
+      {
+        "source_id": "recent-src-far-ahead-sport-2005",
+        "claims": [
+          "meaning"
+        ],
+        "note": "原发布机构文本直接证明在科技热梗前已有普通写法。"
+      },
+      {
+        "source_id": "recent-src-far-ahead-zhidx-mate-oct2020",
+        "claims": [
+          "date"
+        ],
+        "note": "10月30日同期报道所指是国内发布会；报道用词归新智元记者，逐字原音另由节目材料取证。"
+      },
+      {
+        "source_id": "recent-src-far-ahead-bbt-sep23",
+        "claims": [
+          "date"
+        ],
+        "note": "科技语境的传播证据与历史普通词义分离。"
+      },
+      {
+        "source_id": "recent-src-far-ahead-bili-apr23",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "站内四月的标题已有该科技语境。"
+      },
+      {
+        "source_id": "recent-src-far-ahead-bili-music-oct23",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "示例体现超出产品介绍的题名套用。"
       }
     ],
-    "notes": "普通成语更早存在；不以2023作为造词年。"
+    "notes": "田径报道、同场科技报道、网络回顾、站内用法和年度榜单分别记录。"
   },
   {
     "id": "recent-dig-dig",

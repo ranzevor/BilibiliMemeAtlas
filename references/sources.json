@@ -14331,5 +14331,115 @@
     "supports": "页面标编辑于2024年1月11日，作者正文用「科目三」称舞蹈，并讨论「科目」比喻地方活动的用法。",
     "limitations": "据编辑标记与署名正文著录其舞蹈称呼。",
     "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-too-cool-ayo-podcast23",
+    "title": "E04：AYO音乐节，Hip-Hop爱好者的狂欢！",
+    "url": "https://www.xiaoyuzhoufm.com/episode/6411f57646bf0091a9723809",
+    "publisher": "2023LIVE畅谈·小宇宙",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "播客文字节目简介记载2023深圳AYO音乐节在3月11日至12日举行，并列小鬼王琳凯为演唱嘉宾。",
+    "limitations": "活动整体日期和阵容来自现简介；不证明某句话出现的具体场次、日期或音频字句。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-too-cool-bili-apr21",
+    "title": "⚡泰 裤 辣！！！⚡",
+    "url": "https://www.bilibili.com/video/BV1xM411V7ui/",
+    "publisher": "哔哩哔哩·稿件元数据",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "稿件标2023年4月21日，现题分写「泰 裤 辣」，现简介写「真的泰裤辣」。",
+    "limitations": "仅取现题、现简介和稿件所标日期；素材版本、题名写入日及台上内容各需独立证据。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-too-cool-bili-apr26",
+    "title": "真的泰酷辣！社恐也能当主持人啦！",
+    "url": "https://www.bilibili.com/video/BV1Mh41177MR/",
+    "publisher": "哔哩哔哩·稿件元数据",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "站方索引所见2023年4月26日稿件题名将异体「泰酷辣」用于当主持人的感叹。",
+    "limitations": "题名证明这条用法，不把其自述等同医学判断或视频实况。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-too-cool-thepaper-may23",
+    "title": "小鬼是“内娱完了”的那条鱼吗？",
+    "url": "https://www.thepaper.cn/newsDetail_forward_23236447",
+    "publisher": "澎湃号·湃客",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2023年5月30日澎湃号作者文章把「泰裤辣」作为深圳AYO音乐节即兴讲话收尾来转述，记网友调侃。",
+    "limitations": "限于作者的事件转述及文字用法，音乐节发言原件的场次和逐字另证。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-too-cool-lcf-jan24",
+    "title": "群星唱响湾区！湾区之光群星演唱会震撼开唱",
+    "url": "https://www.lcf-led.cn/articledetail/2822.html",
+    "publisher": "联诚发",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "2024年1月9日联诚发制作纪实在回顾1月5日湾区之光群星演唱会时，把「泰裤辣」用在王琳凯的演出段落。",
+    "limitations": "这是次年其他活动的演出制作参与方记载，文字不用于移写2023年讲话或确定现场发音。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-far-ahead-sport-2005",
+    "title": "总结经验振奋精神 打好田径翻身仗",
+    "url": "https://www.sport.gov.cn/n4/n24972416/n24974852/c24981722/content.html",
+    "publisher": "国家体育总局",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "署2005年2月4日的田径会议发言以「遥遥领先」叙述2004年雅典奥运会比赛。",
+    "limitations": "会议发言日期、田径比赛年份分别据署名正文著录。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-far-ahead-zhidx-mate-oct2020",
+    "title": "最低4999元！华为史上最强Mate40系列今晚开售，余承东倾情解读胡杨林配色",
+    "url": "https://www.sohu.com/a/428460480_473283",
+    "publisher": "新智元经搜狐刊载",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-12",
+    "supports": "2020年10月30日新智元署名报道将「遥遥领先」归于同日上海Mate40国内发布会上的余承东。",
+    "limitations": "登记同期报道原文中的归因与发布会场次。"
+  },
+  {
+    "id": "recent-src-far-ahead-bbt-sep23",
+    "title": "华为，风雨之下的遥遥领先",
+    "url": "https://www.bbtnews.com.cn/2023/0926/490488.shtml",
+    "publisher": "北京商报",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2023年9月26日报道转述网友对2020年华为Mate 40发布会词频的回顾，并记载该词在2023年科技发布会语境被继续议论。",
+    "limitations": "2020信息属报道中的观众统计，不采次数、具体产品性能或市场份额作为词义事实。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-far-ahead-bili-apr23",
+    "title": "余承东：“遥遥领先”不是随便就能说的",
+    "url": "https://www.bilibili.com/video/BV1fm4y117c7/",
+    "publisher": "哔哩哔哩·稿件元数据",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "站方索引显示2023年4月17日所标稿件的现题把词与余承东的公开表达联系起来。",
+    "limitations": "仅题名及稿件日期索引，不能将题名视作未经校验的逐字原音。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-far-ahead-bili-music-oct23",
+    "title": "听完整个人都遥遥领先了",
+    "url": "https://www.bilibili.com/video/BV1bH4y1f7Qm/",
+    "publisher": "哔哩哔哩·稿件元数据",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "站方索引显示稿件标2023年10月4日，现题把「遥遥领先」用作听完的夸张反应。",
+    "limitations": "采用稿件现题及索引所标日期。",
+    "checked_at": "2026-12-12"
   }
 ]
