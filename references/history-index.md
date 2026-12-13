@@ -276,7 +276,7 @@
 | 235 | 专是专本是本 | `recent-26-zhuanben` | 2021-2026 / music | 部分核实 | platform_usage | 两条站内稿件的标注与现题分别著录。新榜采访谈《升本后醒来》的歌曲创作，音乐作品和所用句式各有证据。 |
 | 236 | 从从容容，游刃有余 | `recent-composed-or-rushed` | 2021-2026 / music | 部分核实 | platform_usage | 市府原稿记录议题，词句由后来媒体回顾；曲目目录日期、B站稿件标注及青年热词评选分别归属。 |
 | 237 | 挖呀挖呀挖 | `recent-dig-dig` | 2021-2026 / music | 部分核实 | origin | 较早稿件日期来自记者回查；工地例见索引现题，展区例见作者正文。表演、伴奏与后来仿写分别归属。 |
-| 238 | 外星小绿猫 | `recent-green-alien-cat` | 2021-2026 / music | 部分核实 | meaning、origin、platform_usage | 该投稿的发布时间、作者评论中的制作署名和舞蹈署名分别登记。评论添加日期、绿色外星猫形象的首创者、首次出现日期及更早传播链未知。 |
+| 238 | 外星小绿猫 | `recent-green-alien-cat` | 2021-2026 / music | 部分核实 | meaning、origin、platform_usage | 既有检索摘录里，作者的制作署名限所述共舞。绿色外星猫形象的首创者、形象首见与该评论添加时点是不同事项。 |
 | 239 | 什么是快乐星球 | `recent-happy-planet` | 2021-2026 / music | 部分核实 | meaning、origin、platform_usage | 拍摄、剧集上线与2021翻红是不同时间节点。 |
 | 240 | 哈基米南北绿豆 | `recent-north-south-beans` | 2021-2026 / music | 部分核实 | meaning、origin、platform_usage | 每首改编的旋律、音色与作者应分别标注，不笼统归于同一原曲。 |
 | 241 | 技能五子棋 | `recent-skill-gomoku` | 2021-2026 / music | 部分核实 | meaning、origin、platform_usage | 原表演与AI歌曲的先后和作者链尚未完整核验。 棋盘技能机制和说明口吻待原节目核验；2026回顾不能代替观看2025表演。 |
