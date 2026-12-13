@@ -954,7 +954,7 @@
     "era": "2009-2015",
     "meaning": "以夸张肥料广告及其中争抢情节为素材的一大鬼畜系列；出现名称时往往指二创文化而非购买建议。",
     "origin": {
-      "summary": "原素材是商业广告，后来在A/B等弹幕站被调音、剪辑和套曲。",
+      "summary": "素材来自肥料广告及其模仿。《郑州晚报》2009年12月15日经新浪刊载的报道已记多个广告和音乐化版本，并记公司人员区分电视投放与网上流传版本。2017年界面刊载的回顾分别叙述2009年弹幕站上传和后来的调音作品。B站标2019年1月19日的稿件现题以「金坷垃十周年纪念」命名，作者现简介写到本次填词。",
       "date": null,
       "precision": "unknown",
       "bilibili_role": "adaptation"
@@ -985,9 +985,30 @@
           "platform_usage"
         ],
         "note": "正文说明广告素材及长期二创。"
+      },
+      {
+        "source_id": "early-src-jinkela-sina-2009",
+        "claims": [
+          "meaning"
+        ],
+        "note": "为2009年已出现的改编提供同期文字锚点。"
+      },
+      {
+        "source_id": "early-src-jinkela-jiemian-2017",
+        "claims": [
+          "meaning"
+        ],
+        "note": "与2009年同期报道交叉区分早期原素材和调音。"
+      },
+      {
+        "source_id": "early-src-jinkela-bili-anniversary-2019",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "该稿现题和简介记录作者的纪念二创，简介的回顾与2009年报道分开。"
       }
     ],
-    "notes": "广告品牌年代与B站传播年代分开；未认定站内首传者。"
+    "notes": "同期报道、后来的传播回顾与站内纪念稿件分别支持广告素材和二创用法。"
   },
   {
     "id": "early-geping",
@@ -6208,7 +6229,7 @@
     "era": "2009-2015",
     "meaning": "以截取的声音重新编排节奏或旋律的二创类型，是理解许多早期鬼畜梗的素材和制作背景。",
     "origin": {
-      "summary": "从日本网络视频文化流入B站；早期中文鬼畜与音MAD紧密相关，后来形成多种并存做法。",
+      "summary": "在日本网络创作中，「音MAD」用来称以声音重编为特色的作品。参与早期创作的作者回顾社区交流，自述为汇集论坛资料于2008年5月建立音声MAD wiki。2022年另一篇回顾记录过「音MAD」「音声MAD」「音系MAD」等用法；中文报道说明B站的音MAD、鬼畜调教和人力VOCALOID等分类。在B站标2015年3月14日的稿件现题中，上海地铁相关作品也被标为「地铁音MAD」。",
       "date": null,
       "precision": "unknown",
       "bilibili_role": "imported"
@@ -6241,9 +6262,31 @@
           "platform_usage"
         ],
         "note": "正文84—101行解释B站语境和创作侧重。"
+      },
+      {
+        "source_id": "early-src-otomad-community-wiki-memoir",
+        "claims": [
+          "meaning",
+          "origin"
+        ],
+        "note": "日本早期社群的书面自述，补足中文媒体分类之外的语境。"
+      },
+      {
+        "source_id": "early-src-otomad-hacocone-2022",
+        "claims": [
+          "meaning"
+        ],
+        "note": "回顾显示多个说法并行，不选定唯一首创。"
+      },
+      {
+        "source_id": "early-src-marisa-bili-metro-2015",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "沿用同稿件来源。现题将上海地铁题材标作「地铁音MAD」，2015年3月14日为稿件标注。"
       }
     ],
-    "notes": "这是创作类型词，不是单一视频台词；收录用于识别早期梗族，非判定所有作品的固定技术标准。"
+    "notes": "社区工具、称呼变化、站内题名和报道的类型区分分别著录。"
   },
   {
     "id": "early-marisa-stole",

@@ -14672,5 +14672,60 @@
     "checked_at": "2026-12-12",
     "supports": "稿件标2016年11月26日，现题将「德国boy」与「空耳字幕」并列。",
     "limitations": "材料范围为稿件标注与现题；题名中的「原版」为作者标题。"
+  },
+  {
+    "id": "early-src-jinkela-sina-2009",
+    "title": "这广告太“焦人”",
+    "url": "https://news.sina.com.cn/c/2009-12-15/075116774573s.shtml",
+    "publisher": "新浪新闻·郑州晚报",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2009年12月15日转载页报道「金坷垃」网络广告与多种二创，并转述企业人员对电视和网上版本来源的不同说明。",
+    "limitations": "只采同期报道与版本区分，不重复广告夸张主张，不据此确认首传、产品性能或全部成片归属。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "early-src-jinkela-jiemian-2017",
+    "title": "朋友，你知道吗，金坷垃都已诞生10年了",
+    "url": "https://www.jiemian.com/article/1696505.html",
+    "publisher": "界面新闻·JMedia",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2017年回顾将早期电视广告、2009年弹幕站上传和后续多首鬼畜调音分别叙述。",
+    "limitations": "日期及上传来自多年后回顾；不确认为B站准确首传，原广告文案和使用许可另属其他范围。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "early-src-jinkela-bili-anniversary-2019",
+    "title": "〖金坷垃〗坷不坷以（金坷垃十周年纪念）",
+    "url": "https://www.bilibili.com/video/BV1kt411a7oz/",
+    "publisher": "哔哩哔哩·稿件索引",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-12",
+    "supports": "稿件标2019年1月19日，现题以「金坷垃十周年纪念」命名；作者现简介谈这次制作的填词。",
+    "limitations": "范围为现题、现简介与稿件日期字段。"
+  },
+  {
+    "id": "early-src-otomad-community-wiki-memoir",
+    "title": "音MAD作者のコミュニティの形成の歴史（～2010年くらいまで）",
+    "url": "https://otomad.jp/archives/211",
+    "publisher": "音MADとその周辺",
+    "source_type": "community",
+    "access_level": "full",
+    "supports": "作者自述2008年5月为汇集创作者交流资料建立音声MAD wiki，并区分wiki、论坛和后续活动。",
+    "limitations": "这是参与者回顾及本人说明，不是论坛首帖或整个术语的首创记录；不采用其中原文论坛标识。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "early-src-otomad-hacocone-2022",
+    "title": "『音MAD』はいつ生まれ、いつ普及したのか〜10年前の音MADタグ昔話〜",
+    "url": "https://note.com/hacocone/n/nc63ac67519ad",
+    "publisher": "note·はここれ",
+    "source_type": "community",
+    "access_level": "full",
+    "supports": "文末把调查结果标为2022年12月5日，所举论坛引文并见「音MAD」「音声MAD」「音系MAD」。",
+    "limitations": "只记录作者所引形式差别；该文章不是2007年论坛原件，也不将其归纳当作固定作品分类。",
+    "checked_at": "2026-12-12"
   }
 ]
