@@ -11,7 +11,7 @@
     "era": "2009-2015",
     "meaning": "用数字代替笑声；连续的3通常加强或延长笑意。",
     "origin": {
-      "summary": "常见词源解释指向猫扑第233号大笑表情，后来跨论坛、聊天软件和弹幕站流通。",
+      "summary": "中新网2013年12月17日刊载的《北京青年报》盘点列出「2333」，把写法归于猫扑论坛的笑脸表情编号。九州大学知识库收录的2014年会议论文分析2013年11月至2014年1月提交的B站视频元数据，举评论中的「233」「23333」解释数字3加长笑意。腾讯ISUX作者文章注明原发2015年10月28日，也在弹幕语境用这一串数字来表示大笑。",
       "date": null,
       "precision": "unknown",
       "bilibili_role": "amplifier"
@@ -39,9 +39,25 @@
           "platform_usage"
         ],
         "note": "文章明确释义并记录A/B等弹幕站语境。"
+      },
+      {
+        "source_id": "early-src-233-bjyd-chinanews-dec2013",
+        "claims": [
+          "meaning",
+          "origin"
+        ],
+        "note": "当时的报道列出「2333」并归于猫扑表情编号。"
+      },
+      {
+        "source_id": "early-src-233-kyushu-aai2014",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "论文第II节记元数据提交时段，第IV节记样本里的笑声写法；样本与其他传播记录分开。"
       }
     ],
-    "notes": "猫扑原始表情档案未回溯；不填写首创年份。"
+    "notes": "猫扑编号为报道所记来源；B站语用见论文样本和腾讯ISUX文章。"
   },
   {
     "id": "early-orz",
@@ -392,10 +408,10 @@
     "era": "2009-2015",
     "meaning": "把听到的语音按另一套相近发音重新分词或配成文字，常用于歌词和鬼畜；结果不是真实翻译。",
     "origin": {
-      "summary": "来自日语そらみみ的“幻听/听错”意象，在弹幕和音MAD中发展成谐音玩法。",
+      "summary": "日语「空耳（そらみみ）」有听到并不存在的声音、装作没听见等普通词义，辞典补说另列把外语歌词听成日语的用法。J-CAST采访将《タモリ倶楽部》的「空耳アワー」栏目开端记为1992年，安斎肇还谈到此前广播也曾介绍类似现象。腾讯ISUX作者文章和B站标2016年10月24日的《极乐净土》学唱稿件，分别记录中文弹幕术语和站内作者的词形用例。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -423,9 +439,31 @@
           "platform_usage"
         ],
         "note": "文章专门解释空耳并置于弹幕语境。"
+      },
+      {
+        "source_id": "early-src-soramimi-dictionary",
+        "claims": [
+          "meaning",
+          "origin"
+        ],
+        "note": "区分幻听、装作没听见和外语音近戏读。"
+      },
+      {
+        "source_id": "early-src-soramimi-jcast-anzai23",
+        "claims": [
+          "meaning"
+        ],
+        "note": "把日语公共文化中的用法传统与词典字义分开。"
+      },
+      {
+        "source_id": "early-src-soramimi-bili-gokuraku-oct16",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "当前站内题名和简介都把「空耳」用于相近发音的学唱。"
       }
     ],
-    "notes": "",
+    "notes": "辞典的普通词义、广播先例、电视节目栏目和中文站内学唱分别记录。",
     "tags": [
       "空耳君"
     ]

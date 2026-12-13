@@ -14562,5 +14562,60 @@
     "supports": "官方《Fate/ぐだぐだオーダー》第13回配文把迦尔纳写作YARIO组合中担当幸运的一位。",
     "limitations": "范围为官方连载配文里的组合玩笑。",
     "checked_at": "2026-12-12"
+  },
+  {
+    "id": "early-src-233-bjyd-chinanews-dec2013",
+    "title": "盘点2013年流行词：一大批缩写类热词诞生",
+    "url": "https://www.chinanews.com/cul/2013/12-17/5627318.shtml",
+    "publisher": "北京青年报经中新网刊载",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-12",
+    "supports": "2013年12月17日刊载的流行语盘点列「2333」，将笑脸用义归于猫扑论坛表情编号，并列延长写法。",
+    "limitations": "材料范围为刊载的流行语盘点与作者所记来源。"
+  },
+  {
+    "id": "early-src-233-kyushu-aai2014",
+    "title": "Correlation analysis between user’s emotional comments and popularity measures",
+    "url": "https://catalog.lib.kyushu-u.ac.jp/opac_download_md/1463259/aai2014-bilibili.pdf",
+    "publisher": "AAI2014会议论文集·九州大学学术机构知识库收录",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-12",
+    "supports": "馆藏论文页标会议论文集日期2014年9月1日。论文以2013年11月至2014年1月提交的B站视频元数据为材料，正文第IV节举「233」「23333」和连续数字3加强笑意。",
+    "limitations": "样本元数据的提交时段与会议论文的刊载日期分开；语义和词形例限作者分析的B站样本。"
+  },
+  {
+    "id": "early-src-soramimi-dictionary",
+    "title": "空耳（ソラミミ）",
+    "url": "https://kotobank.jp/word/%E7%A9%BA%E8%80%B3-555486",
+    "publisher": "Kotobank·小学馆辞典",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "《デジタル大辞泉》释幻听感及装作没听见两个普通词义，补说另列把外国歌词听成日语；同页《精選版 日本国語大辞典》列较早的文学用例。",
+    "limitations": "材料证明日语词义及历史用例，不能据字典为中文戏仿或B站首用定年。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "early-src-soramimi-jcast-anzai23",
+    "title": "「ソラミミストは引退しました」　タモリ倶楽部終了...安斎肇さんに聞いた「空耳アワー」の30年",
+    "url": "https://www.j-cast.com/2023/03/29458725.html?p=all",
+    "publisher": "J-CASTニュース",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "2023年3月29日J-CAST采访安斎肇，正文把栏目开始年份记为1992年；采访说明用观众投稿处理把外语歌词听成日语的例子，并谈到此前广播已有此类玩法。",
+    "limitations": "节目日期不等于词的创造时间，也不对应中文网络的传入时间。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "early-src-soramimi-bili-gokuraku-oct16",
+    "title": "〖极乐净土〗空耳学唱版（含日文片假名歌词对比）",
+    "url": "https://www.bilibili.com/video/BV1fs41147eF/",
+    "publisher": "哔哩哔哩·稿件索引",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-12",
+    "supports": "稿件标2016年10月24日，现题用「空耳学唱版」，现简介也用「空耳版」介绍该作品。",
+    "limitations": "材料范围为稿件标注、现题和现简介。"
   }
 ]
