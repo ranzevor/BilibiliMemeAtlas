@@ -14749,5 +14749,38 @@
     "supports": "2015年1月22日央广网刊载的腾讯娱乐调查分述录制和推广，记2014年5月13日歌曲在虾米音乐上线。",
     "limitations": "采用报道对发行环节的时间说明，不采合同争议、私人信息或录音艺术评价；未取得虾米原页面。",
     "checked_at": "2026-12-12"
+  },
+  {
+    "id": "mid-src-double-fan-bili-cross-fandom-2020",
+    "title": "〖seventeen 哈利波特 Harry Potter HP 〗视频剪辑 〖建议戴耳机〗已授权 精彩到每个beat都一阵子鸡皮疙瘩！双厨狂喜",
+    "url": "https://www.bilibili.com/video/av883044337/",
+    "publisher": "哔哩哔哩·稿件索引",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-12",
+    "supports": "现题以「双厨狂喜」描述并列SEVENTEEN和《哈利·波特》的混剪，稿件标注2020年5月3日。",
+    "limitations": "采用投稿标注与现题词形；题名中的「已授权」为上传方写法。"
+  },
+  {
+    "id": "mid-src-has-flavour-yw-jul20",
+    "title": "流行语 | “有内味了”到底是什么味？",
+    "url": "https://www.sohu.com/a/414996344_652594",
+    "publisher": "搜狐·语言文字周报",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "《语言文字周报》第1880期原刊于2020年7月16日；同刊搜狐号8月26日页面保留原刊说明。正文举电竞调侃、模仿、称赞和经典重现等例，解释「内」在方言中相当于「那」。",
+    "limitations": "范围为文章的用语分析及其所举实例。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "mid-src-no-nesting-bili-dec19",
+    "title": "〖禁止套娃〗〖素材〗〖lennoz〗i n f i n i t e DRAGON DREAM FEET",
+    "url": "https://www.bilibili.com/video/av78326908/",
+    "publisher": "哔哩哔哩·稿件元数据",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "站方稿件页标2019年12月7日，现题包含「禁止套娃」及舞蹈素材名。",
+    "limitations": "采用稿件现题与标注日期。",
+    "checked_at": "2026-12-12"
   }
 ]
