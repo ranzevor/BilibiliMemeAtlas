@@ -14485,5 +14485,49 @@
     "supports": "2025年12月9日第20版文章述及12月2日的《咬文嚼字》入选，并用该词讨论影视、综艺、社交表达及AI时代的人味。",
     "limitations": "解释词的审美语境，不将其作为模型检测或内容创作身份判定标准。",
     "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-diana-bili-performed-feb21",
+    "title": "深情演绎《好想做嘉然小姐的狗啊》",
+    "url": "https://www.bilibili.com/video/BV1kh411r7he/",
+    "publisher": "哔哩哔哩·稿件元数据",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "站方索引显示2021年2月21日所标稿件的题名以「深情演绎」标示与小作文相关的二创。",
+    "limitations": "只证明题名及所标稿件日期，具体演绎形式和原文不得由标题倒推。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-diana-ali-aug21",
+    "title": "嘉然快闪咖啡店和玻璃门外的守望者(2)",
+    "url": "https://www.ali213.net/news/html/2021-8/618751_2.html",
+    "publisher": "游侠网",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2021年8月26日的原创报道把题名相关小作文归于上年圣诞节的嘉然动态下，并记述其二创。",
+    "limitations": "是报道对评论归属和时间的追述，不复录小作文，不采与词条无关的个人争议。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-diana-nycu-thesis23",
+    "title": "以虛擬主播角色創作關懷當代年輕群體的集體焦慮",
+    "url": "https://thesis.lib.nycu.edu.tw/server/api/core/bitstreams/dbbae018-128a-4dcc-947c-1c3ab4d57bef/content#page=43",
+    "publisher": "國立陽明交通大學",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "封面标2023年1月的应用艺术硕士论文第3章第4节分析小作文的表白与玩梗写法，并举出方言朗读。",
+    "limitations": "只采学位论文的观察；论文所引页面和案例数量不作原评论日期或全站传播规模结论。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-vtuber-bb-bili-apr26",
+    "title": "“我好想做嘉然小姐的狗啊”5年后，嘉然才当上V圈票选一姐",
+    "url": "https://www.bilibili.com/opus/1189506487057121280",
+    "publisher": "哔哩哔哩·BB姬Studio",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "页面标2026年4月10日。BB姬署名专栏的题名用嘉然小作文的完整称呼，正文回顾段用其短式；同一专栏另在虚拟主播社群回顾段写「文静千里走单骑」。",
+    "limitations": "采用题名和署名现文中两处独立的词形用例。",
+    "checked_at": "2026-12-12"
   }
 ]

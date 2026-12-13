@@ -968,12 +968,12 @@
     ],
     "category": "vtuber",
     "era": "2021-2026",
-    "meaning": "以表达对嘉然的喜爱为主题的小作文及相关复制传播。",
+    "meaning": "指粉丝借自贬式夸张来表达喜欢虚拟主播嘉然的小作文；短称也用于复制、朗读或二次创作。",
     "origin": {
-      "summary": "2021B站跨分区出现相关小作文与朗读二创。",
+      "summary": "既有B站旧索引记标2021年1月26日的题名为「嘉然小姐的狗」；另一条标2月21日的稿件现题明写演绎。游侠网2021年8月26日的作者文章把小作文归于上年圣诞节的嘉然动态评论，2022年报道另回顾2021年跨分区流传。2023年应用艺术论文讨论表白修辞和方言朗读。B站标2026年4月10日的BB姬署名专栏现题用完整称呼，正文回顾段写较短形式。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -999,11 +999,9 @@
       {
         "source_id": "recent-src-diana",
         "claims": [
-          "meaning",
-          "origin",
-          "platform_usage"
+          "meaning"
         ],
-        "note": "报道正文确认文章名、表达喜欢及2021年跨分区复制传播；“夸张卑微”“反串”为用法概括，未由该报道逐项核实，不据文字判定具体账号粉籍。"
+        "note": "保留2022年报道的2021跨区传播回顾，不将‘全站’作统计。"
       },
       {
         "source_id": "recent-src-diana-bili",
@@ -1011,10 +1009,38 @@
           "platform_usage",
           "date"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "沿用旧索引的2021年1月26日题名与稿件日期。"
+      },
+      {
+        "source_id": "recent-src-diana-bili-performed-feb21",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "2021年2月21日是稿件标注；现题自称演绎，使用带「啊」的近形。"
+      },
+      {
+        "source_id": "recent-src-diana-ali-aug21",
+        "claims": [
+          "origin"
+        ],
+        "note": "2021年8月26日游侠网原文把小作文归于上年圣诞节的动态评论。"
+      },
+      {
+        "source_id": "recent-src-diana-nycu-thesis23",
+        "claims": [
+          "meaning"
+        ],
+        "note": "2023年1月论文第3章第4节的文字将其分析为表白和玩梗，并举出方言朗读。"
+      },
+      {
+        "source_id": "recent-src-vtuber-bb-bili-apr26",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "BB姬在当页题名用完整称呼，现文回顾段用较短写法介绍嘉然粉丝文化。"
       }
     ],
-    "notes": "2022年报道支持文章身份、表达喜爱及2021年跨分区复制传播；最早动态或评论原件、卑微语气、反串和朗读等具体用法没有直接来源支持。报道中的全站说法不是本库统计。"
+    "notes": "评论归属见游侠网回顾；B站稿件标注、论文与专栏分别记录演绎、修辞和后来的实际用法。"
   },
   {
     "id": "recent-jiaxintang",
@@ -5179,12 +5205,12 @@
     ],
     "category": "vtuber",
     "era": "2021-2026",
-    "meaning": "围绕文静向公司争取资源的社区故事的称呼；事件内情未证实。",
+    "meaning": "虚拟主播社群用「千里走单骑」为一则关于文静单独交涉的故事起的称呼，常作回顾这段粉丝叙事的标签。",
     "origin": {
-      "summary": "2021末至2022的社区叙事与报道传播了该称呼；事件内情的报道有分歧。",
+      "summary": "B站标2022年2月24日的一条稿件现题用完整称呼询问梗义。游民星空2022年刊载的文章把它作为社群故事讲述，BB姬同年的另一篇文章注明有关企划传闻的真实性存疑。B站标2026年4月10日的BB姬署名专栏现文在社群回顾段仍使用这一称呼。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -5209,29 +5235,34 @@
       {
         "source_id": "recent-src-wenjing-story",
         "claims": [
-          "meaning",
-          "origin",
-          "platform_usage"
+          "meaning"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "保留2022年报道中完整的梗名和粉丝故事，非当事双方证词。"
       },
       {
         "source_id": "recent-src-wenjing-caution",
         "claims": [
-          "origin"
+          "meaning"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "BB姬2022年用该称呼，并在同一报道标明有关企划传闻的真实性存疑。"
       },
       {
         "source_id": "recent-src-wenjing-bili",
         "claims": [
-          "platform_usage",
-          "date"
+          "date",
+          "platform_usage"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "既有登记记录了在2022年2月24日所标的稿件题名。"
+      },
+      {
+        "source_id": "recent-src-vtuber-bb-bili-apr26",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "仅登记BB姬现文的社群回顾段使用了完整称呼。"
       }
     ],
-    "notes": "BB姬在2022报道中明确称相关企划传闻真实性存疑；记录称呼，不裁定劳动纠纷。"
+    "notes": "站内稿件题名、2022年刊载的社群叙事和2026年署名专栏用例分别登记。"
   },
   {
     "id": "recent-galactic-bat",
