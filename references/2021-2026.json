@@ -3774,12 +3774,12 @@
     ],
     "category": "music",
     "era": "2021-2026",
-    "meaning": "以空耳音节组成的调音、翻唱和配音模板；通常不在谈真实豆类。",
+    "meaning": "把「哈基米」与「南北绿豆」等音节连成调音、翻唱或配音的句式；2025年也被借作真实饮品的命名和调侃。",
     "origin": {
-      "summary": "哈基米相关音节经二创重组，2025B站作品和商业借用均有记录。",
+      "summary": "既有B站索引记2025年8月11日所标稿件的现题「哈基米哦南北绿豆大合集」。新京报企业资讯栏11月15日刊载的日照新闻网来文提到《蓝莲哈》《基米说》的用词，并记录饮品借名。B站标11月16日的一则公开动态现文直接用「哈基米南北绿豆」指该饮品；12月20日所标品牌稿件的现题又把它用于动画命名。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "adaptation"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -3806,10 +3806,9 @@
       {
         "source_id": "recent-src-beans",
         "claims": [
-          "meaning",
-          "origin"
+          "meaning"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "保留空耳组合和其传播的报道，不采用其角色归因。"
       },
       {
         "source_id": "recent-src-beans-bili",
@@ -3817,10 +3816,32 @@
           "platform_usage",
           "date"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "沿用既有索引登记所记2025年8月11日稿件题名，按该登记支持调音用语。"
+      },
+      {
+        "source_id": "recent-src-beans-bjnews-nov25",
+        "claims": [
+          "meaning"
+        ],
+        "note": "新京报企业资讯栏目刊载日照新闻网来文，对曲目用词和品牌借名均按来文叙述登记。"
+      },
+      {
+        "source_id": "recent-src-beans-bili-tasting-nov25",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "补一条确切的站内书面商业借义用例。"
+      },
+      {
+        "source_id": "recent-src-beans-bili-brand-dec25",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "品牌借名进入站内动画稿件题名。"
       }
     ],
-    "notes": "每首改编的旋律、音色与作者应分别标注，不笼统归于同一原曲。"
+    "notes": "音节句式、改编曲目和饮品借名分别对应站内稿件题名、来文所列曲目和作者现文。"
   },
   {
     "id": "recent-skill-gomoku",
