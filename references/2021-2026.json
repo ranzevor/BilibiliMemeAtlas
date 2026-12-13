@@ -4240,12 +4240,12 @@
     "aliases": [],
     "category": "tech",
     "era": "2021-2026",
-    "meaning": "形容表达有具体经历、情绪和不整齐的个性，反感过度模板化或机械化。",
+    "meaning": "形容表达、作品或表演带有可感的个性、真实情绪与生活细节；也用来对照模板化、过度修饰或机械式的表达。",
     "origin": {
-      "summary": "2025流行语讨论把它与AI时代的内容体验联系起来。",
+      "summary": "B站2024年7月30日所标的翻跳稿件现题使用「活人感」。界面文化同年11月17日的署名对谈以它讨论真实表达和人设。B站标2025年1月7日的千瓜数据现文以它讨论2024年末的内容与沟通风格。《咬文嚼字》编辑部2025年12月2日发布的十大流行语收录该词；12月9日《人民日报》第20版把它用于讨论表演、作品和AI时代的文艺质感。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -4266,14 +4266,42 @@
       {
         "source_id": "recent-src-slang25",
         "claims": [
-          "meaning",
-          "origin",
           "date"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "同一条澎湃出版页列出12月2日《咬文嚼字》编辑部发布的名单和正式词形。"
+      },
+      {
+        "source_id": "recent-src-human-vibe-bili-jul24",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "2024年7月30日为稿件标注，现题借「活人感」写翻跳。"
+      },
+      {
+        "source_id": "recent-src-human-vibe-jiemian-nov24",
+        "claims": [
+          "meaning"
+        ],
+        "note": "2024年媒体原文早于2025年榜单。"
+      },
+      {
+        "source_id": "recent-src-human-vibe-bili-qiangua-jan25",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "署名千瓜数据的现文讨论2024年末的内容与沟通风格；2025年1月7日是页面标注。"
+      },
+      {
+        "source_id": "recent-src-human-vibe-rmrb-dec25",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "文章刊日与榜单公布日期分开。"
       }
     ],
-    "notes": "这是审美和体验用词。"
+    "notes": "「活人感」评价作品、表演或交流呈现出的质感。"
   },
   {
     "id": "recent-prefabricated",
