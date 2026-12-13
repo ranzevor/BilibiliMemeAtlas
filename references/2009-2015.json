@@ -2685,7 +2685,7 @@
     "era": "2009-2015",
     "meaning": "《化物语》中千石抚子（花泽香菜）演唱的主题歌，也是宅舞、翻唱与音MAD改编的常见参照；甜美原曲与反差画面常被组合使用。",
     "origin": {
-      "summary": "原曲属于动画角色歌曲，B站2012年已有咬人猫宅舞等投稿。",
+      "summary": "《恋愛サーキュレーション》是《化物語》「なでこスネイク」篇的主题曲。2009年11月4日作品官网公告将这个已播片头列入移动端配信。2010年1月27日第四卷特典CD与2011年12月21日音乐全集各有官网发行说明。两条B站旧索引分别记2010年的同曲音MAD和2012年的宅舞题名。",
       "date": null,
       "precision": "unknown",
       "bilibili_role": "amplifier"
@@ -2713,14 +2713,14 @@
           "platform_usage",
           "date"
         ],
-        "note": "2012年具体宅舞用例。"
+        "note": "旧稿件索引标2012年4月13日，题名写恋爱循环舞蹈。"
       },
       {
         "source_id": "early-src-synchronization",
         "claims": [
           "platform_usage"
         ],
-        "note": "2010年已有同曲音MAD。"
+        "note": "旧稿件索引标2010年9月11日，指向使用同曲的音MAD改编。"
       },
       {
         "source_id": "early-src-renai-official",
@@ -2744,9 +2744,17 @@
           "platform_usage"
         ],
         "note": "正文记载小米于2019年12月18日在B站发布财报版《恋爱循环》。"
+      },
+      {
+        "source_id": "early-src-renai-mobile-announcement-2009",
+        "claims": [
+          "origin",
+          "date"
+        ],
+        "note": "独立于2010年特典、2011年音乐全集的早一发行记录。"
       }
     ],
-    "notes": "原曲归属、演唱角色与B站改编已有正文支持；2010年影碟特典和2011年音乐全集是不同发行节点，均不代替动画首次播出或B站首传。"
+    "notes": "移动端公告、影碟特典CD、音乐全集与站内稿件分别记录。"
   },
   {
     "id": "early-platinum-disco",
@@ -2857,7 +2865,7 @@
     "era": "2009-2015",
     "meaning": "庞麦郎歌曲及其口语节奏、舞步意象形成的网络梗，也是Duang改编的音乐来源。",
     "origin": {
-      "summary": "歌曲在2014年广泛传播，之后进入多种鬼畜和翻唱。",
+      "summary": "《我的滑板鞋》于2014年流行。央广网2015年1月22日刊载的腾讯娱乐调查分别写歌曲录制和虾米上线，记5月13日为2014年虾米上线时间；澎湃2016年采访另记2014年5月上传和同年夏季走红。界面文章回顾绯色toy把相关旋律和广告素材同步剪辑；B站标编辑于2019年8月23日的专栏现文也用「神同步」称这种组合。",
       "date": null,
       "precision": "unknown",
       "bilibili_role": "amplifier"
@@ -2906,9 +2914,24 @@
           "platform_usage"
         ],
         "note": "正文描述绯色toy将洗发水广告与《我的滑板鞋》同步剪辑成B站Duang作品。"
+      },
+      {
+        "source_id": "early-src-skate-cnr-tencent-2015",
+        "claims": [
+          "date"
+        ],
+        "note": "5月13日为腾讯娱乐调查所记的虾米上线日。"
+      },
+      {
+        "source_id": "early-src-god-sync-bili-gui-chu",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "沿用同一B站专栏及权属。页面编辑标2019年8月23日，署名现文用「神同步」描述这首歌同成龙广告素材的组合。"
       }
     ],
-    "notes": "采访正文支持2014年上传和走红，鬼畜报道支持B站Duang改编关系；上传、走红和开始创作是不同节点，未填写未经核定的精确首发日。"
+    "notes": "记者所记虾米上线、上传年月与夏季流行是不同记录；站内用例另见专栏现文。"
   },
   {
     "id": "early-gangnam-style",

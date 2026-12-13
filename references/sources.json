@@ -14727,5 +14727,27 @@
     "supports": "文末把调查结果标为2022年12月5日，所举论坛引文并见「音MAD」「音声MAD」「音系MAD」。",
     "limitations": "只记录作者所引形式差别；该文章不是2007年论坛原件，也不将其归纳当作固定作品分类。",
     "checked_at": "2026-12-12"
+  },
+  {
+    "id": "early-src-renai-mobile-announcement-2009",
+    "title": "オープニングムービーをモバイルサイトで配信！",
+    "url": "https://www.monogatari-series.com/bakemonogatari/info/index03.html",
+    "publisher": "西尾維新アニメプロジェクト",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "《化物語》官网2009年11月4日公告列《恋愛サーキュレーション》为「なでこスネイク」篇主题曲，并记已播出的片头开始在移动端配信。",
+    "limitations": "公告能日期化片头的移动端发行，并表明此前播出过；不提供首次播放的日期、标具体集数或B站节点。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "early-src-skate-cnr-tencent-2015",
+    "title": "独家调查农民庞麦郎爆红背后",
+    "url": "https://xj.cnr.cn/2014xjfw/tyyl/20150122/t20150122_517501617.shtml",
+    "publisher": "腾讯娱乐经央广网刊载",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2015年1月22日央广网刊载的腾讯娱乐调查分述录制和推广，记2014年5月13日歌曲在虾米音乐上线。",
+    "limitations": "采用报道对发行环节的时间说明，不采合同争议、私人信息或录音艺术评价；未取得虾米原页面。",
+    "checked_at": "2026-12-12"
   }
 ]
