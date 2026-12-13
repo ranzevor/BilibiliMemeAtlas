@@ -14529,5 +14529,27 @@
     "supports": "页面标2026年4月10日。BB姬署名专栏的题名用嘉然小作文的完整称呼，正文回顾段用其短式；同一专栏另在虚拟主播社群回顾段写「文静千里走单骑」。",
     "limitations": "采用题名和署名现文中两处独立的词形用例。",
     "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-wenjing-aunt-bili-nov21",
+    "title": "文静稿件（现题并置「文静」与「老阿姨」）",
+    "url": "https://www.bilibili.com/video/BV1uM4y1P7wY/",
+    "publisher": "哔哩哔哩·稿件元数据",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "站方索引显示稿件标2021年11月28日；现题并置「文静」与「老阿姨」。",
+    "limitations": "材料范围为现题中的称呼和稿件标记。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-wenjing-aunt-moegirl",
+    "title": "文靜",
+    "url": "https://moegirl.uk/index.php?title=%E6%96%87%E9%9D%99(%E8%99%9A%E6%8B%9FUP%E4%B8%BB)&variant=zh-tw",
+    "publisher": "萌娘百科·社区条目",
+    "source_type": "community",
+    "access_level": "full",
+    "supports": "虚拟主播社区条目的别名表列相近的「靜阿姨」。",
+    "limitations": "只采正文别号表；其他身份属性、纠纷或引述作品的内容不属于该称呼的证据。",
+    "checked_at": "2026-12-12"
   }
 ]

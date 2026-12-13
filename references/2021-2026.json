@@ -6113,9 +6113,9 @@
     "aliases": [],
     "category": "vtuber",
     "era": "2021-2026",
-    "meaning": "在相应虚拟主播社区中指文静的称呼；“阿姨”不等于已核验年龄。",
+    "meaning": "虚拟主播文静相关社群用的戏谑昵称，「阿姨」是称呼的一部分，常见于粉丝给二创起名。",
     "origin": {
-      "summary": "社区解释页有此称呼，但未找到可靠材料说明最初命名原因。",
+      "summary": "社区解释页以「文静阿姨」称这位虚拟主播。B站一条标2021年11月28日的稿件现题把「文静」与「老阿姨」并置；另一社区角色条目的别名表列相近的「靜阿姨」。",
       "date": null,
       "precision": "unknown",
       "bilibili_role": "uncertain"
@@ -6146,10 +6146,24 @@
         "claims": [
           "meaning"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "沿用解释页的昵称指代，其他人物或组织描述不采。"
+      },
+      {
+        "source_id": "recent-src-wenjing-aunt-bili-nov21",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "2021年11月28日为稿件所标日期；现题并置「文静」和「老阿姨」。"
+      },
+      {
+        "source_id": "recent-src-wenjing-aunt-moegirl",
+        "claims": [
+          "meaning"
+        ],
+        "note": "社区当页别名表列「靜阿姨」，是相近的简称。"
       }
     ],
-    "notes": "原生称呼时间、命名理由及站内昵称用例尚缺原始直播记录；文静在B站活动不等于每个昵称都已核清。不采用解释站对公司纠纷的武断归因。"
+    "notes": "解释页记录完整称呼，站内现题和社区别名表记录相近写法。"
   },
   {
     "id": "recent-bella-captain",
