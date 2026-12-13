@@ -280,7 +280,7 @@
 | 239 | 什么是快乐星球 | `recent-happy-planet` | 2021-2026 / music | 部分核实 | platform_usage | 12月23日分别是作品页的开播标签及歌单稿件的标注日期；6月25日为周年演讲宣传稿件标注，现简介预告6月26日晚的活动。 |
 | 240 | 哈基米南北绿豆 | `recent-north-south-beans` | 2021-2026 / music | 部分核实 | origin | 音节句式、改编曲目和饮品借名分别对应站内稿件题名、来文所列曲目和作者现文。 |
 | 241 | 技能五子棋 | `recent-skill-gomoku` | 2021-2026 / music | 部分核实 | platform_usage | 首期播出、收尾曲创作、站内游戏稿件和同名音乐目录分别对应当时报道、创作报道、稿件索引和目录。 |
-| 242 | 科目三 | `recent-subject-three` | 2021-2026 / music | 部分核实 | meaning、origin、platform_usage | 保留来源分歧；不以流行程度论断艺术价值。 |
+| 242 | 科目三 | `recent-subject-three` | 2021-2026 / music | 部分核实 | origin | 词名、舞蹈和门店传播分别见站内稿件、记者走访与专栏作者观点。 |
 | 243 | 泰裤辣 | `recent-too-cool` | 2021-2026 / music | 部分核实 | 无 | 二手文章支持传播关联，未核到最早二创。 |
 | 244 | 遥遥领先 | `recent-far-ahead` | 2021-2026 / tech | 部分核实 | meaning、origin、platform_usage | 普通成语更早存在；不以2023作为造词年。 |
 | 245 | 活人感 | `recent-human-vibe` | 2021-2026 / tech | 部分核实 | meaning、origin、platform_usage | 这是审美和体验用词。 |

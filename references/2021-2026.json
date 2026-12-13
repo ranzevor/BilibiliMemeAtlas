@@ -2812,12 +2812,12 @@
     ],
     "category": "music",
     "era": "2021-2026",
-    "meaning": "网络舞蹈称呼，常见快速脚步、手部动作与特定配乐；在驾考语境仍指道路驾驶考试。",
+    "meaning": "网络上对「广西科目三」舞蹈的简称，借驾考科目的口吻调侃人人都会的一套舞步，后来也用于模仿和演出。",
     "origin": {
-      "summary": "“广西科目三”舞蹈于2023广泛传播，名称起源有多种冲突说法。",
+      "summary": "B站一条标2022年4月15日的稿件现题以「广西科目三」询问梗义。潮新闻2023年11月29日走访，追查一则2021年发布的婚礼视频的转载线索，同时记录受访者关于驾校、娱乐场所的不同说法，并记录记者看到的门店演出。B站编辑标记为2024年1月11日的一篇专栏现文用「科目三」称舞蹈，并讨论「科目」作为地方生活比喻。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -2839,13 +2839,34 @@
         "source_id": "recent-src-subject-three",
         "claims": [
           "meaning",
-          "origin",
           "date"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "既有报道归纳舞蹈2023年流行及来源分歧。"
+      },
+      {
+        "source_id": "recent-src-subject-three-bili-apr22",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "现题以「广西科目三」询问梗义；2022年4月15日为稿件标注。"
+      },
+      {
+        "source_id": "recent-src-subject-three-chao-nov23",
+        "claims": [
+          "meaning"
+        ],
+        "note": "2021年是记者所追查视频的发布日期；驾校与娱乐场所是另列说法，门店演出是记者观察。"
+      },
+      {
+        "source_id": "recent-src-subject-three-bili-opus-jan24",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "同一专栏现文以「科目三」称舞蹈，并讨论「科目」用来比喻地方活动。"
       }
     ],
-    "notes": "保留来源分歧；不以流行程度论断艺术价值。"
+    "notes": "词名、舞蹈和门店传播分别见站内稿件、记者走访与专栏作者观点。"
   },
   {
     "id": "recent-cat-meme",
