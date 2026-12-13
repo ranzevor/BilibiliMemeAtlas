@@ -14298,5 +14298,38 @@
     "supports": "品牌账号所标2025年12月20日的稿件现题把词形编入《哈基米南北绿豆保卫战》。",
     "limitations": "词形、账号与所标日期来自稿件页面目录项；音视频内容、投放结果及商业权属不在该目录字段内。",
     "checked_at": "2026-12-05"
+  },
+  {
+    "id": "recent-src-subject-three-bili-apr22",
+    "title": "“广西科目三”是啥梗？短短几天30亿播放，太上头了！",
+    "url": "https://www.bilibili.com/video/BV1MZ4y1m7oE/",
+    "publisher": "哔哩哔哩·稿件元数据",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "站方索引标2022年4月15日，现题以「广西科目三」询问梗义。",
+    "limitations": "题名和稿件标注范围。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-subject-three-chao-nov23",
+    "title": "广西“科目三”，为啥能火到海外？",
+    "url": "https://china.zjol.com.cn/sz/202311/t20231129_26478579.shtml",
+    "publisher": "浙江在线·潮新闻",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "2023年11月29日走访报道追查一则2021年发布的婚礼视频的转载线索，同时记驾校、娱乐场所等说法及记者看到的门店舞蹈。",
+    "limitations": "走访所见属于2023年传播；片段追溯并未确认名称、舞步或首次发布者。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-subject-three-bili-opus-jan24",
+    "title": "从舞蹈“科目三”看边缘文化的主流化",
+    "url": "https://www.bilibili.com/opus/885317640186232869",
+    "publisher": "哔哩哔哩·个人专栏",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "页面标编辑于2024年1月11日，作者正文用「科目三」称舞蹈，并讨论「科目」比喻地方活动的用法。",
+    "limitations": "据编辑标记与署名正文著录其舞蹈称呼。",
+    "checked_at": "2026-12-12"
   }
 ]
