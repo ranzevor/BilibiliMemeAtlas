@@ -14551,5 +14551,16 @@
     "supports": "虚拟主播社区条目的别名表列相近的「靜阿姨」。",
     "limitations": "只采正文别号表；其他身份属性、纠纷或引述作品的内容不属于该称呼的证据。",
     "checked_at": "2026-12-12"
+  },
+  {
+    "id": "early-src-lancer-type-moon-gudao13",
+    "title": "Fate/ぐだぐだオーダー 第13回",
+    "url": "https://www.fate-go.jp/gudao/gudao13.html",
+    "publisher": "Fate/Grand Order·TYPE-MOON",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "官方《Fate/ぐだぐだオーダー》第13回配文把迦尔纳写作YARIO组合中担当幸运的一位。",
+    "limitations": "范围为官方连载配文里的组合玩笑。",
+    "checked_at": "2026-12-12"
   }
 ]
