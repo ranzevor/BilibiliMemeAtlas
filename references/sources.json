@@ -14265,5 +14265,38 @@
     "supports": "专辑目录列署名「五子棋」的《技能五子棋》单曲，标2025年11月19日及唱片权利信息。",
     "limitations": "目录字段未说明这份单曲是台上演唱的版本或AI制作，不能据同名认定。",
     "checked_at": "2026-12-05"
+  },
+  {
+    "id": "recent-src-beans-bjnews-nov25",
+    "title": "“哈基米南北绿豆豆浆”爆火解码：“产品内容化”正在重塑消费品牌格局",
+    "url": "https://www.bjnews.com.cn/detail/1763177938129587.html",
+    "publisher": "日照新闻网经新京报刊载",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "新京报企业资讯栏2025年11月15日刊载的日照新闻网来文，将饮品命名与《蓝莲哈》《基米说》借用「哈基米南北绿豆」的写法相联系。",
+    "limitations": "登记来文所述词形、曲目名称和饮品借名。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-beans-bili-tasting-nov25",
+    "title": "个人动态（2025-11-16）",
+    "url": "https://www.bilibili.com/opus/1135710604335513635",
+    "publisher": "哔哩哔哩·个人动态",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "页面标2025年11月16日，公开个人动态现文以完整词形「哈基米南北绿豆」指代饮品。",
+    "limitations": "证据为实际文字命名；口感和食用建议不属于词条。",
+    "checked_at": "2026-12-05"
+  },
+  {
+    "id": "recent-src-beans-bili-brand-dec25",
+    "title": "《哈基米南北绿豆保卫战》燃爆上映！🎬 把全世界的元气都集结给哈基米们吧！",
+    "url": "https://www.bilibili.com/video/BV1mRqoBaENA/",
+    "publisher": "哔哩哔哩·九阳豆浆官方号",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "品牌账号所标2025年12月20日的稿件现题把词形编入《哈基米南北绿豆保卫战》。",
+    "limitations": "词形、账号与所标日期来自稿件页面目录项；音视频内容、投放结果及商业权属不在该目录字段内。",
+    "checked_at": "2026-12-05"
   }
 ]
