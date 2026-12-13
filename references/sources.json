@@ -14804,5 +14804,49 @@
     "supports": "红星新闻2020年4月20日刊载4月19日的采访，稿中回顾2012年语句，并记录当次谈到网红签约时的另一种说法。",
     "limitations": "采用采访日期、报道日期及与词条直接相关的两次措辞。",
     "checked_at": "2026-12-12"
+  },
+  {
+    "id": "mid-src-plain-boring-bili-jun19",
+    "title": "〖朱一旦〗有钱人的生活就是这么朴实无华又枯燥",
+    "url": "https://www.bilibili.com/video/BV1Kx411o7fe/",
+    "publisher": "哔哩哔哩·朱一旦的枯燥生活",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "系列账号的稿件现题把「朴实无华」与「枯燥」用「又」连接，稿件日期标为2019年6月24日。",
+    "limitations": "采用现题、发布账号及稿件日期标注。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "mid-src-plain-boring-36kr-gq-dec19",
+    "title": "朱一旦的枯燥生活",
+    "url": "https://www.36kr.com/p/1724842196993",
+    "publisher": "36氪·GQ报道",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2019年12月16日36氪刊载卫诗婕的GQ报道，文章介绍第1集剧本及其收尾，引用「朴实无华且枯燥」。",
+    "limitations": "采用所引剧本文字和转载页刊日。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "mid-src-pretty-warning-sina-cns-oct18",
+    "title": "华农兄弟：“很漂亮”不是故意搞笑 就是口头禅",
+    "url": "https://news.sina.com.cn/o/2018-10-24/doc-ifxeuwws7430894.shtml",
+    "publisher": "新浪新闻·中新网",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "新浪2018年10月24日刊载中新网专访。记者举「漂亮警告」为流传的二创叫法，受访者解释「很漂亮」是平日口头禅。",
+    "limitations": "采用记者文字记载和受访者所说口头禅。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "mid-src-pretty-warning-bili-cover-sep18",
+    "title": "华农兄弟：漂亮警告！燃烧我的烤竹鼠，我没有中暑，放开我——",
+    "url": "https://www.bilibili.com/video/BV1ZW411C75J/",
+    "publisher": "哔哩哔哩·稿件索引",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-12",
+    "supports": "索引所示现题含「漂亮警告」，稿件标2018年9月13日；作者现简介自述为这份改编填词演唱。",
+    "limitations": "采用索引现题、简介和稿件日期。"
   }
 ]
