@@ -14782,5 +14782,27 @@
     "supports": "站方稿件页标2019年12月7日，现题包含「禁止套娃」及舞蹈素材名。",
     "limitations": "采用稿件现题与标注日期。",
     "checked_at": "2026-12-12"
+  },
+  {
+    "id": "mid-src-no-work-nbd-print-2020",
+    "title": "网红经纪公司“争抢”周某 收割流量不能反智媚俗",
+    "url": "https://epaper.mrjjxw.com/shtml/mrjjxw/20200421/175995.shtml",
+    "publisher": "每日经济新闻",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "《每日经济新闻》2020年4月21日第08版评论引用拒绝打工的话，将所回顾的早期受访背景系于2012年6月。",
+    "limitations": "采用报纸刊载时间、评论所引句式及它回顾的受访月份。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "mid-src-no-work-redstar-2020",
+    "title": "对话“这辈子都不可能打工”周某（标题节录）",
+    "url": "https://static.cdsb.com/micropub/Articles/202004/b19b441e268f8afa2e3d774688a15c62.html",
+    "publisher": "红星新闻",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "红星新闻2020年4月20日刊载4月19日的采访，稿中回顾2012年语句，并记录当次谈到网红签约时的另一种说法。",
+    "limitations": "采用采访日期、报道日期及与词条直接相关的两次措辞。",
+    "checked_at": "2026-12-12"
   }
 ]
