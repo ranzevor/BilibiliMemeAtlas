@@ -281,8 +281,8 @@
 | 240 | 哈基米南北绿豆 | `recent-north-south-beans` | 2021-2026 / music | 部分核实 | origin | 音节句式、改编曲目和饮品借名分别对应站内稿件题名、来文所列曲目和作者现文。 |
 | 241 | 技能五子棋 | `recent-skill-gomoku` | 2021-2026 / music | 部分核实 | platform_usage | 首期播出、收尾曲创作、站内游戏稿件和同名音乐目录分别对应当时报道、创作报道、稿件索引和目录。 |
 | 242 | 科目三 | `recent-subject-three` | 2021-2026 / music | 部分核实 | origin | 词名、舞蹈和门店传播分别见站内稿件、记者走访与专栏作者观点。 |
-| 243 | 泰裤辣 | `recent-too-cool` | 2021-2026 / music | 部分核实 | 无 | 二手文章支持传播关联，未核到最早二创。 |
-| 244 | 遥遥领先 | `recent-far-ahead` | 2021-2026 / tech | 部分核实 | meaning、origin、platform_usage | 普通成语更早存在；不以2023作为造词年。 |
+| 243 | 泰裤辣 | `recent-too-cool` | 2021-2026 / music | 部分核实 | platform_usage | 音乐节活动日期、后来报道的现场归属、B站标题的两种写法及次年演出文字各由相应来源支持。 |
+| 244 | 遥遥领先 | `recent-far-ahead` | 2021-2026 / tech | 部分核实 | origin、platform_usage | 田径报道、同场科技报道、网络回顾、站内用法和年度榜单分别记录。 |
 | 245 | 活人感 | `recent-human-vibe` | 2021-2026 / tech | 部分核实 | meaning、origin、platform_usage | 这是审美和体验用词。 |
 | 246 | 嘉然小姐的狗 | `recent-diana-dog` | 2021-2026 / vtuber | 部分核实 | 无 | 2022年报道支持文章身份、表达喜爱及2021年跨分区复制传播；最早动态或评论原件、卑微语气、反串和朗读等具体用法没有直接来源支持。报道中的全站说法不是本库统计。 |
 | 247 | 文静阿姨 | `recent-wenjing-aunt` | 2021-2026 / vtuber | 部分核实 | origin、platform_usage | 原生称呼时间、命名理由及站内昵称用例尚缺原始直播记录；文静在B站活动不等于每个昵称都已核清。不采用解释站对公司纠纷的武断归因。 |
