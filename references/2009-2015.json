@@ -3934,10 +3934,10 @@
     "era": "2009-2015",
     "meaning": "Fate圈对库丘林、迪卢木多等Lancer角色低幸运及剧情遭遇的夸张概括，也用于调侃倒霉的枪兵；并非所有Lancer的幸运属性都是E。",
     "origin": {
-      "summary": "从角色属性表和故事遭遇衍生；2013年中文社区已见此句。",
+      "summary": "中文问答的一条2013年7月25日回答记有「自古枪兵幸运E」。角色资料的社区整理将它与库丘林和迪卢木多的属性、剧情联系起来。官方《Fate/ぐだぐだオーダー》第13回配文另把迦尔纳写作组合中担当幸运的一位。2023年游侠手游攻略转录的B站硬核会员题目询问枪兵的幸运值，所列答案为E。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "imported"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -3976,6 +3976,13 @@
           "platform_usage"
         ],
         "note": "正文记录B站硬核会员题目；仅采用题目及答案用例。"
+      },
+      {
+        "source_id": "early-src-lancer-type-moon-gudao13",
+        "claims": [
+          "meaning"
+        ],
+        "note": "第13回配文对迦尔纳作组合内的运气玩笑，与社区分别记录两位角色的数值并列。"
       }
     ],
     "notes": "已核的是特定Fate角色的属性梗与B站答题用例，不把夸张句式当作全体Lancer的属性规则；2013年问答是既有用语记录，不是首创证明。"
