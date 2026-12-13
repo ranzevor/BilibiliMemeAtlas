@@ -14441,5 +14441,49 @@
     "supports": "站方索引显示稿件标2023年10月4日，现题把「遥遥领先」用作听完的夸张反应。",
     "limitations": "采用稿件现题及索引所标日期。",
     "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-human-vibe-bili-jul24",
+    "title": "〖盖盖〗这就是活人感吗！《爱的主打歌》翻跳/red女团",
+    "url": "https://www.bilibili.com/video/BV15M4m1173R/",
+    "publisher": "哔哩哔哩·稿件元数据",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "标为2024年7月30日的站方索引稿件现题用「活人感」形容翻跳展示。",
+    "limitations": "只记录题名和稿件所标日期；表演内容、首次题名和词形起点分别需要原始证据。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-human-vibe-jiemian-nov24",
+    "title": "什么是“活人感”？从刘晓庆和大冰翻红讲起 | 编辑部聊天室",
+    "url": "https://www.jiemian.com/article/11995770.html",
+    "publisher": "界面文化",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "2024年11月17日的编辑部对谈文字以「活人感」讨论人物真实表达与被媒介塑造的人设。",
+    "limitations": "取文字中的词义与讨论语境，不据评价推定任何人的私生活或真实人格。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-human-vibe-bili-qiangua-jan25",
+    "title": "2024年度盘点，解锁小红书全年“哇塞”时刻",
+    "url": "https://www.bilibili.com/opus/1019619940409278505",
+    "publisher": "哔哩哔哩·千瓜数据",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "页面标2025年1月7日，千瓜数据正文用「活人感」讨论2024年末的内容与沟通风格。",
+    "limitations": "这是该作者的年度回顾；文章时间与其回顾时期分列，不把营销叙述记作平台总体统计。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-human-vibe-rmrb-dec25",
+    "title": "什么样的文艺质感更受青睐",
+    "url": "https://paper.people.com.cn/rmrb/pc/content/202512/09/content_30119185.html",
+    "publisher": "人民日报",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "2025年12月9日第20版文章述及12月2日的《咬文嚼字》入选，并用该词讨论影视、综艺、社交表达及AI时代的人味。",
+    "limitations": "解释词的审美语境，不将其作为模型检测或内容创作身份判定标准。",
+    "checked_at": "2026-12-12"
   }
 ]
