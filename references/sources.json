@@ -1323,12 +1323,12 @@
     "id": "recent-src-happy-planet",
     "title": "什么是快乐星球？",
     "url": "https://www.jiemian.com/article/5969664.html",
-    "publisher": "界面新闻·毒眸",
+    "publisher": "毒眸经界面新闻刊载",
     "source_type": "secondary",
-    "access_level": "snippet",
-    "checked_at": "2026-10-23",
-    "supports": "快乐星球5插曲来源；2021跨平台传播",
-    "limitations": "未取得剧集原始上线记录；不把翻红年当拍摄年。"
+    "access_level": "full",
+    "supports": "2021年4月17日界面刊载的毒眸正文记载《快乐星球5》第5集的唱段、剧集2015年杀青和2020年播出，另对2021年翻唱改编作同期报道，记有旧名《不解之谜》。",
+    "limitations": "制作信息与走红经过按毒眸报道著录。",
+    "checked_at": "2026-12-12"
   },
   {
     "id": "recent-src-diana",
@@ -14166,5 +14166,104 @@
     "supports": "公开播单索引的现题把「外星小绿猫」借入护肤语境。",
     "limitations": "稿件材料范围为公开索引题名。",
     "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-happy-planet-bili-catalog20",
+    "title": "快乐星球 第五部",
+    "url": "https://www.bilibili.com/bangumi/media/md23252207",
+    "publisher": "哔哩哔哩·作品资料",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "作品资料页写2020年12月23日开播、全50集。",
+    "limitations": "资料页给的是整季开播标签。",
+    "checked_at": "2026-12-05"
+  },
+  {
+    "id": "recent-src-happy-planet-bili-list20",
+    "title": "〖马嘉祺〗快乐星球第五部歌单更新完毕！有漏的会再补上的！",
+    "url": "https://www.bilibili.com/video/BV15o4y1Z7rQ/",
+    "publisher": "哔哩哔哩·稿件元数据",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "站方索引标稿件日期为2020年12月23日，当前选集标签用「什么是快乐星球」。",
+    "limitations": "选集标签为个人歌单索引。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-happy-planet-bandao-apr21",
+    "title": "当下最火的梗！《快乐星球5》总监制廉洁回应什么是“快乐星球”",
+    "url": "https://yule.bandao.cn/a/483689.html",
+    "publisher": "半岛新闻",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "2021年4月4日原报道采访剧集总监制，并把走红唱段明确关联第五集、角色带小帅和扮演者马嘉祺。",
+    "limitations": "用采访报道说明出处与再流行，不引入节目文字转录或精确到日的制作时间。",
+    "checked_at": "2026-12-05"
+  },
+  {
+    "id": "recent-src-happy-planet-bili-anniversary21",
+    "title": "什么是快乐星球？某幻、文不叮、散人等UP主这就带你研究！",
+    "url": "https://www.bilibili.com/video/BV1m44y1B7me/",
+    "publisher": "哔哩哔哩·稿件索引",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-12",
+    "supports": "站内稿件标2021年6月25日，现题把「什么是快乐星球」用作十二周年演讲宣传，简介注明6月26日晚为活动预告时间。",
+    "limitations": "材料为站内现题、现简介和稿件标注。"
+  },
+  {
+    "id": "recent-src-gomoku-show-weibo-sep25",
+    "title": "喜人奇妙夜官方微博接歌挑战",
+    "url": "https://www.sina.cn/news/detail/5215186482896053.html",
+    "publisher": "腾讯视频《喜人奇妙夜》官方微博经新浪新闻刊载",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "新浪新闻所载的节目认证官微标2025年9月26日，在第二季开播话题中用「技能五子棋」发起接歌挑战。",
+    "limitations": "节目官微推广短文经新浪刊载。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-gomoku-bjd-sep25",
+    "title": "《喜人奇妙夜2》回归首播，新老“喜人”大团战",
+    "url": "https://xinwen.bjd.com.cn/content/s68d7be55e4b0221b9bed7677.html",
+    "publisher": "北京日报客户端",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2025年9月27日报导指出第二季于9月26日亮相，在首播作品中列外星从小队的《技能五子棋》。",
+    "limitations": "给的是开播和小品归属，排练及独立同名歌曲发行另分。",
+    "checked_at": "2026-12-05"
+  },
+  {
+    "id": "recent-src-gomoku-nf-dec25",
+    "title": "“我们没有那么苦”：一群北漂青年的“技能式”逆袭",
+    "url": "https://static.nfnews.com/content/202512/06/c11972114.html",
+    "publisher": "南方周末经南方+刊载",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "2025年12月6日的人物报道记载翟小明提出概念、演员发展下棋技能包袱、张兴朝另写同名收尾曲，并说明普通活动改作技能版的仿写。",
+    "limitations": "创作信息按受访报道与记者叙述分层；舞台收尾曲与外部同名发行、AI歌曲不可据同名合并。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-gomoku-bili-game-sep25",
+    "title": "做了一个可以联网对战的技能五子棋，好好玩！",
+    "url": "https://www.bilibili.com/video/BV1QXnvzxE2r/",
+    "publisher": "哔哩哔哩·稿件元数据",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "站方公开索引显示2025年9月29日所标稿件用该词命名加有技能的五子棋游戏，现简介自述支持双人。",
+    "limitations": "仅题名与自述字段；不采用实际运行或技术功能为语料证据。",
+    "checked_at": "2026-12-05"
+  },
+  {
+    "id": "recent-src-gomoku-apple-nov25",
+    "title": "技能五子棋 - Single",
+    "url": "https://music.apple.com/us/album/%E6%8A%80%E8%83%BD%E4%BA%94%E5%AD%90%E6%A3%8B-single/1856684751",
+    "publisher": "Apple Music",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "专辑目录列署名「五子棋」的《技能五子棋》单曲，标2025年11月19日及唱片权利信息。",
+    "limitations": "目录字段未说明这份单曲是台上演唱的版本或AI制作，不能据同名认定。",
+    "checked_at": "2026-12-05"
   }
 ]
