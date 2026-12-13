@@ -1157,7 +1157,7 @@
     "era": "2009-2015",
     "meaning": "对电影《帝国的毁灭》中地堡发怒片段的改字幕、空耳和调音系列。",
     "origin": {
-      "summary": "源自电影表演片段，经国际网络恶搞后进入中文弹幕站。",
+      "summary": "素材来自电影《Der Untergang》（《帝国的毁灭》）。德国电影资料标该片2004年9月16日在德国院线上映。《卫报》2010年4月21日报道网络戏仿用另写的字幕重新解释片段；中文弹幕站另有借音配字的版本。B站一条标2020年8月27日的稿件，现题以选宿为话题，索引标签写「元首的愤怒」。",
       "date": null,
       "precision": "unknown",
       "bilibili_role": "adaptation"
@@ -1200,9 +1200,30 @@
           "origin"
         ],
         "note": "正文解释电影片段与多语种改字幕二创。"
+      },
+      {
+        "source_id": "early-src-downfall-filmportal",
+        "claims": [
+          "date"
+        ],
+        "note": "把影片的院线发行与传播片段分离。"
+      },
+      {
+        "source_id": "early-src-downfall-guardian-2010",
+        "claims": [
+          "meaning"
+        ],
+        "note": "同期媒体证明改写字幕本身是传播方式，不是原对白翻译。"
+      },
+      {
+        "source_id": "early-src-downfall-bili-campus-aug20",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "同一现题与标签展示校园话题的再用。"
       }
     ],
-    "notes": "电影素材、改字幕形式及中文空耳/B站传播已有正文支持；空耳不是德语翻译，未将任何已见二创认定为中文或全网首作。"
+    "notes": "院线发行、改字幕报道和站内校园话题是不同材料；中文空耳以声音相近的词句重写。"
   },
   {
     "id": "early-hebei",
@@ -1347,7 +1368,7 @@
     "era": "2009-2015",
     "meaning": "一段夸张砸键盘表演的主角称呼，也是早期音MAD、德语空耳素材。",
     "origin": {
-      "summary": "德国创作者录制的表演视频经各国改编传播；不能将表演直接诊断为真实网瘾或失控。",
+      "summary": "一段德国创作者编排表演的短片后来以 Angry German Kid 或 Keyboard Crasher 等称呼传播。德国公共广播NDR标2023年2月1日的节目现说明将名称与表演对应，并记表演者没有亲自上传该段。B站一条标2016年11月26日的稿件现题同时用「德国boy」和「空耳字幕」，另有机核文章回顾在A、B站的音近改写。",
       "date": null,
       "precision": "unknown",
       "bilibili_role": "imported"
@@ -1379,9 +1400,24 @@
           "platform_usage"
         ],
         "note": "正文说明表演背景和A/B站传播。"
+      },
+      {
+        "source_id": "early-src-german-boy-ndr-2023",
+        "claims": [
+          "meaning",
+          "origin"
+        ],
+        "note": "用独立德国节目说明验证演出性质和上传者不是同一角色。"
+      },
+      {
+        "source_id": "early-src-german-boy-bili-soramimi-nov16",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "站内索引记录二创的题名和稿件标注。"
       }
     ],
-    "notes": ""
+    "notes": "德国节目说明短片的表演性质和上传归属；中文站内稿件现题并列「德国boy」和「空耳字幕」，音近改写见机核文章。"
   },
   {
     "id": "early-kim-laugh",
