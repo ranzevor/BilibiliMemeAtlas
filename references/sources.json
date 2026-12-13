@@ -14617,5 +14617,60 @@
     "checked_at": "2026-12-12",
     "supports": "稿件标2016年10月24日，现题用「空耳学唱版」，现简介也用「空耳版」介绍该作品。",
     "limitations": "材料范围为稿件标注、现题和现简介。"
+  },
+  {
+    "id": "early-src-downfall-filmportal",
+    "title": "Der Untergang",
+    "url": "https://www.filmportal.de/film/der-untergang_222ac206be3e4fa4b60685a3b021c180",
+    "publisher": "filmportal.de·德国电影资料",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "影片资料列德语片名《Der Untergang》，并标德国院线发行2004年9月16日。",
+    "limitations": "德国院线上映日期属于原片，未日期化任何网络改字幕作品。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "early-src-downfall-guardian-2010",
+    "title": "Downfall filmmakers want YouTube to take down Hitler spoofs",
+    "url": "https://www.theguardian.com/technology/2010/apr/21/constantin-films-intellectual-property-spoofs",
+    "publisher": "The Guardian",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "2010年4月报道已有网友以改写字幕再用2004年电影片段，并记片方针对网络戏仿主张版权。",
+    "limitations": "采访报道能确认当时的改字幕形式及动作，不定位第一版；片方主张不替代各作品的正式权属结论。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "early-src-downfall-bili-campus-aug20",
+    "title": "听说元首也要在西交创新港选宿舍？",
+    "url": "https://www.bilibili.com/video/BV1ki4y1M74t/",
+    "publisher": "哔哩哔哩·稿件索引",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-12",
+    "supports": "稿件标2020年8月27日，现题用于选宿话题，索引标签有「元首的愤怒」。",
+    "limitations": "材料范围为现题、标签和稿件标注。"
+  },
+  {
+    "id": "early-src-german-boy-ndr-2023",
+    "title": "Ausgerastet und abgestürzt: Der Fall des Angry German Kid",
+    "url": "https://www.ndr.de/fernsehen/sendungen/zapp/Ausgerastet-und-abgestuerzt-Der-Fall-des-Angry-German-Kid,zapp14060.html",
+    "publisher": "NDR·ZAPP",
+    "source_type": "secondary",
+    "access_level": "full",
+    "supports": "NDR《ZAPP》节目页标2023年2月1日，现说明以 KeyboardCrasher、Angry German Kid 等名称指短片，并明确该片是编排表演，表演者本人未上传该段。",
+    "limitations": "采用公共节目页的短片性质说明与流通称呼。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "early-src-german-boy-bili-soramimi-nov16",
+    "title": "德国boy原版空耳字幕，超级洗脑",
+    "url": "https://www.bilibili.com/video/BV1As411s7bS/",
+    "publisher": "哔哩哔哩·稿件索引",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-12",
+    "supports": "稿件标2016年11月26日，现题将「德国boy」与「空耳字幕」并列。",
+    "limitations": "材料范围为稿件标注与现题；题名中的「原版」为作者标题。"
   }
 ]
