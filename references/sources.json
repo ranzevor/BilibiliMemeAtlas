@@ -15090,5 +15090,27 @@
     "checked_at": "2026-12-12",
     "supports": "合集页所标稿件日期为2024年4月3日，作者当页题名用「向坚强致敬」表达敬意。",
     "limitations": "采用稿件现题及投稿标注。"
+  },
+  {
+    "id": "recent-src-shuanq-slwm-nov22-interview",
+    "title": "封面人物｜火遍全网的广西阳朔“栓Q”哥",
+    "url": "https://www.slwm.com.cn/c/2022/1122/499374.shtml",
+    "publisher": "《丝路文明》",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "2022年11月22日刊载的问答中，受访者回忆2021年8月4日发布双语旅游解说，片末说英语感谢，并把「栓Q」拟音写法归给观众。",
+    "limitations": "采用受访者对投稿日期、英语原意和观众拟音的自述。",
+    "checked_at": "2026-12-05"
+  },
+  {
+    "id": "recent-src-shuanq-bili-qu-oct22",
+    "title": "真的栓Q",
+    "url": "https://www.bilibili.com/list/21855992?bvid=BV1rD4y1C7Uk&oid=731146932",
+    "publisher": "哔哩哔哩·屈大将稿件",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-12",
+    "supports": "合集页标该稿2022年10月3日投稿，作者当页现题使用「真的栓Q」。",
+    "limitations": "采用现题及稿件标注。"
   }
 ]
