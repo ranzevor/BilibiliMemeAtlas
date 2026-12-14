@@ -14848,5 +14848,27 @@
     "checked_at": "2026-12-12",
     "supports": "索引所示现题含「漂亮警告」，稿件标2018年9月13日；作者现简介自述为这份改编填词演唱。",
     "limitations": "采用索引现题、简介和稿件日期。"
+  },
+  {
+    "id": "mid-src-bbj-daidai-gamersky-may18",
+    "title": "“带带大师兄”是怎么火起来的？",
+    "url": "https://www.gamersky.com/zl/201805/1047146_3.shtml",
+    "publisher": "游民星空·BB姬",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "2018年5月14日游民星空所载BB姬署名文章第3页，用「抽象话」描述这些直播观众的表达。",
+    "limitations": "采用社群用语所在段落。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "mid-src-abstract-speech-bili-remix-may19",
+    "title": "〖孙笑川〗抽象话",
+    "url": "https://www.bilibili.com/video/av53887654/",
+    "publisher": "哔哩哔哩·浅澄月稿件",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-12",
+    "supports": "站内二创稿现题和作者现简介均用「抽象话」，页面标2019年5月28日投稿。",
+    "limitations": "采用稿件现题、现简介和页面所标日期。"
   }
 ]
