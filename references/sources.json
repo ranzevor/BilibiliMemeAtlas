@@ -15013,5 +15013,82 @@
     "checked_at": "2026-12-12",
     "supports": "页面所标稿件日期为2022年12月25日，作者现题及现简介用「电子榨菜」邀请观众在吃饭时观看。",
     "limitations": "采用现题、现简介和稿件日期。"
+  },
+  {
+    "id": "recent-src-elegant-jiemian-2022",
+    "title": "“优雅”被评为2022年度弹幕，B站暗藏了什么心思？",
+    "url": "https://m.jiemian.com/article/8587291.html",
+    "publisher": "界面新闻",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-12",
+    "supports": "正文记12月15日B站与中华书局联合发布「优雅」，并将「优雅，实在是太优雅了」归为动画第四集中舍监赞赏一家人从容的说法。",
+    "limitations": "采用媒体对年度发布和动画桥段的叙述。"
+  },
+  {
+    "id": "recent-src-elegant-bili-food-nov25",
+    "title": "冬季口福来了！就馋羊蝎这一口，蝎王府排队也得炫",
+    "url": "https://www.bilibili.com/opus/1134725794089664520",
+    "publisher": "哔哩哔哩·我是美食小吃货专栏",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-12",
+    "supports": "标编辑于2025年11月15日，作者现文在约饭与排队的叙述间写「优雅，实在是优雅」。",
+    "limitations": "采用专栏现文词形与页面编辑标记。"
+  },
+  {
+    "id": "recent-src-jie-good-luck-aug19-bili",
+    "title": "接好运，苏绣作品《开屏了》逼真动人，带你看别样的孔雀开屏",
+    "url": "https://www.bilibili.com/video/BV1X4411o77D/",
+    "publisher": "哔哩哔哩·苏绣稿件发布页",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "投稿页面标2019年8月19日，现题以「接好运」开头，并写到苏绣作品《开屏了》。",
+    "limitations": "采用作者现题与投稿标注。",
+    "checked_at": "2026-12-05"
+  },
+  {
+    "id": "recent-src-jie-dec24-bili-column",
+    "title": "🎉2024 B 站年度弹幕 “接”，满满好运来袭💥",
+    "url": "https://www.bilibili.com/opus/1008857078792454167",
+    "publisher": "哔哩哔哩·个人专栏",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "页面标2024年12月9日，作者说明单字「接」如何用于对考试、就业等好运的祈愿。",
+    "limitations": "采用专栏作者对单字祈愿用法的说明。",
+    "checked_at": "2026-12-05"
+  },
+  {
+    "id": "recent-src-po-fang-scol-jul21",
+    "title": "热搜第一！许昕这句话让人瞬间破防！刘诗雯哭着说“对不起”…",
+    "url": "https://m.thepaper.cn/baijiahao_13761608",
+    "publisher": "澎湃新闻·四川在线",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "2021年7月27日页面所载四川在线稿件正文，以「破防了」形容读者看到奥运赛后发言后的情绪反应。",
+    "limitations": "采用四川在线稿件刊载日期与记者描写观看反应的正文。",
+    "checked_at": "2026-12-05"
+  },
+  {
+    "id": "recent-src-po-fang-bjnews-nov21",
+    "title": "哔哩哔哩公布2021年度弹幕：“破防了”",
+    "url": "https://m.bjnews.com.cn/detail/163817117314511.html",
+    "publisher": "新京报",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-12",
+    "supports": "2021年11月29日的同期报道记B站、人民文学出版社和中国社会科学院新闻与传播研究所联合发布年度弹幕「破防了」。",
+    "limitations": "采用发布日、发布方、年度词形及报道对网络情绪义的解释。"
+  },
+  {
+    "id": "recent-src-salute-bili-hek-apr24",
+    "title": "向坚强致敬——人生在起伏中向前，才是生活的真相。",
+    "url": "https://www.bilibili.com/list/1279677779?bvid=BV1zC4y1D7s4&oid=792227409",
+    "publisher": "哔哩哔哩·导演何苦稿件",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-12",
+    "supports": "合集页所标稿件日期为2024年4月3日，作者当页题名用「向坚强致敬」表达敬意。",
+    "limitations": "采用稿件现题及投稿标注。"
   }
 ]
