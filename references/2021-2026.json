@@ -2054,10 +2054,10 @@
     "era": "2021-2026",
     "meaning": "吃饭时配着看的视频、剧集或听的音频，强调熟悉、陪伴或轻松下饭。",
     "origin": {
-      "summary": "“榨菜”被借作佐餐内容的比喻，2022报道已有B站用户的使用实例。",
+      "summary": "「榨菜」被借作佐餐内容的比喻。2022年9月22日上观新闻用「电子榨菜」称吃饭时看或听的内容，并报道读者用B站视频佐餐。B站一条释梗稿的索引现题用此词，稿件标9月27日。《北京青年报》11月23日经新浪刊载的报道继续讨论这种用法；B站标12月25日投稿的另一稿件，在现题和现简介把自己的视频称作「电子榨菜」。",
       "date": null,
       "precision": "unknown",
-      "bilibili_role": "amplifier"
+      "bilibili_role": "uncertain"
     },
     "usage": {
       "contexts": [
@@ -2075,16 +2075,16 @@
     "relations": [
       "mid-rice-friendly"
     ],
-    "evidence_status": "verified",
+    "evidence_status": "partial",
     "evidence": [
       {
         "source_id": "recent-src-pickle",
         "claims": [
           "meaning",
-          "origin",
+          "date",
           "platform_usage"
         ],
-        "note": "已阅读全文；仅支持本条所述释义、来源背景或站内使用，未声称唯一首创。"
+        "note": "新浪11月23日刊载的《北京青年报》报道把影片和音频播客都列为佐餐内容。"
       },
       {
         "source_id": "recent-src-pickle-bili",
@@ -2092,10 +2092,24 @@
           "platform_usage",
           "date"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "B站稿件标2022年9月27日，索引现题以「电子榨菜」作释梗对象。"
+      },
+      {
+        "source_id": "recent-src-pickle-shobserver-sep22",
+        "claims": [
+          "meaning"
+        ],
+        "note": "将既有11月报道前推至独立可核的9月当年文章，用餐实例仍按报道归属。"
+      },
+      {
+        "source_id": "recent-src-pickle-bili-mealtime-dec22",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "独立于释梗稿的佐餐用法；「电子榨菜」为作者当页的推荐措辞。"
       }
     ],
-    "notes": "没有确认唯一造词者。"
+    "notes": "两份报道的词义记录、站内释梗题名和作者的佐餐推荐分别著录。"
   },
   {
     "id": "recent-black-fan",
