@@ -14947,5 +14947,49 @@
     "checked_at": "2026-12-12",
     "supports": "稿件索引标2019年4月1日投稿，现题用「逮虾户」，作者现简介列《Deja Vu》及本稿中文填词、翻唱分工。",
     "limitations": "采用索引现题、稿件日期及作者现简介。"
+  },
+  {
+    "id": "recent-src-hachimi-umamusume-official-ost",
+    "title": "ANIMATION DERBY Season 2 vol.3「Original Sound Track」",
+    "url": "https://anime-umamusume.jp/archive/2nd/music/detail_936.html",
+    "publisher": "动画《赛马娘 Pretty Derby Season 2》制作委员会",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "supports": "动画第二季官网目录标2021年3月31日原声专辑发售。第二碟第10轨「はちみーのうた」的词、曲和编曲署Machico，歌者列トウカイテイオー（CV.Machico）。",
+    "limitations": "采用官网的原声目录、发行日和创作署名。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-hachimi-bili-jingqiao-nov22",
+    "title": "〖b站独家原版〗哈基米调音-《两个笨蛋》",
+    "url": "https://www.bilibili.com/video/av775367388/",
+    "publisher": "哔哩哔哩·京桥刹那稿件",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-12",
+    "supports": "京桥刹那的稿件页标2022年11月19日投稿，现题用「哈基米调音」，现简介把《CLANNAD》的「马鹿ふたり」列作本稿伴奏。",
+    "limitations": "采用稿件现题、作者现简介与稿件日期。"
+  },
+  {
+    "id": "recent-src-cat-meme-cmt-nov24",
+    "title": "平台推动下梗文化的风格变化——以“猫 meme”短视频为例",
+    "url": "https://m.thepaper.cn/newsDetail_forward_29486333",
+    "publisher": "《中国传媒科技》杂志社·澎湃号",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "《中国传媒科技》2024年第10期文章用B站等平台作品举例，分析用猫素材、文字、音效和场景传达人物反应；杂志社澎湃号页面标2024年11月28日。",
+    "limitations": "采用关于创作构成和叙事用途的正文及著录信息。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-cat-meme-bili-classroom-sep24",
+    "title": "当历史老师提问你大明历史时 #猫meme #内容过于真实 #搞笑 #开学的精神状态",
+    "url": "https://www.bilibili.com/video/BV1EetFeZEmS/",
+    "publisher": "哔哩哔哩·稿件索引",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-12",
+    "supports": "稿件标2024年9月13日；索引现题用「猫meme」标识一个课堂情境。",
+    "limitations": "采用索引现题和稿件日期。"
   }
 ]

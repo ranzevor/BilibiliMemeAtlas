@@ -2280,7 +2280,7 @@
     "era": "2021-2026",
     "meaning": "原作语境关联蜂蜜歌；跨圈后常称呼可爱动物，也成为调音音乐的音节符号。",
     "origin": {
-      "summary": "《赛马娘》东海帝皇的蜂蜜歌，经2022B站调音和2023宠物配乐扩散。",
+      "summary": "《赛马娘 Pretty Derby》第二季动画官网将「はちみーのうた」列为2021年3月31日发行的原声专辑第二碟第10轨：词、曲和编曲署Machico，演唱列东海帝皇（CV：Machico）。B站京桥刹那一稿标2022年11月19日投稿，现题用「哈基米调音」，作者现简介列《CLANNAD》的「马鹿ふたり」为伴奏。2023年8月7日新浪刊载的游戏研究社文章另记其在宠物视频中成为配乐和可爱动物称呼。",
       "date": null,
       "precision": "unknown",
       "bilibili_role": "adaptation"
@@ -2316,10 +2316,24 @@
           "platform_usage",
           "date"
         ],
-        "note": "已阅读全文；仅支持本条所述释义、来源背景或站内使用，未声称唯一首创。"
+        "note": "新浪页面标2023年8月7日，载游戏研究社文章；作者记述2022年站内调音及后来宠物视频中的配乐和称呼变化。"
+      },
+      {
+        "source_id": "recent-src-hachimi-umamusume-official-ost",
+        "claims": [
+          "date"
+        ],
+        "note": "原声目录给出日文曲名、专辑发售日期和署名。"
+      },
+      {
+        "source_id": "recent-src-hachimi-bili-jingqiao-nov22",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "现简介所列《CLANNAD》伴奏对应这份调音稿，原作蜂蜜歌另见动画官网目录。"
       }
     ],
-    "notes": "最早将配乐用于猫视频的作者未知；源义、宠物义、音乐义分开理解。"
+    "notes": "原动画蜂蜜歌曲目、站内调音稿的伴奏与宠物用法分别著录。"
   },
   {
     "id": "recent-too-cool",
@@ -2981,7 +2995,7 @@
     "era": "2021-2026",
     "meaning": "用猫咪动态素材、音效和字幕演绎生活故事的短视频形式，不是单一猫梗。",
     "origin": {
-      "summary": "既有网络猫素材经组合叙事，2024在B站形成大量日常和经历类作品。",
+      "summary": "猫meme把既有猫素材组合成短视频故事。新榜2024年3月15日报道B站传播；B站一条标2024年9月13日投稿的课堂题材稿件，索引现题使用「猫meme」。《中国传媒科技》2024年第10期文章具体分析作品怎样组合猫素材、文字、音效和场景，杂志社澎湃号页面标11月28日刊载。",
       "date": null,
       "precision": "unknown",
       "bilibili_role": "adaptation"
@@ -3017,9 +3031,23 @@
           "date"
         ],
         "note": "已阅读全文；仅支持本条所述释义、来源背景或站内使用，未声称唯一首创。"
+      },
+      {
+        "source_id": "recent-src-cat-meme-cmt-nov24",
+        "claims": [
+          "meaning"
+        ],
+        "note": "期刊著录为2024年第10期，杂志社澎湃号页面标11月28日刊载；正文讨论示例的叙事构成。"
+      },
+      {
+        "source_id": "recent-src-cat-meme-bili-classroom-sep24",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "课堂情境的索引现题展示创作者给自己作品所用的形式标签。"
       }
     ],
-    "notes": "happy猫、香蕉猫等属于素材家族，来源与许可各自核验。"
+    "notes": "Happy猫、香蕉猫等为不同素材类型；课堂稿件现题用于记录创作形式。"
   },
   {
     "id": "recent-city",
