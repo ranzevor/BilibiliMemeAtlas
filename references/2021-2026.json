@@ -144,7 +144,7 @@
     "lifecycle": "classic",
     "sensitivity": [],
     "relations": [],
-    "evidence_status": "verified",
+    "evidence_status": "partial",
     "evidence": [
       {
         "source_id": "recent-src-annual23",
