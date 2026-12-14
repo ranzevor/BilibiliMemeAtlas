@@ -1052,7 +1052,7 @@
     "era": "2016-2020",
     "meaning": "Dave Rodgers歌曲《Deja Vu》的中文空耳，常用于漂移、追逐或突然加速的剪辑，也可把速度感配乐用于滑稽反差。",
     "origin": {
-      "summary": "歌曲由Dave Rodgers创作演唱，与动画《Initial D》配乐及后续漂移剪辑关联；2018年中文文章已解释逮虾户空耳，2019年B站年度弹幕收录。",
+      "summary": "Dave Rodgers创作并演唱《Deja Vu》，其官网记写作年为1997年。avex发行目录列2000年2月9日的《头文字D Second Stage》原声辑收录该曲；艺人官网另列2019年12月12日重唱专辑。2018年中文文章已解释「逮虾户」空耳。B站一条标2019年4月1日投稿的稿件现题用「逮虾户」，作者现简介列作中文填词翻唱。2019年12月4日公布的B站年度十大弹幕热词收录该词。",
       "date": null,
       "precision": "unknown",
       "bilibili_role": "imported"
@@ -1078,7 +1078,7 @@
           "platform_usage",
           "date"
         ],
-        "note": "词名入榜。"
+        "note": "IT之家12月4日同期报道列「逮虾户」为2019十大弹幕热词之一。"
       },
       {
         "source_id": "mid-src-dejavu-explainer",
@@ -1094,9 +1094,30 @@
           "origin"
         ],
         "note": "作者访谈支持歌曲与《Initial D》的关系，区分创作年和后来的模因传播。"
+      },
+      {
+        "source_id": "mid-src-dejavu-rodgers-catalog-2019",
+        "claims": [
+          "origin"
+        ],
+        "note": "艺人目录将写作年份和新录版本所属专辑日期分列。"
+      },
+      {
+        "source_id": "mid-src-dejavu-avex-second-stage-disc-2000",
+        "claims": [
+          "date"
+        ],
+        "note": "动画原声辑收录日期和轨次，与艺人所述写作年、2019重唱分列。"
+      },
+      {
+        "source_id": "mid-src-dejavu-bili-zh-cover-apr19",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "本稿作者现简介列的是中文改编分工，与原曲创作、演唱信息分别著录。"
       }
     ],
-    "notes": "歌曲创作者、动画关联与中文空耳含义有正文支持；访谈中的1997年是创作年，不等于唱片首发或中文首传，最早B站混剪仍未核定。"
+    "notes": "写作年份、动画原声辑发行、重唱专辑、站内改编和年度弹幕各自有据。"
   },
   {
     "id": "mid-face-position",

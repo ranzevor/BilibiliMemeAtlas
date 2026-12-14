@@ -14914,5 +14914,38 @@
     "checked_at": "2026-12-12",
     "supports": "稿件标2020年11月23日，索引现题用「下饭剧」推荐吃饭时观看的电视剧。",
     "limitations": "采用索引现题和稿件日期。"
+  },
+  {
+    "id": "mid-src-dejavu-rodgers-catalog-2019",
+    "title": "Deja Vu by Dave Rodgers (Audio CD + Downloadable)",
+    "url": "https://www.daverodgersmusic.com/deja-vu-by-dave-rodgers-audio-cd-downloadable/",
+    "publisher": "Dave Rodgers Music",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "艺人官网介绍歌写于1997年，重唱专辑标2019年12月12日发行，第13轨列「Deja Vu – 2019」。",
+    "limitations": "本页采用写作年份及重唱版专辑目录资料。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "mid-src-dejavu-avex-second-stage-disc-2000",
+    "title": "頭文字[イニシャル]D Second Stage ～D NON-STOP SELECTION～",
+    "url": "https://shop.mu-mo.net/mitem/AVCD-11767?jsiteid=mumo",
+    "publisher": "avex·mu-moショップ",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-12",
+    "supports": "avex目录的《头文字D Second Stage》原声辑标2000年2月9日发行，第15轨列「DEJA VU ／ DAVE RODGERS」。",
+    "limitations": "采用该原声辑目录的发行日和曲目信息。"
+  },
+  {
+    "id": "mid-src-dejavu-bili-zh-cover-apr19",
+    "title": "〖柏辰〗逮虾户中文填词改编激燃翻唱！竟然毫无违和感！",
+    "url": "https://www.bilibili.com/video/BV1eb411s7f4/",
+    "publisher": "哔哩哔哩·稿件索引",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-12",
+    "supports": "稿件索引标2019年4月1日投稿，现题用「逮虾户」，作者现简介列《Deja Vu》及本稿中文填词、翻唱分工。",
+    "limitations": "采用索引现题、稿件日期及作者现简介。"
   }
 ]
