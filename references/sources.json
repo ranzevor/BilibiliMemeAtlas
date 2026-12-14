@@ -14991,5 +14991,27 @@
     "checked_at": "2026-12-12",
     "supports": "稿件标2024年9月13日；索引现题用「猫meme」标识一个课堂情境。",
     "limitations": "采用索引现题和稿件日期。"
+  },
+  {
+    "id": "recent-src-pickle-shobserver-sep22",
+    "title": "都市人的“电子榨菜”，“下饭”之外能出文化精品吗",
+    "url": "https://www.shobserver.cn/wx/detail.do?id=530459",
+    "publisher": "上观新闻",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "上观新闻2022年9月22日简工博署名报道用「电子榨菜」称吃饭时看的视频或听的有声书，文中举读者用B站视频佐餐。",
+    "limitations": "采用词义、报道日期和佐餐用例。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "recent-src-pickle-bili-mealtime-dec22",
+    "title": "圣诞快乐！来盘儿电子榨菜下饭吃！有的事情这辈子都会记很久，而有的事情这辈子可能真的只会做一次吧…",
+    "url": "https://www.bilibili.com/video/BV1jg411b7ta/",
+    "publisher": "哔哩哔哩·烤鸭集团稿件",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-12",
+    "supports": "页面所标稿件日期为2022年12月25日，作者现题及现简介用「电子榨菜」邀请观众在吃饭时观看。",
+    "limitations": "采用现题、现简介和稿件日期。"
   }
 ]
