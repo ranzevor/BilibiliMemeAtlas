@@ -10,7 +10,7 @@
     "era": "2021-2026",
     "meaning": "心理防线被触动；可指感动，也可指受挫、恼怒，褒贬取决于上下文。",
     "origin": {
-      "summary": "由游戏中破除防御的说法扩展为情绪表达；B站选为2021年度弹幕。",
+      "summary": "「破防了」从游戏里突破防御扩展为情绪表达。澎湃新闻2021年7月27日刊载的四川在线稿件，用「破防了」描写网友看过奥运赛后发言的反应。11月29日，B站、人民文学出版社和中国社会科学院新闻与传播研究所联合发布年度弹幕「破防了」。国家语言资源监测与研究中心12月6日发布的全国年度十大网络用语另列短形「破防」，商务印书馆12月8日刊文解读其两层释义。",
       "date": null,
       "precision": "unknown",
       "bilibili_role": "amplifier"
@@ -40,7 +40,7 @@
           "meaning",
           "platform_usage"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "站方公开索引保留「破防了」的完整年度弹幕词形和心理受触动的用法。"
       },
       {
         "source_id": "recent-src-slang21",
@@ -48,7 +48,7 @@
           "meaning",
           "origin"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "全国年度网络用语报道记录游戏防御义和情绪义。"
       },
       {
         "source_id": "recent-src-shock21",
@@ -57,10 +57,35 @@
           "origin",
           "platform_usage"
         ],
-        "note": "已阅读全文，支持对应的有限表述；不反推最早首创。"
+        "note": "现有中英双语解读分别记录全国榜释义和B站年度弹幕。"
+      },
+      {
+        "source_id": "recent-src-po-fang-scol-jul21",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "赛后发言引出反应，完整词形属于记者书面叙述。"
+      },
+      {
+        "source_id": "recent-src-po-fang-bjnews-nov21",
+        "claims": [
+          "meaning",
+          "platform_usage",
+          "date"
+        ],
+        "note": "联合发布的站内榜用完整词形；全国榜用短形，发布主体另见商务印书馆。"
+      },
+      {
+        "source_id": "mid-src-hanyp-annual2021-net-cp",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "商务印书馆12月8日刊文记国家语言资源监测与研究中心12月6日公布年度十大网络用语，榜列「破防」并释游戏义和情绪义。"
       }
     ],
-    "notes": "官方简介与全文报道相互印证年度入选；词语首次产生时间不在证据范围。"
+    "notes": "赛后反应是记者的书面用词；B站年度弹幕采用完整词形，全国年度网络用语采用短形。"
   },
   {
     "id": "recent-elegant",
@@ -72,7 +97,7 @@
     "era": "2021-2026",
     "meaning": "在B站常用于赞赏生活中的巧思、从容与勇气，也可带轻松的反差感。",
     "origin": {
-      "summary": "普通汉语词在B站获得更广的赞美用法，2022被选为年度弹幕。",
+      "summary": "2022年12月15日，B站与中华书局联合发布年度弹幕「优雅」，站方举生活巧思和临场从容为例。《界面新闻》把「优雅，实在是太优雅了」写作《间谍过家家》第一季第4集舍监赞叹福杰一家时的说法。B站一篇标编辑于2025年11月15日的美食专栏，现文另写「优雅，实在是优雅」。",
       "date": null,
       "precision": "unknown",
       "bilibili_role": "amplifier"
@@ -91,7 +116,7 @@
     "lifecycle": "classic",
     "sensitivity": [],
     "relations": [],
-    "evidence_status": "verified",
+    "evidence_status": "partial",
     "evidence": [
       {
         "source_id": "recent-src-annual22",
@@ -99,19 +124,34 @@
           "meaning",
           "platform_usage"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "站方公开索引可见选词「优雅」、中华书局与B站联合发布。"
       },
       {
         "source_id": "recent-src-annual22-report",
         "claims": [
           "meaning",
-          "origin",
+          "date",
           "platform_usage"
         ],
-        "note": "已阅读全文，支持对应的有限表述；不反推最早首创。"
+        "note": "数英页面载12月15日的联合公布及站方举出的日常巧思和临场从容。"
+      },
+      {
+        "source_id": "recent-src-elegant-jiemian-2022",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "长句是媒体所引写法，与站内专栏作者现文的用字分开。"
+      },
+      {
+        "source_id": "recent-src-elegant-bili-food-nov25",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "站内长式在日常饮食题材中有独立用例，字形与报道转述的动画长式不同。"
       }
     ],
-    "notes": "年度选词与站内用法有全文报道；长句作为检索别名保留，其具体动画台词来源未核验，不作溯源结论。"
+    "notes": "年度弹幕为两字；动画报道和站内专栏现文分别记录两个长式。"
   },
   {
     "id": "recent-ah",
@@ -191,7 +231,7 @@
     "era": "2021-2026",
     "meaning": "在好消息或许愿视频下表示希望自己也获得好运。",
     "origin": {
-      "summary": "日常动词在社交场景中获得“接好运”义；B站选为2024年度弹幕。",
+      "summary": "「接」用来祈愿自己也遇到好事。B站一则标2019年8月19日投稿的苏绣稿件，现题以完整短语「接好运」开头。2024年12月9日，B站与中国文物交流中心、中国文字博物馆联合发布年度弹幕「接」；同日的B站个人专栏现文以考试上岸、入职升职等场景说明单字祈愿。",
       "date": null,
       "precision": "unknown",
       "bilibili_role": "amplifier"
@@ -211,19 +251,34 @@
     "lifecycle": "classic",
     "sensitivity": [],
     "relations": [],
-    "evidence_status": "verified",
+    "evidence_status": "partial",
     "evidence": [
       {
         "source_id": "recent-src-annual24",
         "claims": [
           "meaning",
           "platform_usage",
-          "origin"
+          "date"
         ],
-        "note": "已阅读全文；仅支持本条所述释义、来源背景或站内使用，未声称唯一首创。"
+        "note": "IT之家12月9日的同期报道记录三方合发单字「接」，并举考试上岸等祈愿场景。"
+      },
+      {
+        "source_id": "recent-src-jie-good-luck-aug19-bili",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "苏绣稿件现题用完整短语「接好运」作祝愿；2019年8月19日是该稿的投稿标注。"
+      },
+      {
+        "source_id": "recent-src-jie-dec24-bili-column",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "12月9日个人专栏作者用单字「接」说明看见他人喜讯时对考试、就业等的祈愿。"
       }
     ],
-    "notes": "媒体报道可确认年度入选；未核验该祈愿用法的最早平台。"
+    "notes": "苏绣稿件现题用完整祝语，年度发布和专栏说明采用单字。"
   },
   {
     "id": "recent-salute",
@@ -233,7 +288,7 @@
     "era": "2021-2026",
     "meaning": "对善意、勇气、认真付出表达敬意，通常保留认真语气。",
     "origin": {
-      "summary": "普通汉语词在B站持续使用，2025年被选为年度弹幕。",
+      "summary": "「致敬」表达对他人付出或品质的敬意。商务印书馆2021年12月8日刊文在正文写「致敬每一位奋斗者」。B站标2024年4月3日投稿的一则稿件，合集页现题写「向坚强致敬」。B站在2025年12月27日公布年度弹幕「致敬」，站方举善良、勇气和热爱等品质为例。",
       "date": null,
       "precision": "unknown",
       "bilibili_role": "amplifier"
@@ -253,7 +308,7 @@
     "lifecycle": "classic",
     "sensitivity": [],
     "relations": [],
-    "evidence_status": "verified",
+    "evidence_status": "partial",
     "evidence": [
       {
         "source_id": "recent-src-annual25",
@@ -261,19 +316,33 @@
           "meaning",
           "platform_usage"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "平台公开索引简介把「致敬」用作对善良、勇气、热爱等品质表达敬意。"
       },
       {
         "source_id": "recent-src-annual25-report",
         "claims": [
           "meaning",
-          "origin",
+          "date",
           "platform_usage"
         ],
-        "note": "已阅读全文，支持对应的有限表述；不反推最早首创。"
+        "note": "IT之家12月27日的同期报道记B站当天公布年度弹幕，年度发送量来自站方。"
+      },
+      {
+        "source_id": "mid-src-hanyp-annual2021-net-cp",
+        "claims": [
+          "meaning"
+        ],
+        "note": "商务印书馆2021年12月8日文章正文写「致敬每一位奋斗者」，这是正文对拼搏的表达，年度榜项见文首名单。"
+      },
+      {
+        "source_id": "recent-src-salute-bili-hek-apr24",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "年度评定前标注的独立站内稿件，现题借「致敬」肯定坚强。"
       }
     ],
-    "notes": "官方简介及完整媒体报道支持2025年度选词，不能反推普通汉语词始于2025。"
+    "notes": "媒体正文和站内稿件现题提供普通敬语用例，年度发布记录B站的弹幕选词。"
   },
   {
     "id": "recent-bengbu",
