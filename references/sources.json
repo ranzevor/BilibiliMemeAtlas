@@ -14870,5 +14870,49 @@
     "checked_at": "2026-12-12",
     "supports": "站内二创稿现题和作者现简介均用「抽象话」，页面标2019年5月28日投稿。",
     "limitations": "采用稿件现题、现简介和页面所标日期。"
+  },
+  {
+    "id": "mid-src-layer-cake-chinaz-july20",
+    "title": "老千层饼是什么梗 老千层饼了是什么意思",
+    "url": "https://www.chinaz.com/2020/0702/1153330.shtml",
+    "publisher": "站长之家·用户投稿",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "站长之家2020年7月2日刊载的用户投稿题名并列「老千层饼」与「老千层饼了」，正文用预判一层套一层解释词义。",
+    "limitations": "采用用户稿件的题名、日期和词义说明。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "mid-src-layer-cake-bili-romance-nov20",
+    "title": "〖未定事件簿〗莫弈SSR卡「明暗之境」完整剧情：老孔雀了，老千层饼了",
+    "url": "https://www.bilibili.com/video/BV18f4y1q7pN/",
+    "publisher": "哔哩哔哩·稿件索引",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-12",
+    "supports": "索引现题把「老千层饼了」用于《未定事件簿》卡面剧情，稿件标注2020年11月12日。",
+    "limitations": "采用稿件日期和索引现题。"
+  },
+  {
+    "id": "mid-src-rice-friendly-jgwc-abstract-2021",
+    "title": "基于语料库试析网络流行语“下饭”",
+    "url": "https://m.fx361.com/news/2021/1026/9313601.html",
+    "publisher": "今古文创·参考网",
+    "source_type": "primary",
+    "access_level": "snippet",
+    "supports": "参考网页标2021年10月26日，刊物标《今古文创》2021年第39期；郭倩雯论文的公开摘要区分传统义、新褒义和游戏直播调侃义。",
+    "limitations": "采用公开摘要、可读引言、刊期和网页日期。",
+    "checked_at": "2026-12-12"
+  },
+  {
+    "id": "mid-src-rice-friendly-bili-drama-nov20",
+    "title": "〖好想好想谈恋爱〗今天是演员那英女士出场，十几年前的一部关于女性题材的国产电视剧，这剧经典台词太多了，可以当日常下饭剧看",
+    "url": "https://www.bilibili.com/video/BV1UD4y1X7Nc/",
+    "publisher": "哔哩哔哩·稿件索引",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-12",
+    "supports": "稿件标2020年11月23日，索引现题用「下饭剧」推荐吃饭时观看的电视剧。",
+    "limitations": "采用索引现题和稿件日期。"
   }
 ]
