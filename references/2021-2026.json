@@ -1126,7 +1126,7 @@
     "era": "2021-2026",
     "meaning": "嘉然粉丝群体的称呼；同名自称也可能出现在反串中。",
     "origin": {
-      "summary": "嘉然粉丝称呼；2021A-SOUL专栏记录了它在B站直播和评论中的使用。",
+      "summary": "「嘉心糖」是嘉然粉丝的称呼。标2021年3月12日的B站粉丝指南在嘉然小节直接说明这一名称。2021年12月11日的3DM专栏和2022年5月11日澎湃号刊载的报道也在社群叙述中使用它。B站「嘉然今天吃什么」账号一则标2023年7月12日的动态，现文直接用「嘉心糖」问候读者。",
       "date": null,
       "precision": "unknown",
       "bilibili_role": "amplifier"
@@ -1149,7 +1149,7 @@
     "relations": [
       "recent-diana-dog"
     ],
-    "evidence_status": "verified",
+    "evidence_status": "partial",
     "evidence": [
       {
         "source_id": "recent-src-diana",
@@ -1157,19 +1157,35 @@
           "meaning",
           "platform_usage"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "2022年5月11日澎湃号刊载的报道在回顾2021年评论区时，用「嘉心糖」称嘉然粉丝。"
       },
       {
         "source_id": "recent-src-asoul-year",
         "claims": [
           "meaning",
-          "origin",
+          "date",
           "platform_usage"
         ],
-        "note": "已阅读全文，支持对应的有限表述；不反推最早首创。"
+        "note": "3DM专栏2021年12月11日的社群回顾用「嘉心糖」指嘉然的粉丝。"
+      },
+      {
+        "source_id": "recent-src-asoul-fan-guide-mar21",
+        "claims": [
+          "platform_usage",
+          "meaning",
+          "date"
+        ],
+        "note": "2021年3月12日标注的B站粉丝指南，嘉然小节现文明确写「嘉然的粉丝叫嘉心糖」。"
+      },
+      {
+        "source_id": "recent-src-jiaxintang-diana-bili-jul23",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "嘉然账号自己在公开问候中使用这个称呼，早期粉丝释义另见粉丝指南。"
       }
     ],
-    "notes": "称呼形成的首条官方声明未核验。"
+    "notes": "粉丝指南释义、媒体回顾和角色账号的公开问候分别记录这一称呼。"
   },
   {
     "id": "recent-ji",
@@ -5297,7 +5313,7 @@
     "era": "2021-2026",
     "meaning": "对A-SOUL贝拉严格督促队友这一节目形象的夸张称呼。",
     "origin": {
-      "summary": "贝拉管零食等公开直播谈话衍生的粉丝玩笑，后来官方剪辑也使用。",
+      "summary": "3DM专栏在2021年12月11日回顾A-SOUL节目，以「地狱管家婆」「枝江典狱长」记录粉丝拿贝拉在节目里督促队友开玩笑的两种称呼，另提到剪辑曾沿用。B站一篇标2022年6月26日编辑的卡拉OK个人时间轴，现文写「典狱长贝拉」；题名所写日期是6月25日。",
       "date": null,
       "precision": "unknown",
       "bilibili_role": "adaptation"
@@ -5329,10 +5345,17 @@
           "origin",
           "platform_usage"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "2021年12月11日3DM专栏把「地狱管家婆」「枝江典狱长」都列为与贝拉有关的玩笑，并转述剪辑沿用。"
+      },
+      {
+        "source_id": "recent-src-bella-warden-bili-karaoke-notes-jun22",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "6月26日是笔记的编辑标记；「典狱长贝拉」见作者时间轴，题名另写6月25日。"
       }
     ],
-    "notes": "来源完整叙述该梗及B站切片语境；未指定首条评论日期。"
+    "notes": "媒体的昵称记录与站内个人时间轴的写法分别著录。"
   },
   {
     "id": "recent-little-ava",
@@ -5345,7 +5368,7 @@
     "era": "2021-2026",
     "meaning": "以某种状态加“小向晚”命名向晚切片的二创标题家族。",
     "origin": {
-      "summary": "“害羞小向晚”等B站剪辑逐渐形成系列标题格式。",
+      "summary": "「XX小向晚」是在「小向晚」前加上状态词的命名方式。B站一篇标2021年3月12日的粉丝指南，在向晚栏目列出《可爱小向晚.mp4》。标2022年6月26日编辑的卡拉OK个人时间轴现文，另用「目瞪口呆小向晚」给一段内容起名。标2023年12月18日编辑的另一篇站内指南，在正文用「生气/震惊/xx小向晚」概括这种反差，并列出含「害羞」前缀的稿件题名。",
       "date": null,
       "precision": "unknown",
       "bilibili_role": "adaptation"
@@ -5373,10 +5396,33 @@
           "origin",
           "platform_usage"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "3DM专栏回顾站内成员切片，并用带不同前缀的「小向晚」写法说明系列。"
+      },
+      {
+        "source_id": "recent-src-asoul-fan-guide-mar21",
+        "claims": [
+          "platform_usage",
+          "date"
+        ],
+        "note": "标2021年3月12日的粉丝指南在向晚小节列《可爱小向晚.mp4》，日期属于粉丝指南。"
+      },
+      {
+        "source_id": "recent-src-little-ava-bili-fan-guide-dec23",
+        "claims": [
+          "meaning",
+          "platform_usage"
+        ],
+        "note": "现文用「生气/震惊/xx小向晚」概括反差命名，另列使用「害羞」前缀的稿件题名；12月18日为文章编辑标记。"
+      },
+      {
+        "source_id": "recent-src-bella-warden-bili-karaoke-notes-jun22",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "与「典狱长贝拉」见于同一篇时间轴，作者另写「目瞪口呆小向晚」来命名一个片段。"
       }
     ],
-    "notes": "条目只解释系列命名，不认定每条同名作品的作者或先后。"
+    "notes": "粉丝指南所列题名、时间轴上的片段命名和后来正文对模板的概括，分别展示状态词的变化。"
   },
   {
     "id": "recent-wenjing-solo",

@@ -10,10 +10,10 @@
     "version": "0.1.8",
     "knowledge_cutoff": "2026-12-12",
     "entries": 303,
-    "sources": 1387,
+    "sources": 1390,
     "by_evidence": {
-      "partial": 256,
-      "verified": 47
+      "partial": 257,
+      "verified": 46
     },
     "by_era": {
       "2009-2015": 86,
@@ -34,7 +34,7 @@
       "vtuber": 7
     },
     "source_access": {
-      "full": 998,
+      "full": 1001,
       "metadata": 300,
       "snippet": 89
     },
