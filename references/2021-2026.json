@@ -5519,7 +5519,7 @@
     "era": "2021-2026",
     "meaning": "星铁角色与垃圾桶互动产生的怪趣味文本及相关二创家族。",
     "origin": {
-      "summary": "游戏内可互动垃圾桶形成玩家话题，后有B站“王之一桶”等创作。",
+      "summary": "2023年2月15日，游民星空账号在TapTap发布试玩文章，以「垃圾桶文学」指本次测试里贝洛伯格垃圾桶的互动文本。游戏官方2.0更新说明在敌方名单列「王下一桶」，TapTap页面标修改于2024年2月6日。B站生日会一则标4月27日投稿的稿件，索引现题为《王之一桶》；游戏日报4月30日的文章将它列作垃圾桶主题同人作品。",
       "date": null,
       "precision": "unknown",
       "bilibili_role": "adaptation"
@@ -5550,24 +5550,46 @@
           "origin",
           "platform_usage"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "游戏日报4月30日在TapTap发文，描述游戏内垃圾桶互动，并列生日会同人作品《王之一桶》。"
       },
       {
         "source_id": "recent-src-sr-trash-bili",
         "claims": [
           "platform_usage"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "镜画馆稿件索引现题是垃圾桶之王主题同人小剧场。"
       },
       {
         "source_id": "recent-src-sr-nicknames",
         "claims": [
           "meaning"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "星穹铁道工坊经17173刊载的玩家术语盘点，把「垃圾桶之王」列作开拓者的称号。"
+      },
+      {
+        "source_id": "recent-src-sr-trash-gamersky-feb23",
+        "claims": [
+          "meaning",
+          "date"
+        ],
+        "note": "游民星空账号在2023年2月15日试玩文章中，称本次测试时贝洛伯格的各垃圾桶独立互动文字为「垃圾桶文学」。"
+      },
+      {
+        "source_id": "recent-src-sr-trash-official-feb24",
+        "claims": [
+          "date"
+        ],
+        "note": "「王下一桶」是官方版本名单里的敌方名称，另有玩家称号与同人作品标题。"
+      },
+      {
+        "source_id": "recent-src-sr-trash-bili-anniv-apr24",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "登记生日会同人作品的现题，4月30日游戏日报另报道该作品。"
       }
     ],
-    "notes": "“垃圾桶之王”亦是主角自称或作品角色标签，需结合具体作品消歧。",
+    "notes": "「垃圾桶文学」是玩家与试玩文章使用的说法；「垃圾桶之王」还可指开拓者的称号。「王下一桶」见于版本公告，《王之一桶》是同人节目标题。",
     "tags": [
       "垃圾桶之王（星铁）",
       "王之一桶"

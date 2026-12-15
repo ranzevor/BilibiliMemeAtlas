@@ -15156,5 +15156,38 @@
     "checked_at": "2026-12-12",
     "supports": "合集页标2024年10月19日投稿，该账号当页用「大型纪录片」框定《邪恶栀子花》，账号自介注明为《长津湖》中麦克阿瑟的扮演者。",
     "limitations": "采用现题、稿件标注及当页账号自介。"
+  },
+  {
+    "id": "recent-src-sr-trash-gamersky-feb23",
+    "title": "三年后，米哈游又做了个《原神》",
+    "url": "https://www.taptap.cn/moment/375011198850042025",
+    "publisher": "TapTap·游民星空",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "游民星空账号2023年2月15日刊载的试玩正文已用「垃圾桶文学」称游戏内文本，并举本次测试中贝洛伯格的垃圾桶互动。",
+    "limitations": "采用试玩作者的命名、版本语境和专栏所标日期。",
+    "checked_at": "2026-12-05"
+  },
+  {
+    "id": "recent-src-sr-trash-official-feb24",
+    "title": "2.0版本「假如在午夜入梦」版本更新说明",
+    "url": "https://www.taptap.cn/moment/503640458732243276",
+    "publisher": "《崩坏：星穹铁道》官方账号·TapTap",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-12",
+    "supports": "游戏官方账号的2.0更新说明页面标修改于2024年2月6日，在「其他内容」的敌方名单中列出「王下一桶」。",
+    "limitations": "采用公告现文里的游戏内名称及页面标记。"
+  },
+  {
+    "id": "recent-src-sr-trash-bili-anniv-apr24",
+    "title": "〖星穹铁道生日会〗王之一桶",
+    "url": "https://www.bilibili.com/video/BV1Dx4y1z7EF/",
+    "publisher": "哔哩哔哩·星穹铁道生日会稿件索引",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-12",
+    "supports": "B站生日会索引中，一则稿件标2024年4月27日投稿，现题为「〖星穹铁道生日会〗王之一桶」。",
+    "limitations": "采用稿件索引现题和稿件标注。"
   }
 ]
