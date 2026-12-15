@@ -28,6 +28,7 @@ python3 "SKILL_DIR/scripts/atlas.py" search '白给' --category game
 python3 "SKILL_DIR/scripts/atlas.py" get '哈基米'
 python3 "SKILL_DIR/scripts/atlas.py" evidence '嘉心糖' --claim origin --format markdown
 python3 "SKILL_DIR/scripts/atlas.py" play --scene nostalgia --category acg --form danmaku
+python3 "SKILL_DIR/scripts/atlas.py" play --context '话音刚落，他直接起跳却摔下台阶' --previous '这关闭着眼都能过' --category game --form danmaku
 python3 "SKILL_DIR/scripts/atlas.py" stats
 ```
 
@@ -58,7 +59,7 @@ python3 "SKILL_DIR/scripts/atlas.py" stats
 
 ## 评论、弹幕与文案
 
-按[语境接梗](references/usage.md#语境接梗)走完“抓画面或上句 → 选动作 → 给成稿”。用户指定梗时用 `get` 区分义项并读 `usage`；需要选梗时只在给定细节符合具体场景、且分区明确时用 `play` 查候选。没有脚本时照样可从词条用法选择。候选只是写作素材，最终交付对准用户细节的成稿；只有普通表达更贴场时，直接给普通写法。
+按[语境接梗](references/usage.md#语境接梗)走完“抓画面或上句 → 选动作 → 给成稿”。用户指定梗时用 `get` 区分义项并读 `usage`；需要从游戏画面选梗时，先用 `play --context` 传入实际动作与结果，用 `--previous` 单独传入画面前的原话；候选带有可辨认的梗式和词条例句。其他已知场景可用 `play --scene` 查候选。没有脚本时照样可从词条用法选择。候选只是写作素材，最终交付对准用户细节的成稿；只有普通表达更贴场时，直接给普通写法。
 
 角色台词、粉丝自称和圈内贬称需要对应语境。不得编造入站年份、投币记录、观看经历或与创作者的关系。涉及现实人物的疾病、逝世、灾难和私人生活时，不自动套用嘲讽模板。
 

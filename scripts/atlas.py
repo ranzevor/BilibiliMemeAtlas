@@ -411,6 +411,63 @@ def suggest_play(entries, *, scene, category, form):
             "strategy": "adapt" if candidates else "plain", "candidates": candidates}
 
 
+def suggest_context_play(entries, *, context, previous=None, category, form):
+    """Select a corpus form from the described outcome before drafting a line."""
+    _validate_query(context)
+    if previous is not None:
+        _validate_query(previous)
+    if category not in CATEGORIES or form not in FORMS:
+        raise CatalogueError("无效的分区或表达形式")
+    result = {"category": category, "form": form, "focus": FORM_FOCUS[form],
+              "strategy": "plain", "candidates": []}
+    if category not in ("game", "esports", "live"):
+        return result
+
+    # Quote contents and the previous line describe setup, never the outcome.
+    quoted = r"「[^」]*」|『[^』]*』|“[^”]*”|\x22[^\x22]*\x22"
+    action = unicodedata.normalize("NFKC", re.sub(quoted, "", context))
+    clauses = [part.strip() for part in re.split(r"[。！？!?；;\n]+", action) if part.strip()]
+    if not clauses:
+        return result
+    moment = clauses[-1]
+    if re.search(r"如果|假如|要是|否则|以为|差点|险些|没(?:有|能|来得及)?(?:起跳|跳|摔|掉|失足|翻|滚|救)|会(?:摔|掉)|示范|教学|现实", moment):
+        # A near-fall may still precede an actual recovery; only the explicit recovery decides.
+        failure_allowed = False
+    else:
+        failure_allowed = True
+    if re.search(r"如果|假如|要是|否则|以为|看错|听错|说错|误判|更正|没(?:有|能|来得及)?(?:翻|滚|救)|(?:试图|打算).{0,8}(?:翻|滚|救)|示范|教学|现实", moment):
+        return result
+
+    recovery = re.search(r"(?:脚(?:下)?一滑|滑了(?:一下)?|差点|险些|失足|踩空|滑下).{0,38}(?:翻|滚|拉|爬|撑|跳|救).{0,8}(?:回(?:来|去)|上(?:去|来)|稳住)|(?:翻滚|一滚|翻身).{0,10}稳住", moment)
+    failure = re.search(r"(?:空跳|起跳|一跳|跳起|跳了|跳空|跳过去).{0,25}(?:摔(?:下|落)|掉(?:下|进|落)|落空|白给|坠落|踩空)", moment)
+    if recovery and re.search(r"摔(?:下|落)|掉(?:下|进|落)|坠落|失足|没站稳",
+                              moment[recovery.end():]):
+        return result
+    if failure and re.search(r"(?:站稳|救回|爬回|翻回|翻上|滚回|滚上|回到平台)",
+                             moment[failure.end():]):
+        return result
+    decisive = re.search(r"果断|立刻|马上|直接|当即|毫不犹豫|一口气|下一秒|话音刚落|转头就|说完就|刚说|拍胸脯", moment)
+    previous_setup = re.search(r"闭(?:着)?眼|稳过|稳了|看我的|这还不简单|轻松|直接跳", previous or "")
+    if recovery:
+        selected = ("recent-elegant", "优雅，实在是优雅", "临场救回")
+    elif failure and failure_allowed and (decisive or previous_setup):
+        selected = ("mid-hesitation", "果断就会白给", "果断出手却落空")
+    else:
+        return result
+
+    ident, phrase, fit = selected
+    for entry in entries:
+        if (entry["id"] == ident and entry["evidence_status"] != "candidate"
+                and not entry["sensitivity"] and phrase in entry["aliases"]):
+            result["candidates"].append(
+                {"id": ident, "term": entry["term"], "meaning": entry["meaning"],
+                 "fit": fit, "expression": phrase, "example": entry["usage"]["example"],
+                 "contexts": entry["usage"]["contexts"], "avoid": entry["usage"]["avoid"]})
+            result["strategy"] = "adapt"
+            break
+    return result
+
+
 def evidence_markdown(result):
     label = CLAIM_LABELS.get(result["claim"], "全部命题")
     lines = [f"资料版本：{result['version']}；资料截止日：{result['knowledge_cutoff']}。",
@@ -435,8 +492,10 @@ def play_markdown(result):
     if not result["candidates"]:
         lines.append("用日常表达接住这个细节即可。")
     for row in result["candidates"]:
-        lines.extend([f"- **{row['term']}**：{row['fit']}。{row['meaning']}",
-                      f"  - 使用边界：{'；'.join(row['avoid'])}"])
+        lines.append(f"- **{row['term']}**：{row['fit']}。{row['meaning']}")
+        if "expression" in row:
+            lines.append(f"  - 梗式：{row['expression']}。词条例句：{row['example']}")
+        lines.append(f"  - 使用边界：{'；'.join(row['avoid'])}")
     return "\n".join(lines)
 
 
@@ -509,14 +568,19 @@ def main(argv=None):
     sources_parser.add_argument("--claim", choices=CLAIM_LABELS)
     sources_parser.add_argument("--format", choices=("json", "markdown"), default="json")
     play = sub.add_parser("play", help="按具体场景、分区和表达形式选梗")
-    play.add_argument("--scene", required=True, choices=(*SCENES, "other"),
+    play_input = play.add_mutually_exclusive_group(required=True)
+    play_input.add_argument("--scene", choices=(*SCENES, "other"),
                       help="；".join([*(f"{key}：{value[0]}" for key, value in SCENES.items()), "other：其他场景"]))
+    play_input.add_argument("--context", help="画面或动作描述（首批支持游戏中的跳跃失误和临场救回）")
+    play.add_argument("--previous", help="画面发生前的原话，与 --context 一起使用")
     play.add_argument("--category", required=True, choices=CATEGORIES)
     play.add_argument("--form", required=True, choices=FORMS)
     play.add_argument("--format", choices=("json", "markdown"), default="json")
     summary = sub.add_parser("stats", help="显示真实收录统计")
     summary.add_argument("--format", choices=("json", "markdown"), default="json")
     args = parser.parse_args(argv)
+    if args.command == "play" and args.previous is not None and args.context is None:
+        play.error("--previous 须与 --context 一起使用")
     try:
         entries, sources, metadata = load_catalogue()
         if args.command == "search":
@@ -532,7 +596,11 @@ def main(argv=None):
         elif args.command == "evidence":
             result = evidence_for(entries, sources, args.identifier, args.claim)
         elif args.command == "play":
-            result = suggest_play(entries, scene=args.scene, category=args.category, form=args.form)
+            if args.context is None:
+                result = suggest_play(entries, scene=args.scene, category=args.category, form=args.form)
+            else:
+                result = suggest_context_play(entries, context=args.context, previous=args.previous,
+                                              category=args.category, form=args.form)
         else:
             result = stats(entries, sources, metadata)
         if args.command in ("search", "get", "evidence"):

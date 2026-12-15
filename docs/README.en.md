@@ -50,6 +50,7 @@ python3 "SKILL_DIR/scripts/atlas.py" search '爷青回'
 python3 "SKILL_DIR/scripts/atlas.py" get '金坷垃'
 python3 "SKILL_DIR/scripts/atlas.py" evidence '嘉心糖' --claim origin --format markdown
 python3 "SKILL_DIR/scripts/atlas.py" play --scene nostalgia --category acg --form danmaku
+python3 "SKILL_DIR/scripts/atlas.py" play --context '话音刚落，他直接起跳却摔下台阶' --previous '这关闭着眼都能过' --category game --form danmaku
 python3 "SKILL_DIR/scripts/atlas.py" stats
 ```
 
@@ -59,7 +60,7 @@ Without command execution, start with the [catalogue](../references/catalog.md),
 
 `evidence` filters each term-to-source link by claim: `meaning`, `origin`, `date`, or `platform_usage`. It keeps distinct senses separate and shows each link’s note, source access level, and limitations. A zero count describes the records in this edition.
 
-`play` selects suggestions by scene and category, then provides guidance for the requested format: `danmaku`, `comment`, or `reply`. See `play --help` for the supported scenes. Give the Skill a detail from the video or the previous line to turn that guidance into a finished reply. See [context-based writing (Chinese)](../references/usage.md#语境接梗).
+`play --context` chooses a recognizable expression for a described game moment; `--previous` supplies the preceding line. The first patterns cover a decisive jump that falls short and an improvised recovery; an ordinary step routes to plain wording. `play --scene` selects suggestions by scene and category, then provides guidance for the requested format: `danmaku`, `comment`, or `reply`. See `play --help` for the supported scenes. Give the Skill a detail from the video or the previous line to turn that guidance into a finished reply. See [context-based writing (Chinese)](../references/usage.md#语境接梗).
 
 ## Data and evidence
 

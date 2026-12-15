@@ -189,6 +189,39 @@ class ContextQueryTests(unittest.TestCase):
         row.update(evidence_status="verified", sensitivity=["示例边界"])
         self.assertEqual(suggest_play(rows, **kwargs)["candidates"], [])
 
+    def test_play_context_disambiguates_outcome_on_real_catalogue(self):
+        script = str(ROOT / "scripts" / "atlas.py")
+        def run(context, previous=None):
+            args = [sys.executable, script, "play", "--context", context,
+                    "--category", "game", "--form", "danmaku"]
+            if previous:
+                args.extend(["--previous", previous])
+            return json.loads(subprocess.check_output(args, encoding="utf-8"))
+
+        for context, previous, expression in (
+            ("下一秒就空跳掉下台阶", "这关闭着眼都能过", "果断就会白给"),
+            ("话音刚落，他直接起跳却摔下台阶", None, "果断就会白给"),
+            ("他一跳就掉下去了", "看我的", "果断就会白给"),
+            ("他脚下一滑，却贴边滚上去了", "这关闭着眼都能过", "优雅，实在是优雅"),
+            ("差点掉下去，最后翻身稳住", None, "优雅，实在是优雅"),
+            ("他正常走上台阶", "这关闭着眼都能过", None),
+            ("没摔下去，直接跳上去了", "这关稳了", None),
+            ("假如直接起跳就摔下去", None, None),
+            ("直接起跳差点摔下去", None, None),
+            ("他还没起跳就摔下去了", "看我的", None),
+            ("脚下一滑，他没能翻回来", None, None),
+            ("他果断起跳，掉下去是我看错了，实际早就站稳了", None, None),
+            ("他脚下一滑，身体贴着边滚了回来，随后失足掉下台阶", None, None),
+            ("镜头里他正常走过，有人说「下一秒就空跳掉下台阶」", None, None),
+        ):
+            with self.subTest(context=context):
+                got = run(context, previous)
+                self.assertEqual(got["strategy"], "adapt" if expression else "plain")
+                self.assertEqual([r["expression"] for r in got["candidates"]],
+                                 [expression] if expression else [])
+                if expression:
+                    self.assertTrue(got["candidates"][0]["example"])
+
     def test_context_query_commands_on_real_catalogue(self):
         def run(*args):
             return subprocess.run([sys.executable, str(ROOT / "scripts" / "atlas.py"), *args],
