@@ -23,6 +23,28 @@ STATUS = ("verified", "partial", "candidate")
 LABELS = {"verified": "已核实", "partial": "部分核实", "candidate": "待补证"}
 
 
+CLAIM_LABELS = {"meaning": "词义", "origin": "起源", "date": "日期", "platform_usage": "站内用法"}
+FORMS = ("danmaku", "comment", "reply")
+# Scene IDs describe the action in the supplied moment, not the video's popularity.
+SCENES = {
+    "nostalgia": ("熟悉的作品、画面或旋律重现", ("mid-youth-return",),
+                  ("acg", "film", "game", "music", "guichu", "community")),
+    "crossover": ("两个熟悉的作品、角色或创作者同场", ("mid-double-fan",),
+                  ("acg", "game", "music", "vtuber", "film", "guichu", "live", "community")),
+    "preference-flip": ("先嫌弃，实际体验后改观", ("mid-true-fragrance",), CATEGORIES),
+    "meal": ("推荐轻松视频佐餐", ("recent-digital-pickle",),
+             ("life", "film", "community", "music", "acg", "live")),
+    "composure": ("画面里从容化解意外", ("recent-elegant",), CATEGORIES),
+    "moved": ("对剧情中的感人细节作即时回应", ("mid-teary",),
+              ("acg", "film", "game", "music", "community")),
+}
+FORM_FOCUS = {
+    "danmaku": "对准此刻画面，留一句即时反应。",
+    "comment": "挑一个具体细节，补出为什么好笑、好看或让你想到前文。",
+    "reply": "先接住对方上一句的意思，再沿同一细节转折或补一句。",
+}
+
+
 class CatalogueError(ValueError):
     pass
 
@@ -349,6 +371,75 @@ def attach_sources(result, sources):
     return result
 
 
+def evidence_for(entries, sources, identifier, claim=None):
+    if claim is not None and claim not in CLAIM_LABELS:
+        raise CatalogueError("无效的 claim 筛选条件")
+    rows = []
+    for entry in get_entries(entries, identifier):
+        links = []
+        for ref in entry["evidence"]:
+            if claim is not None and claim not in ref["claims"]:
+                continue
+            source = sources[ref["source_id"]]
+            links.append({"source_id": ref["source_id"], "claims": ref["claims"],
+                          "note": ref["note"],
+                          "source": {key: source[key] for key in
+                                     ("title", "url", "access_level", "limitations")}})
+        rows.append({"id": entry["id"], "term": entry["term"], "meaning": entry["meaning"],
+                     "evidence_status": entry["evidence_status"],
+                     "origin_date": entry["origin"]["date"],
+                     "origin_precision": entry["origin"]["precision"],
+                     "evidence": links})
+    return {"query": identifier, "claim": claim, "total": len(rows),
+            "ambiguous": len(rows) > 1, "results": rows}
+
+
+def suggest_play(entries, *, scene, category, form):
+    if scene not in (*SCENES, "other") or category not in CATEGORIES or form not in FORMS:
+        raise CatalogueError("无效的场景、分区或表达形式")
+    moment, ids, categories = SCENES.get(scene, ("其他场景", (), ()))
+    by_id = {entry["id"]: entry for entry in entries}
+    candidates = []
+    for ident in ids if category in categories else ():
+        entry = by_id.get(ident)
+        if not entry or entry["evidence_status"] == "candidate" or entry["sensitivity"]:
+            continue
+        candidates.append({"id": ident, "term": entry["term"], "meaning": entry["meaning"],
+                           "fit": moment, "contexts": entry["usage"]["contexts"],
+                           "avoid": entry["usage"]["avoid"]})
+    return {"scene": scene, "category": category, "form": form, "focus": FORM_FOCUS[form],
+            "strategy": "adapt" if candidates else "plain", "candidates": candidates}
+
+
+def evidence_markdown(result):
+    label = CLAIM_LABELS.get(result["claim"], "全部命题")
+    lines = [f"资料版本：{result['version']}；资料截止日：{result['knowledge_cutoff']}。",
+             f"找到 {result['total']} 项；筛选：{label}。", ""]
+    for row in result["results"]:
+        lines.extend([f"## {row['term']}（{row['id']}）", "", row["meaning"],
+                      f"条目状态：{LABELS[row['evidence_status']]}；本版命题来源登记 {len(row['evidence'])} 条。"])
+        if row["origin_date"] and result["claim"] in (None, "origin"):
+            lines.append(f"词条登记的起源节点日期：{row['origin_date']}（{row['origin_precision']}）。")
+        for link in row["evidence"]:
+            source = link["source"]
+            claims = "、".join(CLAIM_LABELS[c] for c in link["claims"])
+            lines.append(f"- [{source['title']}]({source['url']})（{claims}；{source['access_level']}）：{link['note']}")
+            if source["limitations"]:
+                lines.append(f"  - 来源局限：{source['limitations']}")
+        lines.append("")
+    return "\n".join(lines)
+
+
+def play_markdown(result):
+    lines = [result["focus"]]
+    if not result["candidates"]:
+        lines.append("用日常表达接住这个细节即可。")
+    for row in result["candidates"]:
+        lines.extend([f"- **{row['term']}**：{row['fit']}。{row['meaning']}",
+                      f"  - 使用边界：{'；'.join(row['avoid'])}"])
+    return "\n".join(lines)
+
+
 def stats(entries, sources, metadata):
     return {"version": metadata["version"], "knowledge_cutoff": metadata["knowledge_cutoff"],
             "entries": len(entries), "sources": len(sources),
@@ -413,6 +504,16 @@ def main(argv=None):
     get = sub.add_parser("get", help="读取 ID、词条名或别名的完整记录")
     get.add_argument("identifier")
     get.add_argument("--format", choices=("json", "markdown"), default="json")
+    sources_parser = sub.add_parser("evidence", help="按词条及命题读取来源")
+    sources_parser.add_argument("identifier")
+    sources_parser.add_argument("--claim", choices=CLAIM_LABELS)
+    sources_parser.add_argument("--format", choices=("json", "markdown"), default="json")
+    play = sub.add_parser("play", help="按具体场景、分区和表达形式选梗")
+    play.add_argument("--scene", required=True, choices=(*SCENES, "other"),
+                      help="；".join([*(f"{key}：{value[0]}" for key, value in SCENES.items()), "other：其他场景"]))
+    play.add_argument("--category", required=True, choices=CATEGORIES)
+    play.add_argument("--form", required=True, choices=FORMS)
+    play.add_argument("--format", choices=("json", "markdown"), default="json")
     summary = sub.add_parser("stats", help="显示真实收录统计")
     summary.add_argument("--format", choices=("json", "markdown"), default="json")
     args = parser.parse_args(argv)
@@ -428,14 +529,19 @@ def main(argv=None):
             result = {"query": args.identifier, "total": len(found), "ambiguous": len(found) > 1,
                       "results": [{"entry": e, "match_type": "exact"} for e in found]}
             attach_sources(result, sources)
+        elif args.command == "evidence":
+            result = evidence_for(entries, sources, args.identifier, args.claim)
+        elif args.command == "play":
+            result = suggest_play(entries, scene=args.scene, category=args.category, form=args.form)
         else:
             result = stats(entries, sources, metadata)
-        if args.command in ("search", "get"):
+        if args.command in ("search", "get", "evidence"):
             result["version"] = metadata["version"]
             result["knowledge_cutoff"] = metadata["knowledge_cutoff"]
         if hasattr(sys.stdout, "reconfigure"):
             sys.stdout.reconfigure(encoding="utf-8")
-        print(markdown(result) if args.format == "markdown" else json.dumps(result, ensure_ascii=False, indent=2))
+        render = {"evidence": evidence_markdown, "play": play_markdown}.get(args.command, markdown)
+        print(render(result) if args.format == "markdown" else json.dumps(result, ensure_ascii=False, indent=2))
         return 0
     except (CatalogueError, KeyError, TypeError) as exc:
         print(f"知识库查询失败：{exc}", file=sys.stderr)

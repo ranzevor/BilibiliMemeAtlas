@@ -48,12 +48,18 @@ These commands are for agents and maintenance tools. `SKILL_DIR` is the actual i
 ```bash
 python3 "SKILL_DIR/scripts/atlas.py" search '爷青回'
 python3 "SKILL_DIR/scripts/atlas.py" get '金坷垃'
+python3 "SKILL_DIR/scripts/atlas.py" evidence '嘉心糖' --claim origin --format markdown
+python3 "SKILL_DIR/scripts/atlas.py" play --scene nostalgia --category acg --form danmaku
 python3 "SKILL_DIR/scripts/atlas.py" stats
 ```
 
 `search` supports category filters, Markdown output, and pagination. It excludes `candidate` records by default while reporting the excluded match count. `get` retains every matching sense. Unknown phrases return an empty result rather than invented provenance; no result exits with status 0, while invalid input or corpus data exits with status 2.
 
 Without command execution, start with the [catalogue](../references/catalog.md), then open the relevant period shard and [source registry](../references/sources.json). The abbreviated catalogue is not a substitute for a complete record.
+
+`evidence` filters each term-to-source link by claim: `meaning`, `origin`, `date`, or `platform_usage`. It keeps distinct senses separate and shows each link’s note, source access level, and limitations. A zero count describes the records in this edition.
+
+`play` selects suggestions by scene and category, then provides guidance for the requested format: `danmaku`, `comment`, or `reply`. See `play --help` for the supported scenes. Give the Skill a detail from the video or the previous line to turn that guidance into a finished reply. See [context-based writing (Chinese)](../references/usage.md#语境接梗).
 
 ## Data and evidence
 
