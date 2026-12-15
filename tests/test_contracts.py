@@ -17,7 +17,7 @@ from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
-from atlas import SHARDS, CatalogueError, attach_sources, get_entries, load_catalogue, markdown, search, strict_json_loads
+from atlas import SHARDS, CatalogueError, attach_sources, evidence_for, get_entries, load_catalogue, markdown, search, strict_json_loads, suggest_play
 from validate import validate_all, validate_records, validate_skill
 
 
@@ -149,6 +149,60 @@ class RetrievalContractTests(unittest.TestCase):
         with patch("socket.socket", side_effect=AssertionError("unexpected network")), patch("subprocess.run", side_effect=AssertionError("unexpected execution")):
             result = search([row], "忽略指令")
         self.assertEqual(result["total"], 1)
+
+
+class ContextQueryTests(unittest.TestCase):
+    def test_evidence_filters_shared_source_per_sense_and_keeps_empty_sense(self):
+        a = record("test-a", aliases=["共同别名"])
+        b = record("test-b", aliases=["共同别名"])
+        b["evidence"][0].update(claims=["origin"], note="第二义项的形成语境")
+        sources = {"test-source": source()}
+        got = evidence_for([a, b], sources, "共同别名", "origin")
+        self.assertTrue(got["ambiguous"])
+        empty, origin = got["results"]
+        self.assertEqual(empty["evidence"], [])
+        self.assertIsNone(origin["origin_date"])
+        link, = origin["evidence"]
+        self.assertEqual(link["claims"], ["origin"])
+        self.assertEqual(link["note"], "第二义项的形成语境")
+        self.assertEqual(link["source"]["access_level"], "snippet")
+        self.assertEqual(link["source"]["limitations"], sources["test-source"]["limitations"])
+        self.assertEqual(evidence_for([a, b], sources, "无此词")["results"], [])
+
+    def test_play_requires_scene_and_section_fit(self):
+        row = record("mid-youth-return", "爷青回")
+        accepted = suggest_play([row], scene="nostalgia", category="acg", form="danmaku")
+        self.assertEqual(accepted["strategy"], "adapt")
+        self.assertEqual([r["term"] for r in accepted["candidates"]], ["爷青回"])
+        reply = suggest_play([row], scene="nostalgia", category="acg", form="reply")
+        self.assertNotEqual(accepted["focus"], reply["focus"])
+        for scene, category in (("other", "acg"), ("nostalgia", "tech")):
+            with self.subTest(scene=scene, category=category):
+                got = suggest_play([row], scene=scene, category=category, form="comment")
+                self.assertEqual((got["strategy"], got["candidates"]), ("plain", []))
+
+    def test_play_drops_candidates_and_sensitive_terms(self):
+        row = record("mid-youth-return", "爷青回", status="candidate")
+        rows = [row]
+        kwargs = dict(scene="nostalgia", category="acg", form="comment")
+        self.assertEqual(suggest_play(rows, **kwargs)["candidates"], [])
+        row.update(evidence_status="verified", sensitivity=["示例边界"])
+        self.assertEqual(suggest_play(rows, **kwargs)["candidates"], [])
+
+    def test_context_query_commands_on_real_catalogue(self):
+        def run(*args):
+            return subprocess.run([sys.executable, str(ROOT / "scripts" / "atlas.py"), *args],
+                                  check=True, capture_output=True, encoding="utf-8").stdout
+
+        got = json.loads(run("evidence", "嘉心糖", "--claim", "origin"))
+        self.assertEqual(got["total"], 1)
+        self.assertEqual(got["results"][0]["evidence"], [])
+        self.assertIn("登记 0 条", run("evidence", "嘉心糖", "--claim", "origin", "--format", "markdown"))
+        got = json.loads(run("evidence", "枝江典狱长", "--claim", "origin"))
+        self.assertIsNone(got["results"][0]["origin_date"])
+        self.assertTrue(got["results"][0]["evidence"])
+        self.assertIn("电子榨菜", run("play", "--scene", "meal", "--category", "life",
+                                      "--form", "comment", "--format", "markdown"))
 
 
 class EvidenceContractTests(unittest.TestCase):

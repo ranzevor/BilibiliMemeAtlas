@@ -26,6 +26,8 @@ python3 "SKILL_DIR/scripts/atlas.py" search '真香' --format markdown
 python3 "SKILL_DIR/scripts/atlas.py" search '猫 音乐' --limit 6
 python3 "SKILL_DIR/scripts/atlas.py" search '白给' --category game
 python3 "SKILL_DIR/scripts/atlas.py" get '哈基米'
+python3 "SKILL_DIR/scripts/atlas.py" evidence '嘉心糖' --claim origin --format markdown
+python3 "SKILL_DIR/scripts/atlas.py" play --scene nostalgia --category acg --form danmaku
 python3 "SKILL_DIR/scripts/atlas.py" stats
 ```
 
@@ -52,11 +54,11 @@ python3 "SKILL_DIR/scripts/atlas.py" stats
 
 ## 释义与溯源
 
-给出当前语境中最可能的意思，并说明哪些上下文会改变判断。把原作台词、网友改写、空耳、反讽、媒体归因和未确认首创分开。转载量、搜索排名、百科编辑时间和旧梗的新投稿都不能单独证明首创。
+需要核对词义、起源、日期或站内用法时，用 `evidence --claim` 定位到该词条与来源的关联，结合关联说明和来源局限表述。零条表示本版在此义项下的登记数。给出当前语境中最可能的意思，并说明哪些上下文会改变判断。把原作台词、网友改写、空耳、反讽、媒体归因和未确认首创分开。转载量、搜索排名、百科编辑时间和旧梗的新投稿都不能单独证明首创。
 
 ## 评论、弹幕与文案
 
-先按[表达与消歧](references/usage.md)选择语气，再读相关词条的 `usage`。保留用户事实和身份，优先回应视频中的一个具体细节；短句自然成立时无需硬塞梗。
+按[语境接梗](references/usage.md#语境接梗)走完“抓画面或上句 → 选动作 → 给成稿”。用户指定梗时用 `get` 区分义项并读 `usage`；需要选梗时只在给定细节符合具体场景、且分区明确时用 `play` 查候选。没有脚本时照样可从词条用法选择。候选只是写作素材，最终交付对准用户细节的成稿；只有普通表达更贴场时，直接给普通写法。
 
 角色台词、粉丝自称和圈内贬称需要对应语境。不得编造入站年份、投币记录、观看经历或与创作者的关系。涉及现实人物的疾病、逝世、灾难和私人生活时，不自动套用嘲讽模板。
 

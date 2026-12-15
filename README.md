@@ -46,10 +46,16 @@ Agent 按任务加载 `SKILL.md`，再读取所需脚本和资料。[Agent 安�
 ```bash
 python3 "SKILL_DIR/scripts/atlas.py" search '爷青回'
 python3 "SKILL_DIR/scripts/atlas.py" get '金坷垃'
+python3 "SKILL_DIR/scripts/atlas.py" evidence '嘉心糖' --claim origin --format markdown
+python3 "SKILL_DIR/scripts/atlas.py" play --scene nostalgia --category acg --form danmaku
 python3 "SKILL_DIR/scripts/atlas.py" stats
 ```
 
 `search` 支持分类、Markdown 输出和分页；默认排除 `candidate`，同时报告被排除的候选命中数。`get` 返回全部同名义项。未知词返回空结果，不生成近似出处；无结果退出 0，输入或语料错误退出 2。
+
+`evidence` 按词条与来源的关联筛选 `meaning`（词义）、`origin`（起源）、`date`（日期）或 `platform_usage`（站内用法），列出每条关联的说明、读取范围和来源局限。同名义项分别显示；零条是当前语料的登记数。
+
+`play` 按具体场景与分区挑候选，按弹幕、评论或接话给出写法提示；详见 `play --help`。给 Skill 一处画面细节、原句或上一条评论，即可按[语境接梗](references/usage.md#语境接梗)写成弹幕、评论或接话。例：老动画复刻，片头第一拍响起 →「第一拍就爷青回。」
 
 没有命令执行能力时，先读[词条目录](references/catalog.md)，再按 ID 打开相应时期分片及[来源登记](references/sources.json)。目录缩写不能替代完整记录。
 
