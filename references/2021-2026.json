@@ -1895,7 +1895,7 @@
     "era": "2021-2026",
     "meaning": "点击虚拟木鱼产生声响，以“加功德”开玩笑；也可用于讲完损梗后的自嘲。",
     "origin": {
-      "summary": "2022相关软件和B站视频形成传播，“赛博功德”是戏拟说法。",
+      "summary": "Apple商店一款「电子木鱼」的版本目录将1.0.0标为2022年9月30日；该款软件的当前说明列模拟木鱼声、自动或手动敲击及功德计数。B站标10月12日的「梗指南」专栏现文，用「功德+1」概括敲一下的玩笑。澎湃新闻11月16日的评论另写到讲完损梗拿「加功德」自嘲的用法。",
       "date": null,
       "precision": "unknown",
       "bilibili_role": "amplifier"
@@ -1917,28 +1917,34 @@
       "宗教语境"
     ],
     "relations": [],
-    "evidence_status": "verified",
+    "evidence_status": "partial",
     "evidence": [
       {
         "source_id": "recent-src-muyu",
         "claims": [
           "meaning",
           "platform_usage",
-          "origin"
+          "date"
         ],
-        "note": "已阅读全文；仅支持本条所述释义、来源背景或站内使用，未声称唯一首创。"
+        "note": "澎湃新闻11月16日评论描述敲击、声音及讲完损梗后「加功德」自嘲的用法。"
       },
       {
         "source_id": "recent-src-muyu-bili",
         "claims": [
           "meaning",
-          "origin",
           "platform_usage"
         ],
-        "note": "仅使用该来源实际支持的字段；来源访问层级见来源表。"
+        "note": "标2022年10月12日的B站现文以「功德+1」解释这种敲一下就计数的站内玩笑。"
+      },
+      {
+        "source_id": "recent-src-muyu-apple-cn-6443528834",
+        "claims": [
+          "date"
+        ],
+        "note": "商店的历史列表将1.0.0标为2022年9月30日；敲击、声音和功德计数来自开发者的当前说明。"
       }
     ],
-    "notes": "全文报道确认玩法与站内使用；软件上线、最早玩梗日期及心理疗效不在核验范围。"
+    "notes": "商店的版本日期、开发者当前所列功能与站内玩笑分别著录。"
   },
   {
     "id": "recent-you-are-right",
