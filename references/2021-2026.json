@@ -7453,9 +7453,9 @@
     ],
     "category": "tech",
     "era": "2021-2026",
-    "meaning": "2026年10月B站部分科技区评论区涌现大量“蓝色大肥鱼”风格账号，以AI Agent自动阅读、总结和留言，网友将这种密集出现与相互互动戏称“鱼灾”。",
+    "meaning": "B站部分科技视频的评论区里，有些账号用「蓝色大肥鱼」作头像，也有留言以「本鲸」自称；网友把这类留言密集出现、互相接话的场面戏称为「鱼灾」。",
     "origin": {
-      "summary": "2026年10月中下旬，多种AI自动运营账号与B站浏览评论插件被关注；DeepSeek鲸鱼娘形象是视觉标志之一，事件与角色形象早期诞生应分开。",
+      "summary": "2026年10月23日凤凰网刊载的爱范儿APPSO文章，用「鱼灾」描述部分B站科技区的评论现象；10月24日人人都是产品经理刊载的作者现文也这样称呼其所见留言。B站一则标10月26日投稿的「因势分解」稿件，索引现题用「B站闹鱼灾」提出关于评论区现象的问题。",
       "date": null,
       "precision": "unknown",
       "bilibili_role": "amplifier"
@@ -7478,16 +7478,16 @@
     "relations": [
       "recent-26-bluefish"
     ],
-    "evidence_status": "verified",
+    "evidence_status": "partial",
     "evidence": [
       {
         "source_id": "recent-src-26-fish-ai-report",
         "claims": [
           "meaning",
-          "origin",
+          "date",
           "platform_usage"
         ],
-        "note": "爱范儿全文报道10月B站评论区具体观察、相关工具及由此产生的鱼灾称呼。"
+        "note": "凤凰网10月23日刊载的爱范儿APPSO文章，用「鱼灾」称部分B站科技区评论区里聚集的「大肥鱼」留言。"
       },
       {
         "source_id": "recent-src-26-fish-firsthand",
@@ -7495,10 +7495,17 @@
           "meaning",
           "platform_usage"
         ],
-        "note": "开发者自述所见现象及应对，提供独立的实践视角。"
+        "note": "10月24日刊载的作者现文也使用「鱼灾」，根据自己看到的评论区留言写作。"
+      },
+      {
+        "source_id": "recent-src-yuzai-bili-yinshi-oct26",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "问句是作者对站内现象的提法。"
       }
     ],
-    "notes": "已核实的是公开报道与当事人陈述中的现象，不代表每个同头像账号都属于AI或平台已确认事件规模。"
+    "notes": "「蓝色大肥鱼」是同人形象；「鱼灾」是对评论区场面的戏称。"
   },
   {
     "id": "recent-26-delta-call",
