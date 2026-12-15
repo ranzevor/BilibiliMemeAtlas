@@ -15112,5 +15112,49 @@
     "checked_at": "2026-12-12",
     "supports": "合集页标该稿2022年10月3日投稿，作者当页现题使用「真的栓Q」。",
     "limitations": "采用现题及稿件标注。"
+  },
+  {
+    "id": "recent-src-sauce-duck-hubei-mar26-interview",
+    "title": "对话《雪山救狐狸》原创作者——初衷是卖酱板鸭，AI创作藏着普通人的创意力量",
+    "url": "https://news.hubeidaily.net/pc/c_5306192.html",
+    "publisher": "湖北日报",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "2026年3月26日报道直接引述主创，说工作团队制作短剧是为了推广公司的酱板鸭。",
+    "limitations": "采用主创对创作目的的说明及报道刊日。",
+    "checked_at": "2026-12-05"
+  },
+  {
+    "id": "recent-src-sauce-duck-bili-rescue-mar26",
+    "title": "雪山救狐狸，但是是酱板鸭救!",
+    "url": "https://www.bilibili.com/video/av116230639852290/",
+    "publisher": "哔哩哔哩·二创稿件",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-12",
+    "supports": "站内稿件标2026年3月15日投稿，作者现题将救狐狸的角色换成酱板鸭。",
+    "limitations": "采用稿件现题和投稿标注。"
+  },
+  {
+    "id": "recent-src-macarthur-bili-amao-dec22",
+    "title": "大型纪录片《麦克阿瑟传奇》",
+    "url": "https://www.bilibili.com/list/1068765283?bvid=BV1Vv4y1X7QA&oid=564078456",
+    "publisher": "哔哩哔哩·阿毛纪录片传奇稿件",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-12",
+    "supports": "合集页标2022年12月21日投稿，阿毛纪录片传奇所发稿件现题为《麦克阿瑟传奇》。当页账号自介明示系列为虚构内容。",
+    "limitations": "采用现题、稿件标注及当页账号自介。"
+  },
+  {
+    "id": "recent-src-macarthur-bili-gardenia-oct24",
+    "title": "大型纪录片之《邪恶栀子花》",
+    "url": "https://www.bilibili.com/list/3546588595096095?bvid=BV1SRCdYRE4i&oid=113334238060356",
+    "publisher": "哔哩哔哩·麦克阿瑟MacArthur稿件",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-12",
+    "supports": "合集页标2024年10月19日投稿，该账号当页用「大型纪录片」框定《邪恶栀子花》，账号自介注明为《长津湖》中麦克阿瑟的扮演者。",
+    "limitations": "采用现题、稿件标注及当页账号自介。"
   }
 ]
