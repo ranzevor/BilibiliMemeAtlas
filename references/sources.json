@@ -15255,5 +15255,38 @@
     "checked_at": "2026-12-12",
     "supports": "周报索引显示2021年11月29日刊载，在推荐稿件目录中列「〖ASOUL-贝拉〗这就是A手队长的含金量吗？」。",
     "limitations": "采用周报索引所见的目录题名和周报日期。"
+  },
+  {
+    "id": "recent-src-bella-warden-bili-karaoke-notes-jun22",
+    "title": "〖A-SOUL小剧场〗五十九期 2022.06.25 枝江欢唱卡拉OK〖直播录像",
+    "url": "https://www.bilibili.com/opus/675722020656250880",
+    "publisher": "哔哩哔哩·个人直播笔记",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "页面标2022年6月26日编辑，题名写2022年6月25日。作者时间轴分别写「典狱长贝拉」和「目瞪口呆小向晚」。",
+    "limitations": "采用笔记作者的现文、题名和页面编辑标记。",
+    "checked_at": "2026-12-05"
+  },
+  {
+    "id": "recent-src-jiaxintang-diana-bili-jul23",
+    "title": "嘉然今天吃什么的动态",
+    "url": "https://www.bilibili.com/opus/817477927367082041",
+    "publisher": "哔哩哔哩·嘉然今天吃什么",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-12",
+    "supports": "动态页标2023年7月12日，「嘉然今天吃什么」账号当页问候文字用「嘉心糖」称呼读者。",
+    "limitations": "采用动态署名、页面标注和问候用语。"
+  },
+  {
+    "id": "recent-src-little-ava-bili-fan-guide-dec23",
+    "title": "致新魂的一份入坑指南——CP篇",
+    "url": "https://www.bilibili.com/opus/855178055073660946",
+    "publisher": "哔哩哔哩·个人专栏",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "页面标2023年12月18日编辑；作者正文概述「生气/震惊/xx小向晚」用来形成反差，另列「害羞小向晚」等嵌入条目题名。",
+    "limitations": "采用粉丝专栏现文对命名的概括、嵌入稿件所见题名和文章编辑标记。",
+    "checked_at": "2026-12-05"
   }
 ]
