@@ -15233,5 +15233,27 @@
     "supports": "一款「电子木鱼」的商店页历史列出1.0.0（2022年9月30日）；现说明列模拟木鱼声、敲击及功德计数。",
     "limitations": "采用指定软件的版本目录与开发者当页功能说明。",
     "checked_at": "2026-12-05"
+  },
+  {
+    "id": "recent-src-asoul-fan-guide-mar21",
+    "title": "A-SOUL团体简介与粉丝常用梗（从入门到入迷 初稿）",
+    "url": "https://www.bilibili.com/opus/501183985791796327",
+    "publisher": "哔哩哔哩·A-SOUL粉丝撰文",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "标2021年3月12日的B站粉丝指南，在贝拉小节写「A-SOUL队长」「队内舞（武）担」。",
+    "limitations": "采用署名粉丝正文所写的团内定位。",
+    "checked_at": "2026-12-05"
+  },
+  {
+    "id": "recent-src-bella-captain-bili-week28-nov21",
+    "title": "A-SOUL周报第二十八期（11.22~11.28）",
+    "url": "https://www.bilibili.com/read/cv14211415/",
+    "publisher": "哔哩哔哩·A-SOUL粉丝周报索引",
+    "source_type": "primary",
+    "access_level": "snippet",
+    "checked_at": "2026-12-12",
+    "supports": "周报索引显示2021年11月29日刊载，在推荐稿件目录中列「〖ASOUL-贝拉〗这就是A手队长的含金量吗？」。",
+    "limitations": "采用周报索引所见的目录题名和周报日期。"
   }
 ]
