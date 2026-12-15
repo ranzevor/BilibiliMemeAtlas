@@ -15189,5 +15189,27 @@
     "checked_at": "2026-12-12",
     "supports": "B站生日会索引中，一则稿件标2024年4月27日投稿，现题为「〖星穹铁道生日会〗王之一桶」。",
     "limitations": "采用稿件索引现题和稿件标注。"
+  },
+  {
+    "id": "recent-src-retreat-newrank-huxiu-jun22",
+    "title": "“退退退”式吵架怎么就火了？",
+    "url": "https://www.huxiu.com/article/577487.html",
+    "publisher": "虎嗅网·新榜",
+    "source_type": "primary",
+    "access_level": "full",
+    "supports": "2022年6月10日刊载的新榜署名文章分别讨论场景重演、另编情节和把「退退退」用作生活中的态度表达，并举有B站二创。",
+    "limitations": "采用新榜所记的三类传播用法及虎嗅刊载日期。",
+    "checked_at": "2026-12-05"
+  },
+  {
+    "id": "recent-src-retreat-bili-spell-jun22",
+    "title": "法术！🤺 退 退 退 🤺〖剑与魔法〗",
+    "url": "https://www.bilibili.com/video/BV1bW4y167NG/",
+    "publisher": "哔哩哔哩·游戏稿件索引",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-12",
+    "supports": "B站稿件标2022年6月15日；索引现题以「法术」起头，将三个「退」和击剑表情组合在一起。",
+    "limitations": "采用稿件索引现题和稿件标注。"
   }
 ]
