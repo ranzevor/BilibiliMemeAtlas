@@ -255,6 +255,31 @@ class ContextQueryTests(unittest.TestCase):
                 self.assertEqual([item["expression"] for item in got["candidates"]],
                                  [term] if term else [])
 
+    def test_play_context_selects_tank_engage_only_after_actual_elimination(self):
+        script = str(ROOT / "scripts" / "atlas.py")
+        for context, expression in (
+            ("坦克直接冲进点里，队友还没跟上，开团不到一秒就被集火淘汰", "果断就会白给"),
+            ("主坦率先进场开团，全队还没来得及进场，结果主坦立刻被集火带走了。", "果断就会白给"),
+            ("重装先开团，队伍尚未到位，随后自己被集火击倒出局", "果断就会白给"),
+            ("坦克直接冲进点里，队友紧跟着进场，最后一起拿下了点", None),
+            ("坦克直接冲进点里，队友还没跟上，结果另一名队友被集火淘汰", None),
+            ("重装先开团，队伍尚未到位，结果主坦被集火淘汰", None),
+            ("如果坦克先冲进点里，队友还没跟上，可能会被集火淘汰", None),
+            ("坦克假装直接冲进点里，队友还没跟上，坦克被集火淘汰", None),
+            ("据说坦克直接冲进点里，队友还没跟上，坦克被集火淘汰", None),
+            ("他说「坦克直接冲进点里，队友还没跟上，坦克被集火淘汰」", None),
+            ("坦克直接冲进点里，队友还没跟上，坦克被集火淘汰但后来救回来了", None),
+            ("坦克直接冲进点里，队友还没跟上，坦克差点被集火淘汰", None),
+            ("坦克直接冲进点里，队友还没跟上，直接领了白给的皮肤", None),
+        ):
+            with self.subTest(context=context):
+                args = [sys.executable, script, "play", "--context", context,
+                        "--category", "esports", "--form", "danmaku"]
+                got = json.loads(subprocess.check_output(args, encoding="utf-8"))
+                self.assertEqual(got["strategy"], "adapt" if expression else "plain")
+                self.assertEqual([item["expression"] for item in got["candidates"]],
+                                 [expression] if expression else [])
+
     def test_play_context_disambiguates_outcome_on_real_catalogue(self):
         script = str(ROOT / "scripts" / "atlas.py")
         def run(context, previous=None):
