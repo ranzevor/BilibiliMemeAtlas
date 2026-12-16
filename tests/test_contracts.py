@@ -189,6 +189,72 @@ class ContextQueryTests(unittest.TestCase):
         row.update(evidence_status="verified", sensitivity=["示例边界"])
         self.assertEqual(suggest_play(rows, **kwargs)["candidates"], [])
 
+    def test_music_context_uses_the_speakers_stance_towards_the_same_pairing(self):
+        script = str(ROOT / "scripts" / "atlas.py")
+        scene = "古筝和沙画一起讲灵汐的故事"
+        for context, previous, term in (
+            (f"{scene}，我平时爱听古筝，也一直追沙画", None, "双厨狂喜"),
+            (f"{scene}，我两样都喜欢", None, "双厨狂喜"),
+            ("这回古筝与沙画一起讲灵汐的故事，我喜欢古筝与沙画", None, "双厨狂喜"),
+            (f"没想到{scene}", None, "梦幻联动"),
+            (f"{scene}，这个搭配真惊喜", None, "梦幻联动"),
+            ("没想到古筝还能配沙画", None, "梦幻联动"),
+            ("没想到古筝配沙画居然还挺搭。", None, "梦幻联动"),
+            ("古筝和沙画竟然联动了，谁能想到。", None, "梦幻联动"),
+            ("古筝配沙画，没想到这么搭。", None, "梦幻联动"),
+            ("钢琴和皮影戏居然同台，我一直喜欢钢琴和皮影戏", None, "双厨狂喜"),
+            (f"{scene}，用了什么媒介？", None, None),
+            (f"没想到{scene}，请问这个怎么做的", None, None),
+            (f"没想到{scene}，能告诉我用什么设备", None, None),
+            (scene, "我一直喜欢古筝和沙画", None),
+            (f"{scene}，她说：我一直喜欢古筝和沙画", None, None),
+            (f"{scene}，有人喊「我喜欢古筝和沙画」", None, None),
+            (f"{scene}，我喜欢古筝", None, None),
+            (f"{scene}，我喜欢古筝，也很喜欢剪纸", None, None),
+            (f"{scene}，我不喜欢这个搭配，真惊喜", None, None),
+            (f"{scene}，没想到票已经卖光了", None, None),
+            ("我喜欢古筝，也喜欢沙画", None, None),
+            ("如果古筝和沙画一起表演，真惊喜", None, None),
+            ("明天古筝和沙画一起表演，真惊喜", None, None),
+            ("没想到古筝没配沙画", None, None),
+            ("没想到古筝配沙画，结果难听得很", None, None),
+            ("没想到古筝配沙画，效果很差", None, None),
+            ("古筝和沙画竟然同台了，不过观感不佳", None, None),
+            ("没想到古筝配沙画，表现相当糟糕", None, None),
+            ("据说，古筝和沙画竟然同台了", None, None),
+            ("我刚听说，古筝和沙画居然联动了", None, None),
+            ("传闻：古筝和沙画竟然同台了", None, None),
+            ("据传古筝和沙画居然联动了，真惊喜", None, None),
+            ("没想到古筝配沙画，效果很好", None, "梦幻联动"),
+            ("没想到古筝配沙画，效果差不多", None, "梦幻联动"),
+            ("朋友觉得古筝配沙画，太惊喜了", None, None),
+            ("原以为古筝配沙画，太惊喜了，结果画面里只有古筝。", None, None),
+            ("我喜欢古筝，也喜欢沙画。界面上写着古筝配沙画，但我根本没看见这一段。", None, None),
+            ("没想到古筝配沙画居然没来", None, None),
+            ("没想到古筝配沙画，但是感觉一般。", None, None),
+            ("没想到古筝配沙画，结果那场演出没播。", None, None),
+            ("没想到古筝和沙画一起演出只是传言", None, None),
+            ("古筝和沙画竟然联动的消息是假的。", None, None),
+            ("没想到古筝配沙画是网友编的。", None, None),
+            ("没想到古筝配沙画，是网友编的。", None, None),
+            ("没想到古筝配沙画，实际是假的。", None, None),
+            ("古筝和沙画居然同台了。其实是假的。", None, None),
+            ("没想到古筝配沙画，假的。", None, None),
+            ("没想到古筝配沙画，画面来自提案。", None, None),
+            ("古筝配沙画的画面来自提案，真惊喜。", None, None),
+            ("没想到古筝配沙画只是彩排方案", None, None),
+            ("古筝和沙画一起表演，我两样都喜欢，但我其实只喜欢古筝", None, None),
+        ):
+            with self.subTest(context=context, previous=previous):
+                command = [sys.executable, script, "play", "--context", context,
+                           "--category", "music", "--form", "danmaku"]
+                if previous:
+                    command.extend(["--previous", previous])
+                got = json.loads(subprocess.check_output(command, encoding="utf-8"))
+                self.assertEqual(got["strategy"], "adapt" if term else "plain")
+                self.assertEqual([item["expression"] for item in got["candidates"]],
+                                 [term] if term else [])
+
     def test_play_context_disambiguates_outcome_on_real_catalogue(self):
         script = str(ROOT / "scripts" / "atlas.py")
         def run(context, previous=None):

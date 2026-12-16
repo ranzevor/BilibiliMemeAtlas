@@ -424,28 +424,92 @@ def _skip_context_tokens(text, pattern, cursor=0):
     return cursor
 
 
-def suggest_context_play(entries, *, context, previous=None, category, form):
-    """Select a corpus form from the described outcome before drafting a line."""
-    _validate_query(context)
-    if previous is not None:
-        _validate_query(previous)
-    if category not in CATEGORIES or form not in FORMS:
-        raise CatalogueError("无效的分区或表达形式")
-    result = {"category": category, "form": form, "focus": FORM_FOCUS[form],
-              "strategy": "plain", "candidates": []}
-    if category not in ("game", "esports", "live"):
-        return result
+def _music_crossover_choice(action):
+    """Choose a crossover expression from a confirmed music-and-visual pairing."""
+    instruments = r"古筝|二胡|琵琶|笛子|小提琴|钢琴|吉他|打击乐|合唱"
+    visuals = r"沙画|皮影戏|水墨动画|剪纸|动画|舞蹈"
+    media = rf"(?:{instruments}|{visuals})"
+    connector = r"\s*(?:和|与|跟|以及|、)\s*"
+    modifiers = r"(?:居然|竟然|还能?|真的|也|就){0,3}"
+    appearance = r"同台|同框|同时出现|一起(?:出现|演出|表演)|合作|联动|合演"
+    narrative = r"一起(?:讲(?:述)?|演绎|呈现)(?:[^的是否没未配]{0,16}的?)?(?:故事|传说|情节|片段|作品|主题)"
+    enacted = rf"(?:{appearance}|{narrative})(?:了)?"
+    alongside = rf"\s*{modifiers}(?:配上|配着|搭配|配|[×xX+＋])\s*"
+    observed = r"(?:我)?(?:刚|刚刚|今天|这次|这回)?(?:看到|看见|观众看到|画面里|镜头里|这段(?:里)?)?"
+    surprise = r"(?:我)?(?:真|真的|还真)?(?:没想到|想不到|意想不到)"
+    lead = rf"(?P<lead>{surprise}|{observed})\s*"
+    # Require a complete affirmative clause, rather than a pairing inside a report or proposal.
+    paired = rf"(?:{alongside}(?P<with>{media})(?:\s*{enacted}|了)?|"
+    paired += rf"{connector}(?P<and>{media})\s*{modifiers}{enacted})"
+    appreciation = r"\s*(?:居然|竟然)?(?:还)?(?:挺|很|真|蛮)(?:搭|合拍|好看|好听)(?:了)?"
+    pairing = re.compile(rf"{lead}(?P<first>{media}){paired}(?:{appreciation})?")
+    clauses = [part.strip() for part in re.split(r"[，,。.!！;；\n]+", action) if part.strip()]
+    pair_contexts = {}
+    for index, part in enumerate(clauses):
+        match = pairing.fullmatch(part)
+        if not match:
+            continue
+        left, right = match["first"], match["with"] or match["and"]
+        if bool(re.fullmatch(instruments, left)) != bool(re.fullmatch(instruments, right)):
+            unexpected = bool(re.fullmatch(surprise, match["lead"]) or re.search(r"居然|竟然", match[0]))
+            pair_contexts.setdefault(frozenset((left, right)), set()).add((index, unexpected))
+    if len(pair_contexts) != 1:
+        return None
 
-    # Quote contents and the previous line describe setup, never the outcome.
-    # ASCII apostrophes inside Latin words are not dialogue delimiters.
-    # Inside a quotation, keep contractions such as "don't" in the same span.
-    latin_word = r"[A-Za-z0-9]"
-    quoted = (
-        r"「[^」]*」|『[^』]*』|“[^”]*”|\x22[^\x22]*\x22"
-        rf"|‘(?:[^’]|(?<={latin_word})’(?={latin_word}))*’"
-        rf"|(?<!{latin_word})'(?:[^']|(?<={latin_word})'(?={latin_word}))*'"
-    )
-    action = unicodedata.normalize("NFKC", re.sub(quoted, " ", context))
+    # Prefer a plain response for questions, unrealized plans, and adverse reactions.
+    if re.search(
+        r"[?？]|请问|告诉我|想知道|什么|怎么|哪些|哪两种|能否|能不能|有没有|是不是|"
+        r"会不会|[吗么](?:[。！!]|$)|"
+        r"如果|假如|要是|假设|希望|期待|想看|打算|准备|计划|本来要|取消|假装|明天|下周|即将|预告|"
+        r"不是|并非|(?:没(?:有)?|未)(?:来|合|同|一起|配|联动|看(?:到|见)|播|演|发生)|"
+        r"(?:是|只是|来自)(?:传言|传闻|方案|彩排方案|提案|假的|"
+        r"[^,，。；;！？!?\n]{0,10}(?:编|杜撰|捏造|虚构)的)|"
+        r"(?:^|[，,。；;])\s*假的(?=[。.!！;；,，]|$)|"
+        r"消息不实|说错|看错|听错|失败|"
+        r"只(?:有|喜欢|爱听|爱看|关注|追)|"
+        r"(?:不|没(?:有)?|讨厌|反感)(?:太|怎么|那么|很|再)?(?:喜欢|爱听|爱看|意外|惊喜|搭|和谐)|"
+        r"讨厌|反感|难听|难看|失望|尴尬|违和|反话|(?:感觉|觉得)(?:很|挺|比较)?一般|"
+        r"(?:效果|表现|听感|观感|观赏性)(?:真的|实在|确实|还是)?"
+        r"(?:很|太|挺|比较|特别|有点|相当)?(?:差劲|差(?!不多|距|别|异|点)|糟糕|糟|不佳)|"
+        r"(?:^|[，,。；;：:])\s*(?:我(?:刚|之前)?(?:听说|听闻)|据说|据传|传闻(?:说)?|听说|听闻)"
+        rf"(?=[，,：:\s]|{media})|"
+        r"(?:他|她|有人|朋友|评论区)(?:说|写|问|表示)|(?:说|表示|评论)\s*:",
+        action,
+    ):
+        return None
+
+    pair, mentions = next(iter(pair_contexts.items()))
+    pairing_clauses = {index for index, _ in mentions}
+    interest_modifier = r"(?:平时|本来|一直|从小|常常|经常|特别|真的|确实|就|很|都|也|还){0,5}"
+    interest = r"喜欢|爱听|爱看|爱|关注|追"
+    one_interest = rf"{interest_modifier}(?:{interest})\s*"
+    list_objects = rf"({media}){connector}({media})"
+    for i, clause in enumerate(clauses):
+        shared = re.fullmatch(
+            rf"我(?:{one_interest}{list_objects}|{interest_modifier}{list_objects}都{one_interest})",
+            clause,
+        )
+        explicit_pair = shared and frozenset(filter(None, shared.groups())) == pair
+        referenced_pair = i - 1 in pairing_clauses and re.fullmatch(
+            rf"我{interest_modifier}(?:两样|两种|两个|这俩)都{one_interest}", clause)
+        if explicit_pair or referenced_pair:
+            return "mid-double-fan", "双厨狂喜", "明确喜欢联动双方"
+        first = re.fullmatch(rf"我{one_interest}({media})", clause)
+        if first and i + 1 < len(clauses):
+            second = re.fullmatch(rf"(?:我{one_interest}|(?:也|还){one_interest})({media})", clauses[i + 1])
+            if second and frozenset((first[1], second[1])) == pair:
+                return "mid-double-fan", "双厨狂喜", "明确喜欢联动双方"
+
+    delightful = r"(?:太|真|挺|有点|好|真是|真够)(?:意外|惊喜)"
+    pairing_reaction = rf"(?:(?:这个?|这俩|这两样)(?:组合|搭配|联动)?(?:也|还)?(?:是|让人|令人)?)?{delightful}(?:了)?"
+    for index, unexpected in mentions:
+        if unexpected or (index + 1 < len(clauses) and re.fullmatch(
+                rf"{pairing_reaction}|{surprise}(?:这俩)?这么搭", clauses[index + 1])):
+            return "mid-dream-crossover", "梦幻联动", "对跨领域搭配感到惊喜"
+    return None
+
+
+def _game_context_choice(action, previous):
     hypothetical = r"如果|假如|要是|否则"
     correction = rf"{hypothetical}|以为|看错|听错|说错|误判|更正|示范|教学|现实"
     fall = (r"摔(?:下|落)|掉(?:下|进|落)|落空|白给|坠落|踩空|失足"
@@ -469,7 +533,7 @@ def suggest_context_play(entries, *, context, previous=None, category, form):
     parts = re.split(r"([，,。！？!?；;\n]+)", action.strip("，,。！？!?；;\n "))
     segments = [part.strip() for part in parts[::2]]
     if not segments or not segments[-1]:
-        return result
+        return None
 
     # A condition scopes all comma-linked clauses in its sentence, including
     # an action borrowed by a following result sentence.
@@ -483,7 +547,7 @@ def suggest_context_play(entries, *, context, previous=None, category, form):
         return any(re.search(hypothetical, part) for part in segments[first:last + 1])
 
     if hypothetical_sentence(len(segments) - 1):
-        return result
+        return None
 
     for trigger, effect, chosen in (
         (hazard, recovery, ("recent-elegant", "优雅，实在是优雅", "临场救回")),
@@ -547,17 +611,44 @@ def suggest_context_play(entries, *, context, previous=None, category, form):
             if trigger == jump and not (re.search(decisive, setup) or previous_setup
                                         or (index and re.fullmatch(r"话音刚落|说完|刚说完|下一秒", segments[index - 1]))):
                 continue
-            ident, phrase, fit = chosen
-            break
-        else:
-            continue
-        break
-    else:
+            return chosen
+    return None
+
+
+def suggest_context_play(entries, *, context, previous=None, category, form):
+    """Select a corpus form from the described outcome before drafting a line."""
+    _validate_query(context)
+    if previous is not None:
+        _validate_query(previous)
+    if category not in CATEGORIES or form not in FORMS:
+        raise CatalogueError("无效的分区或表达形式")
+    result = {"category": category, "form": form, "focus": FORM_FOCUS[form],
+              "strategy": "plain", "candidates": []}
+    if category not in ("game", "esports", "live", "music"):
         return result
+
+    # Quotes describe neither the current outcome nor the speaker’s own stance.
+    # ASCII apostrophes inside Latin words are not dialogue delimiters.
+    # Inside a quotation, keep contractions such as "don't" in the same span.
+    latin_word = r"[A-Za-z0-9]"
+    quoted = (
+        r"「[^」]*」|『[^』]*』|“[^”]*”|\x22[^\x22]*\x22"
+        rf"|‘(?:[^’]|(?<={latin_word})’(?={latin_word}))*’"
+        rf"|(?<!{latin_word})'(?:[^']|(?<={latin_word})'(?={latin_word}))*'"
+    )
+    action = unicodedata.normalize("NFKC", re.sub(quoted, " ", context))
+    if category == "music":
+        chosen = _music_crossover_choice(action)
+    else:
+        chosen = _game_context_choice(action, previous)
+    if not chosen:
+        return result
+    ident, phrase, fit = chosen
 
     for entry in entries:
         if (entry["id"] == ident and entry["evidence_status"] != "candidate"
-                and not entry["sensitivity"] and phrase in entry["aliases"]):
+                and not entry["sensitivity"]
+                and (phrase == entry["term"] or phrase in entry["aliases"])):
             result["candidates"].append(
                 {"id": ident, "term": entry["term"], "meaning": entry["meaning"],
                  "fit": fit, "expression": phrase, "example": entry["usage"]["example"],
@@ -670,7 +761,7 @@ def main(argv=None):
     play_input = play.add_mutually_exclusive_group(required=True)
     play_input.add_argument("--scene", choices=(*SCENES, "other"),
                       help="；".join([*(f"{key}：{value[0]}" for key, value in SCENES.items()), "other：其他场景"]))
-    play_input.add_argument("--context", help="画面或动作描述（首批支持游戏中的跳跃失误和临场救回）")
+    play_input.add_argument("--context", help="画面或动作描述（支持部分游戏结局和音乐视觉联动）")
     play.add_argument("--previous", help="画面发生前的原话，与 --context 一起使用")
     play.add_argument("--category", required=True, choices=CATEGORIES)
     play.add_argument("--form", required=True, choices=FORMS)

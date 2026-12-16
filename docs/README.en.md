@@ -60,7 +60,7 @@ Without command execution, start with the [catalogue](../references/catalog.md),
 
 `evidence` filters each term-to-source link by claim: `meaning`, `origin`, `date`, or `platform_usage`. It keeps distinct senses separate and shows each link’s note, source access level, and limitations. A zero count describes the records in this edition.
 
-`play --context` chooses a recognizable expression for a described game moment; `--previous` supplies the preceding line. The first patterns cover a decisive jump that falls short and an improvised recovery; an ordinary step routes to plain wording. `play --scene` selects suggestions by scene and category, then provides guidance for the requested format: `danmaku`, `comment`, or `reply`. See `play --help` for the supported scenes. Give the Skill a detail from the video or the previous line to turn that guidance into a finished reply. See [context-based writing (Chinese)](../references/usage.md#语境接梗).
+`play --context` chooses a recognizable expression for a described moment; `--previous` supplies the preceding line. Game examples include a decisive jump that falls short and an improvised recovery. For some music and visual-media pairings, include the viewer’s reaction in the context: liking both picks 双厨狂喜, surprise at the pairing picks 梦幻联动, and factual questions use plain wording. `play --scene` selects suggestions by scene and category, then provides guidance for the requested format: `danmaku`, `comment`, or `reply`. See `play --help` for the supported scenes. Give the Skill a detail from the video or the previous line to turn that guidance into a finished reply. See [context-based writing (Chinese)](../references/usage.md#语境接梗).
 
 ## Data and evidence
 
