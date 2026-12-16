@@ -460,7 +460,8 @@ def suggest_context_play(entries, *, context, previous=None, category, form):
     negation = r"(?:还)?没(?:有|能|来得及)?|并未|未能|差点|险些|试图|打算|会"
     decision_verb = r"选择|决定|尝试|考虑|愿意|敢于|敢"
     modifiers = re.compile(rf"(?:{decisive}|{manner}|{decision_verb})(?:地)?")
-    negative = re.compile(negation)
+    # Match the affirmative idiom as a unit so its inner 不 is not a negator.
+    action_polarity = re.compile(rf"毫不犹豫|(?P<negative>{negation}|并?不(?:曾)?|未(?:曾)?)")
     pronoun = re.compile(r"[我他她](?:自己)?")
     previous_setup = re.search(r"闭(?:着)?眼|稳过|稳了|看我的|这还不简单|轻松|直接跳", previous or "")
     parts = re.split(r"([，,。！？!?；;\n]+)", action.strip("，,。！？!?；;\n "))
@@ -494,8 +495,9 @@ def suggest_context_play(entries, *, context, previous=None, category, form):
                 continue
             setup = part[:start.start()]
             last_negation = None
-            for marker in negative.finditer(setup):
-                last_negation = marker
+            for marker in action_polarity.finditer(setup):
+                if marker.lastgroup == "negative":
+                    last_negation = marker
             if re.search(correction, part) or (
                 last_negation and _skip_context_tokens(setup, modifiers, last_negation.end()) == len(setup)
             ):

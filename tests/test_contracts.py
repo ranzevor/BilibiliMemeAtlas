@@ -240,6 +240,16 @@ class ContextQueryTests(unittest.TestCase):
             *[(f"他{decision}起跳，结果摔下台阶", None, expression)
               for decision, expression in (
                   ("没敢果断", None),
+                  ("不敢果断", None),
+                  ("并不直接", None),
+                  ("不愿意直接", None),
+                  ("并不选择直接", None),
+                  ("未选择果断", None),
+                  ("不曾直接", None),
+                  ("未曾果断", None),
+                  ("没有毫不犹豫地", None),
+                  ("毫不犹豫", "果断就会白给"),
+                  ("毫不犹豫地选择直接", "果断就会白给"),
                   ("没有选择直接", None),
                   ("没有决定果断", None),
                   ("没敢于直接", None),
