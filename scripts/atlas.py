@@ -430,21 +430,25 @@ def suggest_context_play(entries, *, context, previous=None, category, form):
     if not clauses:
         return result
     moment = clauses[-1]
-    if re.search(r"如果|假如|要是|否则|以为|差点|险些|没(?:有|能|来得及)?(?:起跳|跳|摔|掉|失足|翻|滚|救)|会(?:摔|掉)|示范|教学|现实", moment):
-        # A near-fall may still precede an actual recovery; only the explicit recovery decides.
-        failure_allowed = False
-    else:
-        failure_allowed = True
-    if re.search(r"如果|假如|要是|否则|以为|看错|听错|说错|误判|更正|没(?:有|能|来得及)?(?:翻|滚|救)|(?:试图|打算).{0,8}(?:翻|滚|救)|示范|教学|现实", moment):
+    # Only explicit outcome continuations can borrow the preceding sentence.
+    bridge = (r"^(?:结果|却|但(?:是)?|最后|随后|接着)[，, ]*"
+              r"(?:(?:一脚|一下|直接|贴边|贴着(?:平台|台阶)?边)[，, ]*)?"
+              r"(?:摔|掉|落空|白给|坠落|踩空|失足|翻|滚|拉回|爬回|撑住|跳回|救回|站稳)")
+    if len(clauses) > 1 and re.match(bridge, moment):
+        moment = "，".join(clauses[-2:])
+    if re.search(r"如果|假如|要是|否则|以为|看错|听错|说错|误判|更正|示范|教学|现实", moment):
         return result
 
-    recovery = re.search(r"(?:脚(?:下)?一滑|滑了(?:一下)?|差点|险些|失足|踩空|滑下).{0,38}(?:翻|滚|拉|爬|撑|跳|救).{0,8}(?:回(?:来|去)|上(?:去|来)|稳住)|(?:翻滚|一滚|翻身).{0,10}稳住", moment)
-    failure = re.search(r"(?:空跳|起跳|一跳|跳起|跳了|跳空|跳过去).{0,25}(?:摔(?:下|落)|掉(?:下|进|落)|落空|白给|坠落|踩空)", moment)
-    if recovery and re.search(r"摔(?:下|落)|掉(?:下|进|落)|坠落|失足|没站稳",
-                              moment[recovery.end():]):
+    fall = r"摔(?:下|落)|掉(?:下|进|落)|落空|白给|坠落|踩空|失足"
+    recovered = r"(?:翻|滚|拉|爬|撑|跳|救).{0,8}(?:回(?:来|去)|上(?:去|来)|稳住)|站稳|回到平台"
+    negation = r"没(?:有|能|来得及)?|并未|未能|差点|险些|试图|打算"
+    failure_allowed = not re.search(rf"(?:{negation}).{{0,5}}(?:起跳|跳|{fall})|会(?:摔|掉)", moment)
+    recovery_allowed = not re.search(rf"(?:{negation})[^，,。；;]{{0,5}}(?:{recovered}|稳住)", moment)
+    recovery = re.search(rf"(?:脚(?:下)?一滑|滑了(?:一下)?|差点|险些|失足|踩空|滑下).{{0,38}}(?:{recovered})", moment)
+    failure = re.search(rf"(?:空跳|起跳|一跳|跳起|跳了|跳空|跳过去).{{0,25}}?(?:{fall})", moment)
+    if recovery and (not recovery_allowed or re.search(fall, moment[recovery.end():])):
         return result
-    if failure and re.search(r"(?:站稳|救回|爬回|翻回|翻上|滚回|滚上|回到平台)",
-                             moment[failure.end():]):
+    if failure and re.search(recovered, moment[failure.end():]):
         return result
     decisive = re.search(r"果断|立刻|马上|直接|当即|毫不犹豫|一口气|下一秒|话音刚落|转头就|说完就|刚说|拍胸脯", moment)
     previous_setup = re.search(r"闭(?:着)?眼|稳过|稳了|看我的|这还不简单|轻松|直接跳", previous or "")
