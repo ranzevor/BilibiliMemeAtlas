@@ -411,6 +411,19 @@ def suggest_play(entries, *, scene, category, form):
             "strategy": "adapt" if candidates else "plain", "candidates": candidates}
 
 
+def _skip_context_tokens(text, pattern, cursor=0):
+    """Consume each matched token once, without regex repetition or rescanning."""
+    while cursor < len(text):
+        if text[cursor].isspace():
+            cursor += 1
+            continue
+        token = pattern.match(text, cursor)
+        if not token:
+            break
+        cursor = token.end()
+    return cursor
+
+
 def suggest_context_play(entries, *, context, previous=None, category, form):
     """Select a corpus form from the described outcome before drafting a line."""
     _validate_query(context)
@@ -426,7 +439,8 @@ def suggest_context_play(entries, *, context, previous=None, category, form):
     # Quote contents and the previous line describe setup, never the outcome.
     quoted = r"「[^」]*」|『[^』]*』|“[^”]*”|\x22[^\x22]*\x22"
     action = unicodedata.normalize("NFKC", re.sub(quoted, "", context))
-    correction = r"如果|假如|要是|否则|以为|看错|听错|说错|误判|更正|示范|教学|现实"
+    hypothetical = r"如果|假如|要是|否则"
+    correction = rf"{hypothetical}|以为|看错|听错|说错|误判|更正|示范|教学|现实"
     fall = r"摔(?:下|落)|掉(?:下|进|落)|落空|白给|坠落|踩空|失足"
     recovery = (r"(?:翻(?:身|滚)?|滚|拉|爬|撑|跳|救)(?:了)?"
                 r"(?:回(?:来|去)|上(?:去|来)|稳住)|翻身稳住|站稳|回到平台")
@@ -436,11 +450,27 @@ def suggest_context_play(entries, *, context, previous=None, category, form):
     manner = r"直接|就|一脚|一下|一滚|(?:身体)?贴(?:着(?:平台|台阶)?边|边)"
     decisive = r"果断|立刻|马上|直接|当即|毫不犹豫|一口气|下一秒|话音刚落|转头就|说完就|刚说|拍胸脯"
     negation = r"(?:还)?没(?:有|能|来得及)?|并未|未能|差点|险些|试图|打算|会"
-    action_negated = rf"(?:{negation})(?:\s*(?:{decisive}|{manner})(?:地)?)*\s*$"
+    modifiers = re.compile(rf"(?:{decisive}|{manner})(?:地)?")
+    negative = re.compile(negation)
+    pronoun = re.compile(r"[我他她](?:自己)?")
     previous_setup = re.search(r"闭(?:着)?眼|稳过|稳了|看我的|这还不简单|轻松|直接跳", previous or "")
     parts = re.split(r"([，,。！？!?；;\n]+)", action.strip("，,。！？!?；;\n "))
     segments = [part.strip() for part in parts[::2]]
     if not segments or not segments[-1]:
+        return result
+
+    # A condition scopes all comma-linked clauses in its sentence, including
+    # an action borrowed by a following result sentence.
+    def hypothetical_sentence(index):
+        first = index
+        while first and not re.search(r"[^，,]", parts[2 * first - 1]):
+            first -= 1
+        last = index
+        while last + 1 < len(segments) and not re.search(r"[^，,]", parts[2 * last + 1]):
+            last += 1
+        return any(re.search(hypothetical, part) for part in segments[first:last + 1])
+
+    if hypothetical_sentence(len(segments) - 1):
         return result
 
     for trigger, effect, chosen in (
@@ -451,13 +481,21 @@ def suggest_context_play(entries, *, context, previous=None, category, form):
         for index in range(len(segments) - 1, max(-1, len(segments) - 3), -1):
             part = segments[index]
             start = re.search(trigger, part)
-            if not start:
+            if not start or hypothetical_sentence(index):
                 continue
             setup = part[:start.start()]
-            if re.search(correction, part) or re.search(action_negated, setup):
+            last_negation = None
+            for marker in negative.finditer(setup):
+                last_negation = marker
+            if re.search(correction, part) or (
+                last_negation and _skip_context_tokens(setup, modifiers, last_negation.end()) == len(setup)
+            ):
                 continue
-            actor = re.search(rf"(我|他|她)(?:自己)?\s*(?:(?:{decisive})\s*)*$", setup)
-            same_actor = rf"(?:{actor.group(1)}自己|自己)" if actor else None
+            actor = pronoun.match(setup)
+            if actor and _skip_context_tokens(setup, modifiers, actor.end()) == len(setup):
+                same_actor = rf"(?:{actor.group()[0]}自己|自己)"
+            else:
+                same_actor = None
             tail = part[start.end():].strip()
             if index != len(segments) - 1:
                 if tail:
@@ -473,8 +511,8 @@ def suggest_context_play(entries, *, context, previous=None, category, form):
             prefixes = [bridge, manner]
             if same_actor:
                 prefixes.append(same_actor)
-            lead = "|".join(f"(?:{item})" for item in prefixes)
-            outcome = re.match(rf"(?:{lead})*\s*(?:{effect})", tail)
+            lead = re.compile("|".join(f"(?:{item})" for item in prefixes))
+            outcome = re.compile(effect).match(tail, _skip_context_tokens(tail, lead))
             if not outcome or re.search(rf"{fall}|{recovery}|{negation}|也没", tail[outcome.end():]):
                 continue
             if trigger == jump and not (re.search(decisive, setup) or previous_setup
