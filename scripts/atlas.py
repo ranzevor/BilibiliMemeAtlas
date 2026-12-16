@@ -411,6 +411,153 @@ def suggest_play(entries, *, scene, category, form):
             "strategy": "adapt" if candidates else "plain", "candidates": candidates}
 
 
+def _skip_context_tokens(text, pattern, cursor=0):
+    """Consume each matched token once, without regex repetition or rescanning."""
+    while cursor < len(text):
+        if text[cursor].isspace():
+            cursor += 1
+            continue
+        token = pattern.match(text, cursor)
+        if not token:
+            break
+        cursor = token.end()
+    return cursor
+
+
+def suggest_context_play(entries, *, context, previous=None, category, form):
+    """Select a corpus form from the described outcome before drafting a line."""
+    _validate_query(context)
+    if previous is not None:
+        _validate_query(previous)
+    if category not in CATEGORIES or form not in FORMS:
+        raise CatalogueError("无效的分区或表达形式")
+    result = {"category": category, "form": form, "focus": FORM_FOCUS[form],
+              "strategy": "plain", "candidates": []}
+    if category not in ("game", "esports", "live"):
+        return result
+
+    # Quote contents and the previous line describe setup, never the outcome.
+    # ASCII apostrophes inside Latin words are not dialogue delimiters.
+    # Inside a quotation, keep contractions such as "don't" in the same span.
+    latin_word = r"[A-Za-z0-9]"
+    quoted = (
+        r"「[^」]*」|『[^』]*』|“[^”]*”|\x22[^\x22]*\x22"
+        rf"|‘(?:[^’]|(?<={latin_word})’(?={latin_word}))*’"
+        rf"|(?<!{latin_word})'(?:[^']|(?<={latin_word})'(?={latin_word}))*'"
+    )
+    action = unicodedata.normalize("NFKC", re.sub(quoted, " ", context))
+    hypothetical = r"如果|假如|要是|否则"
+    correction = rf"{hypothetical}|以为|看错|听错|说错|误判|更正|示范|教学|现实"
+    fall = r"摔(?:下|落)|掉(?:下|进|落)|落空|白给|坠落|踩空|失足"
+    recovery = (r"(?:翻(?:身|滚)?|滚|拉|爬|撑|跳|救)(?:了)?"
+                r"(?:回(?:来|去)|上(?:去|来)|稳住)|翻身稳住|站稳|回到平台")
+    terminal_failure = r"摔死|坠亡|身亡|阵亡|死亡|死了|淘汰|出局"
+    jump = r"空跳|起跳|一跳|跳起|跳了|跳空|跳过去"
+    hazard = r"脚(?:下)?一滑|滑了(?:一下)?|(?:差点|险些)(?:摔下|掉下)(?:去|台阶|平台)?|失足|踩空|滑下"
+    bridge = r"结果|却|但(?:是)?|最后|随后|接着|没想到|哪想到|竟然"
+    manner = r"直接|就|一脚|一下|一滚|(?:身体)?贴(?:着(?:平台|台阶)?边|边)"
+    decisive = r"果断|立刻|马上|直接|当即|毫不犹豫|一口气|下一秒|话音刚落|转头就|说完就|刚说|拍胸脯"
+    negation = r"(?:还)?没(?:有|能|来得及)?|并未|未能|差点|险些|试图|打算|会"
+    decision_verb = r"选择|决定|尝试|考虑|愿意|敢于|敢"
+    modifiers = re.compile(rf"(?:{decisive}|{manner}|{decision_verb})(?:地)?")
+    # Match the affirmative idiom as a unit so its inner 不 is not a negator.
+    action_polarity = re.compile(rf"毫不犹豫|(?P<negative>{negation}|并?不(?:曾)?|未(?:曾)?)")
+    pronoun = re.compile(r"[我他她](?:自己)?")
+    previous_setup = re.search(r"闭(?:着)?眼|稳过|稳了|看我的|这还不简单|轻松|直接跳", previous or "")
+    parts = re.split(r"([，,。！？!?；;\n]+)", action.strip("，,。！？!?；;\n "))
+    segments = [part.strip() for part in parts[::2]]
+    if not segments or not segments[-1]:
+        return result
+
+    # A condition scopes all comma-linked clauses in its sentence, including
+    # an action borrowed by a following result sentence.
+    def hypothetical_sentence(index):
+        first = index
+        while first and not re.search(r"[^，,]", parts[2 * first - 1]):
+            first -= 1
+        last = index
+        while last + 1 < len(segments) and not re.search(r"[^，,]", parts[2 * last + 1]):
+            last += 1
+        return any(re.search(hypothetical, part) for part in segments[first:last + 1])
+
+    if hypothetical_sentence(len(segments) - 1):
+        return result
+
+    for trigger, effect, chosen in (
+        (hazard, recovery, ("recent-elegant", "优雅，实在是优雅", "临场救回")),
+        (jump, fall, ("mid-hesitation", "果断就会白给", "果断出手却落空")),
+    ):
+        # Consider only the final clause and its immediate predecessor.
+        for index in range(len(segments) - 1, max(-1, len(segments) - 3), -1):
+            part = segments[index]
+            start = re.search(trigger, part)
+            if not start or hypothetical_sentence(index):
+                continue
+            setup = part[:start.start()]
+            last_negation = None
+            for marker in action_polarity.finditer(setup):
+                if marker.lastgroup == "negative":
+                    last_negation = marker
+            if re.search(correction, part) or (
+                last_negation and _skip_context_tokens(setup, modifiers, last_negation.end()) == len(setup)
+            ):
+                continue
+            actor = pronoun.match(setup)
+            if actor and _skip_context_tokens(setup, modifiers, actor.end()) == len(setup):
+                same_actor = rf"(?:{actor.group()[0]}自己|自己)"
+            else:
+                same_actor = None
+            # 完成体「了」属于前面的动作；已经包含在词项里的「了」计入匹配。
+            tail = part[start.end():].lstrip()
+            if not start.group().endswith("了"):
+                tail = tail.removeprefix("了").lstrip()
+            if index != len(segments) - 1:
+                if tail:
+                    continue
+                tail = segments[-1]
+                separator = parts[2 * index + 1]
+                if re.search(r"[^，,]", separator) and not re.match(rf"(?:{bridge})", tail):
+                    continue
+            if re.search(correction, tail):
+                continue
+            # An expectation marker is a connector. A real negation or changed
+            # subject remains ahead of the outcome, which prevents a match.
+            prefixes = [bridge, manner]
+            if same_actor:
+                prefixes.append(same_actor)
+            lead = re.compile("|".join(f"(?:{item})" for item in prefixes))
+            outcome = re.compile(effect).match(tail, _skip_context_tokens(tail, lead))
+            if not outcome:
+                continue
+            conflicting = rf"{fall}|{recovery}|{negation}|也没"
+            if trigger == hazard:
+                # 中途翻回并不代表最终脱险。
+                conflicting += rf"|{terminal_failure}"
+            if re.search(conflicting, tail[outcome.end():]):
+                continue
+            if trigger == jump and not (re.search(decisive, setup) or previous_setup
+                                        or (index and re.fullmatch(r"话音刚落|说完|刚说完|下一秒", segments[index - 1]))):
+                continue
+            ident, phrase, fit = chosen
+            break
+        else:
+            continue
+        break
+    else:
+        return result
+
+    for entry in entries:
+        if (entry["id"] == ident and entry["evidence_status"] != "candidate"
+                and not entry["sensitivity"] and phrase in entry["aliases"]):
+            result["candidates"].append(
+                {"id": ident, "term": entry["term"], "meaning": entry["meaning"],
+                 "fit": fit, "expression": phrase, "example": entry["usage"]["example"],
+                 "contexts": entry["usage"]["contexts"], "avoid": entry["usage"]["avoid"]})
+            result["strategy"] = "adapt"
+            break
+    return result
+
+
 def evidence_markdown(result):
     label = CLAIM_LABELS.get(result["claim"], "全部命题")
     lines = [f"资料版本：{result['version']}；资料截止日：{result['knowledge_cutoff']}。",
@@ -435,8 +582,10 @@ def play_markdown(result):
     if not result["candidates"]:
         lines.append("用日常表达接住这个细节即可。")
     for row in result["candidates"]:
-        lines.extend([f"- **{row['term']}**：{row['fit']}。{row['meaning']}",
-                      f"  - 使用边界：{'；'.join(row['avoid'])}"])
+        lines.append(f"- **{row['term']}**：{row['fit']}。{row['meaning']}")
+        if "expression" in row:
+            lines.append(f"  - 梗式：{row['expression']}。词条例句：{row['example']}")
+        lines.append(f"  - 使用边界：{'；'.join(row['avoid'])}")
     return "\n".join(lines)
 
 
@@ -509,14 +658,19 @@ def main(argv=None):
     sources_parser.add_argument("--claim", choices=CLAIM_LABELS)
     sources_parser.add_argument("--format", choices=("json", "markdown"), default="json")
     play = sub.add_parser("play", help="按具体场景、分区和表达形式选梗")
-    play.add_argument("--scene", required=True, choices=(*SCENES, "other"),
+    play_input = play.add_mutually_exclusive_group(required=True)
+    play_input.add_argument("--scene", choices=(*SCENES, "other"),
                       help="；".join([*(f"{key}：{value[0]}" for key, value in SCENES.items()), "other：其他场景"]))
+    play_input.add_argument("--context", help="画面或动作描述（首批支持游戏中的跳跃失误和临场救回）")
+    play.add_argument("--previous", help="画面发生前的原话，与 --context 一起使用")
     play.add_argument("--category", required=True, choices=CATEGORIES)
     play.add_argument("--form", required=True, choices=FORMS)
     play.add_argument("--format", choices=("json", "markdown"), default="json")
     summary = sub.add_parser("stats", help="显示真实收录统计")
     summary.add_argument("--format", choices=("json", "markdown"), default="json")
     args = parser.parse_args(argv)
+    if args.command == "play" and args.previous is not None and args.context is None:
+        play.error("--previous 须与 --context 一起使用")
     try:
         entries, sources, metadata = load_catalogue()
         if args.command == "search":
@@ -532,7 +686,11 @@ def main(argv=None):
         elif args.command == "evidence":
             result = evidence_for(entries, sources, args.identifier, args.claim)
         elif args.command == "play":
-            result = suggest_play(entries, scene=args.scene, category=args.category, form=args.form)
+            if args.context is None:
+                result = suggest_play(entries, scene=args.scene, category=args.category, form=args.form)
+            else:
+                result = suggest_context_play(entries, context=args.context, previous=args.previous,
+                                              category=args.category, form=args.form)
         else:
             result = stats(entries, sources, metadata)
         if args.command in ("search", "get", "evidence"):

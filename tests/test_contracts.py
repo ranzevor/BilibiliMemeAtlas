@@ -189,6 +189,121 @@ class ContextQueryTests(unittest.TestCase):
         row.update(evidence_status="verified", sensitivity=["示例边界"])
         self.assertEqual(suggest_play(rows, **kwargs)["candidates"], [])
 
+    def test_play_context_disambiguates_outcome_on_real_catalogue(self):
+        script = str(ROOT / "scripts" / "atlas.py")
+        def run(context, previous=None):
+            args = [sys.executable, script, "play", "--context", context,
+                    "--category", "game", "--form", "danmaku"]
+            if previous:
+                args.extend(["--previous", previous])
+            return json.loads(subprocess.check_output(args, encoding="utf-8"))
+
+        for context, previous, expression in (
+            ("下一秒就空跳掉下台阶", "这关闭着眼都能过", "果断就会白给"),
+            ("话音刚落，他直接起跳却摔下台阶", None, "果断就会白给"),
+            ("他一跳就掉下去了", "看我的", "果断就会白给"),
+            ("他脚下一滑，却贴边滚上去了", "这关闭着眼都能过", "优雅，实在是优雅"),
+            ("差点掉下去，最后翻身稳住", None, "优雅，实在是优雅"),
+            ("他正常走上台阶", "这关闭着眼都能过", None),
+            ("没摔下去，直接跳上去了", "这关稳了", None),
+            ("假如直接起跳就摔下去", None, None),
+            ("直接起跳差点摔下去", None, None),
+            *[(f"他果断起跳了{ending}", None, expression)
+              for ending, expression in (
+                  ("，结果摔下台阶", "果断就会白给"),
+                  ("。结果摔下台阶", "果断就会白给"),
+                  ("却摔下台阶", "果断就会白给"),
+                  ("，结果没摔下台阶", None),
+                  ("，结果队友摔下台阶", None),
+              )],
+            *[(f"他踩空了{ending}", None, expression)
+              for ending, expression in (
+                  ("，却翻滚回来了", "优雅，实在是优雅"),
+                  ("。却翻滚回来了", "优雅，实在是优雅"),
+                  ("却翻滚回来了", "优雅，实在是优雅"),
+                  ("，却没翻滚回来", None),
+                  ("，却是队友翻滚回来了", None),
+              )],
+            ("他脚下一滑，却翻滚回来了但还是摔死了", None, None),
+            ("他脚下一滑，却翻滚回来了但还是死了", None, None),
+            ("他脚下一滑，却翻滚回来了，后来还是阵亡了", None, None),
+            ("他脚下一滑，却翻滚回来了。随后出局了", None, None),
+            ("假如重来一次，他果断起跳就摔下台阶", None, None),
+            ("假如重来一次，他果断起跳。结果摔下台阶", None, None),
+            ("如果按这条路线走，他脚下一滑就翻滚回来了", None, None),
+            ("要是重来，话音刚落，他直接起跳却摔下台阶", None, None),
+            ("假如重来一次。刚才实战中，他果断起跳却摔下台阶", None, "果断就会白给"),
+            ("这段画面先是普通的游戏演示。" * 28 + "实际过程中他起跳失误后掉下台阶", None, None),
+            ("他还没起跳就摔下去了", "看我的", None),
+            ("他没有直接起跳，结果摔下台阶", None, None),
+            ("他并没有果断起跳，结果摔下台阶", None, None),
+            *[(f"他{decision}起跳，结果摔下台阶", None, expression)
+              for decision, expression in (
+                  ("没敢果断", None),
+                  ("不敢果断", None),
+                  ("并不直接", None),
+                  ("不愿意直接", None),
+                  ("并不选择直接", None),
+                  ("未选择果断", None),
+                  ("不曾直接", None),
+                  ("未曾果断", None),
+                  ("没有毫不犹豫地", None),
+                  ("毫不犹豫", "果断就会白给"),
+                  ("毫不犹豫地选择直接", "果断就会白给"),
+                  ("没有选择直接", None),
+                  ("没有决定果断", None),
+                  ("没敢于直接", None),
+                  ("果断选择", "果断就会白给"),
+                  ("选择直接", "果断就会白给"),
+              )],
+            ("没想到他果断起跳，却摔下台阶", None, "果断就会白给"),
+            ("他果断起跳，没想到摔下台阶", None, "果断就会白给"),
+            *[(f"他正常走过，有人说{left}下一秒就空跳掉下台阶{right}", None, None)
+              for left, right in (("「", "」"), ("『", "』"), ("“", "”"), ("‘", "’"), ("'", "'"))],
+            ("don't panic：他果断起跳，却摔下台阶", None, "果断就会白给"),
+            ("角色读出 'don't panic，下一秒就空跳掉下台阶'，然后继续走", None, None),
+            ("角色读出 ‘don’t panic，下一秒就空跳掉下台阶’，然后继续走", None, None),
+            ("队友毫不犹豫地跑开。主角起跳，结果摔下台阶", None, None),
+            ("脚下一滑，他没能翻回来", None, None),
+            ("脚下一滑，翻滚也没稳住", None, None),
+            ("他果断起跳摔下台阶，但最后跳回来了", None, None),
+            ("他果断起跳。结果摔下台阶", None, "果断就会白给"),
+            *[(f"他果断起跳{sep}{outcome}", None, expected)
+              for sep in ("，", "。")
+              for outcome, expected in (
+                  ("结果他自己摔下台阶", "果断就会白给"),
+                  ("结果另一个人摔下台阶", None),
+                  ("结果队友摔下台阶", None),
+                  ("没想到摔下台阶", "果断就会白给"),
+                  ("结果没摔下台阶", None),
+              )],
+            *[(f"他脚下一滑{sep}{outcome}", None, expected)
+              for sep in ("，", "。")
+              for outcome, expected in (
+                  ("却自己翻滚回来了", "优雅，实在是优雅"),
+                  ("却是队友翻滚回来了", None),
+                  ("队友翻滚回来了", None),
+                  ("没想到翻滚回来了", "优雅，实在是优雅"),
+                  ("却没能翻滚回来", None),
+              )],
+            ("他脚下一滑。却贴边滚上去了", None, "优雅，实在是优雅"),
+            ("他果断起跳。另一个人摔下台阶", None, None),
+            ("他果断起跳。结果另一个人摔下台阶", None, None),
+            ("小明脚下一滑。却是小王贴边滚上去了", None, None),
+            ("他果断起跳。接着镜头切到队友，队友掉下台阶", None, None),
+            ("他脚下一滑。远处的人贴边滚上去了", None, None),
+            ("他果断起跳，掉下去是我看错了，实际早就站稳了", None, None),
+            ("他脚下一滑，身体贴着边滚了回来，随后失足掉下台阶", None, None),
+            ("镜头里他正常走过，有人说「下一秒就空跳掉下台阶」", None, None),
+        ):
+            with self.subTest(context=context):
+                got = run(context, previous)
+                self.assertEqual(got["strategy"], "adapt" if expression else "plain")
+                self.assertEqual([r["expression"] for r in got["candidates"]],
+                                 [expression] if expression else [])
+                if expression:
+                    self.assertTrue(got["candidates"][0]["example"])
+
     def test_context_query_commands_on_real_catalogue(self):
         def run(*args):
             return subprocess.run([sys.executable, str(ROOT / "scripts" / "atlas.py"), *args],
