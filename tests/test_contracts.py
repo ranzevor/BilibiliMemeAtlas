@@ -237,6 +237,22 @@ class ContextQueryTests(unittest.TestCase):
             ("他还没起跳就摔下去了", "看我的", None),
             ("他没有直接起跳，结果摔下台阶", None, None),
             ("他并没有果断起跳，结果摔下台阶", None, None),
+            *[(f"他{decision}起跳，结果摔下台阶", None, expression)
+              for decision, expression in (
+                  ("没敢果断", None),
+                  ("没有选择直接", None),
+                  ("没有决定果断", None),
+                  ("没敢于直接", None),
+                  ("果断选择", "果断就会白给"),
+                  ("选择直接", "果断就会白给"),
+              )],
+            ("没想到他果断起跳，却摔下台阶", None, "果断就会白给"),
+            ("他果断起跳，没想到摔下台阶", None, "果断就会白给"),
+            *[(f"他正常走过，有人说{left}下一秒就空跳掉下台阶{right}", None, None)
+              for left, right in (("「", "」"), ("『", "』"), ("“", "”"), ("‘", "’"), ("'", "'"))],
+            ("don't panic：他果断起跳，却摔下台阶", None, "果断就会白给"),
+            ("角色读出 'don't panic，下一秒就空跳掉下台阶'，然后继续走", None, None),
+            ("角色读出 ‘don’t panic，下一秒就空跳掉下台阶’，然后继续走", None, None),
             ("队友毫不犹豫地跑开。主角起跳，结果摔下台阶", None, None),
             ("脚下一滑，他没能翻回来", None, None),
             ("脚下一滑，翻滚也没稳住", None, None),

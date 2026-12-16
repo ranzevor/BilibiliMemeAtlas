@@ -437,8 +437,15 @@ def suggest_context_play(entries, *, context, previous=None, category, form):
         return result
 
     # Quote contents and the previous line describe setup, never the outcome.
-    quoted = r"「[^」]*」|『[^』]*』|“[^”]*”|\x22[^\x22]*\x22"
-    action = unicodedata.normalize("NFKC", re.sub(quoted, "", context))
+    # ASCII apostrophes inside Latin words are not dialogue delimiters.
+    # Inside a quotation, keep contractions such as "don't" in the same span.
+    latin_word = r"[A-Za-z0-9]"
+    quoted = (
+        r"「[^」]*」|『[^』]*』|“[^”]*”|\x22[^\x22]*\x22"
+        rf"|‘(?:[^’]|(?<={latin_word})’(?={latin_word}))*’"
+        rf"|(?<!{latin_word})'(?:[^']|(?<={latin_word})'(?={latin_word}))*'"
+    )
+    action = unicodedata.normalize("NFKC", re.sub(quoted, " ", context))
     hypothetical = r"如果|假如|要是|否则"
     correction = rf"{hypothetical}|以为|看错|听错|说错|误判|更正|示范|教学|现实"
     fall = r"摔(?:下|落)|掉(?:下|进|落)|落空|白给|坠落|踩空|失足"
@@ -451,7 +458,8 @@ def suggest_context_play(entries, *, context, previous=None, category, form):
     manner = r"直接|就|一脚|一下|一滚|(?:身体)?贴(?:着(?:平台|台阶)?边|边)"
     decisive = r"果断|立刻|马上|直接|当即|毫不犹豫|一口气|下一秒|话音刚落|转头就|说完就|刚说|拍胸脯"
     negation = r"(?:还)?没(?:有|能|来得及)?|并未|未能|差点|险些|试图|打算|会"
-    modifiers = re.compile(rf"(?:{decisive}|{manner})(?:地)?")
+    decision_verb = r"选择|决定|尝试|考虑|愿意|敢于|敢"
+    modifiers = re.compile(rf"(?:{decisive}|{manner}|{decision_verb})(?:地)?")
     negative = re.compile(negation)
     pronoun = re.compile(r"[我他她](?:自己)?")
     previous_setup = re.search(r"闭(?:着)?眼|稳过|稳了|看我的|这还不简单|轻松|直接跳", previous or "")
