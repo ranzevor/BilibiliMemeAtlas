@@ -630,7 +630,22 @@ def _game_context_choice(action, previous):
             if trigger == hazard:
                 # 中途翻回并不代表最终脱险。
                 conflicting += rf"|{terminal_failure}"
-            if re.search(conflicting, tail[outcome.end():]):
+            suffix = tail[outcome.end():]
+            # 结局动词后的「的是……」可以把前面看似省略的主语改为另一位人物。
+            # 只接受完整、明确指回动作主语的肯定识别。
+            identity = re.search(
+                r"的\s*(?:人|玩家|角色)?\s*"
+                r"(?=(?:(?:原来|其实|好像|可能|也许|似乎|应该|大概|恐怕|到底|究竟)\s*)?"
+                r"(?:并?不)?是|谁)",
+                suffix,
+            )
+            if identity:
+                subject = suffix[identity.end():].strip()
+                if (not same_actor or re.search(r"[？?]\s*$", action)
+                        or not re.fullmatch(rf"(?:原来|其实)?是{same_actor}(?:本人)?", subject)):
+                    continue
+                suffix = suffix[:identity.start()]
+            if re.search(conflicting, suffix):
                 continue
             if trigger == jump and not (re.search(decisive, setup) or previous_setup
                                         or (index and re.fullmatch(r"话音刚落|说完|刚说完|下一秒", segments[index - 1]))):
