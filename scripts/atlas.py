@@ -509,6 +509,30 @@ def _music_crossover_choice(action):
     return None
 
 
+
+def _tank_engage_choice(action):
+    """Match a committed engage, an unready team, and the initiating tank's exit."""
+    parts = re.split(r"[，,。；;\n]", action.rstrip("。！!"))
+    if len(parts) != 3:
+        return None
+    engage, team, outcome = (part.strip() for part in parts)
+    tank = r"(?:坦克|主坦|重装)"
+    commit = r"(?:先|率先|直接|抢先|果断)"
+    entry = r"(?:冲进(?:了)?(?:点里|点内|目标点)|进场开团|进点开团|开团)"
+    starter = re.fullmatch(rf"({tank}){commit}{entry}(?:了)?", engage)
+    if not starter:
+        return None
+    if not re.fullmatch(r"(?:队友|队伍|全队)(?:都)?(?:还|尚)?(?:没(?:有|来得及)?|未能?)(?:跟上|进场|到位)", team):
+        return None
+    # The outcome can repeat the tank or omit the subject, but cannot supply another actor.
+    lead = r"(?:结果|随后)?"
+    elapsed = r"(?:开团(?:还)?不到(?:一|两|二|[1-9])秒|刚进场|一进场|下一秒|立刻|马上)?"
+    if not re.fullmatch(rf"{lead}(?:{starter[1]}|他自己|自己)?{elapsed}(?:就|便)?被集火(?:淘汰|击倒出局|带走|打掉)(?:了)?",
+                        outcome):
+        return None
+    return "mid-hesitation", "果断就会白给", "先手脱节后被集火淘汰"
+
+
 def _game_context_choice(action, previous):
     hypothetical = r"如果|假如|要是|否则"
     correction = rf"{hypothetical}|以为|看错|听错|说错|误判|更正|示范|教学|现实"
@@ -640,7 +664,8 @@ def suggest_context_play(entries, *, context, previous=None, category, form):
     if category == "music":
         chosen = _music_crossover_choice(action)
     else:
-        chosen = _game_context_choice(action, previous)
+        chosen = (_tank_engage_choice(action) if category in ("game", "esports") else None)
+        chosen = chosen or _game_context_choice(action, previous)
     if not chosen:
         return result
     ident, phrase, fit = chosen
@@ -761,7 +786,7 @@ def main(argv=None):
     play_input = play.add_mutually_exclusive_group(required=True)
     play_input.add_argument("--scene", choices=(*SCENES, "other"),
                       help="；".join([*(f"{key}：{value[0]}" for key, value in SCENES.items()), "other：其他场景"]))
-    play_input.add_argument("--context", help="画面或动作描述（支持部分游戏结局和音乐视觉联动）")
+    play_input.add_argument("--context", help="画面或动作描述（支持部分游戏结局、团战先手脱节和音乐视觉联动）")
     play.add_argument("--previous", help="画面发生前的原话，与 --context 一起使用")
     play.add_argument("--category", required=True, choices=CATEGORIES)
     play.add_argument("--form", required=True, choices=FORMS)
