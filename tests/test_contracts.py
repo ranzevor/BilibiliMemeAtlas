@@ -209,10 +209,31 @@ class ContextQueryTests(unittest.TestCase):
             ("假如直接起跳就摔下去", None, None),
             ("直接起跳差点摔下去", None, None),
             ("他还没起跳就摔下去了", "看我的", None),
+            ("他没有直接起跳，结果摔下台阶", None, None),
+            ("他并没有果断起跳，结果摔下台阶", None, None),
+            ("队友毫不犹豫地跑开。主角起跳，结果摔下台阶", None, None),
             ("脚下一滑，他没能翻回来", None, None),
             ("脚下一滑，翻滚也没稳住", None, None),
             ("他果断起跳摔下台阶，但最后跳回来了", None, None),
             ("他果断起跳。结果摔下台阶", None, "果断就会白给"),
+            *[(f"他果断起跳{sep}{outcome}", None, expected)
+              for sep in ("，", "。")
+              for outcome, expected in (
+                  ("结果他自己摔下台阶", "果断就会白给"),
+                  ("结果另一个人摔下台阶", None),
+                  ("结果队友摔下台阶", None),
+                  ("没想到摔下台阶", "果断就会白给"),
+                  ("结果没摔下台阶", None),
+              )],
+            *[(f"他脚下一滑{sep}{outcome}", None, expected)
+              for sep in ("，", "。")
+              for outcome, expected in (
+                  ("却自己翻滚回来了", "优雅，实在是优雅"),
+                  ("却是队友翻滚回来了", None),
+                  ("队友翻滚回来了", None),
+                  ("没想到翻滚回来了", "优雅，实在是优雅"),
+                  ("却没能翻滚回来", None),
+              )],
             ("他脚下一滑。却贴边滚上去了", None, "优雅，实在是优雅"),
             ("他果断起跳。另一个人摔下台阶", None, None),
             ("他果断起跳。结果另一个人摔下台阶", None, None),

@@ -426,40 +426,68 @@ def suggest_context_play(entries, *, context, previous=None, category, form):
     # Quote contents and the previous line describe setup, never the outcome.
     quoted = r"「[^」]*」|『[^』]*』|“[^”]*”|\x22[^\x22]*\x22"
     action = unicodedata.normalize("NFKC", re.sub(quoted, "", context))
-    clauses = [part.strip() for part in re.split(r"[。！？!?；;\n]+", action) if part.strip()]
-    if not clauses:
-        return result
-    moment = clauses[-1]
-    # Only explicit outcome continuations can borrow the preceding sentence.
-    bridge = (r"^(?:结果|却|但(?:是)?|最后|随后|接着)[，, ]*"
-              r"(?:(?:一脚|一下|直接|贴边|贴着(?:平台|台阶)?边)[，, ]*)?"
-              r"(?:摔|掉|落空|白给|坠落|踩空|失足|翻|滚|拉回|爬回|撑住|跳回|救回|站稳)")
-    if len(clauses) > 1 and re.match(bridge, moment):
-        moment = "，".join(clauses[-2:])
-    if re.search(r"如果|假如|要是|否则|以为|看错|听错|说错|误判|更正|示范|教学|现实", moment):
+    correction = r"如果|假如|要是|否则|以为|看错|听错|说错|误判|更正|示范|教学|现实"
+    fall = r"摔(?:下|落)|掉(?:下|进|落)|落空|白给|坠落|踩空|失足"
+    recovery = (r"(?:翻(?:身|滚)?|滚|拉|爬|撑|跳|救)(?:了)?"
+                r"(?:回(?:来|去)|上(?:去|来)|稳住)|翻身稳住|站稳|回到平台")
+    jump = r"空跳|起跳|一跳|跳起|跳了|跳空|跳过去"
+    hazard = r"脚(?:下)?一滑|滑了(?:一下)?|(?:差点|险些)(?:摔下|掉下)(?:去|台阶|平台)?|失足|踩空|滑下"
+    bridge = r"结果|却|但(?:是)?|最后|随后|接着|没想到|哪想到|竟然"
+    manner = r"直接|就|一脚|一下|一滚|(?:身体)?贴(?:着(?:平台|台阶)?边|边)"
+    decisive = r"果断|立刻|马上|直接|当即|毫不犹豫|一口气|下一秒|话音刚落|转头就|说完就|刚说|拍胸脯"
+    negation = r"(?:还)?没(?:有|能|来得及)?|并未|未能|差点|险些|试图|打算|会"
+    action_negated = rf"(?:{negation})(?:\s*(?:{decisive}|{manner})(?:地)?)*\s*$"
+    previous_setup = re.search(r"闭(?:着)?眼|稳过|稳了|看我的|这还不简单|轻松|直接跳", previous or "")
+    parts = re.split(r"([，,。！？!?；;\n]+)", action.strip("，,。！？!?；;\n "))
+    segments = [part.strip() for part in parts[::2]]
+    if not segments or not segments[-1]:
         return result
 
-    fall = r"摔(?:下|落)|掉(?:下|进|落)|落空|白给|坠落|踩空|失足"
-    recovered = r"(?:翻|滚|拉|爬|撑|跳|救).{0,8}(?:回(?:来|去)|上(?:去|来)|稳住)|站稳|回到平台"
-    negation = r"没(?:有|能|来得及)?|并未|未能|差点|险些|试图|打算"
-    failure_allowed = not re.search(rf"(?:{negation}).{{0,5}}(?:起跳|跳|{fall})|会(?:摔|掉)", moment)
-    recovery_allowed = not re.search(rf"(?:{negation})[^，,。；;]{{0,5}}(?:{recovered}|稳住)", moment)
-    recovery = re.search(rf"(?:脚(?:下)?一滑|滑了(?:一下)?|差点|险些|失足|踩空|滑下).{{0,38}}(?:{recovered})", moment)
-    failure = re.search(rf"(?:空跳|起跳|一跳|跳起|跳了|跳空|跳过去).{{0,25}}?(?:{fall})", moment)
-    if recovery and (not recovery_allowed or re.search(fall, moment[recovery.end():])):
-        return result
-    if failure and re.search(recovered, moment[failure.end():]):
-        return result
-    decisive = re.search(r"果断|立刻|马上|直接|当即|毫不犹豫|一口气|下一秒|话音刚落|转头就|说完就|刚说|拍胸脯", moment)
-    previous_setup = re.search(r"闭(?:着)?眼|稳过|稳了|看我的|这还不简单|轻松|直接跳", previous or "")
-    if recovery:
-        selected = ("recent-elegant", "优雅，实在是优雅", "临场救回")
-    elif failure and failure_allowed and (decisive or previous_setup):
-        selected = ("mid-hesitation", "果断就会白给", "果断出手却落空")
+    for trigger, effect, chosen in (
+        (hazard, recovery, ("recent-elegant", "优雅，实在是优雅", "临场救回")),
+        (jump, fall, ("mid-hesitation", "果断就会白给", "果断出手却落空")),
+    ):
+        # Consider only the final clause and its immediate predecessor.
+        for index in range(len(segments) - 1, max(-1, len(segments) - 3), -1):
+            part = segments[index]
+            start = re.search(trigger, part)
+            if not start:
+                continue
+            setup = part[:start.start()]
+            if re.search(correction, part) or re.search(action_negated, setup):
+                continue
+            actor = re.search(rf"(我|他|她)(?:自己)?\s*(?:(?:{decisive})\s*)*$", setup)
+            same_actor = rf"(?:{actor.group(1)}自己|自己)" if actor else None
+            tail = part[start.end():].strip()
+            if index != len(segments) - 1:
+                if tail:
+                    continue
+                tail = segments[-1]
+                separator = parts[2 * index + 1]
+                if re.search(r"[^，,]", separator) and not re.match(rf"(?:{bridge})", tail):
+                    continue
+            if re.search(correction, tail):
+                continue
+            # An expectation marker is a connector. A real negation or changed
+            # subject remains ahead of the outcome, which prevents a match.
+            prefixes = [bridge, manner]
+            if same_actor:
+                prefixes.append(same_actor)
+            lead = "|".join(f"(?:{item})" for item in prefixes)
+            outcome = re.match(rf"(?:{lead})*\s*(?:{effect})", tail)
+            if not outcome or re.search(rf"{fall}|{recovery}|{negation}|也没", tail[outcome.end():]):
+                continue
+            if trigger == jump and not (re.search(decisive, setup) or previous_setup
+                                        or (index and re.fullmatch(r"话音刚落|说完|刚说完|下一秒", segments[index - 1]))):
+                continue
+            ident, phrase, fit = chosen
+            break
+        else:
+            continue
+        break
     else:
         return result
 
-    ident, phrase, fit = selected
     for entry in entries:
         if (entry["id"] == ident and entry["evidence_status"] != "candidate"
                 and not entry["sensitivity"] and phrase in entry["aliases"]):
