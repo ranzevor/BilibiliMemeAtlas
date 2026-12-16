@@ -448,18 +448,20 @@ def suggest_context_play(entries, *, context, previous=None, category, form):
     action = unicodedata.normalize("NFKC", re.sub(quoted, " ", context))
     hypothetical = r"如果|假如|要是|否则"
     correction = rf"{hypothetical}|以为|看错|听错|说错|误判|更正|示范|教学|现实"
-    fall = r"摔(?:下|落)|掉(?:下|进|落)|落空|白给|坠落|踩空|失足"
+    fall = (r"摔(?:下|落)|掉(?:下|进|落)|落空|白给|坠落|踩空|失足"
+            r"|掉到(?:了)?(?:台阶|平台)(?:下(?:面|方)?|底下)")
+    missed_footing = re.compile(r"(?:脚(?:下)?)?没(?:有|能)?(?:踩|踏)(?:到|中|上)(?:平台|台阶|落脚点)")
     recovery = (r"(?:翻(?:身|滚)?|滚|拉|爬|撑|跳|救)(?:了)?"
-                r"(?:回(?:来|去)|上(?:去|来)|稳住)|翻身稳住|站稳|回到平台")
+                r"(?:回(?:来|去|(?:了|到)?平台)|上(?:去|来)|稳住)|翻身稳住|站稳|回到平台")
     terminal_failure = r"摔死|坠亡|身亡|阵亡|死亡|死了|淘汰|出局"
-    jump = r"空跳|起跳|一跳|跳起|跳了|跳空|跳过去"
-    hazard = r"脚(?:下)?一滑|滑了(?:一下)?|(?:差点|险些)(?:摔下|掉下)(?:去|台阶|平台)?|失足|踩空|滑下"
+    jump = r"纵身一跃|空跳|起跳|一跳|跳起|跳了|跳空|跳过去"
+    hazard = r"脚(?:下|底)?一滑|滑了(?:一下)?|(?:差点|险些)(?:摔下|掉下)(?:去|台阶|平台)?|失足|踩空|滑下"
     bridge = r"结果|却|但(?:是)?|最后|随后|接着|没想到|哪想到|竟然"
-    manner = r"直接|就|一脚|一下|一滚|(?:身体)?贴(?:着(?:平台|台阶)?边|边)"
+    manner = r"直接|就|一脚|一下|一滚|(?:身体)?贴(?:着(?:平台|台阶)?边|边)(?:缘)?"
     decisive = r"果断|立刻|马上|直接|当即|毫不犹豫|一口气|下一秒|话音刚落|转头就|说完就|刚说|拍胸脯"
-    negation = r"(?:还)?没(?:有|能|来得及)?|并未|未能|差点|险些|试图|打算|会"
+    negation = r"(?:还)?没(?:有|能|来得及)?|并未|未能|差点|险些|试图|打算|假装|假意|会"
     decision_verb = r"选择|决定|尝试|考虑|愿意|敢于|敢"
-    modifiers = re.compile(rf"(?:{decisive}|{manner}|{decision_verb})(?:地)?")
+    modifiers = re.compile(rf"(?:{decisive}|{manner}|{decision_verb}|真的|确实|向前|往前)(?:地)?")
     # Match the affirmative idiom as a unit so its inner 不 is not a negator.
     action_polarity = re.compile(rf"毫不犹豫|(?P<negative>{negation}|并?不(?:曾)?|未(?:曾)?)")
     pronoun = re.compile(r"[我他她](?:自己)?")
@@ -487,8 +489,13 @@ def suggest_context_play(entries, *, context, previous=None, category, form):
         (hazard, recovery, ("recent-elegant", "优雅，实在是优雅", "临场救回")),
         (jump, fall, ("mid-hesitation", "果断就会白给", "果断出手却落空")),
     ):
-        # Consider only the final clause and its immediate predecessor.
-        for index in range(len(segments) - 1, max(-1, len(segments) - 3), -1):
+        # Jump failures can include one intermediate missed-footing clause.
+        last = len(segments) - 1
+        footing_bridge = (trigger == jump and last >= 2
+                          and missed_footing.fullmatch(segments[last - 1])
+                          and all(re.fullmatch(r"[，,]+", parts[2 * i + 1])
+                                  for i in (last - 2, last - 1)))
+        for index in range(last, max(-1, last - (3 if footing_bridge else 2)), -1):
             part = segments[index]
             start = re.search(trigger, part)
             if not start or hypothetical_sentence(index):
@@ -525,6 +532,8 @@ def suggest_context_play(entries, *, context, previous=None, category, form):
             prefixes = [bridge, manner]
             if same_actor:
                 prefixes.append(same_actor)
+            if footing_bridge and index == last - 2:
+                prefixes.append("整个人")
             lead = re.compile("|".join(f"(?:{item})" for item in prefixes))
             outcome = re.compile(effect).match(tail, _skip_context_tokens(tail, lead))
             if not outcome:
