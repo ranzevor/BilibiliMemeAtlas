@@ -444,6 +444,7 @@ def suggest_context_play(entries, *, context, previous=None, category, form):
     fall = r"摔(?:下|落)|掉(?:下|进|落)|落空|白给|坠落|踩空|失足"
     recovery = (r"(?:翻(?:身|滚)?|滚|拉|爬|撑|跳|救)(?:了)?"
                 r"(?:回(?:来|去)|上(?:去|来)|稳住)|翻身稳住|站稳|回到平台")
+    terminal_failure = r"摔死|坠亡|身亡|阵亡|死亡|死了|淘汰|出局"
     jump = r"空跳|起跳|一跳|跳起|跳了|跳空|跳过去"
     hazard = r"脚(?:下)?一滑|滑了(?:一下)?|(?:差点|险些)(?:摔下|掉下)(?:去|台阶|平台)?|失足|踩空|滑下"
     bridge = r"结果|却|但(?:是)?|最后|随后|接着|没想到|哪想到|竟然"
@@ -496,7 +497,10 @@ def suggest_context_play(entries, *, context, previous=None, category, form):
                 same_actor = rf"(?:{actor.group()[0]}自己|自己)"
             else:
                 same_actor = None
-            tail = part[start.end():].strip()
+            # 完成体「了」属于前面的动作；已经包含在词项里的「了」计入匹配。
+            tail = part[start.end():].lstrip()
+            if not start.group().endswith("了"):
+                tail = tail.removeprefix("了").lstrip()
             if index != len(segments) - 1:
                 if tail:
                     continue
@@ -513,7 +517,13 @@ def suggest_context_play(entries, *, context, previous=None, category, form):
                 prefixes.append(same_actor)
             lead = re.compile("|".join(f"(?:{item})" for item in prefixes))
             outcome = re.compile(effect).match(tail, _skip_context_tokens(tail, lead))
-            if not outcome or re.search(rf"{fall}|{recovery}|{negation}|也没", tail[outcome.end():]):
+            if not outcome:
+                continue
+            conflicting = rf"{fall}|{recovery}|{negation}|也没"
+            if trigger == hazard:
+                # 中途翻回并不代表最终脱险。
+                conflicting += rf"|{terminal_failure}"
+            if re.search(conflicting, tail[outcome.end():]):
                 continue
             if trigger == jump and not (re.search(decisive, setup) or previous_setup
                                         or (index and re.fullmatch(r"话音刚落|说完|刚说完|下一秒", segments[index - 1]))):
