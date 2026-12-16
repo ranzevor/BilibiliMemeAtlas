@@ -472,9 +472,10 @@
       {
         "source_id": "mid-src-hanyp-annual2021-net-cp",
         "claims": [
-          "meaning"
+          "meaning",
+          "date"
         ],
-        "note": "国家语言资源监测与研究中心年度榜大写词形；12月8日官网文记录的发布日为12月6日。"
+        "note": "国家语言资源监测与研究中心于2021年12月6日发布年度十大网络用语，榜列大写缩写YYDS；商务印书馆于12月8日刊文记录，并解释其赞赏用法。"
       },
       {
         "source_id": "recent-src-yyds-thepaper-langweek-dec21",
@@ -643,9 +644,10 @@
       {
         "source_id": "mid-src-hanyp-annual2021-net-cp",
         "claims": [
-          "meaning"
+          "meaning",
+          "date"
         ],
-        "note": "商务印书馆12月8日刊文记12月6日年度十大网络用语收录「躺平」；释义涉及面对压力时放弃和暂时调整。"
+        "note": "2021年12月6日发布的年度十大网络用语列「躺平」；商务印书馆12月8日的报道释为面对压力时主动放弃，也讨论暂时调整的用法。"
       }
     ],
     "notes": "同期评论转述网络讨论，榜单解读另记暂时调整；B站两篇专栏分别用于团队自称和虚构人物。"
@@ -796,9 +798,10 @@
       {
         "source_id": "mid-src-hanyp-annual2021-net-cp",
         "claims": [
-          "meaning"
+          "meaning",
+          "date"
         ],
-        "note": "全国年度网络用语带逗号的正式词形和当年用途，不为影片或首见另定日期。"
+        "note": "2021年12月6日发布的年度十大网络用语收录带逗号的完整词形；商务印书馆于12月8日刊文，解读其表达不解和震惊的用法。此处日期指榜单发布与刊文。"
       },
       {
         "source_id": "recent-src-shock21",
