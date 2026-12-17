@@ -8,20 +8,20 @@
   ],
   "statistics": {
     "version": "0.1.9",
-    "knowledge_cutoff": "2026-12-12",
-    "entries": 303,
-    "sources": 1390,
+    "knowledge_cutoff": "2026-12-17",
+    "entries": 304,
+    "sources": 1396,
     "by_evidence": {
-      "partial": 257,
+      "partial": 258,
       "verified": 46
     },
     "by_era": {
       "2009-2015": 86,
       "2016-2020": 111,
-      "2021-2026": 106
+      "2021-2026": 107
     },
     "by_category": {
-      "acg": 29,
+      "acg": 30,
       "community": 87,
       "esports": 11,
       "film": 15,
@@ -34,9 +34,9 @@
       "vtuber": 7
     },
     "source_access": {
-      "full": 1001,
-      "metadata": 300,
-      "snippet": 89
+      "full": 1003,
+      "metadata": 303,
+      "snippet": 90
     },
     "coverage": "按年代与分区组织的收录集；未建立全站历史梗总量，不计算全量覆盖率"
   }

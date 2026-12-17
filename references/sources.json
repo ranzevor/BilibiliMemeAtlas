@@ -15288,5 +15288,71 @@
     "supports": "页面标2023年12月18日编辑；作者正文概述「生气/震惊/xx小向晚」用来形成反差，另列「害羞小向晚」等嵌入条目题名。",
     "limitations": "采用粉丝专栏现文对命名的概括、嵌入稿件所见题名和文章编辑标记。",
     "checked_at": "2026-12-05"
+  },
+  {
+    "id": "recent-src-shinjuku-vol25",
+    "title": "呪術廻戦 25／芥見下々",
+    "url": "https://www.s-manga.net/items/contents.html?jdcn=08X10000000033935700",
+    "publisher": "集英社 S-MANGA",
+    "source_type": "primary",
+    "access_level": "snippet",
+    "checked_at": "2026-12-17",
+    "supports": "第25卷简介写宿傩与五条的交锋，目录列第223至227话「人外魔境新宿決戦」①至⑤。",
+    "limitations": "书目索引摘录，范围为卷册简介与目录。"
+  },
+  {
+    "id": "recent-src-shinjuku-gamersky",
+    "title": "天天爆炸的日本新宿，凭什么吸引国内的二次元？",
+    "url": "https://www.gamersky.com/news/202609/2208153.shtml",
+    "publisher": "游民星空（咚卟啰夫斯基）",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-17",
+    "supports": "文章介绍《咒术回战》新宿决战与《雨爱》一起再度流传的现象，举出混剪和套用「新宿决战」调侃其他作品的例子。",
+    "limitations": "作者对网络用法的观察，文中举例涉及多部作品。"
+  },
+  {
+    "id": "recent-src-shinjuku-rainie",
+    "title": "Rainie & Love…? 雨愛",
+    "url": "https://sonymusic.com.tw/album/rainie-love-%E9%9B%A8%E6%84%9B-%E6%A5%8A%E4%B8%9E%E7%90%B3-rainie-yang-88697643132/",
+    "publisher": "台灣索尼音樂娛樂股份有限公司",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-17",
+    "supports": "杨丞琳的专辑介绍列出《雨爱》及其《海派甜心》片尾曲身份。",
+    "limitations": "唱片资料的范围为歌曲与原剧用途；二创用到的录音版本另查具体投稿。"
+  },
+  {
+    "id": "recent-src-shinjuku-july18",
+    "title": "Fyemaj制作的新宿决战，但BGM是《雨爱》",
+    "url": "https://www.bilibili.com/video/BV1jBKP6sEQW/",
+    "publisher": "自由之伦（哔哩哔哩）",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-17",
+    "supports": "页面标注2026年7月18日，现题并列新宿决战和《雨爱》，题中的 Fyemaj 与投稿账号自由之伦分列。",
+    "limitations": "页面日期对应此次投稿；创作署名仅见于题名，音轨版本及原始制作关系另考。"
+  },
+  {
+    "id": "recent-src-shinjuku-july26",
+    "title": "「新宿决战」雨爱版",
+    "url": "https://www.bilibili.com/video/BV1QC3G6DEKX/",
+    "publisher": "望穿秋水145（哔哩哔哩）",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-17",
+    "supports": "页面标注2026年7月26日，现题写「雨爱版」，简介列出标作原版的《咒术回战》新宿决战链接。",
+    "limitations": "页面日期对应这份投稿；题名和简介用于识别版本及其关联。"
+  },
+  {
+    "id": "recent-src-shinjuku-fireworks",
+    "title": "新宿决战·真赝相爱【心似烟火版】",
+    "url": "https://www.bilibili.com/video/BV1qDYP68EZM/",
+    "publisher": "YYeve-（哔哩哔哩）",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-17",
+    "supports": "投稿以「新宿决战」为题名的一部分，版本标为「心似烟火版」。",
+    "limitations": "题名与标签用于区分投稿，具体音轨以片段为准。"
   }
 ]

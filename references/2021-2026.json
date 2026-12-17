@@ -7634,5 +7634,91 @@
       }
     ],
     "notes": "9月26日是官方预告的音乐会档期，报道支持这场庆典的集体用法，不能代表全体玩家的立场。较早的两段式用例、具体起点和B站稿件中对该口号的独立使用待考。"
+  },
+  {
+    "id": "recent-shinjuku-showdown",
+    "term": "新宿决战",
+    "aliases": [
+      "新宿決戦"
+    ],
+    "category": "acg",
+    "era": "2021-2026",
+    "meaning": "在《咒术回战》里，这组篇章写到五条悟与宿傩在新宿交锋。网友也会借这个名字打趣其他作品里的对决。",
+    "origin": {
+      "summary": "《咒术回战》第25卷从第223话起使用「人外魔境新宿決戦」这一组标题，卷中有五条悟与宿傩的对决。杨丞琳的《雨爱》原是《海派甜心》片尾曲。B站上，自由之伦2026年7月18日的投稿和望穿秋水145同月26日的投稿，现题都把「新宿决战」和《雨爱》放在一起。YYeve-另有标作「心似烟火版」的剪辑。",
+      "date": null,
+      "precision": "unknown",
+      "bilibili_role": "adaptation"
+    },
+    "usage": {
+      "contexts": [
+        "两位对手按强者对决的分镜亮相",
+        "《雨爱》响起时画面切到双方对峙"
+      ],
+      "example": "楼下两只猫刚一对视，《雨爱》就响了。新宿决战是吧？",
+      "avoid": [
+        "仅凭「新宿决战」四字认定配乐",
+        "把二创配乐当作动画原声"
+      ]
+    },
+    "lifecycle": "contextual",
+    "sensitivity": [],
+    "relations": [],
+    "evidence_status": "partial",
+    "evidence": [
+      {
+        "source_id": "recent-src-shinjuku-vol25",
+        "claims": [
+          "origin"
+        ],
+        "note": "集英社书目把五条与宿傩交锋的故事简介和第223话起的日文章名列在同一卷中。"
+      },
+      {
+        "source_id": "recent-src-shinjuku-gamersky",
+        "claims": [
+          "meaning"
+        ],
+        "note": "正文从《咒术回战》的篇章、混剪和《雨爱》谈到网友借用决战名调侃其他作品。"
+      },
+      {
+        "source_id": "recent-src-shinjuku-rainie",
+        "claims": [
+          "origin"
+        ],
+        "note": "音乐素材的出处：杨丞琳演唱的《雨爱》曾用作《海派甜心》片尾曲。"
+      },
+      {
+        "source_id": "recent-src-shinjuku-july18",
+        "claims": [
+          "platform_usage",
+          "date"
+        ],
+        "note": "自由之伦的投稿页显示2026年7月18日，当前标题点出《雨爱》。"
+      },
+      {
+        "source_id": "recent-src-shinjuku-july26",
+        "claims": [
+          "platform_usage",
+          "date"
+        ],
+        "note": "望穿秋水145的「雨爱版」投稿页显示2026年7月26日，简介另列原版链接。"
+      },
+      {
+        "source_id": "recent-src-shinjuku-fireworks",
+        "claims": [
+          "platform_usage"
+        ],
+        "note": "同用「新宿决战」的另一个投稿在标题中标出「心似烟火版」。"
+      }
+    ],
+    "notes": "待考的是把《雨爱》配到这一对决的首个剪辑，以及各投稿所用的具体录音版本。",
+    "tags": [
+      "咒术回战",
+      "五条悟",
+      "宿傩",
+      "雨爱",
+      "心似烟火",
+      "混剪"
+    ]
   }
 ]
