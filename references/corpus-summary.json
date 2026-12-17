@@ -9,16 +9,16 @@
   "statistics": {
     "version": "0.1.9",
     "knowledge_cutoff": "2026-12-17",
-    "entries": 304,
-    "sources": 1396,
+    "entries": 305,
+    "sources": 1398,
     "by_evidence": {
-      "partial": 258,
+      "partial": 259,
       "verified": 46
     },
     "by_era": {
       "2009-2015": 86,
       "2016-2020": 111,
-      "2021-2026": 107
+      "2021-2026": 108
     },
     "by_category": {
       "acg": 30,
@@ -27,14 +27,14 @@
       "film": 15,
       "game": 24,
       "guichu": 41,
-      "life": 34,
+      "life": 35,
       "live": 14,
       "music": 36,
       "tech": 5,
       "vtuber": 7
     },
     "source_access": {
-      "full": 1003,
+      "full": 1005,
       "metadata": 303,
       "snippet": 90
     },

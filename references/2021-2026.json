@@ -7723,5 +7723,66 @@
       "心似烟火",
       "混剪"
     ]
+  },
+  {
+    "id": "recent-26-sleep-theory",
+    "term": "大睡理论",
+    "aliases": [],
+    "category": "life",
+    "era": "2021-2026",
+    "meaning": "把按时休息、少熬夜、睡够觉这点日常小事郑重地说成一套「理论」。想早点收工时，可以打趣自己要去实践了。",
+    "origin": {
+      "summary": "2026年10月19日，哔哩哔哩官方微博在对谈预告里提到「大睡理论」。10月25日新浪转载的中国青年报客户端文章谈到睡够觉，次日青岛宣传的评论用按时休息解释这个说法。",
+      "date": null,
+      "precision": "unknown",
+      "bilibili_role": "uncertain"
+    },
+    "usage": {
+      "contexts": [
+        "夜里剪完片，准备收工",
+        "朋友约着早点睡，拿践行理论互相打趣"
+      ],
+      "example": "进度条跑它的，我先实践大睡理论。",
+      "avoid": [
+        "把玩笑当成睡眠时长建议"
+      ]
+    },
+    "lifecycle": "volatile",
+    "sensitivity": [],
+    "relations": [
+      "recent-26-dashui",
+      "recent-26-boji"
+    ],
+    "evidence_status": "partial",
+    "evidence": [
+      {
+        "source_id": "recent-src-sleep-weibo",
+        "claims": [
+          "date"
+        ],
+        "note": "2026年10月19日发布的微博预告已经写出「大睡理论」四字。"
+      },
+      {
+        "source_id": "recent-src-2026-youth-theory-oct25",
+        "claims": [
+          "meaning"
+        ],
+        "note": "文中用「大睡理论」举例说明给日常小事冠上理论名称的说法，具体指睡够觉、少熬夜。"
+      },
+      {
+        "source_id": "recent-src-sleep-qingdao",
+        "claims": [
+          "meaning"
+        ],
+        "note": "评论在「大睡理论」后用括号标出按时休息。"
+      }
+    ],
+    "notes": "词形首见时间和站内对谈原话待考。",
+    "tags": [
+      "睡觉",
+      "熬夜",
+      "按时休息",
+      "睡眠"
+    ]
   }
 ]
