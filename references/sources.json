@@ -15376,5 +15376,27 @@
     "checked_at": "2026-12-17",
     "supports": "2026年10月26日刊出的评论把「大睡理论」解释为按时休息，和喝水等日常小事并列。",
     "limitations": "评论归纳生活类表达的含义，词形首见时间另考。"
+  },
+  {
+    "id": "recent-src-elegant-henderson",
+    "title": "ヘンリー・ヘンダーソン役：山路和弘インタビュー公開！",
+    "url": "https://spy-family.net/tvseries/special/special7_season2.php",
+    "publisher": "TVアニメ『SPY×FAMILY』公式サイト",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-17",
+    "supports": "官网将亨德森的这句赞叹定位到第一季第4集。配音演员山路和弘在访谈中回忆了尽量用足一口气的演法。",
+    "limitations": "访谈记录日语配音表演，中文译法需按具体版本另查。"
+  },
+  {
+    "id": "recent-src-elegant-guide",
+    "title": "优雅！实在太优雅了！是什么梗【梗指南】",
+    "url": "https://www.bilibili.com/video/BV1bt4y1s7mz/",
+    "publisher": "梗指南",
+    "source_type": "primary",
+    "access_level": "metadata",
+    "checked_at": "2026-12-17",
+    "supports": "稿件现题和简介均写「优雅！实在太优雅了！」，页面显示投稿日期为2022年5月25日。",
+    "limitations": "投稿日期对应稿件，词形取自当前页面的标题和简介。"
   }
 ]
