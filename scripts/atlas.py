@@ -457,6 +457,22 @@ def _music_crossover_choice(action):
         return None
 
     # Prefer a plain response for questions, unrealized plans, and adverse reactions.
+    credit_question = (
+        r"(?:我?(?:想问问?|想请教)(?:一下|下)?[：:]?\s*)?"
+        rf"(?:(?:这|那)(?:段|个|场|次|首|幅))?(?:{media}|伴奏|配乐|画面)"
+        r"(?:到底|究竟)?(?:是|由)?谁(?:负责|创作|制作|表演|演奏|画|做|弹|配)的?[呀啊呢]?"
+    )
+    # A mismatch must be asserted, rather than feared or denied.
+    timing = r"(?:节奏|拍子|音画|声画)(?:却|还是|也)?"
+    degree = r"(?:完全|根本|一直|有点|总是|严重|真的?)?"
+    mismatch = (
+        r"(?:但是?|不过|可是?|结果|然而|却)?(?:我?(?:觉得|感觉))?(?:这段|这次|这里|整体)?"
+        rf"(?:{timing}{degree}(?:对不上|没对上)(?:拍子?|节奏)?|"
+        rf"(?:{timing})?{degree}(?:合不上拍|不合拍|不同步|"
+        r"(?:配|搭|配合|搭配)得(?:很乱|乱七八糟|一团糟)))(?:了|啊|呀)?"
+    )
+    if any(re.fullmatch(credit_question, clause) or re.fullmatch(mismatch, clause) for clause in clauses):
+        return None
     if re.search(
         r"[?？]|请问|告诉我|想知道|什么|怎么|哪些|哪两种|能否|能不能|有没有|是不是|"
         r"会不会|[吗么](?:[。！!]|$)|"
