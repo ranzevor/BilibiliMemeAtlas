@@ -570,7 +570,10 @@ def _game_context_choice(action, previous):
     action_polarity = re.compile(rf"毫不犹豫|(?P<negative>{negation}|并?不(?:曾)?|未(?:曾)?)")
     pronoun = re.compile(r"[我他她](?:自己)?")
     previous_setup = re.search(r"闭(?:着)?眼|稳过|稳了|看我的|这还不简单|轻松|直接跳", previous or "")
-    parts = re.split(r"([，,。！？!?；;\n]+)", action.strip("，,。！？!?；;\n "))
+    separators = "，,。！？!?；;\n "
+    clauses = action.rstrip(separators)
+    ending = action[len(clauses):]
+    parts = re.split(r"([，,。！？!?；;\n]+)", clauses.lstrip(separators))
     segments = [part.strip() for part in parts[::2]]
     if not segments or not segments[-1]:
         return None
@@ -647,6 +650,11 @@ def _game_context_choice(action, previous):
                 # 中途翻回并不代表最终脱险。
                 conflicting += rf"|{terminal_failure}"
             suffix = tail[outcome.end():]
+            # 疑问语气紧跟结局或其方向、落点、完成体，后续请求有自己的问号。
+            landing = r"(?:去|来|(?:了)?(?:台阶|平台|悬崖|楼梯|坑里?|边缘|边沿))?"
+            if re.match(rf"\s*{landing}(?:了|的)?\s*(?:[吗么]|[啊呀吧呢]?[!.~\s]*\?)",
+                        suffix + ending):
+                continue
             # 结局动词后的「的是……」可以把前面看似省略的主语改为另一位人物。
             # 只接受完整、明确指回动作主语的肯定识别。
             identity = re.search(

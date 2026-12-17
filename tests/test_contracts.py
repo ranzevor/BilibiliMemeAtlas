@@ -319,6 +319,33 @@ class ContextQueryTests(unittest.TestCase):
 
         for context, previous, expression in (
             ("下一秒就空跳掉下台阶", "这关闭着眼都能过", "果断就会白给"),
+            *[(context + ending, None, expected)
+              for context, expression in (
+                  ("他直接起跳，结果摔下去了", "果断就会白给"),
+                  ("他脚下一滑，结果滚回平台了", "优雅，实在是优雅"),
+              )
+              for ending, expected in (
+                  ("", expression),
+                  ("呀！", expression),
+                  ("吗？", None),
+                  ("吗", None),
+                  ("么……", None),
+                  ("么…", None),
+                  ("?", None),
+                  ("？！", None),
+                  ("怎么接梗？", expression),
+                  ("弹幕怎么写？", expression),
+                  ("能帮我写句弹幕吗？", expression),
+                  ("能帮我写条短弹幕吗？", expression),
+                  ("帮我写句弹幕行吗？", expression),
+                  ("怎么配一句弹幕？", expression),
+                  ("吗怎么接梗？", None),
+                  ("，怎么接梗？", None),
+              )],
+            ("能过吗？他直接起跳，结果摔下去了", None, "果断就会白给"),
+            ("他喊「能行吗？」脚下一滑，结果滚回平台了", None, "优雅，实在是优雅"),
+            ("他直接起跳，结果掉进坑里了吗？", "看我的", None),
+            ("他脚下一滑却贴边滚上去了么", None, None),
             ("话音刚落，他直接起跳却摔下台阶", None, "果断就会白给"),
             *[(f"他直接起跳，结果{outcome}", None, expression)
               for outcome, expression in (
