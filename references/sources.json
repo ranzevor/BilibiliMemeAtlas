@@ -15398,5 +15398,27 @@
     "checked_at": "2026-12-17",
     "supports": "稿件现题和简介均写「优雅！实在太优雅了！」，页面显示投稿日期为2022年5月25日。",
     "limitations": "投稿日期对应稿件，词形取自当前页面的标题和简介。"
+  },
+  {
+    "id": "mid-src-hesitation-ciweimao-achievement",
+    "title": "《咸鱼反派的自我修养》第二十九章：死字怎么写？（4.5/5今日加更5）",
+    "url": "https://mip.ciweimao.com/chapter/103099555",
+    "publisher": "不死咸鱼（刺猬猫）",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-17",
+    "supports": "章节正文把“犹豫，就会败北”和“果断，也会白给”分行对举。后者还用作小说中的成就名，触发条件是角色刚复活便受到致命伤害。",
+    "limitations": "成就设定属于小说情节，词形取自章节现文。"
+  },
+  {
+    "id": "mid-src-hesitation-taptap-upgrade",
+    "title": "犹豫就会败北，果断也... - 原神综合讨论",
+    "url": "https://www.taptap.cn/moment/313469942039054875",
+    "publisher": "开门（TapTap 原神论坛）",
+    "source_type": "community",
+    "access_level": "full",
+    "checked_at": "2026-12-17",
+    "supports": "2022年8月29日的帖子以“犹豫就会败北，果断也会白给”开头，发帖人接着讲述耗尽强化材料后对结果的失望。",
+    "limitations": "页面日期对应这篇玩家帖；用例取自文字，强化过程为发帖人自述。"
   }
 ]
