@@ -15354,5 +15354,27 @@
     "checked_at": "2026-12-17",
     "supports": "投稿以「新宿决战」为题名的一部分，版本标为「心似烟火版」。",
     "limitations": "题名与标签用于区分投稿，具体音轨以片段为准。"
+  },
+  {
+    "id": "recent-src-sleep-weibo",
+    "title": "弱者喝饮料强者喝大水，这套理论背后藏着什么心事？",
+    "url": "https://sina.cn/news/detail/5355687876232390.html",
+    "publisher": "哔哩哔哩弹幕网（官方微博）",
+    "source_type": "primary",
+    "access_level": "full",
+    "checked_at": "2026-12-17",
+    "supports": "2026年10月19日，哔哩哔哩官方微博在对谈预告中提到「大睡理论」和「薄肌理论」。",
+    "limitations": "日期对应微博预告的发布，实际播出情况另考。"
+  },
+  {
+    "id": "recent-src-sleep-qingdao",
+    "title": "“大水、大睡、大氧”，这届年轻人正把日子过成“大理论”？",
+    "url": "https://hb.dzwww.com/b/p8HgVx40QG3.html?f=00000v&r=c7EG",
+    "publisher": "青岛宣传（海报新闻）",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-17",
+    "supports": "2026年10月26日刊出的评论把「大睡理论」解释为按时休息，和喝水等日常小事并列。",
+    "limitations": "评论归纳生活类表达的含义，词形首见时间另考。"
   }
 ]

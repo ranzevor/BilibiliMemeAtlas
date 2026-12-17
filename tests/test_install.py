@@ -120,7 +120,7 @@ class InstallTests(unittest.TestCase):
             cwd=self.base, capture_output=True, check=False,
             env={**os.environ, "PYTHONDONTWRITEBYTECODE": "1", "PYTHONUTF8": "1"})
         self.assertEqual(result.returncode, 0, result.stderr)
-        self.assertEqual(json.loads(result.stdout)["entries"], 304)
+        self.assertEqual(json.loads(result.stdout)["entries"], 305)
         self.assertEqual(tree_identity(target), following_result["identity"])
         rolled_back = install(
             old_archive, self.parent, old_digest,
