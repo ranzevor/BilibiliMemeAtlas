@@ -13646,9 +13646,9 @@
     "publisher": "上海市青少年研究中心·澎湃研究所",
     "source_type": "primary",
     "access_level": "full",
-    "supports": "联合发布方2025年12月25日公告在「2025年度青年十大热词」列「爱你老己」。",
-    "limitations": "所据为两家发布方、榜名与上榜词形。",
-    "checked_at": "2026-12-04"
+    "supports": "2025年12月25日，两家机构联合发布「2025年度青年十大热词」。公告以实际行动关心自己解释「爱你老己」，以理想中的从容和现实中的忙乱解释「从从容容游刃有余」。",
+    "limitations": "日期取自榜单发布公告，词形和释义取自公告正文。",
+    "checked_at": "2026-12-17"
   },
   {
     "id": "recent-src-love-self-youth-dec26",
@@ -15442,5 +15442,27 @@
     "checked_at": "2026-12-17",
     "supports": "张清俐、吴楠2026年6月5日的报道举例说明，观众会从口误、停顿或个人经历中感到表达鲜活。受访学者区分这种感受与事实本身，也谈到刻意营造随意感的做法。",
     "limitations": "报道讨论社交媒体中的表达与受众感受，举例用于解释词义。"
+  },
+  {
+    "id": "recent-src-love-self-datastory",
+    "title": "刷屏的 “爱你老己” 热点怎么蹭？运营直接抄就好啦（附高互动案例）",
+    "url": "https://index.datastory.com.cn/article/169",
+    "publisher": "数说Social Research",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-17",
+    "supports": "2025年12月5日刊发的文章举出一种句式：先说一个心愿，再写自己动手实现它，最后用「爱你老己，明天见」收尾。",
+    "limitations": "取自文章现有的句式示例，日期为页面标注的刊发日。"
+  },
+  {
+    "id": "recent-src-love-self-thepaper-2026",
+    "title": "又一份年度流行语张榜，我记住了“幸福者退让”",
+    "url": "https://m.thepaper.cn/newsDetail_forward_34667476",
+    "publisher": "澎湃新闻",
+    "source_type": "secondary",
+    "access_level": "full",
+    "checked_at": "2026-12-17",
+    "supports": "澎湃新闻报道《语言文字周报》编辑部于2026年12月10日发布当年「十大网络流行语」。「老己」一项把自己比作老朋友，举「爱你老己，明天见」为例。",
+    "limitations": "榜单列的是「老己」，长句见该项释义。"
   }
 ]
