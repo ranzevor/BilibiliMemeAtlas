@@ -15420,5 +15420,16 @@
     "checked_at": "2026-12-17",
     "supports": "2022年8月29日的帖子以“犹豫就会败北，果断也会白给”开头，发帖人接着讲述耗尽强化材料后对结果的失望。",
     "limitations": "页面日期对应这篇玩家帖；用例取自文字，强化过程为发帖人自述。"
+  },
+  {
+    "id": "mid-src-double-fan-bml-2019",
+    "title": "Bilibili Macro Link 2019 上海游记",
+    "url": "https://ksmeow.moe/bml2019/",
+    "publisher": "KSkun's Blog",
+    "source_type": "community",
+    "access_level": "full",
+    "checked_at": "2026-12-17",
+    "supports": "站外观众游记标注2019年8月6日，现文写到洛天依和初音未来在返场时合唱《B with U》，接着用「双厨狂喜」形容这场演出。",
+    "limitations": "日期取自游记页首，词形和曲名取自现文。文中另有删除演出影像的更新说明。"
   }
 ]
