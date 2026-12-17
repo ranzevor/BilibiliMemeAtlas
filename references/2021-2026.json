@@ -793,9 +793,10 @@
         "source_id": "recent-src-shock-bili-review-dec21",
         "claims": [
           "meaning",
+          "date",
           "platform_usage"
         ],
-        "note": "站内作者用句本身为实证，与他所记12月22日观影日期分开。"
+        "note": "B站影评页面标注的发布日期是2021年12月25日，作者自述观影日为12月22日。现有正文用完整句式评价《少女歌剧》剧场版的最后一场表演。"
       },
       {
         "source_id": "mid-src-hanyp-annual2021-net-cp",
