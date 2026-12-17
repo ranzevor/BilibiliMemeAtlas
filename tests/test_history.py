@@ -8352,7 +8352,7 @@ class HesitationEvidenceTests(unittest.TestCase):
             ("mid-src-hesitation-gamersky-pair-2019", "https://www.gamersky.com/wenku/201904/1176305.shtml", "full",
              "2019年4月23日标日的同站玩家创作合集用“犹豫就会败北 果断就会白给”作题名，正文介绍玩家新创作。",
              "证明文章题名已并列两半，未采图集、图片出处或素材音频；题名不能单独确定游戏里的完整台词或续句作者。",
-             ["meaning", "date"], "4月23日的书面题名并用两句，区别于2019年4月4日刊载页导语只写前半句。"),
+             ["meaning", "date"], "4月23日题名用“果断就会白给”接在前半句后面，区别于4月4日导语的单句用法。"),
             ("mid-src-hesitation-bili-anime-2019", "https://www.bilibili.com/opus/263368489809420569", "full",
              "B站专栏页面标2019年6月10日；作者现正文将《只狼》的“犹豫就会败北”转用于文章所称《灭鬼之刃》的情节，并改写成“犹豫就会白给”。",
              "按作者的作品称谓和当前标题、正文登记跨作品用法；改写不是动画台词、游戏字幕，也不是“果断就会白给”的首次使用记录。",
@@ -8373,6 +8373,14 @@ class HesitationEvidenceTests(unittest.TestCase):
              "B站专栏页面标编辑于2023年4月14日；现正文把中文“犹豫，就会败北”列为上联，把玩家反讽的“果断，就会白给”列为下联。",
              "仅登记作者现文中的中文对句和页面编辑标记；该时间不是词句写入或游戏发行日，也不以作者转述校定原游戏字幕或玩家续句首用。",
              ["meaning", "platform_usage"], "中文专栏现文把角色句与玩家反讽下联分开；编辑标记不是词句写入日期。"),
+            ("mid-src-hesitation-ciweimao-achievement", "https://mip.ciweimao.com/chapter/103099555", "full",
+             "章节正文把“犹豫，就会败北”和“果断，也会白给”分行对举。后者还用作小说中的成就名，触发条件是角色刚复活便受到致命伤害。",
+             "成就设定属于小说情节，词形取自章节现文。",
+             ["meaning"], "小说现文先把两句并排写出，又把“果断，也会白给”单独用作角色刚复活就被击倒的虚构成就名。"),
+            ("mid-src-hesitation-taptap-upgrade", "https://www.taptap.cn/moment/313469942039054875", "full",
+             "2022年8月29日的帖子以“犹豫就会败北，果断也会白给”开头，发帖人接着讲述耗尽强化材料后对结果的失望。",
+             "页面日期对应这篇玩家帖；用例取自文字，强化过程为发帖人自述。",
+             ["meaning", "date"], "标注2022年8月29日的《原神》玩家帖用“犹豫就会败北，果断也会白给”自嘲耗光强化材料的遭遇。"),
         )
         shared = (
         )
@@ -8391,10 +8399,10 @@ class HesitationEvidenceTests(unittest.TestCase):
         origin = self.entry["origin"]
         self.assertEqual((origin["date"], origin["precision"], origin["bilibili_role"]),
                          (None, "unknown", "uncertain"))
-        self.assertEqual(origin["summary"], "FromSoftware的公告把《只狼：影逝二度》发售日登记为2019年3月22日。游民星空4月4日刊载页的导语已使用中文前半句，4月23日的玩家创作合集题名并用两句。6月10日标日的B站专栏现文把《只狼》的说法改写到文章所称《灭鬼之刃》的情节；7月17日哔哩哔哩创作中心又在另一部互动作品的试玩点评用这副对句。12月6日17173盘点把前半句归给苇名一心，把后半句归为玩家续接。Activision 2020年10月28日免费更新公告将英文“Hesitation is defeat.”署为剑圣一心。页面标编辑于2023年4月14日的B站专栏现文分别将两句写作上联与反讽下联。")
-        self.assertEqual(self.entry["meaning"], "“犹豫就会败北”强调迟疑会错失机会；玩家另加“果断就会白给”，把果断也可能失败说成一组反差笑话。")
+        self.assertEqual(origin["summary"], "FromSoftware的公告把《只狼：影逝二度》发售日登记为2019年3月22日。游民星空4月4日刊载页的导语已使用中文前半句，4月23日的玩家创作合集题名则接上“果断就会白给”。6月10日标日的B站专栏现文把《只狼》的说法改写到文章所称《灭鬼之刃》的情节；7月17日哔哩哔哩创作中心又在另一部互动作品的试玩点评用这副对句。12月6日17173盘点把前半句归给苇名一心，把后半句归为玩家续接。Activision 2020年10月28日免费更新公告将英文“Hesitation is defeat.”署为剑圣一心。页面标编辑于2023年4月14日的B站专栏现文把“果断，就会白给”列作反讽下联。另一种接法“果断也会白给”见于《咸鱼反派的自我修养》第二十九章现文和标注2022年8月29日的《原神》玩家帖。")
+        self.assertEqual(self.entry["meaning"], "“犹豫就会败北”说的是迟疑会错失机会。玩家接上“果断就会白给”或“果断也会白给”，调侃自己下手倒是快，结果照样栽了。")
         self.assertEqual(self.entry["notes"], "游戏发售、英文引句公告、中文用例和题名并列各有材料；其中中文后半是玩家的反讽续句。游戏中文、日文的版本原字幕与网络首用日期仍缺直接证据。")
-        self.assertEqual(self.entry["aliases"], ["果断就会白给","犹豫就会败北，果断就会白给"])
+        self.assertEqual(self.entry["aliases"], ["果断就会白给", "犹豫就会败北，果断就会白给", "果断，也会白给", "犹豫就会败北，果断也会白给"])
         result = matrix()
         queue = next(q for q in result["research_queue"] if q["entry_id"] == self.entry["id"])
         self.assertEqual((queue["entry_id"], queue["status"], queue["missing_full_claims"], queue["date_precision"]),
