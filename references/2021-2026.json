@@ -465,9 +465,10 @@
       {
         "source_id": "recent-src-yyds-zjol-olympic-aug21",
         "claims": [
-          "meaning"
+          "meaning",
+          "date"
         ],
-        "note": "非电竞的同期正面赞赏用例，不以报道热度推算全网频率。"
+        "note": "浙江在线于2021年8月4日转载人民日报客户端稿件，现题用小写yyds称赞奥运老将。日期取自浙江在线转载页。"
       },
       {
         "source_id": "mid-src-hanyp-annual2021-net-cp",
@@ -480,9 +481,10 @@
       {
         "source_id": "recent-src-yyds-thepaper-langweek-dec21",
         "claims": [
-          "meaning"
+          "meaning",
+          "date"
         ],
-        "note": "和全国年度网络用语及该年《咬文嚼字》流行语分开，电竞叙述按报道署归。"
+        "note": "据澎湃新闻报道，《语言文字周报》于2021年12月10日公布十大网络流行语，列作「yyds（永远的神）」。电竞用法见报道所附释义。"
       },
       {
         "source_id": "recent-src-yyds-bjd-jiaowen-dec21",

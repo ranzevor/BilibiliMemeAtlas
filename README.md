@@ -72,6 +72,23 @@ python3 "SKILL_DIR/scripts/atlas.py" stats
 
 `full`、`snippet`、`metadata` 表示来源正文、摘要和元数据的读取范围。`era` 是历史索引分组，不能当作首创日期。查询结果保留风险、别名、证据命题与来源局限。
 
+### YYDS 是哪天上榜的？
+
+先查 `YYDS`，结果里有完整说法「永远滴神」和缩写「YYDS」。问缩写上榜的时间，选 `recent-yyds`；查完整说法的用例，选 `mid-eternal-god`。
+
+```bash
+python3 "SKILL_DIR/scripts/atlas.py" evidence YYDS --claim date --format markdown
+python3 "SKILL_DIR/scripts/atlas.py" evidence recent-yyds --claim date --format markdown
+```
+
+| 2021 年 | 缩写的日期证据 |
+| --- | --- |
+| 8 月 4 日 | 浙江在线转载稿的现题用小写 yyds 夸奥运老将，这是转载页的刊发日。 |
+| 12 月 6 日 | 国家语言资源监测与研究中心发布年度十大网络用语，列作 YYDS。商务印书馆于 12 月 8 日刊文。 |
+| 12 月 10 日 | 《语言文字周报》公布十大网络流行语，列作「yyds（永远的神）」。 |
+
+问上榜时间时，按榜单名称选对应的 12 月日期。想看 B 站用户怎么用这个缩写，把筛选项换成 `--claim platform_usage`。
+
 ## 公开来源研究与更新
 
 研究输出须写到本项目之外已存在的目录；联网返回只是线索或元数据，不自动生成词条或提高证据等级。
