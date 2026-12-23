@@ -17,7 +17,9 @@ from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
-from atlas import SHARDS, CatalogueError, attach_sources, evidence_for, get_entries, load_catalogue, markdown, search, strict_json_loads, suggest_play
+from atlas import (SHARDS, CatalogueError, attach_sources, evidence_for,
+                   get_entries, load_catalogue, markdown, play_candidates,
+                   play_markdown, search, strict_json_loads)
 from validate import validate_all, validate_records, validate_skill
 
 
@@ -169,345 +171,101 @@ class ContextQueryTests(unittest.TestCase):
         self.assertEqual(link["source"]["limitations"], sources["test-source"]["limitations"])
         self.assertEqual(evidence_for([a, b], sources, "无此词")["results"], [])
 
-    def test_play_requires_scene_and_section_fit(self):
-        row = record("mid-youth-return", "爷青回")
-        accepted = suggest_play([row], scene="nostalgia", category="acg", form="danmaku")
-        self.assertEqual(accepted["strategy"], "adapt")
-        self.assertEqual([r["term"] for r in accepted["candidates"]], ["爷青回"])
-        reply = suggest_play([row], scene="nostalgia", category="acg", form="reply")
-        self.assertNotEqual(accepted["focus"], reply["focus"])
-        for scene, category in (("other", "acg"), ("nostalgia", "tech")):
-            with self.subTest(scene=scene, category=category):
-                got = suggest_play([row], scene=scene, category=category, form="comment")
-                self.assertEqual((got["strategy"], got["candidates"]), ("plain", []))
+    def test_play_is_data_driven_without_hardcoded_ids(self):
+        first = record("custom-alpha", "自创测试梗", status="verified")
+        first["category"] = "game"
+        first["usage"].update({
+            "play_mode": "direct",
+            "when": ["主角抢先起跳却瞬间落空摔下平台时"],
+            "how": ["直接贴着落空瞬间发半句吐槽，不用于尚未发生的假设"],
+            "distinguish": ["若最后稳稳翻滚救回，则改看临场稳住类词条"],
+            "forms": {
+                "danmaku": "起跳落空，当场自创测试梗。",
+                "comment": "刚起跳就踩空，完美触发自创测试梗。",
+            },
+        })
+        second = record("custom-beta", "稳住救场梗", status="verified")
+        second["category"] = "community"
+        second["usage"].update({
+            "play_mode": "direct",
+            "when": ["脚滑踩空却临场翻滚救回并站稳时"],
+            "how": ["在救场落地的一刻用短句夸临场应变"],
+            "distinguish": ["若抢先起跳却直接摔下平台，不套用本条"],
+            "forms": {"danmaku": "临场救回还站稳了，太稳。"},
+        })
+        rows = [first, second]
+        got = play_candidates(rows, query="起跳 落空", form="danmaku")
+        self.assertEqual([r["id"] for r in got["results"]], ["custom-alpha"])
+        self.assertEqual(got["results"][0]["form_example"], "起跳落空，当场自创测试梗。")
+        self.assertIn("此刻画面", got["focus"])
+        # Positive when/how hits outrank a negative distinguish mention.
+        ranked = play_candidates(rows, query="翻滚 救回", form="danmaku")
+        self.assertEqual(ranked["results"][0]["id"], "custom-beta")
+        # Multi-token partial query still retrieves relevant candidates; unknown returns empty.
+        partial = play_candidates(rows, query="未知场景词 抢先 落空")
+        self.assertEqual([r["id"] for r in partial["results"]], ["custom-alpha"])
+        self.assertEqual(partial["results"][0]["match_type"], "partial_keywords")
+        self.assertEqual(play_candidates(rows, query="完全不存在的火星词")["results"], [])
+        # Search also indexes self-described play-guide text.
+        self.assertEqual(search(rows, "临场 应变")["results"][0]["entry"]["id"], "custom-beta")
 
-    def test_play_drops_candidates_and_sensitive_terms(self):
-        row = record("mid-youth-return", "爷青回", status="candidate")
-        rows = [row]
-        kwargs = dict(scene="nostalgia", category="acg", form="comment")
-        self.assertEqual(suggest_play(rows, **kwargs)["candidates"], [])
-        row.update(evidence_status="verified", sensitivity=["示例边界"])
-        self.assertEqual(suggest_play(rows, **kwargs)["candidates"], [])
+    def test_play_filters_eligibility_modes_pagination_and_invalid_inputs(self):
+        direct = record("test-direct", "直接可玩", status="verified")
+        direct["category"] = "life"
+        direct["sensitivity"] = ["已审边界"]
+        direct["usage"].update({
+            "play_mode": "direct",
+            "when": ["日常轻松自嘲时"],
+            "how": ["围绕具体小事打趣，守住使用边界"],
+            "forms": {"reply": "确实，这波直接可玩。"},
+        })
+        cue = record("test-cue", "素材呼应", status="partial")
+        cue["category"] = "music"
+        cue["usage"].update({
+            "play_mode": "cue_only",
+            "when": ["对应原曲旋律确实响起时"],
+            "how": ["围绕编曲或画面细节呼应"],
+        })
+        explain = record("test-explain", "仅作解释", status="verified")
+        explain["usage"].update({
+            "play_mode": "explain_only",
+            "how": ["仅用于解释典故，不主动作为弹幕或评论模板"],
+        })
+        candidate = record("test-cand", "候选词", status="candidate")
+        unannotated_sensitive = record("test-sens", "未标注敏感词", status="verified")
+        unannotated_sensitive["sensitivity"] = ["未审边界"]
+        plain_legacy = record("test-legacy", "旧格式普通词", status="partial")
+        rows = [direct, cue, explain, candidate, unannotated_sensitive, plain_legacy]
 
-    def test_music_context_uses_the_speakers_stance_towards_the_same_pairing(self):
-        script = str(ROOT / "scripts" / "atlas.py")
-        scene = "古筝和沙画一起讲灵汐的故事"
-        surprise = "没想到古筝和沙画真的同台了"
-        for context, previous, term in (
-            (f"{scene}，我平时爱听古筝，也一直追沙画", None, "双厨狂喜"),
-            (f"{scene}，我两样都喜欢", None, "双厨狂喜"),
-            ("这回古筝与沙画一起讲灵汐的故事，我喜欢古筝与沙画", None, "双厨狂喜"),
-            (f"没想到{scene}", None, "梦幻联动"),
-            (f"{scene}，这个搭配真惊喜", None, "梦幻联动"),
-            ("没想到古筝还能配沙画", None, "梦幻联动"),
-            ("没想到古筝配沙画居然还挺搭。", None, "梦幻联动"),
-            ("古筝和沙画竟然联动了，谁能想到。", None, "梦幻联动"),
-            ("古筝配沙画，没想到这么搭。", None, "梦幻联动"),
-            ("钢琴和皮影戏居然同台，我一直喜欢钢琴和皮影戏", None, "双厨狂喜"),
-            (f"{scene}，用了什么媒介？", None, None),
-            (f"没想到{scene}，请问这个怎么做的", None, None),
-            (f"没想到{scene}，能告诉我用什么设备", None, None),
-            (scene, "我一直喜欢古筝和沙画", None),
-            (f"{scene}，她说：我一直喜欢古筝和沙画", None, None),
-            (f"{scene}，有人喊「我喜欢古筝和沙画」", None, None),
-            (f"{scene}，我喜欢古筝", None, None),
-            (f"{scene}，我喜欢古筝，也很喜欢剪纸", None, None),
-            (f"{scene}，我不喜欢这个搭配，真惊喜", None, None),
-            (f"{scene}，没想到票已经卖光了", None, None),
-            ("我喜欢古筝，也喜欢沙画", None, None),
-            ("如果古筝和沙画一起表演，真惊喜", None, None),
-            ("明天古筝和沙画一起表演，真惊喜", None, None),
-            ("没想到古筝没配沙画", None, None),
-            ("没想到古筝配沙画，结果难听得很", None, None),
-            (f"{surprise}，音画完全合不上拍", None, None),
-            (f"{surprise}，配得乱七八糟", None, None),
-            (f"{surprise}，节奏完全对不上", None, None),
-            (f"{surprise}，想问沙画是谁做的", None, None),
-            (f"{surprise}，我两样都喜欢，可音画不同步", None, None),
-            ("钢琴和皮影戏居然同台，钢琴是谁弹的啊", None, None),
-            ("没想到古筝配沙画，拍子没对上", None, None),
-            ("古筝和动画竟然同框了，但搭配得一团糟", None, None),
-            (f"{surprise}，我两样都喜欢，但音画严重不同步", None, None),
-            (f"{surprise}，想问下这段沙画是谁画的", None, None),
-            (f"{surprise}，原本担心节奏对不上，结果配合得天衣无缝", None, "梦幻联动"),
-            (f"{surprise}，我两样都喜欢，完全没有不合拍的地方", None, "双厨狂喜"),
-            (f"{surprise}，但我感觉音画不同步", None, None),
-            (f"{surprise}，不过这段音画不同步", None, None),
-            (f"{surprise}，节奏真对不上", None, None),
-            (f"{surprise}，整体音画对不上拍", None, None),
-            (f"{surprise}，弹幕里写着“前排，沙画是谁做的，我关注了”", None, "梦幻联动"),
-            (f"{surprise}，弹幕里写着“前排，节奏真对不上，散了”", None, "梦幻联动"),
-            (f"{surprise}，太惊喜了", None, "梦幻联动"),
-            (f"{surprise}，终于知道沙画是谁做的", None, "梦幻联动"),
-            (f"{surprise}，音画合拍", None, "梦幻联动"),
-            (f"{surprise}，节奏完全对得上", None, "梦幻联动"),
-            (f"{surprise}，我两样都喜欢，配得真好", None, "双厨狂喜"),
-            (f"想问的已经有答案了，{surprise}", None, "梦幻联动"),
-            (f"{surprise}，字幕里写着“想问沙画是谁做的”", None, "梦幻联动"),
-            (f"{surprise}，我都舍不得眨眼", None, "梦幻联动"),
-            (f"{surprise}，座位号对不上", None, "梦幻联动"),
-            ("没想到古筝配沙画，效果很差", None, None),
-            ("古筝和沙画竟然同台了，不过观感不佳", None, None),
-            ("没想到古筝配沙画，表现相当糟糕", None, None),
-            ("据说，古筝和沙画竟然同台了", None, None),
-            ("我刚听说，古筝和沙画居然联动了", None, None),
-            ("传闻：古筝和沙画竟然同台了", None, None),
-            ("据传古筝和沙画居然联动了，真惊喜", None, None),
-            ("没想到古筝配沙画，效果很好", None, "梦幻联动"),
-            ("没想到古筝配沙画，效果差不多", None, "梦幻联动"),
-            ("朋友觉得古筝配沙画，太惊喜了", None, None),
-            ("原以为古筝配沙画，太惊喜了，结果画面里只有古筝。", None, None),
-            ("我喜欢古筝，也喜欢沙画。界面上写着古筝配沙画，但我根本没看见这一段。", None, None),
-            ("没想到古筝配沙画居然没来", None, None),
-            ("没想到古筝配沙画，但是感觉一般。", None, None),
-            ("没想到古筝配沙画，结果那场演出没播。", None, None),
-            ("没想到古筝和沙画一起演出只是传言", None, None),
-            ("古筝和沙画竟然联动的消息是假的。", None, None),
-            ("没想到古筝配沙画是网友编的。", None, None),
-            ("没想到古筝配沙画，是网友编的。", None, None),
-            ("没想到古筝配沙画，实际是假的。", None, None),
-            ("古筝和沙画居然同台了。其实是假的。", None, None),
-            ("没想到古筝配沙画，假的。", None, None),
-            ("没想到古筝配沙画，画面来自提案。", None, None),
-            ("古筝配沙画的画面来自提案，真惊喜。", None, None),
-            ("没想到古筝配沙画只是彩排方案", None, None),
-            ("古筝和沙画一起表演，我两样都喜欢，但我其实只喜欢古筝", None, None),
+        all_playable = play_candidates(rows, limit=10)
+        self.assertEqual([r["id"] for r in all_playable["results"]],
+                         ["test-direct", "test-cue", "test-legacy"])
+        self.assertEqual(all_playable["results"][0]["sensitivity"], ["已审边界"])
+        self.assertEqual([r["id"] for r in play_candidates(rows, guided_only=True)["results"]],
+                         ["test-direct", "test-cue"])
+        self.assertEqual([r["id"] for r in play_candidates(rows, mode="cue_only")["results"]],
+                         ["test-cue"])
+        self.assertEqual([r["id"] for r in play_candidates(rows, category="life")["results"]],
+                         ["test-direct"])
+        page1 = play_candidates(rows, limit=2, offset=0)
+        page2 = play_candidates(rows, limit=2, offset=2)
+        self.assertEqual((page1["total"], page1["has_more"], page2["has_more"]), (3, True, False))
+        self.assertEqual([r["id"] for r in page2["results"]], ["test-legacy"])
+
+        rendered_play = play_markdown(play_candidates(rows, query="轻松 自嘲", form="reply"))
+        self.assertIn("可直接接梗/改写", rendered_play)
+        self.assertIn("接话示范", rendered_play)
+        self.assertIn("敏感提示", rendered_play)
+        rendered_explain = markdown({"total": 1, "results": [{"entry": explain}], "sources": [source()]})
+        self.assertIn("仅作识别解释", rendered_explain)
+
+        for kwargs in (
+            {"query": ""}, {"query": "？！"}, {"query": "啊" * 1001},
+            {"category": "missing"}, {"mode": "explain_only"}, {"form": "title"},
+            {"guided_only": "true"}, {"limit": 0}, {"limit": 51}, {"offset": -1},
         ):
-            with self.subTest(context=context, previous=previous):
-                command = [sys.executable, script, "play", "--context", context,
-                           "--category", "music", "--form", "danmaku"]
-                if previous:
-                    command.extend(["--previous", previous])
-                got = json.loads(subprocess.check_output(command, encoding="utf-8"))
-                self.assertEqual(got["strategy"], "adapt" if term else "plain")
-                self.assertEqual([item["expression"] for item in got["candidates"]],
-                                 [term] if term else [])
-
-    def test_play_context_selects_tank_engage_only_after_actual_elimination(self):
-        script = str(ROOT / "scripts" / "atlas.py")
-        for context, expression in (
-            ("坦克直接冲进点里，队友还没跟上，开团不到一秒就被集火淘汰", "果断就会白给"),
-            ("主坦率先进场开团，全队还没来得及进场，结果主坦立刻被集火带走了。", "果断就会白给"),
-            ("重装先开团，队伍尚未到位，随后自己被集火击倒出局", "果断就会白给"),
-            ("坦克直接冲进点里，队友紧跟着进场，最后一起拿下了点", None),
-            ("坦克直接冲进点里，队友还没跟上，结果另一名队友被集火淘汰", None),
-            ("重装先开团，队伍尚未到位，结果主坦被集火淘汰", None),
-            ("如果坦克先冲进点里，队友还没跟上，可能会被集火淘汰", None),
-            ("坦克假装直接冲进点里，队友还没跟上，坦克被集火淘汰", None),
-            ("据说坦克直接冲进点里，队友还没跟上，坦克被集火淘汰", None),
-            ("他说「坦克直接冲进点里，队友还没跟上，坦克被集火淘汰」", None),
-            ("坦克直接冲进点里，队友还没跟上，坦克被集火淘汰但后来救回来了", None),
-            ("坦克直接冲进点里，队友还没跟上，坦克差点被集火淘汰", None),
-            ("坦克直接冲进点里，队友还没跟上，直接领了白给的皮肤", None),
-        ):
-            with self.subTest(context=context):
-                args = [sys.executable, script, "play", "--context", context,
-                        "--category", "esports", "--form", "danmaku"]
-                got = json.loads(subprocess.check_output(args, encoding="utf-8"))
-                self.assertEqual(got["strategy"], "adapt" if expression else "plain")
-                self.assertEqual([item["expression"] for item in got["candidates"]],
-                                 [expression] if expression else [])
-
-    def test_play_context_disambiguates_outcome_on_real_catalogue(self):
-        script = str(ROOT / "scripts" / "atlas.py")
-        def run(context, previous=None):
-            args = [sys.executable, script, "play", "--context", context,
-                    "--category", "game", "--form", "danmaku"]
-            if previous:
-                args.extend(["--previous", previous])
-            return json.loads(subprocess.check_output(args, encoding="utf-8"))
-
-        for context, previous, expression in (
-            ("下一秒就空跳掉下台阶", "这关闭着眼都能过", "果断就会白给"),
-            *[(context + ending, None, expected)
-              for context, expression in (
-                  ("他直接起跳，结果摔下去了", "果断就会白给"),
-                  ("他脚下一滑，结果滚回平台了", "优雅，实在是优雅"),
-              )
-              for ending, expected in (
-                  ("", expression),
-                  ("呀！", expression),
-                  ("吗？", None),
-                  ("吗", None),
-                  ("么……", None),
-                  ("么…", None),
-                  ("?", None),
-                  ("？！", None),
-                  ("怎么接梗？", expression),
-                  ("弹幕怎么写？", expression),
-                  ("能帮我写句弹幕吗？", expression),
-                  ("能帮我写条短弹幕吗？", expression),
-                  ("帮我写句弹幕行吗？", expression),
-                  ("怎么配一句弹幕？", expression),
-                  ("吗怎么接梗？", None),
-                  ("，怎么接梗？", None),
-              )],
-            ("能过吗？他直接起跳，结果摔下去了", None, "果断就会白给"),
-            ("他喊「能行吗？」脚下一滑，结果滚回平台了", None, "优雅，实在是优雅"),
-            ("他直接起跳，结果掉进坑里了吗？", "看我的", None),
-            ("他脚下一滑却贴边滚上去了么", None, None),
-            ("话音刚落，他直接起跳却摔下台阶", None, "果断就会白给"),
-            *[(f"他直接起跳，结果{outcome}", None, expression)
-              for outcome, expression in (
-                  ("摔下去的是队友", None),
-                  ("摔下悬崖的是队友", None),
-                  ("掉进坑里的是队友", None),
-                  ("掉进队友挖的坑里", "果断就会白给"),
-                  ("摔下队友搭的平台", "果断就会白给"),
-                  ("掉进队友挖的坑里的是别人", None),
-                  ("掉进队友挖的坑里的不是他", None),
-                  ("掉进队友挖的坑里的是他的背包", None),
-                  ("掉进队友挖的坑里的是他自己", "果断就会白给"),
-                  ("掉进队友挖的坑里的是不是他自己", None),
-                  ("掉进队友挖的坑里的好像是他自己", None),
-                  ("掉进队友挖的坑里的人是谁", None),
-                  ("摔下楼梯的不是他", None),
-                  ("摔下悬崖的是他自己", "果断就会白给"),
-                  ("摔下楼梯后来又跳回去的是他自己", None),
-                  ("摔下去的不是他", None),
-                  ("摔下去的可能是他自己", None),
-                  ("摔下去的是他自己吗", None),
-                  ("摔下去的是他自己？", None),
-                  ("摔下去的是他自己", "果断就会白给"),
-                  ("他自己摔下去了", "果断就会白给"),
-              )],
-            *[(f"他脚下一滑，结果{outcome}", None, expression)
-              for outcome, expression in (
-                  ("滚回平台的是队友", None),
-                  ("滚回平台队友搭的边沿", "优雅，实在是优雅"),
-                  ("滚回平台队友搭的边沿的是别人", None),
-                  ("滚回平台边缘的是队友", None),
-                  ("滚回平台边缘的是他自己", "优雅，实在是优雅"),
-                  ("滚回平台的不是他自己", None),
-                  ("滚回平台的好像是他自己", None),
-                  ("滚回平台的原来是他自己", "优雅，实在是优雅"),
-                  ("他自己滚回平台", "优雅，实在是优雅"),
-              )],
-            ("他一跳就掉下去了", "看我的", "果断就会白给"),
-            ("他脚下一滑，却贴边滚上去了", "这关闭着眼都能过", "优雅，实在是优雅"),
-            ("回头就纵身一跃，脚没踩到平台，整个人掉到台阶下面了",
-             "这关闭着眼都能过", "果断就会白给"),
-            ("他直接纵身一跃，没踏中落脚点，掉到了平台下方", None, "果断就会白给"),
-            ("结果脚下一滑，贴着台阶边滚回了平台", None, "优雅，实在是优雅"),
-            ("脚下一滑，贴着平台边缘翻滚回到平台", None, "优雅，实在是优雅"),
-            ("他话音刚落就纵身一跃，没踩到平台，直接掉进坑里了", None, "果断就会白给"),
-            ("他脚底一滑，贴着边滚回了平台", None, "优雅，实在是优雅"),
-            *[(f"他{setup}纵身一跃，脚没踩到平台，整个人掉到台阶下面了", "看我的", expression)
-              for setup, expression in (
-                  ("真的", "果断就会白给"),
-                  ("没有真的", None),
-                  ("都没向前", None),
-                  ("假装", None),
-              )],
-            ("他没纵身一跃，脚没踩到平台，整个人掉到台阶下面了", "看我的", None),
-            ("他直接纵身一跃，脚没踩到平台，队友掉到台阶下面了", None, None),
-            ("他直接纵身一跃，队友的脚没踩到平台，整个人掉到台阶下面了", None, None),
-            ("他直接纵身一跃。脚没踩到平台，整个人掉到台阶下面了", None, None),
-            ("他直接纵身一跃，脚没踩到平台，整个人掉到台阶下面但跳回来了", None, None),
-            ("如果他直接纵身一跃，脚没踩到平台，整个人掉到台阶下面了", None, None),
-            ("他脚下一滑，队友贴着台阶边滚回了平台", None, None),
-            ("他脚下一滑，没能贴着台阶边滚回了平台", None, None),
-            ("他脚下一滑，贴着台阶边滚回了平台，随后掉下去", None, None),
-            ("差点掉下去，最后翻身稳住", None, "优雅，实在是优雅"),
-            ("他正常走上台阶", "这关闭着眼都能过", None),
-            ("没摔下去，直接跳上去了", "这关稳了", None),
-            ("假如直接起跳就摔下去", None, None),
-            ("直接起跳差点摔下去", None, None),
-            *[(f"他果断起跳了{ending}", None, expression)
-              for ending, expression in (
-                  ("，结果摔下台阶", "果断就会白给"),
-                  ("。结果摔下台阶", "果断就会白给"),
-                  ("却摔下台阶", "果断就会白给"),
-                  ("，结果没摔下台阶", None),
-                  ("，结果队友摔下台阶", None),
-              )],
-            *[(f"他踩空了{ending}", None, expression)
-              for ending, expression in (
-                  ("，却翻滚回来了", "优雅，实在是优雅"),
-                  ("。却翻滚回来了", "优雅，实在是优雅"),
-                  ("却翻滚回来了", "优雅，实在是优雅"),
-                  ("，却没翻滚回来", None),
-                  ("，却是队友翻滚回来了", None),
-              )],
-            ("他脚下一滑，却翻滚回来了但还是摔死了", None, None),
-            ("他脚下一滑，却翻滚回来了但还是死了", None, None),
-            ("他脚下一滑，却翻滚回来了，后来还是阵亡了", None, None),
-            ("他脚下一滑，却翻滚回来了。随后出局了", None, None),
-            ("假如重来一次，他果断起跳就摔下台阶", None, None),
-            ("假如重来一次，他果断起跳。结果摔下台阶", None, None),
-            ("如果按这条路线走，他脚下一滑就翻滚回来了", None, None),
-            ("要是重来，话音刚落，他直接起跳却摔下台阶", None, None),
-            ("假如重来一次。刚才实战中，他果断起跳却摔下台阶", None, "果断就会白给"),
-            ("这段画面先是普通的游戏演示。" * 28 + "实际过程中他起跳失误后掉下台阶", None, None),
-            ("他还没起跳就摔下去了", "看我的", None),
-            ("他没有直接起跳，结果摔下台阶", None, None),
-            ("他并没有果断起跳，结果摔下台阶", None, None),
-            *[(f"他{decision}起跳，结果摔下台阶", None, expression)
-              for decision, expression in (
-                  ("没敢果断", None),
-                  ("不敢果断", None),
-                  ("并不直接", None),
-                  ("不愿意直接", None),
-                  ("并不选择直接", None),
-                  ("未选择果断", None),
-                  ("不曾直接", None),
-                  ("未曾果断", None),
-                  ("没有毫不犹豫地", None),
-                  ("毫不犹豫", "果断就会白给"),
-                  ("毫不犹豫地选择直接", "果断就会白给"),
-                  ("没有选择直接", None),
-                  ("没有决定果断", None),
-                  ("没敢于直接", None),
-                  ("果断选择", "果断就会白给"),
-                  ("选择直接", "果断就会白给"),
-              )],
-            ("没想到他果断起跳，却摔下台阶", None, "果断就会白给"),
-            ("他果断起跳，没想到摔下台阶", None, "果断就会白给"),
-            *[(f"他正常走过，有人说{left}下一秒就空跳掉下台阶{right}", None, None)
-              for left, right in (("「", "」"), ("『", "』"), ("“", "”"), ("‘", "’"), ("'", "'"))],
-            ("don't panic：他果断起跳，却摔下台阶", None, "果断就会白给"),
-            ("角色读出 'don't panic，下一秒就空跳掉下台阶'，然后继续走", None, None),
-            ("角色读出 ‘don’t panic，下一秒就空跳掉下台阶’，然后继续走", None, None),
-            ("队友毫不犹豫地跑开。主角起跳，结果摔下台阶", None, None),
-            ("脚下一滑，他没能翻回来", None, None),
-            ("脚下一滑，翻滚也没稳住", None, None),
-            ("他果断起跳摔下台阶，但最后跳回来了", None, None),
-            ("他果断起跳。结果摔下台阶", None, "果断就会白给"),
-            *[(f"他果断起跳{sep}{outcome}", None, expected)
-              for sep in ("，", "。")
-              for outcome, expected in (
-                  ("结果他自己摔下台阶", "果断就会白给"),
-                  ("结果另一个人摔下台阶", None),
-                  ("结果队友摔下台阶", None),
-                  ("没想到摔下台阶", "果断就会白给"),
-                  ("结果没摔下台阶", None),
-              )],
-            *[(f"他脚下一滑{sep}{outcome}", None, expected)
-              for sep in ("，", "。")
-              for outcome, expected in (
-                  ("却自己翻滚回来了", "优雅，实在是优雅"),
-                  ("却是队友翻滚回来了", None),
-                  ("队友翻滚回来了", None),
-                  ("没想到翻滚回来了", "优雅，实在是优雅"),
-                  ("却没能翻滚回来", None),
-              )],
-            ("他脚下一滑。却贴边滚上去了", None, "优雅，实在是优雅"),
-            ("他果断起跳。另一个人摔下台阶", None, None),
-            ("他果断起跳。结果另一个人摔下台阶", None, None),
-            ("小明脚下一滑。却是小王贴边滚上去了", None, None),
-            ("他果断起跳。接着镜头切到队友，队友掉下台阶", None, None),
-            ("他脚下一滑。远处的人贴边滚上去了", None, None),
-            ("他果断起跳，掉下去是我看错了，实际早就站稳了", None, None),
-            ("他脚下一滑，身体贴着边滚了回来，随后失足掉下台阶", None, None),
-            ("镜头里他正常走过，有人说「下一秒就空跳掉下台阶」", None, None),
-        ):
-            with self.subTest(context=context):
-                got = run(context, previous)
-                self.assertEqual(got["strategy"], "adapt" if expression else "plain")
-                self.assertEqual([r["expression"] for r in got["candidates"]],
-                                 [expression] if expression else [])
-                if expression:
-                    self.assertTrue(got["candidates"][0]["example"])
+            with self.subTest(kwargs=kwargs), self.assertRaises(CatalogueError):
+                play_candidates(rows, **kwargs)
 
     def test_context_query_commands_on_real_catalogue(self):
         def run(*args):
@@ -521,8 +279,59 @@ class ContextQueryTests(unittest.TestCase):
         got = json.loads(run("evidence", "枝江典狱长", "--claim", "origin"))
         self.assertIsNone(got["results"][0]["origin_date"])
         self.assertTrue(got["results"][0]["evidence"])
-        self.assertIn("电子榨菜", run("play", "--scene", "meal", "--category", "life",
-                                      "--form", "comment", "--format", "markdown"))
+
+        crossover = json.loads(run("play", "--query", "联动 喜欢", "--form", "danmaku"))
+        self.assertEqual([r["term"] for r in crossover["results"][:2]], ["双厨狂喜", "梦幻联动"])
+        self.assertTrue(crossover["results"][0]["usage"]["distinguish"])
+        self.assertIn("form_example", crossover["results"][0])
+
+        hesitation = json.loads(run("play", "--query", "果断 白给", "--category", "game", "--form", "comment"))
+        self.assertEqual(hesitation["results"][0]["id"], "mid-hesitation")
+        self.assertIn("优雅", " ".join(hesitation["results"][0]["usage"]["distinguish"]))
+
+        recovery = json.loads(run("play", "--query", "临场 救回", "--form", "danmaku"))
+        self.assertEqual(recovery["results"][0]["id"], "recent-elegant")
+
+        tier = json.loads(run("play", "--query", "分档 排序", "--form", "comment"))
+        self.assertEqual(tier["results"][0]["id"], "recent-tier-list")
+        self.assertIn("人格等级化", tier["results"][0]["sensitivity"])
+
+        cue_only = json.loads(run("play", "--mode", "cue_only", "--limit", "10"))
+        self.assertEqual(len(cue_only["results"]), 10)
+        self.assertGreater(cue_only["total"], 10)
+        self.assertTrue(cue_only["has_more"])
+        self.assertTrue(all(r["usage"]["play_mode"] == "cue_only" for r in cue_only["results"]))
+        for cue_query, expected_id in (
+            ("金坷垃", "early-jinkela"),
+            ("影绘 复刻", "early-bad-apple"),
+            ("新宿 对峙", "recent-shinjuku-showdown"),
+        ):
+            with self.subTest(cue_query=cue_query):
+                got_cue = json.loads(run("play", "--mode", "cue_only", "--query", cue_query))
+                self.assertIn(expected_id, {r["id"] for r in got_cue["results"]})
+
+        # explain_only entries are excluded from play, but fully explained by get.
+        for term in ("4396", "元首的愤怒", "嘉然小姐的狗"):
+            with self.subTest(explain_only_term=term):
+                self.assertEqual(json.loads(run("play", "--query", term))["results"], [])
+                fetched = json.loads(run("get", term))
+                self.assertEqual(fetched["results"][0]["entry"]["usage"]["play_mode"], "explain_only")
+
+        md = run("play", "--query", "吃饭 配饭", "--form", "comment", "--format", "markdown")
+        self.assertIn("电子榨菜", md)
+        self.assertIn("评论示范", md)
+
+        summary = json.loads(run("stats"))
+        self.assertEqual(sum(summary["by_play_mode"].values()), summary["entries"])
+        self.assertEqual(summary["by_play_mode"].get("unspecified", 0), 0)
+        self.assertGreaterEqual(summary["by_play_mode"].get("direct", 0), 10)
+        self.assertGreaterEqual(summary["by_play_mode"].get("cue_only", 0), 3)
+        self.assertGreaterEqual(summary["by_play_mode"].get("explain_only", 0), 3)
+
+        bad = subprocess.run([sys.executable, str(ROOT / "scripts" / "atlas.py"), "play", "--query", "？！"],
+                             text=True, encoding="utf-8", capture_output=True)
+        self.assertEqual(bad.returncode, 2)
+        self.assertNotIn("Traceback", bad.stderr)
 
 
 class EvidenceContractTests(unittest.TestCase):
@@ -532,6 +341,39 @@ class EvidenceContractTests(unittest.TestCase):
 
     def test_synthetic_partial_has_valid_shape(self):
         self.assertEqual(self.validate(), [])
+
+    def test_usage_play_guide_contracts(self):
+        for mode, extra in (
+            ("direct", {"when": ["触发场景"], "how": ["改写方式"], "distinguish": ["近义区分"],
+                        "forms": {"danmaku": "短弹幕", "comment": "长评论", "reply": "接话"}}),
+            ("cue_only", {"when": ["原素材出现时"], "how": ["围绕素材呼应"], "forms": {"danmaku": "呼应弹幕"}}),
+            ("explain_only", {"how": ["仅作识别解释，不主动玩梗"]}),
+        ):
+            row = record()
+            row["usage"].update({"play_mode": mode, **extra})
+            with self.subTest(valid_mode=mode):
+                self.assertEqual(self.validate(row), [])
+
+        invalid_cases = [
+            ("missing play_mode", {"how": ["只写玩法不写定位"]}),
+            ("invalid play_mode", {"play_mode": "auto", "when": ["时机"], "how": ["玩法"]}),
+            ("missing how", {"play_mode": "direct", "when": ["时机"]}),
+            ("direct missing when", {"play_mode": "direct", "how": ["玩法"]}),
+            ("cue_only missing when", {"play_mode": "cue_only", "how": ["玩法"]}),
+            ("explain_only with forms", {"play_mode": "explain_only", "how": ["仅解释"], "forms": {"danmaku": "不该有"}}),
+            ("empty forms", {"play_mode": "direct", "when": ["时机"], "how": ["玩法"], "forms": {}}),
+            ("unknown form key", {"play_mode": "direct", "when": ["时机"], "how": ["玩法"], "forms": {"title": "标题"}}),
+            ("empty form text", {"play_mode": "direct", "when": ["时机"], "how": ["玩法"], "forms": {"danmaku": "  "}}),
+            ("duplicate when", {"play_mode": "direct", "when": ["相同", "相同"], "how": ["玩法"]}),
+            ("empty distinguish", {"play_mode": "direct", "when": ["时机"], "how": ["玩法"], "distinguish": []}),
+            ("bidi control char", {"play_mode": "direct", "when": ["时机\u202e"], "how": ["玩法"]}),
+            ("undefined usage key", {"play_mode": "direct", "when": ["时机"], "how": ["玩法"], "extra": "bad"}),
+        ]
+        for label, extra in invalid_cases:
+            row = record()
+            row["usage"].update(extra)
+            with self.subTest(invalid=label):
+                self.assertTrue(self.validate(row), label)
 
     def test_snippet_cannot_pass_complete_verification(self):
         row = record(status="verified")

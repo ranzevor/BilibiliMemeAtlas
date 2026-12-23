@@ -250,6 +250,27 @@ class ProjectContractTests(unittest.TestCase):
         used = {ref["source_id"] for row in entries for ref in row["evidence"]}
         self.assertEqual(used, set(sources))
 
+    def test_every_published_entry_defines_self_describing_play_guide(self):
+        entries, _, _ = load_catalogue(ROOT)
+        ids = {row["id"] for row in entries}
+        id_ref = re.compile(r"[(\uFF08]([a-z0-9]+-[a-z0-9-]+)[)\uFF09]")
+        for row in entries:
+            usage = row["usage"]
+            mode = usage.get("play_mode")
+            with self.subTest(entry=row["id"]):
+                self.assertIn(mode, {"direct", "cue_only", "explain_only"})
+                self.assertTrue(usage.get("how"))
+                if mode in {"direct", "cue_only"}:
+                    self.assertTrue(usage.get("when"))
+                    self.assertEqual(set(usage.get("forms", {})), {"danmaku", "comment", "reply"})
+                else:
+                    self.assertNotIn("forms", usage)
+                for note in usage.get("distinguish", []):
+                    for match in id_ref.finditer(note):
+                        ref = match.group(1)
+                        self.assertIn(ref, ids)
+                        self.assertNotEqual(ref, row["id"])
+
     def test_recent_ai_subject_entries_and_platform_sources_are_available(self):
         entries, sources, _ = load_catalogue(ROOT)
         by_id = {row["id"]: row for row in entries}
