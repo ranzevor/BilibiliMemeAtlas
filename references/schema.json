@@ -86,7 +86,41 @@
       "usage": {
         "type": "object",
         "properties": {
+          "play_mode": {
+            "enum": [
+              "direct",
+              "cue_only",
+              "explain_only"
+            ]
+          },
           "contexts": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true,
+            "minItems": 1
+          },
+          "when": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true,
+            "minItems": 1
+          },
+          "how": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true,
+            "minItems": 1
+          },
+          "distinguish": {
             "type": "array",
             "items": {
               "type": "string",
@@ -98,6 +132,25 @@
           "example": {
             "type": "string",
             "minLength": 1
+          },
+          "forms": {
+            "type": "object",
+            "properties": {
+              "danmaku": {
+                "type": "string",
+                "minLength": 1
+              },
+              "comment": {
+                "type": "string",
+                "minLength": 1
+              },
+              "reply": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "minProperties": 1,
+            "additionalProperties": false
           },
           "avoid": {
             "type": "array",
