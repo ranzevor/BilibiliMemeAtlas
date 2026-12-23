@@ -16,11 +16,12 @@ from urllib.parse import urlparse, unquote
 
 sys.dont_write_bytecode = True
 
-from atlas import (CATEGORIES, SHARDS, STATUS, ROOT, CatalogueError,
-                   load_catalogue, load_json)
+from atlas import (CATEGORIES, FORMS, PLAY_MODES, SHARDS, STATUS, ROOT,
+                   CatalogueError, load_catalogue, load_json)
 
 ENTRY_KEYS = {"id", "term", "aliases", "category", "era", "meaning", "origin", "usage",
               "lifecycle", "sensitivity", "relations", "evidence_status", "evidence", "notes"}
+PLAY_GUIDE_KEYS = frozenset({"play_mode", "when", "how", "distinguish", "forms"})
 SOURCE_KEYS = {"id", "title", "url", "publisher", "source_type", "access_level", "checked_at", "supports", "limitations"}
 CLAIMS = {"meaning", "origin", "date", "platform_usage"}
 PRECISIONS = ("exact", "year", "range", "unknown")
@@ -313,9 +314,20 @@ def expected_entry_schema():
         "precision": {"enum": list(PRECISIONS)},
         "bilibili_role": {"enum": list(BILIBILI_ROLES)},
     }, ("summary", "date", "precision", "bilibili_role"))
+    play_forms = {
+        "type": "object",
+        "properties": {form: _string_schema() for form in FORMS},
+        "minProperties": 1,
+        "additionalProperties": False,
+    }
     usage = _object_schema({
+        "play_mode": {"enum": list(PLAY_MODES)},
         "contexts": _string_array_schema(nonempty=True),
+        "when": _string_array_schema(nonempty=True),
+        "how": _string_array_schema(nonempty=True),
+        "distinguish": _string_array_schema(nonempty=True),
         "example": _string_schema(),
+        "forms": play_forms,
         "avoid": _string_array_schema(nonempty=True),
     }, ("contexts", "example", "avoid"))
     evidence_item = _object_schema({
@@ -580,10 +592,37 @@ def validate_records(entries, sources, metadata, *, allowed_eras=None,
                     if max(years) > cutoff.year:
                         errors.append(f"{p}: 年份晚于资料截止日")
         usage = e["usage"]
-        if object_keys(usage, {"contexts", "example", "avoid"}, p + ".usage", errors):
+        if object_keys(usage, {"contexts", "example", "avoid"}, p + ".usage", errors, PLAY_GUIDE_KEYS):
             strings(usage["contexts"], p + ".usage.contexts", errors, nonempty=True)
             string(usage["example"], p + ".usage.example", errors)
             strings(usage["avoid"], p + ".usage.avoid", errors, nonempty=True)
+            if PLAY_GUIDE_KEYS & usage.keys():
+                mode = usage.get("play_mode")
+                if mode not in PLAY_MODES:
+                    errors.append(f"{p}.usage: 填写玩法指导字段时必须指定有效的 play_mode")
+                if "how" not in usage:
+                    errors.append(f"{p}.usage: 填写玩法指导时必须提供 how")
+                else:
+                    strings(usage["how"], p + ".usage.how", errors, nonempty=True)
+                if mode in ("direct", "cue_only") and "when" not in usage:
+                    errors.append(f"{p}.usage: play_mode 为 {mode} 时必须提供 when")
+                if "when" in usage:
+                    strings(usage["when"], p + ".usage.when", errors, nonempty=True)
+                if "distinguish" in usage:
+                    strings(usage["distinguish"], p + ".usage.distinguish", errors, nonempty=True)
+                if "forms" in usage:
+                    if mode == "explain_only":
+                        errors.append(f"{p}.usage.forms: explain_only 词条不得提供主动玩梗示例 forms")
+                    forms = usage["forms"]
+                    if not isinstance(forms, dict) or not forms:
+                        errors.append(f"{p}.usage.forms: 必须是非空对象")
+                    else:
+                        extra_forms = set(forms) - set(FORMS)
+                        if extra_forms:
+                            errors.append(f"{p}.usage.forms: 未定义表达形式 {', '.join(sorted(map(str, extra_forms)))}")
+                        for form_name, line in forms.items():
+                            if form_name in FORMS:
+                                string(line, f"{p}.usage.forms.{form_name}", errors)
         evidence = e["evidence"]
         if not isinstance(evidence, list):
             errors.append(f"{p}: evidence必须为数组")

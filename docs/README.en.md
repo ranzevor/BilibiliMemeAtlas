@@ -49,8 +49,9 @@ These commands are for agents and maintenance tools. `SKILL_DIR` is the actual i
 python3 "SKILL_DIR/scripts/atlas.py" search '爷青回'
 python3 "SKILL_DIR/scripts/atlas.py" get '金坷垃'
 python3 "SKILL_DIR/scripts/atlas.py" evidence '嘉心糖' --claim origin --format markdown
-python3 "SKILL_DIR/scripts/atlas.py" play --scene nostalgia --category acg --form danmaku
-python3 "SKILL_DIR/scripts/atlas.py" play --context '话音刚落，他直接起跳却摔下台阶' --previous '这关闭着眼都能过' --category game --form danmaku
+python3 "SKILL_DIR/scripts/atlas.py" play --query '怀旧 片头' --form danmaku --format markdown
+python3 "SKILL_DIR/scripts/atlas.py" play --query '果断 白给' --category game --form comment
+python3 "SKILL_DIR/scripts/atlas.py" play --category music --mode cue_only --limit 6
 python3 "SKILL_DIR/scripts/atlas.py" stats
 ```
 
@@ -60,7 +61,7 @@ Without command execution, start with the [catalogue](../references/catalog.md),
 
 `evidence` filters each term-to-source link by claim: `meaning`, `origin`, `date`, or `platform_usage`. It keeps distinct senses separate and shows each link’s note, source access level, and limitations. A zero count describes the records in this edition.
 
-`play --context` chooses a recognizable expression for a described moment; `--previous` supplies the preceding line. Game examples include a decisive jump that falls short, an improvised recovery, and a tank who engages first and gets eliminated under focus fire before teammates can follow. For some music and visual-media pairings, include the viewer’s reaction in the context: liking both picks 双厨狂喜, surprise at the pairing picks 梦幻联动, and factual questions use plain wording. `play --scene` selects suggestions by scene and category, then provides guidance for the requested format: `danmaku`, `comment`, or `reply`. See `play --help` for the supported scenes. Give the Skill a detail from the video or the previous line to turn that guidance into a finished reply. See [context-based writing (Chinese)](../references/usage.md#语境接梗).
+`play` performs data-driven candidate retrieval directly over each entry’s self-described `usage` fields (with no hardcoded scenario matchers or regex rules). It filters by `--query` (space-separated keywords), `--category`, `--mode` (`direct` / `cue_only`), `--form` (`danmaku`, `comment`, or `reply`), and `--guided-only`, excluding `candidate`, `explain_only`, and unannotated sensitive entries by default. Each result returns the entry’s own `play_mode`, `when`, `how`, `distinguish`, `forms`, `example`, and `avoid` guidance so the agent can judge fit against the user’s exact moment—or write plain language when none fits. See [context-based writing (Chinese)](../references/usage.md#语境接梗).
 
 ## Data and evidence
 

@@ -71,8 +71,17 @@ python3 scripts/verify.py
           "bilibili_role": "uncertain"
         },
         "usage": {
+          "play_mode": "direct",
           "contexts": ["已观察到的语境"],
+          "when": ["触发该梗的具体前提或反差"],
+          "how": ["具体句式、改写方法或接话落点"],
+          "distinguish": ["可选：与近义梗或普通表达的区分"],
           "example": "原创短例句",
+          "forms": {
+            "danmaku": "可选：弹幕形式示范",
+            "comment": "可选：评论形式示范",
+            "reply": "可选：接话形式示范"
+          },
           "avoid": ["具体容易误用的情形"]
         },
         "lifecycle": "volatile",

@@ -33,6 +33,11 @@
       "tech": 5,
       "vtuber": 7
     },
+    "by_play_mode": {
+      "cue_only": 102,
+      "direct": 164,
+      "explain_only": 39
+    },
     "source_access": {
       "full": 1013,
       "metadata": 304,
