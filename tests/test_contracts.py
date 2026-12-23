@@ -206,8 +206,50 @@ class ContextQueryTests(unittest.TestCase):
         self.assertEqual([r["id"] for r in partial["results"]], ["custom-alpha"])
         self.assertEqual(partial["results"][0]["match_type"], "partial_keywords")
         self.assertEqual(play_candidates(rows, query="完全不存在的火星词")["results"], [])
-        # Search also indexes self-described play-guide text.
-        self.assertEqual(search(rows, "临场 应变")["results"][0]["entry"]["id"], "custom-beta")
+        # Negative guardrails inside usage.how must not trigger play or search hits.
+        self.assertEqual(play_candidates(rows, query="尚未发生 假设")["results"], [])
+        self.assertEqual(search(rows, "尚未发生 假设")["results"], [])
+        # Search still indexes positive trigger conditions in usage.when.
+        self.assertEqual(search(rows, "脚滑 救回")["results"][0]["entry"]["id"], "custom-beta")
+
+        # Full keyword match must strictly outrank partial keyword match for any token count,
+        # and play_keywords must never overtake embedded_name / name_contains.
+        many_tokens = [f"词{i:02d}" for i in range(15)]
+        full_primary = record("mono-full-primary", "全命中主字段", status="verified")
+        full_primary["usage"].update({
+            "play_mode": "direct",
+            "when": [" ".join(many_tokens)],
+            "how": ["全命中测试"],
+        })
+        full_secondary = record("mono-full-secondary", "全命中次字段", status="verified")
+        full_secondary["meaning"] = " ".join(many_tokens)
+        full_secondary["usage"].update({
+            "play_mode": "direct",
+            "when": ["通用场景"],
+            "how": ["次字段全命中测试"],
+        })
+        partial_primary = record("mono-partial-primary", "缺一词主字段", status="verified")
+        partial_primary["usage"].update({
+            "play_mode": "direct",
+            "when": [" ".join(many_tokens[:-1])],
+            "how": ["部分命中测试"],
+        })
+        for count in (6, 11, 15):
+            sub_tokens = many_tokens[:count]
+            q_many = " ".join(sub_tokens)
+            # Rebuild partial entry missing the last token of this sub-query.
+            partial_primary["usage"]["when"] = [" ".join(sub_tokens[:-1])]
+            ranked_many = play_candidates([partial_primary, full_secondary, full_primary], query=q_many)
+            ids_many = [r["id"] for r in ranked_many["results"]]
+            scores = {r["id"]: (r["match_type"], r["relevance_score"]) for r in ranked_many["results"]}
+            with self.subTest(token_count=count):
+                self.assertEqual(ids_many, ["mono-full-primary", "mono-full-secondary", "mono-partial-primary"])
+                self.assertEqual(scores["mono-full-primary"][0], "play_keywords")
+                self.assertEqual(scores["mono-full-secondary"][0], "play_keywords")
+                self.assertEqual(scores["mono-partial-primary"][0], "partial_keywords")
+                self.assertLess(scores["mono-partial-primary"][1], 400)
+                self.assertGreaterEqual(scores["mono-full-secondary"][1], 400)
+                self.assertLess(scores["mono-full-primary"][1], 600)
 
     def test_play_filters_eligibility_modes_pagination_and_invalid_inputs(self):
         direct = record("test-direct", "直接可玩", status="verified")
@@ -308,7 +350,18 @@ class ContextQueryTests(unittest.TestCase):
         ):
             with self.subTest(cue_query=cue_query):
                 got_cue = json.loads(run("play", "--mode", "cue_only", "--query", cue_query))
-                self.assertIn(expected_id, {r["id"] for r in got_cue["results"]})
+                self.assertEqual(got_cue["results"][0]["id"], expected_id)
+
+        # Forbidden/negative guardrail phrasing inside usage.how must not surface those entries.
+        for bad_query, forbidden_id in (
+            ("音画 不同步", "mid-double-fan"),
+            ("灾难 受害者", "early-233"),
+            ("看错 更正", "mid-hesitation"),
+            ("暴力 拆修", "early-dali"),
+        ):
+            with self.subTest(guardrail_query=bad_query):
+                got_bad = json.loads(run("play", "--query", bad_query))
+                self.assertNotIn(forbidden_id, {r["id"] for r in got_bad["results"]})
 
         # explain_only entries are excluded from play, but fully explained by get.
         for term in ("4396", "元首的愤怒", "嘉然小姐的狗"):
@@ -323,7 +376,8 @@ class ContextQueryTests(unittest.TestCase):
 
         summary = json.loads(run("stats"))
         self.assertEqual(sum(summary["by_play_mode"].values()), summary["entries"])
-        self.assertEqual(summary["by_play_mode"].get("unspecified", 0), 0)
+        self.assertLessEqual(summary["by_play_mode"].get("unspecified", 0),
+                             summary["by_evidence"].get("candidate", 0))
         self.assertGreaterEqual(summary["by_play_mode"].get("direct", 0), 10)
         self.assertGreaterEqual(summary["by_play_mode"].get("cue_only", 0), 3)
         self.assertGreaterEqual(summary["by_play_mode"].get("explain_only", 0), 3)

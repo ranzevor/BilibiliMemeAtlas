@@ -253,8 +253,10 @@ class ProjectContractTests(unittest.TestCase):
     def test_every_published_entry_defines_self_describing_play_guide(self):
         entries, _, _ = load_catalogue(ROOT)
         ids = {row["id"] for row in entries}
-        id_ref = re.compile(r"[(\uFF08]([a-z0-9]+-[a-z0-9-]+)[)\uFF09]")
-        for row in entries:
+        published = [row for row in entries if row["evidence_status"] != "candidate"]
+        self.assertTrue(published)
+        id_ref = re.compile(r"[(\uFF08]((?:early|mid|recent|extra)-[a-z0-9-]+)[)\uFF09]")
+        for row in published:
             usage = row["usage"]
             mode = usage.get("play_mode")
             with self.subTest(entry=row["id"]):

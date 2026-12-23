@@ -314,7 +314,6 @@ def match_score(entry: dict, query: str):
         entry["origin"]["summary"],
         *usage["contexts"],
         *usage.get("when", ()),
-        *usage.get("how", ()),
         *entry.get("tags", ()),
     ]))
     tokens = [normalize(t) for t in re.split(r"[\s,，;；/]+", query)]
@@ -419,7 +418,6 @@ def _play_match_score(entry: dict, query: str):
         *entry["aliases"],
         *usage["contexts"],
         *usage.get("when", ()),
-        *usage.get("how", ()),
         *entry.get("tags", ()),
     ]))
     secondary_fields = normalize(" ".join([
@@ -435,14 +433,16 @@ def _play_match_score(entry: dict, query: str):
         return 0, "none"
     if all(t in all_fields for t in tokens):
         primary_hits = sum(t in primary_fields for t in tokens)
-        return 400 + primary_hits * 20 + min(sum(map(len, tokens)), 80), "play_keywords"
+        return (400 + min(primary_hits * 20, 120)
+                + min(sum(map(len, tokens)), 79)), "play_keywords"
     if len(tokens) >= 2:
         matched = [t for t in tokens if len(t) >= 2 and t in all_fields]
         if matched:
             primary_hits = sum(t in primary_fields for t in matched)
             ratio_bonus = int(100 * len(matched) / len(tokens))
-            return (150 + ratio_bonus + len(matched) * 25 + primary_hits * 15
-                    + min(sum(map(len, matched)), 40)), "partial_keywords"
+            return (150 + ratio_bonus + min(len(matched) * 15, 75)
+                    + min(primary_hits * 10, 50)
+                    + min(sum(map(len, matched)), 25)), "partial_keywords"
     return 0, "none"
 
 
