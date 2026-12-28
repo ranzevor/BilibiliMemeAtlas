@@ -37,7 +37,7 @@ METADATA_KEYS = {
     "license_scope", "third_party_rights",
 }
 METADATA_FIXED = {
-    "schema_version": "1.0",
+    "schema_version": "1.1",
     "language": "zh-CN",
     "coverage_start": "2009",
     "coverage_mode": "curated-historical-catalogue",
