@@ -27,8 +27,9 @@ python3 "SKILL_DIR/scripts/atlas.py" search '猫 音乐' --limit 6
 python3 "SKILL_DIR/scripts/atlas.py" search '白给' --category game
 python3 "SKILL_DIR/scripts/atlas.py" get '哈基米'
 python3 "SKILL_DIR/scripts/atlas.py" evidence '嘉心糖' --claim origin --format markdown
-python3 "SKILL_DIR/scripts/atlas.py" play --scene nostalgia --category acg --form danmaku
-python3 "SKILL_DIR/scripts/atlas.py" play --context '话音刚落，他直接起跳却摔下台阶' --previous '这关闭着眼都能过' --category game --form danmaku
+python3 "SKILL_DIR/scripts/atlas.py" play --query '怀旧 片头' --form danmaku --format markdown
+python3 "SKILL_DIR/scripts/atlas.py" play --query '果断 白给' --category game --form comment
+python3 "SKILL_DIR/scripts/atlas.py" play --category music --mode cue_only --limit 6
 python3 "SKILL_DIR/scripts/atlas.py" stats
 ```
 
@@ -59,7 +60,12 @@ python3 "SKILL_DIR/scripts/atlas.py" stats
 
 ## 评论、弹幕与文案
 
-按[语境接梗](references/usage.md#语境接梗)走完“抓画面或上句 → 选动作 → 给成稿”。用户指定梗时用 `get` 区分义项并读 `usage`；需要从游戏画面选梗时，先用 `play --context` 传入实际动作与结果，用 `--previous` 单独传入画面前的原话；候选带有可辨认的梗式和词条例句。电竞团战先手脱节时，按同一位坦克抢先进场、队友未跟上、坦克确实被集火淘汰的结果接「果断就会白给」。音乐演出与视觉媒介联动时，也可用 `play --context --category music`。同一段古筝配沙画，明确喜欢两样可以接「双厨狂喜」，只为搭配惊喜可以接「梦幻联动」，询问媒介时先答问题。其他已知场景可用 `play --scene` 查候选。没有脚本时照样可从词条用法选择。候选只是写作素材，最终交付对准用户细节的成稿；只有普通表达更贴场时，直接给普通写法。
+按[语境接梗](references/usage.md#语境接梗)走完“抓画面或上句 → 查词条玩法 → 核对前提与边界 → 给成稿”。不要凭脚本或固定模板硬套；每个词条的玩法写在各自记录的 `usage` 中：
+
+- 用户指定词条时，用 `get` 区分义项并读取其 `usage`（`play_mode`、`when`、`how`、`distinguish`、`forms`、`contexts`、`example`、`avoid`）。
+- 用户只给画面、动作、上句或情绪时，提炼 2–4 个关键词调用 `play --query`（跨分区检索时可省略 `--category`，按需加 `--form danmaku|comment|reply`）拉取可玩候选，再逐条核对各词条自己的 `when`、`how`、`distinguish` 和 `avoid` 来判断是否贴合。没有命令执行能力时，先看[词条目录](references/catalog.md)的「玩法」列，再按 ID 读取对应 JSON。
+- 按 `play_mode` 区分用法：`direct` 在满足 `when` 与 `how` 条件时改写落笔；`cue_only` 只在对应原素材、配乐或分镜确实出现时呼应；`explain_only` 仅作识别解释，不主动拿来玩梗。
+- 候选只是写作依据，由当前语境决定是否用梗。遇到事实提问、未发生的假设或传闻、明显负面体验，或没有词条满足触发条件时，直接用自然普通表达回应具体细节。
 
 角色台词、粉丝自称和圈内贬称需要对应语境。不得编造入站年份、投币记录、观看经历或与创作者的关系。涉及现实人物的疾病、逝世、灾难和私人生活时，不自动套用嘲讽模板。
 

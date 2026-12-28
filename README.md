@@ -47,8 +47,9 @@ Agent 按任务加载 `SKILL.md`，再读取所需脚本和资料。[Agent 安�
 python3 "SKILL_DIR/scripts/atlas.py" search '爷青回'
 python3 "SKILL_DIR/scripts/atlas.py" get '金坷垃'
 python3 "SKILL_DIR/scripts/atlas.py" evidence '嘉心糖' --claim origin --format markdown
-python3 "SKILL_DIR/scripts/atlas.py" play --scene nostalgia --category acg --form danmaku
-python3 "SKILL_DIR/scripts/atlas.py" play --context '话音刚落，他直接起跳却摔下台阶' --previous '这关闭着眼都能过' --category game --form danmaku
+python3 "SKILL_DIR/scripts/atlas.py" play --query '怀旧 片头' --form danmaku --format markdown
+python3 "SKILL_DIR/scripts/atlas.py" play --query '果断 白给' --category game --form comment
+python3 "SKILL_DIR/scripts/atlas.py" play --category music --mode cue_only --limit 6
 python3 "SKILL_DIR/scripts/atlas.py" stats
 ```
 
@@ -56,7 +57,7 @@ python3 "SKILL_DIR/scripts/atlas.py" stats
 
 `evidence` 按词条与来源的关联筛选 `meaning`（词义）、`origin`（起源）、`date`（日期）或 `platform_usage`（站内用法），列出每条关联的说明、读取范围和来源局限。同名义项分别显示；零条是当前语料的登记数。
 
-`play --context` 从游戏画面的动作和结果挑选梗式，可用 `--previous` 补充上一句。游戏场景覆盖果断跳跃落空、遇险救回和团战先手脱节：坦克抢先进场、队友还没跟上、坦克被集火淘汰时，可接「果断就会白给」。音乐与视觉媒介联动时，把画面和观众反应一并传入：明确喜欢双方可接「双厨狂喜」，惊喜于跨领域搭配可接「梦幻联动」，单问用了什么媒介则直接回答。`play --scene` 按具体场景与分区挑候选，按弹幕、评论或接话给出写法提示；详见 `play --help`。给 Skill 一处画面细节、原句或上一条评论，即可按[语境接梗](references/usage.md#语境接梗)写成弹幕、评论或接话。例：老动画复刻，片头第一拍响起 →「第一拍就爷青回。」
+`play` 基于词条自身的 `usage` 字段执行纯数据驱动的可玩候选筛选（不内置写死的场景或正则规则）：支持按 `--query`（空格分隔关键词）、`--category`、`--mode`（`direct` / `cue_only`）、`--form`（`danmaku` / `comment` / `reply`）和 `--guided-only` 检索，默认排除 `candidate`、`explain_only` 以及尚未标注玩法定位的敏感词条，返回各候选词条自带的玩法定位、触发前提（`when`）、玩法说明（`how`）、近义区分（`distinguish`）、分形式示范（`forms`）与使用边界（`avoid`），由 Agent 结合用户具体画面或上句决定是否用梗。给 Skill 一处画面细节、原句或上一条评论，即可按[语境接梗](references/usage.md#语境接梗)写成弹幕、评论或接话。例：老动画复刻，片头第一拍响起 →「第一拍就爷青回。」
 
 没有命令执行能力时，先读[词条目录](references/catalog.md)，再按 ID 打开相应时期分片及[来源登记](references/sources.json)。目录缩写不能替代完整记录。
 

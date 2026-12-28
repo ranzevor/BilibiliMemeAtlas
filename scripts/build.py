@@ -11,12 +11,17 @@ import tempfile
 
 sys.dont_write_bytecode = True
 
-from atlas import ROOT, LABELS, CATEGORIES, _load_catalogue_snapshot, stats
+from atlas import ROOT, LABELS, CATEGORIES, PLAY_MODE_LABELS, _load_catalogue_snapshot, stats
 from validate import validate_records
 
 NAMES = {"community": "社区/弹幕", "acg": "ACG", "guichu": "鬼畜", "game": "游戏",
          "live": "直播", "music": "音乐", "film": "影视", "life": "生活/跨圈",
          "tech": "科技/知识", "esports": "电竞", "vtuber": "虚拟主播"}
+CATALOG_PLAY_LABELS = {
+    "direct": "直接玩梗",
+    "cue_only": "素材呼应",
+    "explain_only": "仅作解释",
+}
 
 
 def cell(value):
@@ -42,9 +47,10 @@ def projections(root: Path = ROOT, *, as_of=None, active_update_lock=False,
     for shard in names:
         era = shard[:-5]
         catalog += [f"## {era}", "", f"完整记录：[{shard}]({shard})。", "",
-                    "| 词条 | ID | 分类 | 证据 | 简义 |", "| --- | --- | --- | --- | --- |"]
+                    "| 词条 | ID | 分类 | 玩法 | 证据 | 简义 |", "| --- | --- | --- | --- | --- | --- |"]
         for e in sorted((e for e in entries if e["era"] == era), key=lambda e: e["id"]):
-            catalog.append("| " + " | ".join(map(cell, [e["term"], e["id"], NAMES[e["category"]], LABELS[e["evidence_status"]], e["meaning"]])) + " |")
+            play_label = CATALOG_PLAY_LABELS.get(e["usage"].get("play_mode"), "待补充")
+            catalog.append("| " + " | ".join(map(cell, [e["term"], e["id"], NAMES[e["category"]], play_label, LABELS[e["evidence_status"]], e["meaning"]])) + " |")
         catalog.append("")
     info = stats(entries, sources, metadata)
     coverage = ["# 覆盖与缺口", "", f"资料截止日：{metadata['knowledge_cutoff']}；版本：{metadata['version']}。", "",
@@ -53,7 +59,13 @@ def projections(root: Path = ROOT, *, as_of=None, active_update_lock=False,
                 "## 证据状态", "", "| 状态 | 数量 |", "| --- | ---: |"]
     for status in ("verified", "partial", "candidate"):
         coverage.append(f"| {LABELS[status]} | {info['by_evidence'].get(status, 0)} |")
-    coverage += ["", "这些状态衡量资料支持程度，不能转成事实概率。", "", "来源读取范围：" + "；".join(f"{k} {v}" for k, v in info['source_access'].items()) + "。full表示已取得正文相关段落，snippet为检索摘要，metadata为标题/日期等元数据。", "", "## 年代与分区", "",
+    play_counts = info["by_play_mode"]
+    play_summary = "；".join(
+        f"{PLAY_MODE_LABELS.get(mode, '待补充')} {play_counts.get(mode, 0)}"
+        for mode in ("direct", "cue_only", "explain_only", "unspecified")
+        if play_counts.get(mode, 0)
+    )
+    coverage += ["", "这些状态衡量资料支持程度，不能转成事实概率。", "", "来源读取范围：" + "；".join(f"{k} {v}" for k, v in info['source_access'].items()) + "。full表示已取得正文相关段落，snippet为检索摘要，metadata为标题/日期等元数据。", "", f"词条玩法指导状态：{play_summary}。", "", "## 年代与分区", "",
                  "| 分区 | " + " | ".join(n[:-5].replace("-", "–") for n in names) + " |", "| --- | " + " | ".join("---:" for _ in names) + " |"]
     for category in CATEGORIES:
         counts = [sum(e["category"] == category and e["era"] == s[:-5] for e in entries) for s in names]

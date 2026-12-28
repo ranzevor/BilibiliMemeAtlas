@@ -287,6 +287,35 @@ class UpdateTests(unittest.TestCase):
         with self.assertRaisesRegex(UpdateError, "新来源 ID"):
             plan(self.root, batch)
 
+    def test_apply_accepts_valid_play_guide_and_rejects_invalid_play_guide(self):
+        from atlas import CatalogueError, play_candidates
+        invalid = self.sample()
+        invalid["entries"][0]["record"]["usage"].update({
+            "play_mode": "explain_only",
+            "how": ["仅用于识别解释"],
+            "forms": {"danmaku": "不应存在的示范"},
+        })
+        before = self.snapshot()
+        with self.assertRaisesRegex(CatalogueError, "explain_only"):
+            apply(self.root, invalid)
+        self.assertEqual(before, self.snapshot())
+
+        valid = self.sample()
+        expected_id = valid["entries"][0]["record"]["id"]
+        valid["entries"][0]["record"]["usage"].update({
+            "play_mode": "direct",
+            "when": ["合成测试触发场景时"],
+            "how": ["围绕触发点轻快改写"],
+            "distinguish": ["近义对比说明"],
+            "forms": {"danmaku": "合成示范弹幕。", "comment": "合成示范评论。"},
+        })
+        result = apply(self.root, valid)
+        self.assertEqual(result["version"], "0.1.1")
+        entries, _, _ = load_catalogue(self.root)
+        hits = play_candidates(entries, query="触发场景", form="danmaku")
+        self.assertEqual([item["id"] for item in hits["results"]], [expected_id])
+        self.assertEqual(hits["results"][0]["form_example"], "合成示范弹幕。")
+
 
 class DiscoveryTests(unittest.TestCase):
     class Response(io.BytesIO):
