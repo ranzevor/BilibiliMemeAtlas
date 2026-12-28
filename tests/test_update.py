@@ -60,7 +60,7 @@ class UpdateTests(unittest.TestCase):
         self.save("2021-2026.json", [entry("original", "起点样本")])
         self.save("sources.json", [BASE_SOURCE])
         self.save("metadata.json", {
-            "schema_version": "1.0",
+            "schema_version": "1.1",
             "version": "0.1.0",
             "knowledge_cutoff": "2026-10-23",
             "language": "zh-CN",

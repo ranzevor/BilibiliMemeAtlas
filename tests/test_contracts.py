@@ -62,7 +62,7 @@ def source():
 
 def metadata():
     return {
-        "schema_version": "1.0",
+        "schema_version": "1.1",
         "version": "0.1.0",
         "knowledge_cutoff": "2026-10-23",
         "language": "zh-CN",
@@ -586,6 +586,10 @@ class EvidenceContractTests(unittest.TestCase):
             with self.subTest(key=key):
                 self.assertTrue(validate_records(
                     [record()], {"test-source": source()}, changed))
+        legacy_schema = metadata()
+        legacy_schema["schema_version"] = "1.0"
+        self.assertTrue(validate_records(
+            [record()], {"test-source": source()}, legacy_schema))
         changed = metadata()
         changed["unknown"] = "value"
         self.assertTrue(validate_records(
