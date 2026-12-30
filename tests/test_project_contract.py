@@ -262,6 +262,9 @@ class ProjectContractTests(unittest.TestCase):
             with self.subTest(entry=row["id"]):
                 self.assertIn(mode, {"direct", "cue_only", "explain_only"})
                 self.assertTrue(usage.get("how"))
+                self.assertTrue(row.get("tags"))
+                if row.get("relations"):
+                    self.assertTrue(usage.get("distinguish"))
                 if mode in {"direct", "cue_only"}:
                     self.assertTrue(usage.get("when"))
                     self.assertEqual(set(usage.get("forms", {})), {"danmaku", "comment", "reply"})
