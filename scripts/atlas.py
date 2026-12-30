@@ -49,6 +49,10 @@ def normalize(value: str) -> str:
     return "".join(c for c in value if not c.isspace() and not unicodedata.category(c).startswith("P"))
 
 
+def _normalize_parts(parts) -> str:
+    return " ".join(part for part in (normalize(p) for p in parts) if part)
+
+
 def _json_object(pairs):
     result = {}
     for key, value in pairs:
@@ -309,13 +313,13 @@ def match_score(entry: dict, query: str):
     if embedded:
         return 600 + min(max(map(len, embedded)), 80), "embedded_name"
     usage = entry["usage"]
-    fields = normalize(" ".join([
+    fields = _normalize_parts([
         entry["meaning"],
         entry["origin"]["summary"],
         *usage["contexts"],
         *usage.get("when", ()),
         *entry.get("tags", ()),
-    ]))
+    ])
     tokens = [normalize(t) for t in re.split(r"[\s,，;；/]+", query)]
     tokens = [t for t in tokens if t]
     if tokens and all(t in fields for t in tokens):
@@ -399,10 +403,6 @@ _CJK_SPAN = re.compile(r"[\u4e00-\u9fff]{3,}")
 _CJK_JOINERS = frozenset(
     "的了是在和与及把被很太就都也着过个一这那里上下中吗呢吧啊呀哦嗯嘛向从对为给让跟比再还又更最"
 )
-
-
-def _normalize_parts(parts) -> str:
-    return " ".join(part for part in (normalize(p) for p in parts) if part)
 
 
 def _cjk_phrase_hits(tokens: list[str], target_text: str):

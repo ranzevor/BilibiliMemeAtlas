@@ -281,6 +281,8 @@ class ContextQueryTests(unittest.TestCase):
         self.assertTrue(40 <= nat["results"][1]["relevance_score"] < 100)
         # Single accidental 2-char hit ("火星") covers < 4 positions and must not surface.
         self.assertEqual(play_candidates([boundary_entry], query="完全不存在的火星词")["results"], [])
+        # Adjacent fields in contexts/meaning/origin must not glue across boundaries in search either.
+        self.assertEqual(search([boundary_entry], "熬夜")["results"], [])
         # Guardrail phrasing inside usage.how still cannot surface via phrase_overlap.
         self.assertEqual(play_candidates([tag_entry, phrase_entry], query="危险驾驶真实医疗建议")["results"], [])
 
@@ -408,10 +410,16 @@ class ContextQueryTests(unittest.TestCase):
             ("灾难 受害者", "early-233"),
             ("看错 更正", "mid-hesitation"),
             ("暴力 拆修", "early-dali"),
+            ("暴力硬拆", "early-dali"),
+            ("酒桶空大", "mid-meat-egg"),
         ):
             with self.subTest(guardrail_query=bad_query):
                 got_bad = json.loads(run("play", "--query", bad_query))
                 self.assertNotIn(forbidden_id, {r["id"] for r in got_bad["results"]})
+        self.assertNotIn(
+            "early-gachimuchi",
+            {r["entry"]["id"] for r in json.loads(run("search", "同日"))["results"]},
+        )
 
         # explain_only entries are excluded from play, but fully explained by get.
         for term in ("4396", "元首的愤怒", "嘉然小姐的狗"):
