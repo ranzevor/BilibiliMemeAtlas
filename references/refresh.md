@@ -111,6 +111,7 @@ python3 scripts/verify.py
 - `candidate` 可保存有价值但不足以支持稳定释义的线索；默认事实检索不采用。
 - `partial` 至少需要 `full` 或 `snippet` 来源明确支持 `meaning`，并在 `notes` 写出缺口。
 - `verified` 需要已读取正文分别支持 `meaning`、`origin`、`platform_usage`，填写日期时还须支持 `date`。全文可读不等于来源中的每句话都可靠。
+- 已发布非 `candidate` 词条（`partial` 与 `verified`）在项目完整验证（`scripts/verify.py`）中还需补齐结构化玩法字段（`play_mode`、`how`；`direct`/`cue_only` 另需 `when` 与三形式 `forms`）、非空 `tags`，以及存在 `relations` 时的 `usage.distinguish`。
 - 每批最多 25 个词条、60 个来源，输入与网络响应均有体积上限。热门列表最多三页，单请求有超时且不无限重试。
 - 重复 ID、重复来源 URL、悬空来源、同名义项未声明、来源日期晚于提案日期、提案或资料截止日晚于当前 UTC 日期、错误时期和弱证据升格均拒绝。
 - 空提案和语义相同的替换返回 `no_update`，不改变版本、资料截止日或文件元数据。

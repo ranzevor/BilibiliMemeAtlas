@@ -49,6 +49,10 @@ def normalize(value: str) -> str:
     return "".join(c for c in value if not c.isspace() and not unicodedata.category(c).startswith("P"))
 
 
+def _normalize_parts(parts) -> str:
+    return " ".join(part for part in (normalize(p) for p in parts) if part)
+
+
 def _json_object(pairs):
     result = {}
     for key, value in pairs:
@@ -309,13 +313,13 @@ def match_score(entry: dict, query: str):
     if embedded:
         return 600 + min(max(map(len, embedded)), 80), "embedded_name"
     usage = entry["usage"]
-    fields = normalize(" ".join([
+    fields = _normalize_parts([
         entry["meaning"],
         entry["origin"]["summary"],
         *usage["contexts"],
         *usage.get("when", ()),
         *entry.get("tags", ()),
-    ]))
+    ])
     tokens = [normalize(t) for t in re.split(r"[\s,，;；/]+", query)]
     tokens = [t for t in tokens if t]
     if tokens and all(t in fields for t in tokens):
@@ -395,6 +399,28 @@ def evidence_for(entries, sources, identifier, claim=None):
             "ambiguous": len(rows) > 1, "results": rows}
 
 
+_CJK_SPAN = re.compile(r"[\u4e00-\u9fff]{3,}")
+_CJK_JOINERS = frozenset(
+    "的了是在和与及把被很太就都也着过个一这那里上下中吗呢吧啊呀哦嗯嘛向从对为给让跟比再还又更最"
+)
+
+
+def _cjk_phrase_hits(tokens: list[str], target_text: str):
+    hit_bigrams: set[str] = set()
+    covered: set[tuple[int, int, int]] = set()
+    for tok_idx, tok in enumerate(tokens):
+        for span_idx, span in enumerate(_CJK_SPAN.findall(tok)):
+            for i in range(len(span) - 1):
+                bg = span[i:i + 2]
+                if bg[0] in _CJK_JOINERS or bg[1] in _CJK_JOINERS:
+                    continue
+                if bg in target_text:
+                    hit_bigrams.add(bg)
+                    covered.add((tok_idx, span_idx, i))
+                    covered.add((tok_idx, span_idx, i + 1))
+    return hit_bigrams, covered
+
+
 def _play_match_score(entry: dict, query: str):
     """Score playability relevance purely from each entry's own fields."""
     q = normalize(query)
@@ -413,18 +439,18 @@ def _play_match_score(entry: dict, query: str):
     if embedded:
         return 600 + min(max(map(len, embedded)), 80), "embedded_name"
     usage = entry["usage"]
-    primary_fields = normalize(" ".join([
+    primary_fields = _normalize_parts([
         entry["term"],
         *entry["aliases"],
         *usage["contexts"],
         *usage.get("when", ()),
         *entry.get("tags", ()),
-    ]))
-    secondary_fields = normalize(" ".join([
+    ])
+    secondary_fields = _normalize_parts([
         entry["meaning"],
         usage["example"],
         *usage.get("forms", {}).values(),
-    ]))
+    ])
     all_fields = f"{primary_fields} {secondary_fields}"
     tokens = list(dict.fromkeys(
         t for t in (normalize(part) for part in re.split(r"[\s,，、;；/|。！？!?]+", query)) if t
@@ -443,6 +469,19 @@ def _play_match_score(entry: dict, query: str):
             return (150 + ratio_bonus + min(len(matched) * 15, 75)
                     + min(primary_hits * 10, 50)
                     + min(sum(map(len, matched)), 25)), "partial_keywords"
+    hit_bigrams, covered = _cjk_phrase_hits(tokens, primary_fields)
+    matched_tags = [
+        t for t in dict.fromkeys(normalize(tag) for tag in entry.get("tags", ()))
+        if len(t) >= 2 and any(t in tok for tok in tokens)
+    ]
+    if matched_tags:
+        tag_chars = sum(len(t) for t in matched_tags)
+        return (100 + min(len(matched_tags) * 12, 30)
+                + min(tag_chars, 10)
+                + min(len(hit_bigrams) * 2, 9)), "tag_overlap"
+    if len(hit_bigrams) >= 2 and len(covered) >= 4:
+        return (40 + min(len(covered) * 5, 35)
+                + min(len(hit_bigrams) * 4, 24)), "phrase_overlap"
     return 0, "none"
 
 

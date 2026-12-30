@@ -251,6 +251,41 @@ class ContextQueryTests(unittest.TestCase):
                 self.assertGreaterEqual(scores["mono-full-secondary"][1], 400)
                 self.assertLess(scores["mono-full-primary"][1], 600)
 
+        # Natural unsegmented Chinese phrases match via tag_overlap and phrase_overlap
+        # while staying strictly below partial_keywords and rejecting noisy single-bigram hits.
+        tag_entry = record("nat-tag", "标签召回梗", status="verified")
+        tag_entry["tags"] = ["熬夜加班", "打盹"]
+        tag_entry["usage"].update({
+            "play_mode": "direct",
+            "when": ["通宵赶工困到睁不开眼时"],
+            "how": ["用轻松口吻自嘲需要早点休息，不用于危险驾驶"],
+        })
+        phrase_entry = record("nat-phrase", "短语重叠梗", status="verified")
+        phrase_entry["usage"].update({
+            "play_mode": "direct",
+            "when": ["通宵赶工连续加班想早点睡觉时"],
+            "how": ["围绕加班犯困吐槽，不用于真实医疗建议"],
+        })
+        boundary_entry = record("nat-boundary", "边界防拼接梗", status="verified")
+        boundary_entry["usage"].update({
+            "play_mode": "direct",
+            "contexts": ["前段末尾是熬", "后段开头是夜"],
+            "when": ["只含火星两字但无关其他内容"],
+            "how": ["验证跨字段不会拼出伪词"],
+        })
+        nat = play_candidates([boundary_entry, phrase_entry, tag_entry], query="通宵赶工熬夜加班想睡觉")
+        self.assertEqual([r["id"] for r in nat["results"]], ["nat-tag", "nat-phrase"])
+        self.assertEqual(nat["results"][0]["match_type"], "tag_overlap")
+        self.assertEqual(nat["results"][1]["match_type"], "phrase_overlap")
+        self.assertTrue(100 <= nat["results"][0]["relevance_score"] < 150)
+        self.assertTrue(40 <= nat["results"][1]["relevance_score"] < 100)
+        # Single accidental 2-char hit ("火星") covers < 4 positions and must not surface.
+        self.assertEqual(play_candidates([boundary_entry], query="完全不存在的火星词")["results"], [])
+        # Adjacent fields in contexts/meaning/origin must not glue across boundaries in search either.
+        self.assertEqual(search([boundary_entry], "熬夜")["results"], [])
+        # Guardrail phrasing inside usage.how still cannot surface via phrase_overlap.
+        self.assertEqual(play_candidates([tag_entry, phrase_entry], query="危险驾驶真实医疗建议")["results"], [])
+
     def test_play_filters_eligibility_modes_pagination_and_invalid_inputs(self):
         direct = record("test-direct", "直接可玩", status="verified")
         direct["category"] = "life"
@@ -352,16 +387,39 @@ class ContextQueryTests(unittest.TestCase):
                 got_cue = json.loads(run("play", "--mode", "cue_only", "--query", cue_query))
                 self.assertEqual(got_cue["results"][0]["id"], expected_id)
 
+        # Natural Chinese phrases without manual keyword splitting should recall expected entries.
+        for natural_query, expected_ids in (
+            ("老动画复刻 片头响起", {"mid-youth-return"}),
+            ("嘴上说不要身体很诚实", {"mid-true-fragrance"}),
+            ("游戏打得很菜", {"mid-rice-friendly"}),
+            ("古筝和沙画联动", {"mid-double-fan", "mid-dream-crossover"}),
+            ("上班太累了", {"mid-body-empty", "recent-office-vibe", "mid-workers"}),
+            ("熬夜早点睡", {"recent-26-sleep-theory"}),
+            ("好看的剧配饭吃", {"recent-digital-pickle"}),
+            ("抽卡全歪了太崩溃", {"mid-cracked"}),
+            ("讲解有口误停顿很自然", {"recent-human-vibe"}),
+        ):
+            with self.subTest(natural_query=natural_query):
+                got_nat = json.loads(run("play", "--query", natural_query, "--limit", "5"))
+                self.assertTrue(expected_ids <= {r["id"] for r in got_nat["results"]}, got_nat["results"])
+        self.assertEqual(json.loads(run("play", "--query", "完全不存在的火星词"))["results"], [])
+
         # Forbidden/negative guardrail phrasing inside usage.how must not surface those entries.
         for bad_query, forbidden_id in (
             ("音画 不同步", "mid-double-fan"),
             ("灾难 受害者", "early-233"),
             ("看错 更正", "mid-hesitation"),
             ("暴力 拆修", "early-dali"),
+            ("暴力硬拆", "early-dali"),
+            ("酒桶空大", "mid-meat-egg"),
         ):
             with self.subTest(guardrail_query=bad_query):
                 got_bad = json.loads(run("play", "--query", bad_query))
                 self.assertNotIn(forbidden_id, {r["id"] for r in got_bad["results"]})
+        self.assertNotIn(
+            "early-gachimuchi",
+            {r["entry"]["id"] for r in json.loads(run("search", "同日"))["results"]},
+        )
 
         # explain_only entries are excluded from play, but fully explained by get.
         for term in ("4396", "元首的愤怒", "嘉然小姐的狗"):
