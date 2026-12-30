@@ -63,7 +63,7 @@ python3 "SKILL_DIR/scripts/atlas.py" stats
 按[语境接梗](references/usage.md#语境接梗)走完“抓画面或上句 → 查词条玩法 → 核对前提与边界 → 给成稿”。不要凭脚本或固定模板硬套；每个词条的玩法写在各自记录的 `usage` 中：
 
 - 用户指定词条时，用 `get` 区分义项并读取其 `usage`（`play_mode`、`when`、`how`、`distinguish`、`forms`、`contexts`、`example`、`avoid`）。
-- 用户只给画面、动作、上句或情绪时，提炼 2–4 个关键词调用 `play --query`（跨分区检索时可省略 `--category`，按需加 `--form danmaku|comment|reply`）拉取可玩候选，再逐条核对各词条自己的 `when`、`how`、`distinguish` 和 `avoid` 来判断是否贴合。没有命令执行能力时，先看[词条目录](references/catalog.md)的「玩法」列，再按 ID 读取对应 JSON。
+- 用户只给画面、动作、上句或情绪时，用 `play --query` 传入 2–4 个关键词或自然中文短语（跨分区检索时可省略 `--category`，按需加 `--form danmaku|comment|reply`）拉取可玩候选，再逐条核对各词条自己的 `when`、`how`、`distinguish` 和 `avoid` 来判断是否贴合。没有命令执行能力时，先看[词条目录](references/catalog.md)的「玩法」列，再按 ID 读取对应 JSON。
 - 按 `play_mode` 区分用法：`direct` 在满足 `when` 与 `how` 条件时改写落笔；`cue_only` 只在对应原素材、配乐或分镜确实出现时呼应；`explain_only` 仅作识别解释，不主动拿来玩梗。
 - 候选只是写作依据，由当前语境决定是否用梗。遇到事实提问、未发生的假设或传闻、明显负面体验，或没有词条满足触发条件时，直接用自然普通表达回应具体细节。
 
